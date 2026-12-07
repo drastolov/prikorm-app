@@ -1,0 +1,96 @@
+{
+  "productId": "p142",
+  "productName": "Сметана",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "smetana.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1271,
+      1272,
+      1273,
+      1274,
+      1275,
+      1276,
+      1277,
+      1278
+    ],
+    "url": "https://solidstarts.com/foods/sour-cream/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Тонкий слой или добавка",
+      "summary": "Нанесите немного сметаны на подходящий блин, мягкую кукурузную лепёшку или длинную мягкую полоску кабачка.",
+      "details": [
+        "Можно использовать её в полностью приготовленной фриттате, овощном пюре, каше, соусе или дипе."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One narrow lightly toasted bread strip with a VERY THIN smooth layer of pasteurized sour cream, no thick dollops whole nuts honey or hard seeds.",
+      "sourceParagraphs": [
+        1273,
+        1274
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "На маленьких мягких кусочках",
+      "summary": "Нанесите тонкий слой сметаны на небольшие кусочки еды для захвата двумя пальцами.",
+      "details": [
+        "Можно продолжать добавлять её в полностью приготовленную фриттату, овощное пюре, крупы и мягкие соусы."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three small soft pancake pieces with very thin sour cream layer, fingertip size, no large cream dollops.",
+      "sourceParagraphs": [
+        1275,
+        1276
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "В блюдах и соусах",
+      "summary": "Предлагайте небольшое количество сметаны отдельно, с овощами, в соусах, начинках или полностью приготовленной выпечке.",
+      "details": [
+        "Можно вместе добавлять немного подходящей зелени и специй, знакомясь с новыми вкусами."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a modest amount of smooth pasteurized sour cream dip, beside two soft cooked peeled zucchini strips, sage spoon, no raw hard vegetables.",
+      "sourceParagraphs": [
+        1277,
+        1278
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В параграфах 1274 и 1276 утрачены названия отдельных блюд."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "productId": "p77",
+  "productName": "Хурма",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "khurma.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      635,
+      636,
+      637,
+      638,
+      639,
+      640
+    ],
+    "url": "https://solidstarts.com/foods/persimmon/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Очень мягкая мякоть",
+      "summary": "Хурму хачия дождитесь кремовой спелости, разрежьте и выньте мякоть из кожицы в миску.",
+      "details": [
+        "Более плотную фуйю тоже доведите до состояния, когда она легко разминается пальцами. Можно дать крупный мягкий кусок без косточек либо приготовить половинки до мягкости, проверяемой вилкой. Размятая хурма подходит для добавления в другие мягкие блюда."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of very ripe custard-soft orange persimmon pulp, sage spoon, no seeds firm skin or hard chunks.",
+      "sourceParagraphs": [
+        635,
+        636
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Кремовая мякоть или мягкие дольки",
+      "summary": "Кремовую хачия предложите вычерпывать ложкой; мягкую фуйю — удобными ребёнку кусочками без косточек.",
+      "details": [
+        "Фуйю оставляют при комнатной температуре до мягкости спелой груши. В базе перечислены кусочки, четвертинки, тонкие срезы и более крупные формы; выбирайте по навыкам. Кожуру можно удалить. Если она вызывает трудности, ребёнок может её выплюнуть."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three soft peeled seedless persimmon wedges with glossy tender orange flesh, no hard unripe chunks.",
+      "sourceParagraphs": [
+        637,
+        638
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Мягкие четвертинки и ломтики",
+      "summary": "Подавайте спелую мягкую хурму без косточек четвертинками или тонкими ломтиками.",
+      "details": [
+        "Если кожица мешает жевать, снимите её полностью или частично полосками. Мягкость проверяйте у любого сорта; более старший возраст не делает твёрдую хурму мягкой."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three thin peeled seedless ripe persimmon slices, one on sage child fork, no whole fruit or pits.",
+      "sourceParagraphs": [
+        639,
+        640
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p77-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "original": "Целая хурма с обучением выплёвыванию косточек в 18 месяцев.",
+      "decision": "Косточки удаляются взрослым до подачи; выбран мягкий нарезанный вариант.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": "Кремовая мякоть в миске, мягкие дольки и тонкие ломтики с вилкой; нет косточек или жёсткой кожицы.",
+    "imageHash": "7ed2cb4c56a615fdf8dab5e5212c6ac302108a0b8ca63040f3727250fbf80c7d",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

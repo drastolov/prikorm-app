@@ -1,0 +1,94 @@
+{
+  "productId": "p150",
+  "productName": "Фета",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "feta.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1353,
+      1354,
+      1355,
+      1356,
+      1357,
+      1358,
+      1359,
+      1360
+    ],
+    "url": "https://solidstarts.com/foods/feta/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Небольшая проба феты",
+      "summary": "Изредка добавляйте немного пастеризованной феты мелкими крошками в мягкую пищу.",
+      "details": [
+        "Можно взбить фету с натуральным йогуртом и слегка обмакнуть в смесь подходящий мягкий кусочек. Это небольшая вкусовая добавка в разнообразном рационе."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a small soft portion of plain pasteurized plain yogurt with a few tiny feta crumbles, sage child spoon, no packaging text honey hard lumps or whole nuts.",
+      "sourceParagraphs": [
+        1355,
+        1356
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Крошки или тонкий ломтик",
+      "summary": "Изредка предлагайте небольшие крошки феты отдельно или в мягком блюде, либо длинный плоский ломтик.",
+      "details": [
+        "Очень тонкий ломтик может рассыпаться; подходящие маленькие части можно оставить для захвата. Дип из феты и йогурта остаётся вариантом."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "A few small soft feta crumbles beside a small ivory bowl of whipped feta yogurt dip, no large salty cheese block or cubes.",
+      "sourceParagraphs": [
+        1357,
+        1358
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Немного сыра в блюде",
+      "summary": "Предлагайте фету длинными плоскими ломтиками или крошками отдельно либо в составе блюда.",
+      "details": [
+        "Можно продолжать использовать взбитую смесь с натуральным йогуртом."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two thin flat feta slices and a few small crumbles, no thick cubes, sage child fork.",
+      "sourceParagraphs": [
+        1359,
+        1360
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

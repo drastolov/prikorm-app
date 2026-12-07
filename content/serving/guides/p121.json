@@ -1,0 +1,122 @@
+{
+  "productId": "p121",
+  "productName": "Креветки",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "krevetki.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1070,
+      1071,
+      1072,
+      1073,
+      1074,
+      1075,
+      1076,
+      1077,
+      1078
+    ],
+    "url": "https://solidstarts.com/foods/shrimp/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелко измельчённая креветка",
+      "summary": "Полностью приготовьте креветку, уберите панцирь и хвост, мелко порубите и смешайте с мягкой пищей.",
+      "details": [
+        "Можно приготовить крупную мягкую котлетку или подходящий пельмень с креветкой. Сушёные креветки сначала размачивают и мелко измельчают для приготовления с крупой.",
+        "В базе есть вариант крупной приготовленной креветки, разрезанной вдоль пополам. Круглые поперечные кусочки и сохранённая цилиндрическая форма не подходят."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft vegetable mash with finely minced fully cooked shrimp, sage child spoon, no shells tails raw seafood or large rubbery pieces.",
+      "sourceParagraphs": [
+        1070,
+        1071
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Разрезать вдоль, затем измельчить",
+      "summary": "Приготовленную очищенную креветку сначала разрежьте вдоль, затем на маленькие тонкие части.",
+      "details": [
+        "Предлагайте отдельно или в блюде. Подходят и мелко порубленная креветка, и мягкая котлетка. Можно сохранить крупную продольную половинку при соответствующих навыках. Если откушен большой кусок, дайте ребёнку возможность выплюнуть его."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four very small thin fully cooked shrimp pieces cut longitudinally then crosscut, flat cut faces, no round coins shells tails or intact shrimp.",
+      "sourceParagraphs": [
+        1072,
+        1073
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Тонкие части без круглого сечения",
+      "summary": "Продолжайте разрезать креветку вдоль и измельчать либо подавайте в мягких котлетках и подходящих пельменях.",
+      "details": [
+        "В исходнике очень мелкие виды креветок предлагаются по одной при развитом жевании. Для карточки сохранена продольная нарезка; панцирь и хвост удалены."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small thin longitudinally split cooked shrimp pieces, one on sage child fork, no shells tails round cross sections or whole curled shrimp.",
+      "sourceParagraphs": [
+        1074,
+        1075
+      ],
+      "panel": 2
+    },
+    {
+      "id": "36-months",
+      "minMonths": 36,
+      "maxMonths": null,
+      "label": "36 мес.+",
+      "title": "Продольная нарезка остаётся подходящей",
+      "summary": "Давайте креветки, разрезанные вдоль, либо мягкие блюда с измельчённой креветкой.",
+      "details": [
+        "В базе целая крупная креветка допускается лишь при точном откусывании, тщательном жевании и отсутствии набивания рта. Это не обязательный переход по возрасту. При трудностях вернитесь к продольной нарезке."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two large cooked shrimp split lengthwise into four flat curved halves, no shells tails or whole round cross sections.",
+      "sourceParagraphs": [
+        1076,
+        1077,
+        1078
+      ],
+      "panel": 3
+    }
+  ],
+  "image": null,
+  "imagePanels": 4,
+  "imageColumns": 4,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "original": "Обучение целой креветке с трёх лет.",
+      "decision": "В основном тексте и изображении сохранена продольная нарезка; условия исходника отражены в деталях.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

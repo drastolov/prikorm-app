@@ -1,0 +1,115 @@
+{
+  "productId": "p81",
+  "productName": "Финики",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "finiki.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      671,
+      672,
+      673,
+      674,
+      675,
+      676,
+      677,
+      678,
+      679,
+      680,
+      681
+    ],
+    "url": "https://solidstarts.com/foods/date/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Размоченные и измельчённые",
+      "summary": "Удалите косточки из сушёных фиников и замочите их в горячей воде на 10–15 минут до полного размягчения.",
+      "details": [
+        "Затем мелко порубите, разомните или измельчите в пюре. Остудите и предложите отдельно или в овсянке либо йогурте. Начинайте с небольшого количества: обилие клетчатки может вызвать вздутие.",
+        "Крупные свежие финики в базе допускаются целиком только при очень мягкой мякоти, легко поддающейся пальцам. Плотные хрустящие сорта сначала готовят до мягкости. Для фотографии выбрана измельчённая форма."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with finely mashed soaked date paste, sage spoon, no whole dried dates or pits.",
+      "sourceParagraphs": [
+        673,
+        674,
+        675
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Мягкие кусочки или пюре",
+      "summary": "Полностью размягчённые сушёные финики давайте мелко нарезанными, размятыми или в мягком блюде.",
+      "details": [
+        "Свежие финики тоже можно нарезать небольшими кусочками, если они легко разминаются лёгким нажатием. Плотные сорта предварительно готовят до полной мягкости. Всегда удаляйте косточки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of yogurt with finely chopped fully soaked soft dates, sage spoon, no pits or whole sticky dried fruit.",
+      "sourceParagraphs": [
+        676,
+        677,
+        678
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Сохраняйте мягкую подачу",
+      "summary": "Продолжайте размягчать финики и измельчать их перед добавлением в блюдо.",
+      "details": [
+        "В исходнике переход к целому сушёному финику связан с развитым откусыванием, перемещением пищи к коренным зубам и длительным жеванием. Одного появления зубов недостаточно.",
+        "Если ребёнок ещё не справляется с плотной пищей, маленькие твёрдые липкие кусочки тоже не решают проблему: выбирайте полностью размягчённую мякоть."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of smooth soft date puree mixed into oatmeal, sage spoon, no whole dried fruit, hard chunks or pits.",
+      "sourceParagraphs": [
+        679,
+        680,
+        681
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p81-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В параграфе 681 финик ошибочно назван черносливом."
+  ],
+  "safetyOverrides": [
+    {
+      "original": "Обучение откусыванию от целого сушёного финика с 18 месяцев.",
+      "decision": "Для приложения выбран полностью размягчённый измельчённый вариант; целые липкие сухофрукты не показаны.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": "Размоченные финики показаны как паста и мелкая добавка к мягкой еде; целые сухие плоды и косточки отсутствуют.",
+    "imageHash": "7a22ab807a01fd7e56081f54271162a882d439c3411e256dda4a2d8c87124b35",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

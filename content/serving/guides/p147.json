@@ -1,0 +1,92 @@
+{
+  "productId": "p147",
+  "productName": "Моцарелла",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "mocarella.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1321,
+      1322,
+      1323,
+      1324,
+      1325,
+      1326
+    ],
+    "url": "https://solidstarts.com/foods/mozzarella-cheese/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Широкие плоские ломтики",
+      "summary": "Выберите свежую пастеризованную моцареллу в воде или сыворотке и нарежьте широкими плоскими ломтиками.",
+      "details": [
+        "Можно натереть немного сыра и расплавить в блюде. Большие тягучие комки расплавленного сыра не подходят."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two broad flat thin slices of fresh white mozzarella, no round balls thick cubes or melted strings.",
+      "sourceParagraphs": [
+        1321,
+        1322
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Маленькие плоские части",
+      "summary": "Из тонкого ломтика нарежьте небольшие плоские кусочки для захвата двумя пальцами.",
+      "details": [
+        "Можно сохранить длинные тонкие полоски или крупный плоский ломтик для откусывания. Если ребёнок набивает рот, показывайте откусывание и жевание. Тёртый сыр добавляйте понемногу, без больших расплавленных комков."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four small thin flat fresh mozzarella pieces cut from a thin slice, no balls or cubes.",
+      "sourceParagraphs": [
+        1323,
+        1324
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Плоские кусочки и вилка",
+      "summary": "Продолжайте предлагать небольшие плоские части, тёртый сыр или крупные тонкие ломтики.",
+      "details": [
+        "Расплавленную моцареллу наносите на еду только тонким слоем, без больших тягучих сгустков."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three small thin flat mozzarella pieces, one on sage child fork, no balls cubes or strings.",
+      "sourceParagraphs": [
+        1325,
+        1326
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "productId": "p65",
+  "productName": "Малина",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "malina.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      538,
+      539,
+      540,
+      541,
+      542,
+      543
+    ],
+    "url": "https://solidstarts.com/foods/raspberry/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Размятая малина",
+      "summary": "Разомните ягоды и предложите отдельно или смешайте с кашей либо йогуртом.",
+      "details": [
+        "Можно расплющить малину пальцами или обратной стороной вилки. Но маленькие части сначала трудно захватывать: такую самостоятельную подачу выбирайте, когда ребёнок уверенно берёт мелкую еду."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of mashed red raspberries with sage spoon; no whole berries.",
+      "sourceParagraphs": [
+        538,
+        539
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие расплющенные ягоды",
+      "summary": "Слегка расплющите спелую мягкую малину для захвата двумя пальцами.",
+      "details": [
+        "Размятая малина отдельно или в мягком блюде остаётся подходящим вариантом."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four softly flattened ripe raspberries, open crushed flat shapes about one adult fingertip wide, no intact round berries.",
+      "sourceParagraphs": [
+        540,
+        541
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "По навыкам ребёнка",
+      "summary": "Можно предложить спелую мягкую малину целиком, если ребёнок уверенно справляется с ней.",
+      "details": [
+        "Если целые ягоды пока неудобны, продолжайте расплющивать их. По мере развития навыков можно делать это чуть меньше; переход не обязан совпадать с днём рождения."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three very soft ripe red raspberries gently flattened, crushed open profiles, one on sage child fork; no firm unripe berries.",
+      "sourceParagraphs": [
+        542,
+        543
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p65-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "После коррекции размер отдельных раздавленных ягод близок к ширине подушечки взрослого пальца. Ягоды плоские, первая стадия размята в миске."
+    ],
+    "imageHash": "5da507c64965012abdb9cd566fd3efbd0b3486ea470814c8c01250106ccfbf95",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

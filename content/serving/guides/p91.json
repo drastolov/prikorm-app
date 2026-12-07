@@ -1,0 +1,105 @@
+{
+  "productId": "p91",
+  "productName": "Сорго",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "sorgo.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      786,
+      787,
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794,
+      795,
+      796
+    ],
+    "url": "https://solidstarts.com/foods/sorghum/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Каша из сорго",
+      "summary": "Приготовьте мягкую кашу из сорго на подходящей жидкости, например пахте или овощном бульоне.",
+      "details": [
+        "Можно добавить привычные специи. Варёное зерно также используют в мягких котлетках с фаршем или овощным пюре; из муки готовят блины, вафли, подходящую выпечку и пасту. Для еды руками выбирают удобные полоски."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft sorghum porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        791,
+        792
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие зёрна и кусочки",
+      "summary": "Предлагайте кашу, оладьи или мягкие фрикадельки с варёным сорго.",
+      "details": [
+        "При захвате двумя пальцами можно попробовать мягкие зерновые блюда. Прижмите зёрна вилкой или свяжите их овощным пюре либо йогуртом. Блины и вафли режьте полосками для откусывания или маленькими кусочками для пальцев."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft well cooked sorghum mashed into soft vegetable puree, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        793,
+        794
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Влажные зерновые блюда",
+      "summary": "Подавайте мягкое варёное сорго в зерновом блюде или смешанным с едой для ложки.",
+      "details": [
+        "Если рассыпчатое зерно трудно брать, прижмите его вилкой. Продолжайте предлагать подходящие хлеб, блины и пасту из муки сорго."
+      ],
+      "points": [],
+      "warning": "Сухие твёрдые зёрна и попкорн не используются для этой подачи.",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft soft sorghum in thick vegetable sauce, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        795,
+        796
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В параграфе 792 утрачены несколько названий ингредиентов."
+  ],
+  "safetyOverrides": [
+    {
+      "original": "Попкорн из сорго с 12 месяцев.",
+      "decision": "Не включён в подачу; выбран влажный полностью приготовленный продукт.",
+      "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

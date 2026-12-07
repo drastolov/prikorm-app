@@ -1,0 +1,99 @@
+{
+  "productId": "p90",
+  "productName": "Амарант",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "amarant.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      774,
+      775,
+      776,
+      777,
+      778,
+      779,
+      780,
+      781,
+      782
+    ],
+    "url": "https://solidstarts.com/foods/amaranth/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-12-months",
+      "minMonths": 6,
+      "maxMonths": 12,
+      "label": "6–12 мес.",
+      "title": "Мягкая каша",
+      "summary": "Предложите амарант в виде мягкой тёплой каши, остуженной до комфортной температуры.",
+      "details": [
+        "Для самостоятельной еды наполните ложку и подайте ребёнку либо положите на край миски, чтобы он взял её сам."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft amaranth porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        776,
+        777
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-18-months",
+      "minMonths": 12,
+      "maxMonths": 18,
+      "label": "12–18 мес.",
+      "title": "Знакомство с приборами",
+      "summary": "Продолжайте подавать мягкий амарант с подходящим ребёнку прибором.",
+      "details": [
+        "Если зачерпывать пока трудно, заранее наполняйте ложку."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft amaranth porridge with preloaded spoon, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        778,
+        779
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-24-months",
+      "minMonths": 18,
+      "maxMonths": 24,
+      "label": "18–24 мес.",
+      "title": "Каша и другие блюда",
+      "summary": "Используйте приготовленный амарант в кашах, мягких котлетках, зерновых блюдах и йогуртовых сочетаниях.",
+      "details": [
+        "Вместо добавленного сахара и подсластителей можно добавить фрукты. В базе также предложен несладкий миндальный напиток как жидкость для приготовления с учётом переносимости миндаля.",
+        "В исходнике описаны слегка вспученные на сковороде семена для текстуры; для фотографии выбран мягкий приготовленный вариант."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft cooked amaranth with a little mashed fruit, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        780,
+        781,
+        782
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В параграфе 779 утрачено название прибора, в 781 — один вид жидкости. Не восстановлены догадкой."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "productId": "p3",
+  "productName": "Белокочанная капуста",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "belokochannaya_kapusta.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      34,
+      35,
+      36
+    ],
+    "url": "https://solidstarts.com/foods/cabbage/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Крупный приготовленный кусок",
+      "summary": "Сварите или запеките капусту. Предложите крупный кусок, который можно удерживать в кулаке.",
+      "details": [
+        "Для первых попыток самостоятельной еды подойдёт крупная часть варёной или запечённой белокочанной капусты. Ребёнок должен суметь обхватить её ладонью и откусывать."
+      ],
+      "points": [],
+      "warning": "Жёсткую капусту сначала размягчите приготовлением.",
+      "imageSpec": "One large tender cooked cabbage wedge with visible layers, graspable in a baby fist.",
+      "sourceParagraphs": [
+        34
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Кусочки поменьше",
+      "summary": "Варёную капусту нарежьте примерно с кончик большого пальца взрослого.",
+      "details": [
+        "Предложите варёную капусту небольшими частями — ориентировочно размером с кончик большого пальца. Их удобно подхватывать пальцами."
+      ],
+      "points": [],
+      "warning": "Проверяйте мягкость каждой части.",
+      "imageSpec": "Three small cooked cabbage pieces, each about the adult thumb tip size.",
+      "sourceParagraphs": [
+        35
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Мелкие кусочки или шинковка",
+      "summary": "Подавайте мелко нарезанную приготовленную капусту или тонкую шинковку.",
+      "details": [
+        "Источник допускает небольшие кусочки или нашинкованную капусту, приготовленную либо сырую. Для сырой капусты выбирайте тонкую шинковку, учитывая навыки жевания."
+      ],
+      "points": [],
+      "warning": "Сырая капуста плотнее приготовленной; подбирайте текстуру по навыкам.",
+      "imageSpec": "Small loose pile of finely shredded tender cooked white cabbage.",
+      "sourceParagraphs": [
+        36
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p3-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Средние кусочки уменьшены до приблизительного размера кончика большого пальца.",
+      "Слева крупный приготовленный клин, справа тонкая шинковка.",
+      "Без лишних ингредиентов, текста и приборов."
+    ],
+    "imageHash": "69940c90e1e15983b2ce5ca7482a5f04bcaad7ca4f8232b2bd55ad486f541bf7",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

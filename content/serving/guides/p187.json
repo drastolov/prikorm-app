@@ -1,0 +1,68 @@
+{
+  "productId": "p187",
+  "productName": "Ваниль",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "vanil.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1775,
+      1776,
+      1777,
+      1778,
+      1779,
+      1780
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Немного ванили для аромата",
+      "summary": "Добавляйте небольшое количество ванили в кашу, йогурт, тесто для оладий, вафель или другой выпечки.",
+      "details": [
+        "Можно использовать семена, выскобленные из стручка, немного ванильного порошка или экстракта в составе рецепта. Стручок целиком не подавайте.",
+        "Ваниль подходит и для сливок либо жирного кокосового молока. Редкая проба десерта возможна в разнообразном рационе, но регулярно предлагать сладости в этом возрасте не стоит."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of plain yogurt with tiny natural vanilla seed specks mixed in, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "В разных рецептах",
+      "summary": "Используйте семена ванили, экстракт и другие ванильные продукты для приготовления блюд.",
+      "details": [
+        "Сладкие продукты с ванилью могут изредка входить в разнообразный рацион. Учитывайте состав и подавайте их в подходящей ребёнку форме."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft vanilla rice pudding, no whole vanilla pod, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

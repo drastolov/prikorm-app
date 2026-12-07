@@ -1,0 +1,115 @@
+{
+  "productId": "p122",
+  "productName": "Мидии",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "midii.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1083,
+      1084,
+      1085,
+      1086,
+      1087,
+      1088,
+      1089,
+      1090,
+      1091,
+      1092
+    ],
+    "url": "https://solidstarts.com/foods/mussel/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелко измельчённые мидии",
+      "summary": "Полностью приготовленные или консервированные мидии очень мелко порубите и смешайте с овощным пюре либо сметаной.",
+      "details": [
+        "Удалите раковины и все жёсткие части до приготовления порции."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft vegetable mash with finely minced fully cooked mussel meat, sage child spoon, no shells tails raw seafood or large rubbery pieces.",
+      "sourceParagraphs": [
+        1085,
+        1086
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мелкие или очень тонкие части",
+      "summary": "Полностью приготовленные мидии мелко нарежьте либо сделайте тонкие срезы.",
+      "details": [
+        "Можно дать отдельно; если скользкие кусочки трудно брать, добавьте их в пасту, рис или рагу."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small loose portion of very finely chopped cooked mussel meat, no shells, no whole oval mussels or thick rubbery chunks.",
+      "sourceParagraphs": [
+        1087,
+        1088
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Тонкие кусочки в блюде",
+      "summary": "Предлагайте небольшие тонкие части приготовленных мидий отдельно или с другой едой.",
+      "details": [
+        "Мелко измельчённые мидии в мягком блюде для ложки остаются вариантом."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few very thin small cooked mussel meat slices, one small portion on sage child fork, no shells or whole mussels.",
+      "sourceParagraphs": [
+        1089,
+        1090
+      ],
+      "panel": 2
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "Сохраняйте удобную нарезку",
+      "summary": "Продолжайте мелко нарезать мидии или подавать тонкими частями.",
+      "details": [
+        "Целая мидия требует длительного жевания. В исходнике её пробуют только при уверенной работе коренными зубами; взрослый сначала показывает жевание. Для карточки выбран нарезанный вариант. Выплёвывание сложной текстуры может означать обучение, а не отказ от вкуса."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of finely chopped cooked mussel meat in soft vegetable puree, sage spoon, no shells or whole mussels.",
+      "sourceParagraphs": [
+        1091,
+        1092
+      ],
+      "panel": 3
+    }
+  ],
+  "image": null,
+  "imagePanels": 4,
+  "imageColumns": 4,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

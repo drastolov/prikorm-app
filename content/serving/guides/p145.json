@@ -1,0 +1,96 @@
+{
+  "productId": "p145",
+  "productName": "Крем-сыр",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "krem_syr.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1296,
+      1297,
+      1298,
+      1299,
+      1300,
+      1301,
+      1302,
+      1303
+    ],
+    "url": "https://solidstarts.com/foods/cream-cheese/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Тонкая намазка",
+      "summary": "Нанесите тонкий слой пастеризованного крем-сыра на подходящую еду, которую ребёнок может держать.",
+      "details": [
+        "В базе также описаны бублик или биали для жевания; ребёнок может съесть немного. До 12 месяцев не используйте крем-сыр с мёдом."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One narrow lightly toasted bread strip with a VERY THIN smooth layer of pasteurized cream cheese, no thick dollops whole nuts honey or hard seeds.",
+      "sourceParagraphs": [
+        1298,
+        1299
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкий дип",
+      "summary": "Предложите немного взбитого крем-сыра для обмакивания подходящих мягких фруктов или овощей.",
+      "details": [
+        "Можно добавить его в полностью приготовленную фриттату, овощное пюре или крупу."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a modest amount of smooth pasteurized whipped cream cheese dip, beside two soft cooked peeled zucchini strips, sage spoon, no raw hard vegetables.",
+      "sourceParagraphs": [
+        1300,
+        1301
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "В блюдах и выпечке",
+      "summary": "Используйте крем-сыр тонкой намазкой, в мягком соусе, общем блюде или полностью приготовленной выпечке.",
+      "details": [
+        "Подбирайте консистенцию и добавки по навыкам и переносимости ребёнка."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One narrow lightly toasted bread strip with a VERY THIN smooth layer of pasteurized cream cheese, no thick dollops whole nuts honey or hard seeds.",
+      "sourceParagraphs": [
+        1302,
+        1303
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В 1299–1301 утрачены названия некоторых продуктов; запрет мёда до года сохранён по смыслу."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

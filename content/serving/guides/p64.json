@@ -1,0 +1,100 @@
+{
+  "productId": "p64",
+  "productName": "Клубника",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "klubnika.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      529,
+      530,
+      531,
+      532,
+      533,
+      534
+    ],
+    "url": "https://solidstarts.com/foods/strawberry/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-8-months",
+      "minMonths": 6,
+      "maxMonths": 8,
+      "label": "6–8 мес.",
+      "title": "Очень мягкая крупная ягода",
+      "summary": "Выберите крупную спелую клубнику, удалите плодоножку и проверьте мягкость лёгким нажатием.",
+      "details": [
+        "Целую ягоду можно предложить только тогда, когда она слишком большая, чтобы целиком поместиться во рту, и легко поддаётся пальцам. При желании срежьте заострённый кончик. Если нужно сильно давить, ягода слишком твёрдая.",
+        "Когда ягода обкусана до неудобного маленького размера, замените её новой крупной. Небольшие ягоды разомните или приготовьте до мягкости; размятую клубнику можно смешать с йогуртом или тёплой кашей."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One very large ripe soft strawberry with green stem removed and pointed tip cut off, about three adult finger widths across, visibly juicy soft flesh; no small whole berries.",
+      "sourceParagraphs": [
+        529,
+        530
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Тонкие ломтики",
+      "summary": "Нарежьте спелую мягкую клубнику тонкими ломтиками.",
+      "details": [
+        "Слишком тонкие, почти прозрачные срезы трудно взять. Они могут прилипать к языку или нёбу и провоцировать рвотный рефлекс."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three thin lengthwise strawberry slices with broad cut faces, not paper thin, no green stems or whole berries.",
+      "sourceParagraphs": [
+        531,
+        532
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Ломтики или четвертинки",
+      "summary": "Продолжайте подавать ломтики; при уверенных навыках подойдут продольные четвертинки крупной ягоды.",
+      "details": [
+        "В базе также описан возврат к очень крупным целым ягодам, когда ребёнок готов откусывать. Чем ягода мягче и спелее, тем легче её разжевать. Для фотографии выбраны четвертинки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four longitudinal quarters of one large ripe strawberry, green stem removed, one quarter on sage child fork.",
+      "sourceParagraphs": [
+        533,
+        534
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p64-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Крупная клубника без плодоножки; затем продольные тонкие ломтики и четвертинки. Кончик первой ягоды закруглён, дополнительное срезание кончика описано как необязательный вариант."
+    ],
+    "imageHash": "030c99f8ae9158126ce17780fd1636054740c8db980caa2949cc615d8318fb4b",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

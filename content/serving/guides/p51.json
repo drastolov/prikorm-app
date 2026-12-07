@@ -1,0 +1,101 @@
+{
+  "productId": "p51",
+  "productName": "Авокадо",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "avokado.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      395,
+      396,
+      397,
+      398,
+      399,
+      400
+    ],
+    "url": "https://solidstarts.com/foods/avocado/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкие крупные дольки",
+      "summary": "Удалите кожуру и косточку. Подойдут крупные половинки или толстые дольки спелого мягкого авокадо.",
+      "details": [
+        "Авокадо можно также размять и предложить с ложки или тонко намазать на другую еду, например тост.",
+        "Если мякоть скользит в руке, источник предлагает немного очищенных семян конопли или мелкой кокосовой стружки для сцепления. Учитывайте знакомство ребёнка с добавкой."
+      ],
+      "points": [],
+      "warning": "Косточку и кожуру удалите до подачи.",
+      "imageSpec": "Two thick ripe soft avocado wedges, all peel and pit removed, pale green flesh, no intact pit.",
+      "sourceParagraphs": [
+        395,
+        396
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Маленькие мягкие кусочки",
+      "summary": "При пинцетном захвате попробуйте небольшие части спелого авокадо.",
+      "details": [
+        "Маленькие мягкие кусочки удобно поднимать большим и указательным пальцами. Если захват пока труден, продолжайте крупные дольки либо пюре."
+      ],
+      "points": [],
+      "warning": "Слишком скользкие мелкие кусочки можно заменить крупной долькой или пюре.",
+      "imageSpec": "Three small ripe soft avocado pieces, no skin or pit, fingertip size.",
+      "sourceParagraphs": [
+        397,
+        398
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Пробуем вычерпывать",
+      "summary": "Подойдут удобные кусочки, пюре или спелая половинка в кожуре без косточки для работы ложкой.",
+      "details": [
+        "Для практики прибора можно предложить спелый авокадо, разрезанный пополам и оставленный в кожуре. Косточку обязательно удалите; ребёнок вычерпывает мягкую мякоть.",
+        "Кусочки и пюре остаются равно подходящими вариантами."
+      ],
+      "points": [],
+      "warning": "Кожура служит оболочкой, а не частью для еды.",
+      "imageSpec": "One ripe avocado half IN skin with pit completely removed and hollow visible, sage child spoon beside soft flesh; no loose pit.",
+      "sourceParagraphs": [
+        399,
+        400
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p51-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Первые две стадии без кожуры и косточки; последняя — половина в кожуре для вычерпывания ложкой, косточки нет."
+    ],
+    "imageHash": "9cdf3a3110d86079bba11106098f1faf9150829b4e1d813237de9c2c1503fbf4",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

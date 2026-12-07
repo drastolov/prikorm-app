@@ -1,0 +1,87 @@
+{
+  "productId": "p115",
+  "productName": "Форель",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "forel.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010
+    ],
+    "url": "https://solidstarts.com/foods/trout/",
+    "checked": "2026-12-06",
+    "basis": "external-correction",
+    "verifiedUrl": "https://solidstarts.com/foods/trout/"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-9-months",
+      "minMonths": 6,
+      "maxMonths": 9,
+      "label": "6–9 мес.",
+      "title": "Приготовленное филе",
+      "summary": "Возьмите свежую или замороженную форель, удалите кожу и кости и полностью приготовьте до 63 °C внутри.",
+      "details": [
+        "Предложите мягкие полоски размером с два сложенных пальца взрослого. Рыба может распадаться в руках. Можно смешать хлопья с картофельным пюре или другой мягкой едой."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two long soft fully cooked rainbow trout fillet strips, length and width of TWO adjacent adult fingers, no skin bones hard crust or raw translucent fish.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "9-12-months",
+      "minMonths": 9,
+      "maxMonths": 12,
+      "label": "9–12 мес.",
+      "title": "Мягкие небольшие части",
+      "summary": "При захвате двумя пальцами предложите небольшие части приготовленной форели без кожи и костей.",
+      "details": [
+        "Можно сохранить крупные полоски или предложить мягкую рыбную котлетку."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few small soft moist flakes of fully cooked rainbow trout, each no wider than fingertip, no skin bones or hard cubes.",
+      "sourceParagraphs": [],
+      "panel": 1
+    },
+    {
+      "id": "12-24-months",
+      "minMonths": 12,
+      "maxMonths": 24,
+      "label": "12–24 мес.",
+      "title": "Рыба в разных блюдах",
+      "summary": "Предлагайте приготовленную форель отдельно или в составе блюда для еды пальцами и практики с вилкой.",
+      "details": [
+        "Копчёную рыбу из-за соли дают лишь изредка; для изображения выбрана полностью приготовленная обычная форель."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few small soft moist flakes of fully cooked rainbow trout, one on sage child fork, no skin bones raw fish or hard chunks.",
+      "sourceParagraphs": [],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В документе forel.png полностью повторяет раздел о salmon. Это не достоверный источник возрастных указаний для форели; раздел заново сверён с отдельной страницей Trout."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "independent rewrite of separately verified trout source",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

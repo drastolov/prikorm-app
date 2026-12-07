@@ -1,0 +1,121 @@
+{
+  "productId": "p160",
+  "productName": "Арахисовая паста",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "arахis_pasta.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1461,
+      1462,
+      1463,
+      1464,
+      1465,
+      1466,
+      1467,
+      1468,
+      1469,
+      1470,
+      1471
+    ],
+    "url": "https://solidstarts.com/foods/peanut/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "4-months",
+      "minMonths": 4,
+      "maxMonths": null,
+      "label": "4 мес.+",
+      "title": "Только по индивидуальному плану врача",
+      "summary": "Введение арахиса с четырёх месяцев возможно только по рекомендации врача для конкретного ребёнка.",
+      "details": [
+        "Обычный ориентир начала прикорма — около шести месяцев при всех признаках готовности. Не начинайте раннюю схему самостоятельно."
+      ],
+      "points": [],
+      "warning": "Не является самостоятельной рекомендацией начать прикорм в четыре месяца.",
+      "imageSpec": "One sage child spoon with a very tiny smear of fully diluted smooth peanut sauce, no whole peanuts or thick sticky paste.",
+      "sourceParagraphs": [
+        1463,
+        1464
+      ],
+      "panel": 0,
+      "recommendationStatus": "withheld"
+    },
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Развести гладкую пасту",
+      "summary": "Для знакомства используйте небольшое количество гладкой арахисовой пасты без мёда, разведённой водой, грудным молоком или смесью.",
+      "details": [
+        "В исходнике пример начального количества — ¼ чайной ложки пасты до разведения. Количество увеличивают только при отсутствии реакции. После успешного введения арахис оставляют в рационе регулярно; в базе ориентир — два раза в неделю. При известной аллергии самостоятельная проба не подходит.",
+        "Разведённую пасту можно вмешивать в кашу, йогурт и соусы либо очень тонко намазывать на тост. Она также подходит для полностью приготовленных блинов и другой выпечки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of fully diluted smooth peanut butter thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1465,
+        1466,
+        1467
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "В блюде или очень тонким слоем",
+      "summary": "Продолжайте тщательно вмешивать пасту в мягкую еду и тесто для выпечки либо наносить тонкой намазкой на тост.",
+      "details": [
+        "Можно предложить воду из чашки во время еды; воду не используют для проталкивания застрявшей пищи. Густую пасту отдельной ложкой не дают."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One narrow lightly toasted bread strip with a VERY THIN even smooth layer of smooth peanut butter, no thick dollop, whole seeds, nut pieces, honey or shells.",
+      "sourceParagraphs": [
+        1468,
+        1469
+      ],
+      "panel": 2
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Гладкая паста без комков",
+      "summary": "Используйте арахисовую пасту в блюдах, соусах, маринадах, выпечке или тонкой намазке.",
+      "details": [
+        "Несмотря на старший возраст, избегайте липких густых комков и твёрдых ореховых кусочков."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One narrow lightly toasted bread strip with a VERY THIN even smooth layer of smooth peanut butter, no thick dollop, whole seeds, nut pieces, honey or shells.",
+      "sourceParagraphs": [
+        1470,
+        1471
+      ],
+      "panel": 3
+    }
+  ],
+  "image": null,
+  "imagePanels": 4,
+  "imageColumns": 4,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Пропуски в исходнике могут изменить смысл на увеличивать порцию пока не появится реакция; исправлено на только при отсутствии реакции. Паста кусочками в параграфе 1471 не включена."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

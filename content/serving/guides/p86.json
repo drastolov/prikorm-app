@@ -1,0 +1,126 @@
+{
+  "productId": "p86",
+  "productName": "Овсянка",
+  "version": 2,
+  "status": "revision-required",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "ovsyanka.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      733,
+      734,
+      735,
+      736,
+      737,
+      738
+    ],
+    "url": "https://solidstarts.com/foods/oat/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Густая мягкая овсянка",
+      "summary": "Приготовьте кашу на воде, грудном молоке, смеси или коровьем молоке как ингредиенте блюда и остудите.",
+      "details": [
+        "Наполните ложку и дайте ребёнку самому её взять. Более длительное приготовление без крышки делает кашу гуще: она лучше держится на ложке и может собираться в мягкие комочки.",
+        "До 12 месяцев не используйте мёд и продукты с ним из-за риска младенческого ботулизма. Гранолу без мёда в этом возрасте измельчают в порошок и вмешивают в йогурт или яблочное пюре."
+      ],
+      "points": [],
+      "warning": "До года — без мёда, в том числе в готовых овсяных продуктах.",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft thick soft oatmeal, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        733,
+        734
+      ],
+      "panel": 0,
+      "referenceServingForms": [
+        "овсяная каша на наполненной ложке",
+        "вязкая овсянка, сформованная в мягкий шарик"
+      ],
+      "selectedImageForms": []
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Каша и мягкие комочки",
+      "summary": "Предлагайте овсянку в миске для зачерпывания или мягкими комочками, которые удобно взять рукой.",
+      "details": [
+        "Овёс и овсяную муку можно использовать в зерновых котлетках, фрикадельках и маффинах, подходящих навыкам ребёнка."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft thick oatmeal with a small soft flattened spoonful beside bowl, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        735,
+        736
+      ],
+      "panel": 1,
+      "referenceServingForms": [
+        "мягкий овсяный шарик для удерживания",
+        "каша для зачерпывания руками"
+      ],
+      "selectedImageForms": []
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Учимся зачерпывать",
+      "summary": "Подавайте овсяную кашу с детской ложкой; можно предлагать подходящую мягкую выпечку из овсяной муки.",
+      "details": [
+        "Предлагайте ложку без давления. Чередовать руки и приборы нормально; уверенное использование приборов часто приходит после двух лет."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft oatmeal with spoon carrying a small soft portion, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        737,
+        738
+      ],
+      "panel": 2,
+      "referenceServingForms": [
+        "овсяная каша с ложкой"
+      ],
+      "selectedImageForms": []
+    }
+  ],
+  "image": "assets/serving/p86-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В параграфах 734 и 736 утрачены ссылки; фраза 738 обрывается. Ошибочное указание поднять ложку над головой не перенесено."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "revision-required-after-source-comparison",
+    "clinical": "not performed",
+    "imageNotes": "Овсяная каша мягкая и влажная, во второй панели мягкая порция для захвата, в третьей наполненная детская ложка.",
+    "imageHash": "7ea5ac1e64c147a7c3afc8218a46460adfb4310e03dd6492905a13a7cf4b0012",
+    "checked": "2026-12-06",
+    "previousVisualReviewScope": "Appearance and approximate scale only; did not establish completeness against the actual source illustration."
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887,
+  "visualReferenceReview": {
+    "pageUrl": "https://solidstarts.com/foods/oatmeal/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/ed795b27-3bbf-4b11-87d3-a6100361824d/original.jpg?width=1296&quality=85&format=webp&upscaling=off&crop=2550%2C2550"
+    ],
+    "observed": "Рисунок показывает вязкую овсянку с различимыми хлопьями и наполненную ложку, без возрастных колонок. Текст 9+ отдельно предлагает два способа: шарик для удерживания и кашу для зачерпывания.",
+    "finding": "В тексте два вида заменены на «или»; шарик заменён неопределённым комочком. На фото маленькая плоская порция вместо показательного шарика. Нужна коррекция текста и кадра.",
+    "status": "reviewed-revision-required",
+    "viewedAt": "2026-12-06",
+    "method": "Original serving infographic opened and visually inspected in browser; age-specific page text compared with supplied DOCX. Size is not calibrated."
+  }
+}

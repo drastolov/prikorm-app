@@ -1,0 +1,162 @@
+{
+  "productId": "p47",
+  "productName": "Оливки",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "olive.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      360
+    ],
+    "url": "https://solidstarts.com/foods/olives/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Оливковая намазка",
+      "summary": "Полностью удалите косточки, затем измельчите оливки в пасту или очень мелко порубите.",
+      "details": [
+        "Пасту или тапенаду можно тонко намазать на полоску тоста либо смешать с овощным пюре. Источник также упоминает специальные продукты для прорезывания зубов; твёрдые обычные сушки не являются универсальной заменой.",
+        "Очень мелко нарезанные оливки без косточек можно вмешать в мягкую еду для зачерпывания."
+      ],
+      "points": [],
+      "warning": "Проверяйте отсутствие косточек даже у оливок с маркировкой «без косточек».",
+      "imageSpec": "One narrow lightly toasted bread strip with thin smooth olive tapenade, no whole olives or pits.",
+      "sourceParagraphs": [
+        345,
+        346
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Тонкие колечки",
+      "summary": "Оливки без косточек нарежьте тонкими колечками или продолжайте измельчать в пасту.",
+      "details": [
+        "Тонкие кольца из оливок без косточек подходят для пинцетного захвата. Альтернативы — очень мелкая нарезка в мягкой смеси или паста, тонко нанесённая на другую еду."
+      ],
+      "points": [],
+      "warning": "Косточки и их обломки удалите; кольца должны быть тонкими.",
+      "imageSpec": "Several very thin pitted olive rings, flat narrow rings with obvious open holes, not whole olives or thick chunks.",
+      "sourceParagraphs": [
+        347,
+        348
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Продольные четвертинки",
+      "summary": "Продолжайте тонкие колечки или нарезайте оливки вдоль на четвертинки, удаляя косточки.",
+      "details": [
+        "Источник допускает кольца, тапенаду, другие оливковые намазки, а также продольные половинки и четвертинки. Для фото выбраны четвертинки.",
+        "Можно предложить подходящую вилку, заранее наколоть кусочек и положить её у края посуды либо передать ручкой вперёд."
+      ],
+      "points": [],
+      "warning": "Продольные четвертинки — более осторожный выбор, чем целые оливки.",
+      "imageSpec": "Four pitted olive LONGITUDINAL QUARTER strips, one on sage child fork, no whole oval olives or pits.",
+      "sourceParagraphs": [
+        349,
+        350
+      ],
+      "panel": 2
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "Сохраняем нарезку",
+      "summary": "Продолжайте тонкие ломтики или продольные четвертинки без косточек.",
+      "details": [
+        "В источнике описано обучение еде целых оливок без косточки при зрелых навыках, выполнении инструкций и постоянном наблюдении. Одновременно автор признаёт риск удушья.",
+        "Этот эксперимент не включён в родительскую рекомендацию. Сохраняйте нарезку и проверяйте каждую оливку: даже в продукте «без косточек» они иногда остаются. Не следует считать проглатывание косточки заведомо безопасным."
+      ],
+      "points": [],
+      "warning": "Целые оливки и косточки не предлагаются как учебное упражнение.",
+      "imageSpec": "Four narrow pitted olive longitudinal quarters, no whole olives or pits.",
+      "sourceParagraphs": [
+        351,
+        352,
+        353
+      ],
+      "panel": 3
+    },
+    {
+      "id": "36-months",
+      "minMonths": 36,
+      "maxMonths": null,
+      "label": "36 мес.+",
+      "title": "Косточки по-прежнему удаляем",
+      "summary": "Для трёхлетнего ребёнка продолжайте удалять косточки и разрезать оливки.",
+      "details": [
+        "В базе есть отдельный этап с трёх лет: обучение еде целой оливки с косточкой при предварительном опыте и выполнении инструкций. Он противоречит осторожному правилу удалять твёрдые косточки до подачи.",
+        "Практические шаги этого упражнения не опубликованы в карточке. Взрослый заранее проверяет продукт, удаляет косточку и выбирает продольную нарезку."
+      ],
+      "points": [],
+      "warning": "Косточки удаляет взрослый до подачи.",
+      "imageSpec": "Several pitted olive longitudinal quarters, clearly cut and empty of pits, no whole olives or stone demonstration.",
+      "sourceParagraphs": [
+        354,
+        355,
+        356
+      ],
+      "panel": 4
+    }
+  ],
+  "image": "assets/serving/p47-serving-v2.png",
+  "imagePanels": 5,
+  "imageColumns": 3,
+  "imageRows": 2,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "paragraphs": [
+        352,
+        353,
+        355,
+        356
+      ],
+      "sourceMeaning": "whole-olive teaching at 24 months and olives with pits at 3 years, including claim that a pit can be swallowed safely",
+      "appChoice": "withhold exercises and swallowing reassurance; remove pits and retain cutting",
+      "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Пять отдельных стадий: тонкий слой пасты, тонкие открытые кольца, далее продольные четвертинки без косточек. Целых оливок нет."
+    ],
+    "imageHash": "2544751b16a32081f909ad7d601e8674678c45061b1b2e30bb37a79fc7d37df2",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1254,
+  "imageHeight": 1254
+}

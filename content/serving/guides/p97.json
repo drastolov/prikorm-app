@@ -1,0 +1,117 @@
+{
+  "productId": "p97",
+  "productName": "Полба",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "polba.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      845,
+      846,
+      847,
+      848,
+      849,
+      850,
+      851,
+      852,
+      853,
+      854
+    ],
+    "url": "https://solidstarts.com/foods/spelt/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Каша из полбы",
+      "summary": "Приготовьте мягкую кашу на подходящей жидкости, например пахте или овощном бульоне.",
+      "details": [
+        "Можно использовать привычные приправы и очень мелко перемолотые орехи с учётом переносимости. Мягкое варёное зерно подходит для котлеток с фаршем или овощным пюре. Из муки полбы готовят полоски блинов и вафель, подходящую выпечку и пасту."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of moist fully cooked soft spelt porridge, sage child spoon, no dry raw grains or hard chunks.",
+      "sourceParagraphs": [
+        847,
+        848
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие зёрна и блюда",
+      "summary": "Предлагайте кашу, мягкие оладьи и фрикадельки с варёной полбой.",
+      "details": [
+        "При появлении захвата двумя пальцами можно попробовать мягкие зерновые блюда. Прижмите зёрна вилкой или соедините с овощным пюре либо йогуртом. Блины и вафли режьте полосками для откусывания или небольшими кусочками."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of moist fully cooked soft soft spelt mashed into vegetable puree, sage child spoon, no dry raw grains or hard chunks.",
+      "sourceParagraphs": [
+        849,
+        850
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Полба в привычной еде",
+      "summary": "Давайте мягкую варёную полбу отдельно, в зерновом блюде или смешанной с мягкой пищей.",
+      "details": [
+        "Если зёрна трудно брать, слегка разомните их вилкой для связности. Хлеб, блины, паста и другие подходящие продукты из муки полбы остаются вариантами."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of moist fully cooked soft soft cooked spelt with sauce, sage child spoon, no dry raw grains or hard chunks.",
+      "sourceParagraphs": [
+        851,
+        852
+      ],
+      "panel": 2
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Практика с приборами",
+      "summary": "Предлагайте мягкую полбу с ложкой, а подходящие мягкие изделия из неё — с вилкой.",
+      "details": [
+        "Можно продолжать есть руками, а также пробовать хлеб, блины и пасту из полбы."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of moist fully cooked soft soft spelt with spoon carrying a small portion, sage child spoon, no dry raw grains or hard chunks.",
+      "sourceParagraphs": [
+        853,
+        854
+      ],
+      "panel": 3
+    }
+  ],
+  "image": null,
+  "imagePanels": 4,
+  "imageColumns": 4,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В параграфе 848 утрачены названия нескольких жидкостей и приправ."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

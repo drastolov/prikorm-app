@@ -1,0 +1,57 @@
+{
+  "productId": "p0",
+  "sourceKey": "brokoli.png",
+  "reviewType": "editorial comparison; not clinical review",
+  "sourceFacts": [
+    {
+      "paragraph": 4,
+      "stage": "6-plus",
+      "preserved": [
+        "large floret crown about three adjacent adult fingers wide",
+        "longer steaming makes food softer",
+        "firmer food can be easier to push out with the tongue",
+        "softer food carries lower choking risk but may trigger more gagging",
+        "split firmer florets lengthwise to remove round stem cross-section",
+        "mashed or finely chopped cooked broccoli as an alternative for hands or spoon"
+      ]
+    },
+    {
+      "paragraph": 5,
+      "stage": "6-plus",
+      "preserved": [
+        "main stalk peeled of tough outer layers",
+        "steam until soft",
+        "rectangular baton about length and thickness of two adult fingers side by side",
+        "avoid cylindrical shape because a broken piece poses a choking risk"
+      ]
+    },
+    {
+      "paragraph": 8,
+      "stage": "9-plus",
+      "preserved": [
+        "cooked bite-size florets or stem",
+        "if small pieces are difficult to pick up, return to large cooked florets",
+        "model biting"
+      ]
+    },
+    {
+      "paragraph": 10,
+      "stage": "12-plus",
+      "preserved": [
+        "introduce utensil",
+        "preload cooked bite-size piece as needed",
+        "gradually reduce cooking time as biting, tearing and chewing improve",
+        "follow the child's skills and caregiver observations",
+        "include in family dishes"
+      ]
+    }
+  ],
+  "editorialClarifications": [
+    "Age is a guide and does not replace readiness or skills.",
+    "The generated adult hand provides approximate scale only.",
+    "Gagging and airway obstruction are different states.",
+    "Preparation reduces risk but cannot guarantee safety."
+  ],
+  "imageScope": "The pilot shows selected solid-food forms, not every alternative in the text; mashed broccoli remains described in the full text.",
+  "status": "pilot awaiting visual feedback and clinical editorial review before broad publication"
+}

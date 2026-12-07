@@ -1,0 +1,110 @@
+{
+  "productId": "p76",
+  "productName": "Арбуз",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "arbuz.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      625,
+      626,
+      627,
+      628,
+      629,
+      630,
+      631,
+      632
+    ],
+    "url": "https://solidstarts.com/foods/watermelon/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Прямоугольные ломтики мякоти",
+      "summary": "Уберите кожуру и все косточки. Сделайте ломтик примерно с два сложенных пальца взрослого и толщиной с один палец.",
+      "details": [
+        "Он должен держать форму, а не ломаться от собственного веса. Арбуз сочетает мякоть и много жидкости: ребёнку требуется время, чтобы освоить такую консистенцию. Кашель или рвотный рефлекс могут возникать, но требуют внимания к состоянию ребёнка."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two seedless red watermelon rectangular batons, two adult finger widths across and finger length, all rind removed, not large cubes or balls.",
+      "sourceParagraphs": [
+        625,
+        626,
+        627,
+        628
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Палочки или небольшие кусочки",
+      "summary": "Предлагайте мякоть без косточек палочками прежнего размера либо небольшими кусочками.",
+      "details": [
+        "Если ребёнок откусил много, дайте ему возможность самостоятельно выплюнуть еду; не доставайте её пальцами вслепую. Подбирайте размер по его навыкам."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four small soft seedless watermelon pieces about fingertip width, no rind black seeds balls or huge chunks.",
+      "sourceParagraphs": [
+        629,
+        630
+      ],
+      "panel": 1
+    },
+    {
+      "id": "15-months",
+      "minMonths": 15,
+      "maxMonths": null,
+      "label": "15 мес.+",
+      "title": "Мякоть удобными кусочками",
+      "summary": "Продолжайте давать небольшие кусочки без косточек и кожуры.",
+      "details": [
+        "В базе есть вариант треугольной дольки на корке; если ребёнок может откусить от корки крупный кусок, её убирают. В карточке показана очищенная мякоть.",
+        "Из арбузного пюре в исходнике предложено делать замороженное лакомство; точный вид формы в документе утрачен, поэтому это не включено в иллюстрацию."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three small soft seedless watermelon pieces, one on sage child fork, no rind or seeds.",
+      "sourceParagraphs": [
+        631,
+        632
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p76-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Параграф 632 содержит утраченную ссылку на форму замороженного лакомства; не восстановлена догадкой."
+  ],
+  "safetyOverrides": [
+    {
+      "original": "Арбузная корка как прорезыватель и утверждение, что её можно без опасений грызть.",
+      "decision": "Для подачи выбрана очищенная мякоть; кусочки жёсткой корки исключены.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": "Полоски арбуза без корки и косточек; маленькие кусочки в следующих панелях, вилка в последней. Масштаб оценён относительно руки.",
+    "imageHash": "95ce46891c0bb451563d93eefe8c3dc4a49eb5cf73fe61b921c0b13cd5bcda2d",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

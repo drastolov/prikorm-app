@@ -1,0 +1,101 @@
+{
+  "productId": "p87",
+  "productName": "Киноа",
+  "version": 2,
+  "status": "revision-required",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "kinoa.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      743,
+      744,
+      745,
+      746
+    ],
+    "url": "https://solidstarts.com/foods/quinoa/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Киноа в мягком блюде",
+      "summary": "Разваренную киноа предложите кашей или смешайте с мягкой пищей для ложки.",
+      "details": [
+        "Также подходят крупные мягкие котлетки, которые удерживают мелкие семена вместе, и подходящая выпечка или каша из хлопьев киноа. Отдельные семена могут рассыпаться во рту и провоцировать рвотный рефлекс; наблюдайте за ребёнком."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft quinoa porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        743,
+        744
+      ],
+      "panel": 0,
+      "referenceServingForms": [
+        "каша из киноа",
+        "крупные мягкие шарики из киноа",
+        "крупные мягкие котлетки из киноа"
+      ],
+      "selectedImageForms": []
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Влажная киноа и ложка",
+      "summary": "Предлагайте киноа с ложкой; чтобы семена удерживались вместе, добавьте соус, немного расплавленного сыра, йогурта или масла.",
+      "details": [
+        "Ложка с более глубокой чашей может быть удобнее. Есть рассыпчатую киноа прибором сложно, поэтому не ожидайте устойчивого навыка раньше двух–трёх лет. Мягкие котлетки и выпечка из хлопьев остаются вариантами."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft quinoa bound with creamy vegetable sauce, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        745,
+        746
+      ],
+      "panel": 1,
+      "referenceServingForms": [
+        "приготовленная киноа с прибором",
+        "мягкие шарики или котлетки из киноа"
+      ],
+      "selectedImageForms": []
+    }
+  ],
+  "image": "assets/serving/p87-serving-v2.png",
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В исходнике также упомянуты вспученные семена киноа; для изображения выбрано полностью приготовленное влажное блюдо."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "revision-required-after-source-comparison",
+    "clinical": "not performed",
+    "imageNotes": "Две панели киноа: полностью приготовленная влажная каша, затем мягкая смесь с овощами. Масштаб посуды соответствует руке.",
+    "imageHash": "541907c6bca6fb62b9371d825d9b6d10c41739285fce241285a251fe907588af",
+    "checked": "2026-12-06",
+    "previousVisualReviewScope": "Appearance and approximate scale only; did not establish completeness against the actual source illustration."
+  },
+  "imageWidth": 1448,
+  "imageHeight": 1086,
+  "visualReferenceReview": {
+    "pageUrl": "https://solidstarts.com/foods/quinoa/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/7b5fb9ea-b141-437b-8b7f-765d217558c6/original.jpg?width=1296&quality=85&format=webp&upscaling=off&crop=1275%2C1275"
+    ],
+    "observed": "На схеме 6+ крупная мягкая сформованная порция и каша с ложкой; 12+ приготовленная киноа и наполненная ложка. В тексте названы мягкие шарики и котлетки.",
+    "finding": "Две миски не передают исходную схему. В перефразировании пропущены шарики, оставлены только котлетки. Нужна коррекция текста и кадра.",
+    "status": "reviewed-revision-required",
+    "viewedAt": "2026-12-06",
+    "method": "Original serving infographic opened and visually inspected in browser; age-specific page text compared with supplied DOCX. Size is not calibrated."
+  }
+}

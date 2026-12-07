@@ -1,0 +1,67 @@
+{
+  "productId": "p176",
+  "productName": "Кориандр",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "koriandr.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1668,
+      1669,
+      1670,
+      1671,
+      1672,
+      1673
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Молотый кориандр",
+      "summary": "Добавьте щепотку молотых семян кориандра в пюре, размятые овощи или подходящие по навыкам полоски мяса.",
+      "details": [
+        "Целые семена можно использовать для аромата при варке каши, супа или тушёного блюда, но перед подачей детской порции их нужно вынуть."
+      ],
+      "points": [],
+      "warning": "Уберите целые твёрдые семена из порции.",
+      "imageSpec": "Small shallow ivory bowl of mashed vegetables with a little ground coriander seed mixed in, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "В блюдах и выпечке",
+      "summary": "Используйте молотый кориандр в соусах, тесте и других блюдах.",
+      "details": [
+        "Если готовите с целыми семенами, они должны полностью размягчиться; иначе удалите их перед подачей."
+      ],
+      "points": [],
+      "warning": "Проверьте, что в порции нет твёрдых целых семян.",
+      "imageSpec": "Small shallow ivory bowl of soft vegetable mash with ground coriander mixed throughout, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

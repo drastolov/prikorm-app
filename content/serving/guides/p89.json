@@ -1,0 +1,96 @@
+{
+  "productId": "p89",
+  "productName": "Пшено",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "psheno.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      763,
+      764,
+      765,
+      766,
+      767,
+      768,
+      769,
+      770
+    ],
+    "url": "https://solidstarts.com/foods/millet/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Влажная пшённая каша",
+      "summary": "Смешайте хорошо приготовленное пшено с овощным пюре, тушёной зеленью, райтой или йогуртом.",
+      "details": [
+        "Так мелкие зёрна удерживаются вместе. Подойдут и обычная пшённая каша, и пшено как связующий ингредиент мягких блинов, доса, оладий, фрикаделек или котлет."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft millet porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        765,
+        766
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие зёрна и блюда для пальцев",
+      "summary": "Предлагайте мягкое варёное пшено или небольшие кусочки подходящих блюд с ним: доса, идли, блинов, оладий, фрикаделек.",
+      "details": [
+        "Отдельные зёрна прижмите вилкой, чтобы они лучше держались вместе. Каша и пшено в мягком блюде остаются подходящими."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft soft millet lightly mashed with fork, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        767,
+        768
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "С соусом и ложкой",
+      "summary": "Подавайте пшено с соусами, рагу или другими подходящими семейными блюдами.",
+      "details": [
+        "При необходимости слегка разомните вилкой для связности и предложите ложку. Предлагайте ложку без давления. Чередовать руки и приборы нормально; уверенное использование приборов часто приходит после двух лет."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft millet with soft vegetable sauce, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        769,
+        770
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В параграфе 768 пшено ошибочно названо рисом."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

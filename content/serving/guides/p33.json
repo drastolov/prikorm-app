@@ -1,0 +1,103 @@
+{
+  "productId": "p33",
+  "productName": "Зелёный горошек",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "goroh.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      335,
+      336,
+      337,
+      338,
+      339,
+      340
+    ],
+    "url": "https://solidstarts.com/foods/peas/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Размятый горошек",
+      "summary": "Приготовленный зелёный горошек разомните или измельчите в пюре.",
+      "details": [
+        "Пюре можно предложить для зачерпывания рукой или тонко намазать на полоску тоста. Источник также упоминает специальные продукты для прорезывания зубов; твёрдые обычные сушки не считаются их автоматической заменой.",
+        "Горошек из семейного блюда перед подачей раздавите обратной стороной вилки."
+      ],
+      "points": [],
+      "warning": "Целые круглые горошины перед первой подачей раздавите.",
+      "imageSpec": "Small shallow ivory bowl of mashed cooked green peas, textured green puree, sage child spoon; no whole round peas.",
+      "sourceParagraphs": [
+        335,
+        336
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Расплющенные горошины",
+      "summary": "Мягкие приготовленные горошины раздавите вилкой и разложите отдельно для захвата пальцами.",
+      "details": [
+        "Расплющенный горошек помогает тренировать пинцетный захват. Его можно предложить прямо на чистом подносе или столике, без глубокой посуды: так сложнее зачерпнуть сразу много горошин."
+      ],
+      "points": [],
+      "warning": "Каждая горошина расплющена; не выкладывайте большую кучку.",
+      "imageSpec": "Six individually FLATTENED cooked green peas, visibly split flat discs with crushed edges, scattered beside hand, no bowl and no intact round spheres.",
+      "sourceParagraphs": [
+        337,
+        338
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Пробуем вилку",
+      "summary": "Предлагайте приготовленный горошек небольшими порциями и помогайте пользоваться вилкой; расплющивание можно сохранять.",
+      "details": [
+        "В источнике цельный приготовленный горошек допускается при уверенности, что ребёнок умеет с ним безопасно справляться. Это условие навыка, а не автоматическое разрешение после дня рождения.",
+        "Для более осторожной подачи продолжайте расплющивать горошины. Можно есть руками, затем пробовать накалывать вилкой с помощью взрослого."
+      ],
+      "points": [],
+      "warning": "При сомнениях сохраняйте расплющенную форму.",
+      "imageSpec": "A few soft cooked flattened green peas, two crushed peas on sage child fork, no whole round green balls.",
+      "sourceParagraphs": [
+        339,
+        340
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p33-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Раздел goroh.png подтверждён пользователем как зелёный горошек; имя zelenyy_goroshek.png ошибочно содержит текст о маше."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "После коррекции отдельные размятые горошины примерно половина ширины подушечки взрослого пальца. Круглых целых горошин нет."
+    ],
+    "imageHash": "fb947f2d6667d0b459978b677fba4c00da3b263c3400c4324a8ce5f27b174714",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

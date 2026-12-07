@@ -1,0 +1,98 @@
+{
+  "productId": "p88",
+  "productName": "Кукурузная крупа",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "kukuruz_krupa.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      751,
+      752,
+      753,
+      754,
+      755,
+      756,
+      757,
+      758
+    ],
+    "url": "https://solidstarts.com/foods/cornmeal/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкая каша или полента",
+      "summary": "Приготовьте кукурузную кашу, мягкую поленту или густое блюдо, которое можно есть руками и ложкой.",
+      "details": [
+        "Из муки также готовят блины, хлеб и маффины. Хлеб может становиться липким от слюны и вызывать рвотный рефлекс.",
+        "Застывшую поленту можно нарезать тонкими палочками или ломтиками. Даже после лёгкого обжаривания они должны легко разминаться пальцами, без твёрдой хрустящей корки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft soft yellow cornmeal polenta, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        753,
+        754
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Каша или мягкие кусочки",
+      "summary": "Продолжайте подавать мягкую поленту и кашу с наполненной ложкой либо для еды руками.",
+      "details": [
+        "При появлении захвата двумя пальцами можно дать небольшие кусочки кукурузного хлеба, маффина, оладьи или тонкой мягкой поленты. Не допускайте твёрдой корки.",
+        "Для посыпки скользких фруктов подходит только готовый к употреблению термически обработанный продукт, а не сырая мука."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three small soft flat yellow polenta pieces, each fingertip size, no browned hard crust, sage child fork.",
+      "sourceParagraphs": [
+        755,
+        756
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "В каше, супах и рагу",
+      "summary": "Предлагайте кукурузные каши, поленту, хлеб и блины либо используйте крупу и муку для загущения полностью приготовленного блюда.",
+      "details": [
+        "Более густые супы и рагу легче зачерпывать. Предлагайте ложку без давления. Чередовать руки и приборы нормально; уверенное использование приборов часто приходит после двух лет."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft soft polenta, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        757,
+        758
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Параграф 756 ошибочно называет кусочки для пинцетного захвата более крупными; смысл — небольшие кусочки. Сырая мука как посыпка исключена."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

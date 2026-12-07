@@ -1,0 +1,94 @@
+{
+  "productId": "p92",
+  "productName": "Тефф",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "teff.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      800,
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807
+    ],
+    "url": "https://solidstarts.com/foods/teff/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-9-months",
+      "minMonths": 6,
+      "maxMonths": 9,
+      "label": "6–9 мес.",
+      "title": "Мягкая вязкая каша",
+      "summary": "Приготовьте кашу из тефа и остудите: густую кашу можно есть руками или с заранее наполненной ложки.",
+      "details": [
+        "Приготовление на подходящем молоке, в том числе кокосовом, повышает вязкость. Муку тефа используют в котлетках, фрикадельках, блинах и хлебе инджера. Крупную мягкую полосу инджеры можно свернуть так, чтобы ребёнку было удобно держать."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft thick teff porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        802,
+        803
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-12-months",
+      "minMonths": 9,
+      "maxMonths": 12,
+      "label": "9–12 мес.",
+      "title": "Небольшие мягкие кусочки",
+      "summary": "При появлении захвата двумя пальцами разделяйте оладьи, инджеру, блины или котлетки с тефом на маленькие части.",
+      "details": [
+        "Кашу можно продолжать подавать в прежнем виде."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three small soft teff pancake pieces, fingertip size, no hard crust or dry whole grains.",
+      "sourceParagraphs": [
+        804,
+        805
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-24-months",
+      "minMonths": 12,
+      "maxMonths": 24,
+      "label": "12–24 мес.",
+      "title": "Макать и откусывать",
+      "summary": "Используйте приготовленный теф в блюдах с соусом, рагу или подходящем семейном блюде.",
+      "details": [
+        "Мягкую инджеру или другую лепёшку из тефа предложите макать в соус и откусывать. Поешьте вместе, показывая движения своим примером."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One soft teff injera strip beside small ivory bowl of smooth vegetable sauce, no hard crunchy bread.",
+      "sourceParagraphs": [
+        806,
+        807
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

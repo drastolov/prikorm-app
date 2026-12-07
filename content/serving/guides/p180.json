@@ -1,0 +1,87 @@
+{
+  "productId": "p180",
+  "productName": "Имбирь",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "imbir.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1705,
+      1706,
+      1707,
+      1708,
+      1709,
+      1710,
+      1711,
+      1712
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Натёртый или молотый имбирь",
+      "summary": "Немного мелко натёртого свежего имбиря или порошка вмешайте в мягкое блюдо.",
+      "details": [
+        "Можно приправить мягкие фрукты, приготовленные овощи, разваренный рис, дал, кашу, мягкие котлетки или соус.",
+        "Тепловая обработка делает вкус свежего имбиря мягче."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft rice porridge with a tiny amount of finely grated cooked ginger mixed in, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "В блюдах и выпечке",
+      "summary": "Продолжайте добавлять имбирь в еду; можно использовать очень тонкие ломтики.",
+      "details": [
+        "Попробуйте имбирь в оладьях, блинах, хлебе и другой выпечке. Маринованный имбирь допускается тонко нарезанным или натёртым.",
+        "Немного имбирного напитка можно предложить из открытой чашки: он должен быть тёплым, а не горячим."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft vegetable stew with finely grated ginger fully mixed in, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "В привычных сочетаниях",
+      "summary": "Используйте имбирь в общих семейных блюдах.",
+      "details": [
+        "Можно добавить немного в смузи или предложить тёплый имбирный напиток, например с лимоном либо куркумой, для практики открытой чашки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft oatmeal lightly seasoned with ginger, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

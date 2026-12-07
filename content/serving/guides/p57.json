@@ -1,0 +1,102 @@
+{
+  "productId": "p57",
+  "productName": "Вишня",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "vishnya.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      461,
+      462,
+      463,
+      464,
+      465,
+      466
+    ],
+    "url": "https://solidstarts.com/foods/cherry/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелко нарезанная вишня",
+      "summary": "Удалите косточки и плодоножки. Спелую мякоть мелко порубите или приготовьте до очень мягкого состояния.",
+      "details": [
+        "Мелко нарезанную вишню можно добавить в чиа-пудинг, овсянку, кашу, рикотту или йогурт. Другой вариант — подать измельчённую спелую мякоть отдельно для зачерпывания.",
+        "Свежую или замороженную вишню без косточек можно приготовить, пока она не станет совсем мягкой и не начнёт распадаться, затем подать отдельно либо в блюде."
+      ],
+      "points": [],
+      "warning": "Косточки и плодоножки удалите полностью.",
+      "imageSpec": "Small shallow ivory bowl of finely chopped soft cooked tart cherry flesh, dark red, no whole cherries pits or stems, sage spoon.",
+      "sourceParagraphs": [
+        461,
+        462
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Четвертинки или расплющенная мякоть",
+      "summary": "Нарежьте вишню без косточки вдоль на четыре части. При трудностях с захватом можно расплющить её.",
+      "details": [
+        "Четвертинки позволяют тренировать пинцетный захват. Если они слишком мелкие и скользкие, источник предлагает целую очищенную от косточки мякоть, раздавленную в плоский диск.",
+        "Продолжайте также мелкую нарезку или приготовленную мягкую вишню отдельно либо в составе блюда."
+      ],
+      "points": [],
+      "warning": "Расплющенная мякоть должна быть плоской, а не сохранять форму шара.",
+      "imageSpec": "Four small lengthwise tart cherry quarters, clearly pitted with open cut faces, no whole round cherries or stems.",
+      "sourceParagraphs": [
+        463,
+        464
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Плоские части по навыкам",
+      "summary": "Можно сохранить четвертинки либо предложить расплющенную мякоть без косточки.",
+      "details": [
+        "Если ребёнок справляется, допускается мякоть целой вишни, превращённая в плоский диск. При частом выплёвывании разделите диск пополам или вернитесь к четвертинкам.",
+        "Мелко нарезанная и приготовленная мягкая вишня остаётся альтернативой."
+      ],
+      "points": [],
+      "warning": "Круглая целая вишня не заменяет плоскую расплющенную мякоть.",
+      "imageSpec": "Three pitted tart cherries crushed completely flat into irregular discs, one disc cut in half, no intact round fruit or pits.",
+      "sourceParagraphs": [
+        465,
+        466
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p57-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "После коррекции четвертинки стали меньше подушечки пальца по ширине; размятые ягоды плоские. Косточек, плодоножек и целых округлых ягод нет."
+    ],
+    "imageHash": "7bb71c684fdf823f73b446da96596a13f7aed3b1d8595e1cf0ee8c19e3875c7c",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

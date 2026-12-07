@@ -1,0 +1,101 @@
+{
+  "productId": "p154",
+  "productName": "Тыквенные семечки",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "tykv_semechki.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1403,
+      1404,
+      1405,
+      1406,
+      1407,
+      1408,
+      1409
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелкий помол или разведённая паста",
+      "summary": "Очищенные от скорлупы семечки перемелите совершенно мелко, без твёрдых кусочков.",
+      "details": [
+        "Небольшое количество можно добавить в йогурт, рис, киноа, тыкву или кашу, либо обвалять мягкие скользкие фрукты для удобного захвата.",
+        "Гладкую пасту без мёда разжижайте водой, грудным молоком, смесью или фруктовым пюре. Тщательно вмешивайте в мягкую еду либо наносите очень тонким слоем на тост."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of smooth thinned pumpkin seed butter thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1403,
+        1404
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Тонкая намазка и мелкий помол",
+      "summary": "Продолжайте добавлять мелко перемолотые очищенные семечки в еду или на мягкие фрукты.",
+      "details": [
+        "Гладкую пасту можно не разводить отдельно, если она нанесена очень тонко или полностью вмешана в блюдо без комков. Ложка густой липкой пасты не подходит."
+      ],
+      "points": [],
+      "warning": "Без густых комков пасты и твёрдых кусочков семечек.",
+      "imageSpec": "One narrow lightly toasted bread strip with a VERY THIN even smooth layer of pumpkin seed butter, no thick dollop, whole seeds, nut pieces, honey or shells.",
+      "sourceParagraphs": [
+        1405,
+        1406
+      ],
+      "panel": 1
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "Сохраняйте измельчённую форму",
+      "summary": "Используйте мелко перемолотые очищенные семечки или гладкую пасту тонким слоем.",
+      "details": [
+        "Развитое жевание, спокойная еда и понимание инструкций важны, но не отменяют риска целых твёрдых семечек. Скорлупа в еду не попадает."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of finely ground тыквенных семечек thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1407,
+        1408,
+        1409
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "original": "Проба целых тыквенных семечек с 24 месяцев при развитых навыках.",
+      "decision": "Для приложения сохранены мелкий помол и тонкая намазка; целые твёрдые семена или орехи не показаны как возрастная норма.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

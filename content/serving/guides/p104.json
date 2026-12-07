@@ -1,0 +1,109 @@
+{
+  "productId": "p104",
+  "productName": "Индейка",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "indeyka.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897
+    ],
+    "url": "https://solidstarts.com/foods/turkey/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкие полоски индейки",
+      "summary": "Снимите кожу, уберите кости и предложите длинные плоские полоски полностью приготовленного мяса.",
+      "details": [
+        "Тёмное мясо обычно влажнее, мягче и лучше держит форму, чем белое. Мелкие волокна или фарш можно смешивать с овощным пюре.",
+        "Изделия из фарша должны быть крупнее рта и легко разминаться пальцами; готовьте индейку до 74 °C внутри."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two long flat fully cooked moist tender turkey strips, about adult index finger length and TWO adjacent finger widths wide, visible soft grain, no bones skin cartilage fat lumps burnt crust or cubes.",
+      "sourceParagraphs": [
+        891,
+        892,
+        893
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Волокна и маленькие мягкие части",
+      "summary": "Подавайте индейку тонкими волокнами, ломтиками или небольшими частями мягкой котлетки.",
+      "details": [
+        "Если ребёнок набивает рот, уменьшайте количество кусочков за раз и показывайте спокойное жевание. Соус или тушение помогают сохранить мягкость. В фарш по рецепту можно добавлять сухари, яйцо или молоко с учётом переносимости; температура готовности — 74 °C."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small loose pile of finely shredded fully cooked moist tender turkey, thin short soft fibers, no bones skin cartilage or thick cubes.",
+      "sourceParagraphs": [
+        894,
+        895
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Мясо с гарниром или вилкой",
+      "summary": "Предлагайте маленькие мягкие части для пальцев и вилки либо соединяйте волокна и приготовленный фарш с крупой, пастой или овощами.",
+      "details": [
+        "Кожу, кости, хрящи и жёсткие части удаляйте заранее. Влажное мясо легче перемещать во рту."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few small flat tender fully cooked turkey pieces from thin slices, one on sage child fork, no thick cubes bones skin cartilage or fat lumps.",
+      "sourceParagraphs": [
+        896,
+        897
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В параграфе 895 утрачена ссылка на подсказку взрослого."
+  ],
+  "safetyOverrides": [
+    {
+      "original": "В исходнике среди вариантов есть мясо на кости или очищенная кость как прорезыватель.",
+      "decision": "В приложении выбран вариант без костей, кожи, хрящей и жёстких частей; кость не показана как прорезыватель.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  },
+  "additionalSources": [
+    {
+      "label": "FoodSafety.gov: температура готовности",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+    }
+  ]
+}

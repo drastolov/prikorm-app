@@ -1,0 +1,97 @@
+{
+  "productId": "p109",
+  "productName": "Кролик",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "krolik.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      942,
+      943,
+      944,
+      945,
+      946,
+      947,
+      948,
+      949
+    ],
+    "url": "https://solidstarts.com/foods/rabbit/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-8-months",
+      "minMonths": 6,
+      "maxMonths": 8,
+      "label": "6–8 мес.",
+      "title": "Мягкая полоска без костей",
+      "summary": "Уберите кожу и все кости. Предложите нежное приготовленное мясо крупной полоской примерно с два сложенных пальца взрослого.",
+      "details": [
+        "Если оторвался большой кусок, дайте ребёнку возможность выплюнуть его самостоятельно. Альтернатива — мелко нарезанное мясо или короткие волокна в овощном пюре, каше или йогурте, которые можно есть руками или с наполненной ложки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two long flat fully cooked moist tender rabbit strips, about adult index finger length and TWO adjacent finger widths wide, visible soft grain, no bones skin cartilage fat lumps burnt crust or cubes.",
+      "sourceParagraphs": [
+        944,
+        945
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-11-months",
+      "minMonths": 9,
+      "maxMonths": 11,
+      "label": "9–11 мес.",
+      "title": "Нежные мелкие части",
+      "summary": "Подавайте небольшие части мягкого кролика, приготовленного в соусе, рагу или способом конфи.",
+      "details": [
+        "Суховатое мясо лучше мелко измельчить и увлажнить жидкостью от приготовления, соусом либо соединить с пюре."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small loose pile of finely shredded fully cooked moist tender braised rabbit, thin short soft fibers, no bones skin cartilage or thick cubes.",
+      "sourceParagraphs": [
+        946,
+        947
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-24-months",
+      "minMonths": 12,
+      "maxMonths": 24,
+      "label": "12–24 мес.",
+      "title": "Тонкие ломтики и мягкие полоски",
+      "summary": "Предлагайте небольшие части тонких ломтиков или мягкие полоски тушёного кролика.",
+      "details": [
+        "Избегайте плотных кубиков. Порция может напоминать семейное блюдо по виду, но её количество подбирают ребёнку. Кости и хрящи удаляйте до подачи.",
+        "В базе кроличья колбаса допускается умеренно и только разрезанной вдоль на четверти; для карточки выбрано обычное мягкое мясо."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few small flat tender fully cooked braised rabbit pieces from thin slices, one on sage child fork, no thick cubes bones skin cartilage or fat lumps.",
+      "sourceParagraphs": [
+        948,
+        949
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Конфитюрированная крольчатина — ошибка перевода confit; исправлено на конфи. Совпадение размера порции со взрослой не перенесено."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

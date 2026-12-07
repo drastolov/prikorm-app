@@ -1,0 +1,75 @@
+{
+  "productId": "p159",
+  "productName": "Кунжут / тахини",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "kunzhut.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1452,
+      1453,
+      1454,
+      1455,
+      1456,
+      1457
+    ],
+    "url": "https://solidstarts.com/foods/sesame/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Молотый кунжут или тахини в блюде",
+      "summary": "Добавьте мелко молотый очищенный кунжут в мягкую еду либо тщательно вмешайте тахини в яблочное пюре, кашу или йогурт.",
+      "details": [
+        "Хумус можно предложить на ложке или тонкой намазкой на подходящей еде. Кунжут — аллерген: для первого знакомства нужна небольшая порция, а густые комки пасты не подходят."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of smooth tahini thoroughly dispersed thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1454,
+        1455
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Мягкий соус для обмакивания",
+      "summary": "Предлагайте хумус или разжиженный однородный соус на основе тахини.",
+      "details": [
+        "Меняйте подходящие мягкие продукты для обмакивания. В исходнике перечислены огурец, перец и фрукты; их подготовка должна соответствовать навыкам ребёнка. Можно использовать кунжутный соус с мягкой лапшой."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of smooth thinned tahini yogurt sauce with two soft cooked peeled vegetable strips beside it, no whole sesame spoonful or thick paste clump.",
+      "sourceParagraphs": [
+        1456,
+        1457
+      ],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В параграфе 1455 утрачена часть примеров продуктов."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

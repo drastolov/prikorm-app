@@ -1,0 +1,104 @@
+{
+  "productId": "p36",
+  "productName": "Грибы",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "griby.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      299,
+      300,
+      301,
+      302,
+      303,
+      304
+    ],
+    "url": "https://solidstarts.com/foods/mushroom/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелко нарезанные шампиньоны",
+      "summary": "Эта карточка относится к белым шампиньонам. Приготовьте их и мелко порубите, затем вмешайте в мягкую еду.",
+      "details": [
+        "В исходнике описаны белые шампиньоны, а не любые лесные грибы. Мелко нарезанные приготовленные шампиньоны можно добавить в полоски омлета или другую удобную еду для руки.",
+        "Подойдут также овощное пюре и каша, которые ребёнок может зачерпывать."
+      ],
+      "points": [],
+      "warning": "Правила этой карточки нельзя переносить на неизвестные или дикорастущие грибы.",
+      "imageSpec": "Small shallow ivory bowl of vegetable mash containing very finely minced COOKED white button mushrooms, sage spoon; no whole mushrooms or wild species.",
+      "sourceParagraphs": [
+        299,
+        300
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие ломтики",
+      "summary": "Приготовленные шампиньоны можно мелко нарезать в блюдо или предложить мягкими ломтиками.",
+      "details": [
+        "Добавляйте нарезанные приготовленные грибы в яйца, бобовые блюда, лапшу или другую подходящую еду.",
+        "При пинцетном захвате можно подать отдельные приготовленные ломтики белого шампиньона. Чтобы уменьшить риск, ножку можно удалить."
+      ],
+      "points": [],
+      "warning": "При необходимости удалите ножку; ломтики должны быть приготовлены.",
+      "imageSpec": "Three thin cooked white button mushroom cap slices, stems removed, tender brown-grey flesh; no whole round caps or raw mushrooms.",
+      "sourceParagraphs": [
+        301,
+        302
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Приготовленные ломтики",
+      "summary": "Продолжайте приготовленные кусочки и ломтики шампиньонов в семейной еде.",
+      "details": [
+        "Источник допускает также очень тонкие сырые ломтики белых шампиньонов и крупные части либо целый приготовленный гриб. Последние труднее откусывать и пережёвывать, поэтому возможны выплёвывания; для фото выбран приготовленный нарезанный вариант.",
+        "Если оставляете ножку приготовленного шампиньона, разрежьте её вдоль, чтобы убрать круглое поперечное сечение."
+      ],
+      "points": [],
+      "warning": "Плотная ножка — с продольным разрезом; целый гриб не обязателен для этого возраста.",
+      "imageSpec": "Several soft cooked white button mushroom slices, any stem split lengthwise, one on sage child fork; no whole cap or raw mushroom.",
+      "sourceParagraphs": [
+        303,
+        304
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p36-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Исходник только о white button mushrooms; общая карточка Грибы уточнена как шампиньоны."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Слева мелко измельчённые приготовленные грибы в мягком блюде, далее тонкие срезы шляпок и продольные срезы с ножкой."
+    ],
+    "imageHash": "5d855095efc8d693cfbbd0d4872f5f6eaf4f0cbdaf5bc935150b90a11802b991",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

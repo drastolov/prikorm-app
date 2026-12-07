@@ -1,0 +1,115 @@
+{
+  "productId": "p103",
+  "productName": "Курица",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "kurica.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886,
+      887
+    ],
+    "url": "https://solidstarts.com/foods/chicken/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкая курица без костей",
+      "summary": "Предложите длинные плоские полоски приготовленной курицы размером примерно с два сложенных пальца взрослого.",
+      "details": [
+        "Другой вариант — мелко нарезанное, разобранное на волокна мясо или приготовленный фарш в картофельном либо другом мягком пюре. Наполните ложку и дайте ребёнку самому её взять.",
+        "Мягкие изделия из фарша должны быть крупнее рта ребёнка и легко разминаться пальцами. Соус, тушение, панировочные сухари, яйцо или молоко в рецепте помогают сохранять влажность с учётом переносимости ингредиентов. Курицу и куриный фарш готовят до 74 °C внутри, проверяя термометром."
+      ],
+      "points": [],
+      "warning": "Удалите кости, кожу, хрящи и свободные кусочки жира.",
+      "imageSpec": "Two long flat fully cooked moist tender chicken strips, about adult index finger length and TWO adjacent finger widths wide, visible soft grain, no bones skin cartilage fat lumps burnt crust or cubes.",
+      "sourceParagraphs": [
+        878,
+        879,
+        880,
+        881,
+        882,
+        883
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Волокна и тонкие кусочки",
+      "summary": "При захвате двумя пальцами предлагайте мягкие волокна, тонкие ломтики либо маленькие части мягкой куриной котлетки.",
+      "details": [
+        "Можно сохранять измельчённое мясо в пюре. Бульон из исходника подходит как жидкость для приготовления каш и других блюд; небольшие глотки используют для знакомства с чашкой."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small loose pile of finely shredded fully cooked moist tender chicken, thin short soft fibers, no bones skin cartilage or thick cubes.",
+      "sourceParagraphs": [
+        884,
+        885
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Небольшие плоские части",
+      "summary": "Подавайте мягкие небольшие части курицы для пальцев или вилки.",
+      "details": [
+        "Избегайте плотных объёмных кусков и ровных кубиков. Все кости, хрящи и кожу удаляйте до подачи."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few small flat tender fully cooked chicken pieces from thin slices, one on sage child fork, no thick cubes bones skin cartilage or fat lumps.",
+      "sourceParagraphs": [
+        886,
+        887
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Параграф 883 обрывается; ссылки на бульон в 879 и 885 утрачены, смысл подтверждается словом stock."
+  ],
+  "safetyOverrides": [
+    {
+      "original": "В исходнике среди вариантов есть мясо на кости или очищенная кость как прорезыватель.",
+      "decision": "В приложении выбран вариант без костей, кожи, хрящей и жёстких частей; кость не показана как прорезыватель.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  },
+  "additionalSources": [
+    {
+      "label": "FoodSafety.gov: температура готовности",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "productId": "p167",
+  "productName": "Бразильский орех",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "brazil_oreh.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1567,
+      1568,
+      1569,
+      1570,
+      1571,
+      1572,
+      1573,
+      1574,
+      1575,
+      1576,
+      1577,
+      1578
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-11-months",
+      "minMonths": 6,
+      "maxMonths": 11,
+      "label": "6–11 мес.",
+      "title": "Пока отложите",
+      "summary": "В этом возрасте бразильский орех пока не предлагайте.",
+      "details": [
+        "Он содержит очень много селена: даже один орех может дать ребёнку чрезмерное количество. В исходной базе знакомство с ним отложено до 12 месяцев."
+      ],
+      "points": [],
+      "warning": "Не используйте бразильский орех как ежедневную добавку или способ самостоятельно восполнить селен.",
+      "imageSpec": "Empty ivory background beside adult reference hand, NO food, NO nuts, NO bowl. This panel represents no serving.",
+      "sourceParagraphs": [],
+      "recommendationStatus": "not-recommended",
+      "hideImage": true,
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Небольшое количество в блюде",
+      "summary": "Предложите щепотку мелкого помола либо не больше одной чайной ложки гладкой пасты, тщательно смешанной с едой.",
+      "details": [
+        "Пасту можно вмешать в йогурт, кашу или тесто; на хлеб наносите её очень тонко.",
+        "Не увеличивайте количество: содержание селена в этих орехах высокое и непостоянное."
+      ],
+      "points": [],
+      "warning": "Не давайте целые орехи и густые комки пасты.",
+      "imageSpec": "Small shallow ivory bowl of plain yogurt with a tiny pinch of very finely ground Brazil nut completely mixed in, sage child spoon beside bowl. No whole nuts, hard fragments, thick sticky paste or shell.",
+      "sourceParagraphs": [],
+      "panel": 1
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "Та же осторожная порция",
+      "summary": "Сохраняйте небольшое количество и измельчённую форму.",
+      "details": [
+        "Добавляйте немного тонкого помола или гладкой разведённой пасты в мягкие блюда.",
+        "До пяти лет не переходите на целые орехи. Высокое содержание селена остаётся причиной ограничивать количество."
+      ],
+      "points": [],
+      "warning": "Не предлагайте целые бразильские орехи.",
+      "imageSpec": "One lightly toasted soft bread strip about adult finger long, a VERY THIN even smear of smooth diluted Brazil nut butter. No dollop, whole nuts, chunks or hard crust.",
+      "sourceParagraphs": [],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "reason": "Исходник допускает целые орехи с 24 месяцев по навыкам; оставлены измельчённые формы до пяти лет.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

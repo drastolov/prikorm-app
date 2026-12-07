@@ -1,0 +1,157 @@
+{
+  "productId": "p84",
+  "productName": "Рис",
+  "version": 2,
+  "status": "revision-required",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "ris.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      711,
+      712,
+      713,
+      714,
+      715,
+      716,
+      717,
+      718
+    ],
+    "url": "https://solidstarts.com/foods/rice/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Влажная каша",
+      "summary": "Смешайте мягкий варёный рис с соусом или жидкостью либо приготовьте густую рисовую кашу.",
+      "details": [
+        "Подойдут бульон, кокосовое молоко и другие подходящие жидкости. Ребёнок может есть руками или взять заранее наполненную ложку. В базе также предложены крупные мягкие рисовые комочки, рисовая лапша и тонкий воздушный хлебец с тонким слоем бобового пюре или авокадо.",
+        "Чередуйте рисовые детские каши с овсяными или многозлаковыми, чтобы рацион был разнообразнее и не зависел от риса как возможного источника мышьяка. Плотные упругие рисовые изделия — моти, нянь гао, тток — для этой подачи не подходят."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft rice porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        711,
+        712
+      ],
+      "panel": 0,
+      "referenceServingForms": [
+        "влажный варёный рис с соусом",
+        "густая рисовая каша",
+        "крупный мягкий рисовый шарик"
+      ],
+      "selectedImageForms": []
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкий рис в блюде",
+      "summary": "Предлагайте влажный варёный рис отдельно или в составе блюда; при необходимости прижмите зёрна вилкой.",
+      "details": [
+        "Так они легче удерживаются вместе. В базе также перечислены мягкие рисовые комочки и формованные блюда: аранчини, онигири или мягкие рисовые котлетки. Плотная упругая масса не должна заменять мягкую консистенцию."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft rice gently flattened with a fork, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        713,
+        714
+      ],
+      "panel": 1,
+      "referenceServingForms": [
+        "влажный варёный рис",
+        "мягкие рисовые шарики",
+        "мягкие формованные рисовые блюда"
+      ],
+      "selectedImageForms": []
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Рис и приборы",
+      "summary": "Подавайте мягкий влажный рис отдельно или в общем блюде с подходящими ребёнку приборами.",
+      "details": [
+        "В исходнике предложены вилка или учебные палочки; при необходимости помогайте заранее набрать порцию. Рис трудно удерживать прибором, поэтому можно добавить влажность и связность. Есть руками по-прежнему нормально."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft moist rice with soft vegetable sauce, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        715,
+        716
+      ],
+      "panel": 2,
+      "referenceServingForms": [
+        "влажный рис с подходящим прибором"
+      ],
+      "selectedImageForms": []
+    },
+    {
+      "id": "36-months",
+      "minMonths": 36,
+      "maxMonths": null,
+      "label": "36 мес.+",
+      "title": "Мягкий рис остаётся основой",
+      "summary": "Предлагайте рис в привычных блюдах и продолжайте учитывать консистенцию.",
+      "details": [
+        "В три года упругие липкие рисовые изделия по-прежнему требуют особой осторожности. Для карточки выбран обычный мягкий рис; возраст сам по себе не подтверждает готовность к моти и похожим продуктам."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft soft rice, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "sourceParagraphs": [
+        717,
+        718
+      ],
+      "panel": 3,
+      "referenceServingForms": [
+        "обычный приготовленный рис"
+      ],
+      "selectedImageForms": []
+    }
+  ],
+  "image": "assets/serving/p84-serving-v2.png",
+  "imagePanels": 4,
+  "imageColumns": 2,
+  "imageRows": 2,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "original": "Моти, нянь гао и тток с трёх лет, разрезанные вдоль на четыре части.",
+      "decision": "Не включены в основную рекомендацию и изображение из-за плотной липкой консистенции.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "revision-required-after-source-comparison",
+    "clinical": "not performed",
+    "imageNotes": "Четыре варианта мягкого приготовленного риса: жидкая каша, размятый рис, рис с овощной добавкой и мягкие зёрна с ложкой. Нет сухого риса.",
+    "imageHash": "bdc5efc9fe922de3949ce9092db6dddf7f34a7ddcfe88c275a2c6b4ea56f09b2",
+    "checked": "2026-12-06",
+    "previousVisualReviewScope": "Appearance and approximate scale only; did not establish completeness against the actual source illustration."
+  },
+  "imageWidth": 1024,
+  "imageHeight": 1536,
+  "visualReferenceReview": {
+    "pageUrl": "https://solidstarts.com/foods/rice/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/6ab774e9-56ad-42a4-b065-4062056858aa/original.jpg?width=1296&quality=85&format=webp&upscaling=off&crop=2550%2C2550"
+    ],
+    "observed": "На схеме 6+ показаны каша с ложкой и крупный мягкий рисовый шарик; 9+ — влажный приготовленный рис. На схеме нет четырёх разных возрастных мисок.",
+    "finding": "Четыре миски отражают допустимые варианты из текста, но не передают визуальную схему источника и теряют вариант мягкого шарика. Набор требует замены.",
+    "status": "reviewed-revision-required",
+    "viewedAt": "2026-12-06",
+    "method": "Original serving infographic opened and visually inspected in browser; age-specific page text compared with supplied DOCX. Size is not calibrated."
+  }
+}

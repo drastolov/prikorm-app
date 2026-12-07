@@ -1,0 +1,94 @@
+{
+  "productId": "p153",
+  "productName": "Семена чиа",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "semena_chia.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1392,
+      1393,
+      1394,
+      1395,
+      1396,
+      1397,
+      1398,
+      1399
+    ],
+    "url": "https://solidstarts.com/foods/chia-seed/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Предварительно замоченные семена",
+      "summary": "Вмешайте замоченные чиа в кашу или йогурт либо приготовьте мягкий чиа-пудинг с фруктовым пюре.",
+      "details": [
+        "Пусть ребёнок ест руками или берёт заранее наполненную ложку. Не давайте ложку сухих семян. В базе допускается лишь небольшая сухая посыпка на еде; для фотографии выбраны набухшие семена."
+      ],
+      "points": [],
+      "warning": "Не предлагайте сухие чиа ложками.",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of fully pre-soaked gelatinous chia seeds thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1394,
+        1395
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Мягкое блюдо и ложка",
+      "summary": "Продолжайте добавлять замоченные чиа в мягкую пищу для ложки.",
+      "details": [
+        "Ребёнок может чередовать руки и приборы; не настаивайте. Уверенный навык часто появляется после двух лет. Запрет на ложки сухих семян сохраняется."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of pre-soaked chia seeds in thick yogurt thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1396,
+        1397
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Чиа в привычной еде",
+      "summary": "Продолжайте использовать набухшие чиа в кашах и других мягких блюдах.",
+      "details": [
+        "В базе также описаны смузи и напиток с размятыми фруктами, водой и соком лайма; чиа служат загустителем. Сухие семена ложками не подают."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of pre-soaked chia seeds with mashed fruit thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1398,
+        1399
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

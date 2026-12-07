@@ -1,0 +1,97 @@
+{
+  "productId": "p163",
+  "productName": "Фундук",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "funduk.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1505,
+      1506,
+      1507,
+      1508,
+      1509,
+      1510,
+      1511,
+      1512,
+      1513,
+      1514,
+      1515,
+      1516
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелкий помол или гладкая паста",
+      "summary": "Размелите фундук до мелкого порошка и понемногу добавляйте в мягкие блюда.",
+      "details": [
+        "Подойдут йогурт, хорошо приготовленные рис или киноа, тыквенная каша. Мелкий помол можно использовать для обсыпки скользкой мякоти фруктов.",
+        "Чтобы получить пасту, продолжите измельчение, затем разведите её водой или йогуртом. Она не должна собираться в липкие комки; намазывайте её очень тонко."
+      ],
+      "points": [],
+      "warning": "Орехи — аллерген. Не давайте целые орехи, крупные осколки и густые комки пасты.",
+      "imageSpec": "Small shallow ivory bowl of plain yogurt with a small amount of very finely ground hazelnut completely stirred in, sage child spoon beside bowl. No whole nuts, hard fragments, thick sticky paste or shell.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Тонкая намазка и добавка к еде",
+      "summary": "Продолжайте добавлять мелко размолотый орех или разведённую гладкую пасту в знакомые блюда.",
+      "details": [
+        "Пасту распределяйте по хлебу очень тонко; можно вмешивать её в кашу, йогурт или соус.",
+        "Изредка можно предложить немного орехового напитка для знакомства со вкусом. Он не заменяет грудное молоко, смесь или основной молочный рацион."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One lightly toasted soft bread strip about adult finger long, a VERY THIN even smear of smooth diluted hazelnut butter. No dollop, whole nuts, chunks or hard crust.",
+      "sourceParagraphs": [],
+      "panel": 1
+    },
+    {
+      "id": "36-months",
+      "minMonths": 36,
+      "maxMonths": null,
+      "label": "36 мес.+",
+      "title": "Сохраняйте измельчённую форму",
+      "summary": "Используйте мелкий помол, разведённую пасту или очень тонкую намазку.",
+      "details": [
+        "Возраст сам по себе не означает, что ребёнок готов к целым орехам. До пяти лет продолжайте измельчать их.",
+        "Во время еды ребёнок должен сидеть спокойно под наблюдением взрослого; не предлагайте орехи во время ходьбы или игры."
+      ],
+      "points": [],
+      "warning": "Целые орехи и крупные кусочки до пяти лет не предлагайте.",
+      "imageSpec": "Small shallow ivory bowl of soft oatmeal with a little smooth diluted hazelnut butter mixed throughout, sage child spoon beside bowl. No whole nuts, hard fragments, thick sticky paste or shell.",
+      "sourceParagraphs": [],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "reason": "В исходнике с 36 месяцев допускаются целые орехи по навыкам. В приложении сохранены измельчённые формы до пяти лет; упражнения с целыми орехами не воспроизведены.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

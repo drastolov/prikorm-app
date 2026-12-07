@@ -1,0 +1,94 @@
+{
+  "productId": "p158",
+  "productName": "Мак",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "mak.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1441,
+      1442,
+      1443,
+      1444,
+      1445,
+      1446,
+      1447,
+      1448
+    ],
+    "url": "https://solidstarts.com/foods/poppy-seed/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Небольшая посыпка",
+      "summary": "Небольшое количество пищевого мака добавляйте на мягкие фрукты, овощи, творог или другую подходящую еду.",
+      "details": [
+        "Мелкие семена можно оставить целыми либо размолоть для загущения соуса или рагу. Сладкая выпечка и сладкая маковая начинка для этого этапа не выбираются; в базе предложены несладкие хлебные изделия."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of a tiny amount of culinary poppy seeds thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1443,
+        1444
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "В мягкой еде и выпечке",
+      "summary": "Добавляйте немного мака в подходящую мягкую пищу либо разделяйте готовую несладкую выпечку с ним на небольшие кусочки.",
+      "details": [
+        "Кусочки выбирайте для захвата двумя пальцами и без жёсткой корки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of a small amount of poppy seeds thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1445,
+        1446
+      ],
+      "panel": 1
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "Посыпать вместе",
+      "summary": "Используйте мак в семейной еде, выпечке или как размолотый загуститель для рагу.",
+      "details": [
+        "Можно вместе посыпать блюдо небольшим количеством семян. В базе сладкая выпечка с маком на этом этапе допускается умеренно."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of a few culinary poppy seeds thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1447,
+        1448
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

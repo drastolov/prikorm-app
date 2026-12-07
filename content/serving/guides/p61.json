@@ -1,0 +1,121 @@
+{
+  "productId": "p61",
+  "productName": "Грейпфрут",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "greypfrut.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508
+    ],
+    "url": "https://solidstarts.com/foods/grapefruit/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Крупные очищенные сегменты",
+      "summary": "Снимите кожуру и все плёнки, удалите косточки и предложите крупные сегменты мякоти.",
+      "details": [
+        "Если ребёнок откусил много, сохраняйте спокойствие и дайте ему возможность самостоятельно выплюнуть еду. Не пытайтесь вслепую доставать её пальцами: так можно протолкнуть кусок глубже."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two large pink grapefruit supremes, all membrane rind and seeds removed, soft juicy elongated pieces.",
+      "sourceParagraphs": [
+        501,
+        502
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Тонкие ломтики и кусочки",
+      "summary": "Очищенную от плёнок и косточек мякоть нарежьте тонко или на небольшие кусочки.",
+      "details": [
+        "Такая подача подходит для отработки захвата большим и указательным пальцами."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four small thin pink grapefruit pulp pieces, no membrane seeds or rind, each no wider than fingertip.",
+      "sourceParagraphs": [
+        503,
+        504
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Кусочки для вилки",
+      "summary": "Предлагайте ту же очищенную мякоть кусочками, добавив детскую вилку.",
+      "details": [
+        "Можно заранее наколоть кусочек и положить вилку так, чтобы ребёнок взял её сам."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three small pink grapefruit pieces, one on sage child fork, no membrane rind or seeds.",
+      "sourceParagraphs": [
+        505,
+        506
+      ],
+      "panel": 2
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "Мякоть ложкой",
+      "summary": "Можно предложить половину грейпфрута с удалёнными косточками и заранее освобождёнными сегментами.",
+      "details": [
+        "Взрослый осторожно отделяет мякоть от плёнок ножом, оставляя её внутри половинки. Ребёнок пробует вынимать её ложкой или пальцами. Нож не остаётся рядом.",
+        "Если съедено мало, это не неудача: знакомство с продуктом тоже полезно. Обычные очищенные кусочки остаются подходящим вариантом."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One grapefruit half cut across equator, no seeds, pulp segments loosened from membranes, small sage child spoon beside it, no knife.",
+      "sourceParagraphs": [
+        507,
+        508
+      ],
+      "panel": 3
+    }
+  ],
+  "image": "assets/serving/p61-serving-v2.png",
+  "imagePanels": 4,
+  "imageColumns": 2,
+  "imageRows": 2,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Крупная очищенная мякоть, небольшие кусочки, кусочки с вилкой; последняя панель — половина с освобождённой мякотью и ложкой, без косточек и ножа."
+    ],
+    "imageHash": "8b5cb8b7b283543bd83902193192b9caceccddd73d3250cb17d6bcbaa362d33d",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1024,
+  "imageHeight": 1536
+}

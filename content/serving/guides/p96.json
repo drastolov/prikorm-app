@@ -1,0 +1,95 @@
+{
+  "productId": "p96",
+  "productName": "Булгур",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "bulgur.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      833,
+      834,
+      835,
+      836,
+      837,
+      838,
+      839,
+      840,
+      841
+    ],
+    "url": "https://solidstarts.com/foods/bulgur/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкая каша",
+      "summary": "Приготовьте кашу из булгура, при желании добавьте специи, фруктовое или овощное пюре.",
+      "details": [
+        "Орехи добавляйте только мелко перемолотыми с учётом переносимости. Крупный мягкий булгур можно связать в мягких мясных котлетках, оладьях или блинах, которые проще взять рукой."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of moist fully cooked soft bulgur porridge, sage child spoon, no dry raw grains or hard chunks.",
+      "sourceParagraphs": [
+        835,
+        836
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Каша и кусочки",
+      "summary": "Предлагайте кашу или маленькие кусочки мягких оладий, блинов и котлеток с булгуром.",
+      "details": [
+        "Мягкий булгур можно дать отдельно или в зерновом блюде. Если зёрна трудно брать, добавьте овощное пюре или йогурт либо прижмите вилкой. Не кладите булгур ребёнку в рот сами."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of moist fully cooked soft bulgur bound with soft vegetable puree, sage child spoon, no dry raw grains or hard chunks.",
+      "sourceParagraphs": [
+        837,
+        838
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "В блюдах и с ложкой",
+      "summary": "Используйте булгур в каше, блинах, котлетках, зерновых блюдах, супах, карри и рагу.",
+      "details": [
+        "Он может загущать блюдо и облегчать зачерпывание. Чередовать руки и приборы нормально; не требуйте устойчивого навыка до того, как ребёнок будет готов, часто это происходит после двух лет."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of moist fully cooked soft bulgur in thick vegetable stew, sage child spoon, no dry raw grains or hard chunks.",
+      "sourceParagraphs": [
+        839,
+        840
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

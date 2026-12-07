@@ -1,0 +1,100 @@
+{
+  "productId": "p132",
+  "productName": "Чёрная фасоль",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "chern_fasol.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1184,
+      1185,
+      1186,
+      1187,
+      1188,
+      1189
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкое фасолевое пюре",
+      "summary": "Полностью приготовленную фасоль разомните или измельчите до мягкой однородной пасты.",
+      "details": [
+        "Для консистенции можно добавить грудное молоко, смесь, оливковое масло или йогурт. Пюре подходит к кукурузной и рисовой каше, овощам или тушёной зелени. Начинайте с небольших порций из-за клетчатки; можно есть руками или на ложке."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of fully cooked soft mashed black beans, sage child spoon, no whole round beans or raw dry legumes.",
+      "sourceParagraphs": [
+        1184,
+        1185
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие расплющенные бобы",
+      "summary": "При появлении захвата двумя пальцами расплющивайте каждый полностью мягкий варёный боб.",
+      "details": [
+        "Можно продолжать давать пюре для зачерпывания, обмакивания мягких овощей или практики с ложкой."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four individually flattened fully cooked soft black beans, visible broken skins and flat mashed profiles, each no wider than adult fingertip, no intact beans or pods.",
+      "sourceParagraphs": [
+        1186,
+        1187
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Фасоль с прибором",
+      "summary": "Продолжайте подавать мягкие расплющенные бобы отдельно или в составе блюда.",
+      "details": [
+        "Предложите заранее наполненную ложку или наколите мягкую часть на подходящую вилку и положите рядом. Если нужна помощь, подайте прибор так, чтобы ребёнок взял его сам. Возраст не обязывает переходить к целым бобам."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few flattened fully cooked soft black beans, one small crushed portion on sage child fork, no whole intact beans pods or dry legumes.",
+      "sourceParagraphs": [
+        1188,
+        1189
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В параграфе 1185 утрачены два примера основы для намазки."
+  ],
+  "safetyOverrides": [
+    {
+      "original": "Целые мягкие бобы с 12 месяцев.",
+      "decision": "Для основной подачи и изображения сохранено расплющивание.",
+      "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

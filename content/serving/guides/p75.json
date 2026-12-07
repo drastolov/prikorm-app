@@ -1,0 +1,132 @@
+{
+  "productId": "p75",
+  "productName": "Дыня",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "dynya.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      618,
+      619,
+      620,
+      621
+    ],
+    "url": "https://solidstarts.com/foods/honeydew-melon/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Длинные плоские ломтики",
+      "summary": "Уберите семена и кожуру мягкой спелой дыни. Нарежьте мякоть длинными плоскими прямоугольниками или полумесяцами.",
+      "details": [
+        "Можно держать ломтик перед ребёнком, чтобы он сам взял его и поднёс ко рту. Даже спелую дыню бывает трудно жевать, поэтому небольшое съеденное количество нормально.",
+        "Не используйте шарики и крупные объёмные куски: плотная скользкая мякоть повышает риск удушья."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two long flat pale green honeydew melon strips, seeds and rind removed, broad thin rectangles, not balls or cubes.",
+      "sourceParagraphs": [
+        609,
+        610
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Плоские прямоугольники",
+      "summary": "Предлагайте мягкую мякоть без семян и кожуры плоскими ломтиками размером с два сложенных пальца взрослого.",
+      "details": [
+        "Подойдут и длинные плоские полумесяцы. Шарики и крупные объёмные куски по-прежнему не подходят."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two flat rectangular honeydew melon strips, adult finger length and two adjacent fingers wide, no rind seeds round balls or chunky cubes.",
+      "sourceParagraphs": [
+        611,
+        612
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Учимся откусывать",
+      "summary": "Продолжайте давать длинные плоские ломтики мягкой спелой дыни.",
+      "details": [
+        "При уверенном жевании и понимании подсказок в базе допускается крупная долька на кожуре. Перед нарезкой кожуру моют, семена удаляют; взрослый показывает, как откусывать только мякоть, и при необходимости придерживает корку. Для изображения выбран вариант без кожуры."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two long flat ripe melon crescents with all rind and seeds removed, no thick blocks.",
+      "sourceParagraphs": [
+        613,
+        614
+      ],
+      "panel": 2
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "По умению откусывать и жевать",
+      "summary": "Плоские ломтики остаются подходящими; новую форму выбирайте по навыкам, а не только по возрасту.",
+      "details": [
+        "Крупные готовые куски дыни могут оказаться размером со весь рот. В базе переход к ним связан с умением откусывать меньшую часть, переносить еду языком к коренным зубам, разжёвывать перед глотанием и при необходимости выплёвывать.",
+        "Показывайте откусывание и жевание своим примером. Не помещайте еду ребёнку в рот. Для карточки сохранены плоские ломтики."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Soft ripe melon in flat elongated slices without rind or seeds, one small thin portion beside sage child fork, no balls or thick chunks.",
+      "sourceParagraphs": [
+        615,
+        616,
+        617,
+        618,
+        619,
+        620,
+        621
+      ],
+      "panel": 3
+    }
+  ],
+  "image": "assets/serving/p75-serving-v2.png",
+  "imagePanels": 4,
+  "imageColumns": 2,
+  "imageRows": 2,
+  "editorialIssues": [
+    "Исходный раздел относится к медовой дыне; нельзя переносить мягкость на все сорта без проверки."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": "Четыре возрастных панели: длинные плоские ломтики, прямоугольники, полумесяцы, ломтик с вилкой. Нет кожуры, семян, шариков и толстых кубиков.",
+    "imageHash": "e5a2dc0c819f2497daf39193fea5fe9e4964a57e89e311bd1690c96821a915ef",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1024,
+  "imageHeight": 1536
+}

@@ -1,0 +1,134 @@
+{
+  "productId": "p54",
+  "productName": "Нектарин",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "nektarin.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      425,
+      426,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432
+    ],
+    "url": "https://solidstarts.com/foods/nectarine/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкая половинка без косточки",
+      "summary": "Очень спелый нектарин разрежьте пополам. Удалите косточку и проверьте мягкость.",
+      "details": [
+        "Очень спелый мягкий нектарин разрежьте пополам и удалите косточку. Мякоть должна легко разминаться лёгким нажатием большого и указательного пальцев. Кожица помогает удерживать скользкую половинку; при необходимости снимите её.",
+        "Чтобы очищенная мякоть меньше скользила, можно использовать немного мелкой кокосовой стружки, тонко молотых орехов или семян с учётом знакомства с этими продуктами. Альтернатива — размять нектарин и смешать с кашей или другой мягкой едой.",
+        "Если ребёнок откусил много, но свободно дышит, сохраняйте спокойствие и показывайте выплёвывание. Не засовывайте пальцы в рот вслепую. Защитный рвотный рефлекс не исключает удушья.",
+        "В базе также описан целый очень мягкий плод больше рта ребёнка, который предлагается убрать при приближении к косточке. В карточке выбран вариант с заранее удалённой косточкой."
+      ],
+      "points": [],
+      "warning": "Косточку удаляет взрослый до подачи.",
+      "imageSpec": "One half of a very ripe soft nectarine, pit completely removed and empty cavity visible, skin retained on outside, no loose pit; use a large fruit half, not hard unripe flesh.",
+      "sourceParagraphs": [
+        425,
+        426
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Тонкие мягкие ломтики",
+      "summary": "Предлагайте тонкие ломтики спелого мягкого нектарина, с кожицей или без.",
+      "details": [
+        "Мякоть по-прежнему должна легко разминаться пальцами. Если ребёнку трудно брать тонкие ломтики, продолжайте половинки без косточки. Не нарезайте слишком мелко: скользкие части бывает трудно подхватить."
+      ],
+      "points": [],
+      "warning": "Не используйте плотный недозрелый плод.",
+      "imageSpec": "Three thin slices of very ripe soft nectarine, no pit or loose stone, skin only along thin outer edge.",
+      "sourceParagraphs": [
+        427,
+        428
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Кусочки для вилки",
+      "summary": "Предлагайте мягкие ломтики, половинки без косточки или небольшие кусочки для прибора.",
+      "details": [
+        "Продолжайте тонкие ломтики либо мягкие половинки нектарина без косточки для тренировки откусывания. Другой вариант — небольшие мягкие кусочки, которые удобно наколоть вилкой."
+      ],
+      "points": [],
+      "warning": "Косточка и её обломки должны быть полностью удалены.",
+      "imageSpec": "Three small ripe soft nectarine pieces, one on sage child fork, no pit, no whole fruit.",
+      "sourceParagraphs": [
+        429,
+        430
+      ],
+      "panel": 2
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Косточку удаляем заранее",
+      "summary": "Продолжайте мягкий нектарин без косточки, в удобной ребёнку нарезке.",
+      "details": [
+        "Исходный материал на этом этапе описывает обучение еде целого нектарина с обходом косточки, показом взрослого и выплёвыванием. Эта практика не включена в родительский сценарий: заранее удаляйте твёрдую косточку.",
+        "Не предлагайте ребёнку косточку для тренировки и не демонстрируйте её удерживание во рту. Утверждение, что косточку можно безопасно проглотить или обязательно вытолкнуть рефлексом, не используется как рекомендация."
+      ],
+      "points": [],
+      "warning": "Твёрдые косточки не предназначены для еды или обучения.",
+      "imageSpec": "Four small ripe soft nectarine wedges, pit completely removed, no whole fruit or loose stone.",
+      "sourceParagraphs": [
+        431,
+        432
+      ],
+      "panel": 3
+    }
+  ],
+  "image": "assets/serving/p54-serving-v2.png",
+  "imagePanels": 4,
+  "imageColumns": 2,
+  "imageRows": 2,
+  "editorialIssues": [
+    "В раннем разделе отсутствует одно название мягкой пищевой основы; не восстановлено догадкой.",
+    "В исходнике ошибочно смешаны «проглотить» и «выплюнуть» и встречается машинный перевод pits как «ямки»."
+  ],
+  "safetyOverrides": [
+    {
+      "scope": "pit exposure / whole dried fruit where applicable",
+      "sourceMeaning": "source permits whole fruit with pit and supervised teaching at later stage; apricot also whole dried fruit",
+      "appChoice": "remove pits before serving, withhold teaching exercise; soften and chop dried fruit",
+      "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Нектарин: половина без косточки, тонкие ломтики, маленькие кусочки с вилкой, дольки без косточки."
+    ],
+    "imageHash": "a5e0279b2d0f8ae5d8b1a8766dadcad7cddb83727c61c3157eb823dcdc4e863c",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1024,
+  "imageHeight": 1536
+}

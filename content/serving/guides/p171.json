@@ -1,0 +1,68 @@
+{
+  "productId": "p171",
+  "productName": "Оливковое масло",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "olivkovoe_maslo.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1621,
+      1622,
+      1623,
+      1624,
+      1625,
+      1626
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Добавка при приготовлении",
+      "summary": "Используйте масло в приготовлении еды, соусах и заправках.",
+      "details": [
+        "Можно добавить его к рыбе, мясу, крупам и другим подходящим ребёнку блюдам.",
+        "Для знакомства со вкусом можно предложить совсем немного масла на тарелке или подносе."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft mashed vegetables with a small drizzle of liquid olive oil, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Соусы и блюда для семьи",
+      "summary": "Продолжайте использовать масло при приготовлении еды, в заправках, маринадах и соусах.",
+      "details": [
+        "Можно предложить хлеб для обмакивания в небольшое количество оливкового масла."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl containing a shallow amount of olive oil with one finger-length lightly toasted soft bread strip beside it. No hard pieces of solid fat.",
+      "sourceParagraphs": [],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

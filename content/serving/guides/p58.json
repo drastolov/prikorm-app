@@ -1,0 +1,136 @@
+{
+  "productId": "p58",
+  "productName": "Черешня",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "chereshnya.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478
+    ],
+    "url": "https://solidstarts.com/foods/cherry/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Приготовленная и измельчённая",
+      "summary": "Удалите косточки. Свежую или замороженную черешню приготовьте до мягкости либо тщательно измельчите в мягкую смесь.",
+      "details": [
+        "В документе смешиваются названия вишни и черешни. Общая описанная форма — мягкая приготовленная мякоть без косточек, отдельно или в другом блюде, либо очень мелкая нарезка в еде для ложки.",
+        "Если угощаете блюдом с черешней, тщательно разомните или измельчите её; исходник отдельно предлагает не делать это частой подачей до более старшего возраста. Для сушёной черешни требуется полное размягчение в тёплой воде, затем измельчение и добавление в мягкое блюдо."
+      ],
+      "points": [],
+      "warning": "Сушёную черешню предварительно полностью размягчайте и измельчайте.",
+      "imageSpec": "Small shallow ivory bowl of very finely chopped soft cooked sweet cherry flesh, no pits stems or intact fruit, sage spoon.",
+      "sourceParagraphs": [
+        471,
+        472
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Четвертинки без косточки",
+      "summary": "Подойдут продольные четвертинки или полностью расплющенная мягкая мякоть.",
+      "details": [
+        "Для пинцетного захвата предлагайте мякоть без косточки, раздавленную плоско или разделённую на четыре части. Мелко нарезанную и приготовленную мякоть можно добавлять в подходящие блюда, включая мягкие паштеты и рагу.",
+        "Сушёную черешню полностью размочите до мягкости. Для более осторожной подачи дополнительно измельчайте её, даже если исходник допускает размоченную отдельно."
+      ],
+      "points": [],
+      "warning": "Косточки удалите, сушёные плотные части не подавайте.",
+      "imageSpec": "Four pitted sweet cherry longitudinal quarters, small dark red cut wedges, no whole round cherries.",
+      "sourceParagraphs": [
+        473,
+        474
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Расплющенная мякоть",
+      "summary": "Можно продолжать четвертинки или пробовать плоские диски из мягкой мякоти без косточки.",
+      "details": [
+        "При уверенных навыках предложите расплющенную мякоть. Если ребёнок часто выплёвывает, разделите её на меньшие плоские части либо вернитесь к четвертинкам.",
+        "Мелко нарезанная и приготовленная черешня остаётся подходящим вариантом."
+      ],
+      "points": [],
+      "warning": "Сохраняйте плоскую форму и проверяйте отсутствие косточек.",
+      "imageSpec": "Three pitted sweet cherries fully flattened into irregular flat discs, no intact round spheres or pits.",
+      "sourceParagraphs": [
+        475,
+        476
+      ],
+      "panel": 2
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "Сухофрукты — с подготовкой",
+      "summary": "Продолжайте свежую мягкую мякоть или размягчённую и нарезанную сушёную черешню.",
+      "details": [
+        "Исходник после двух лет описывает обучение на целой сушёной вишне/черешне с показом перемещения к коренным зубам и тщательного пережёвывания, по одной-две штуки. Это не универсальный возрастной переход.",
+        "Плотные целые сухофрукты не выбраны для этой карточки: размягчайте и измельчайте их, учитывая фактические навыки ребёнка."
+      ],
+      "points": [],
+      "warning": "Не подавайте целый плотный сухофрукт только потому, что ребёнку исполнилось два года.",
+      "imageSpec": "Small shallow ivory bowl of finely chopped fully softened rehydrated dried sweet cherries, sage spoon; no whole dry chewy fruit.",
+      "sourceParagraphs": [
+        477,
+        478
+      ],
+      "panel": 3
+    }
+  ],
+  "image": "assets/serving/p58-serving-v2.png",
+  "imagePanels": 4,
+  "imageColumns": 2,
+  "imageRows": 2,
+  "editorialIssues": [
+    "Раздел chereshnya.png чередует «вишня» и «черешня» и содержит неуточнённое ограничение частоты."
+  ],
+  "safetyOverrides": [
+    {
+      "paragraphs": [
+        474,
+        478
+      ],
+      "sourceMeaning": "rehydrated whole dried cherries and whole unsoftened dried cherry teaching at 24 months",
+      "appChoice": "soften and chop; withhold whole-dried-fruit exercise",
+      "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Уменьшен масштаб отдельных частей: продольные четвертинки и плоские раздавленные ягоды. В крайних стадиях — измельчённая мякоть."
+    ],
+    "imageHash": "470f074deddd22c658cde71fa7e4499f45772186ddbb69f535bfe97ee055fbf4",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1024,
+  "imageHeight": 1536
+}

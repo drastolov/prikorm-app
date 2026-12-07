@@ -1,0 +1,102 @@
+{
+  "productId": "p29",
+  "productName": "Чеснок",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "chesnok.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      253,
+      254,
+      255,
+      256,
+      257,
+      258
+    ],
+    "url": "https://solidstarts.com/foods/garlic/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Немного в составе еды",
+      "summary": "Чеснок используйте как приправу: натёртый, молотый или мягкий запечённый, размазанный тонким слоем.",
+      "details": [
+        "Натёртый чеснок или чесночный порошок можно добавить в рисовую кашу, овощное пюре, сметану и другую мягкую пищу. Источник также предлагает немного чесночного масла на подходящей еде, запечённый мягкий чеснок на полосках тоста и соусы вроде песто, чимичурри или сальсы верде.",
+        "Приготовленный чеснок мягче по вкусу сырого. Если знакомите с сырым, начните с совсем небольшого количества, обязательно мелко натрите или порубите и ориентируйтесь на реакцию ребёнка."
+      ],
+      "points": [],
+      "warning": "Сырые кусочки чеснока опасны: используйте тёртый или очень мелко измельчённый.",
+      "imageSpec": "One narrow lightly toasted bread strip with a THIN smear of fully roasted soft garlic paste, no whole garlic cloves or raw chunks.",
+      "sourceParagraphs": [
+        253,
+        254
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Тонко нарезанный приготовленный",
+      "summary": "Добавляйте в блюда тонкие приготовленные ломтики или измельчённый чеснок.",
+      "details": [
+        "Подойдут блюда с тонкими приготовленными ломтиками, тёртым чесноком, порошком, небольшим количеством чесночного масла или мягкой запечённой чесночной пастой.",
+        "Сырой чеснок — только совсем понемногу и мелко натёртый либо порубленный: он острее по вкусу и объёмными кусками не подходит."
+      ],
+      "points": [],
+      "warning": "Не подавайте целые зубчики и объёмные сырые куски.",
+      "imageSpec": "Small shallow ivory bowl of vegetable mash with a tiny amount of finely minced cooked garlic blended in, sage child spoon; no isolated cloves.",
+      "sourceParagraphs": [
+        255,
+        256
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Приправа к семейным блюдам",
+      "summary": "Продолжайте использовать чеснок для вкуса, избегая крупных сырых кусочков.",
+      "details": [
+        "Приправляйте подходящие семейные блюда чесноком. Куски сырого чеснока по-прежнему представляют риск.",
+        "Если ребёнок ещё не пробовал сырой чеснок, начните с малого количества измельчённой добавки. Приготовленный вариант остаётся более мягким по вкусу."
+      ],
+      "points": [],
+      "warning": "Чеснок здесь добавка к еде, а не отдельный зубчик для жевания.",
+      "imageSpec": "Small shallow ivory bowl of mashed vegetables lightly flavored with cooked garlic, sage spoon; no whole cloves, garlic bulb, or large raw pieces.",
+      "sourceParagraphs": [
+        257,
+        258
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p29-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Тонкий слой запечённого чеснока на тосте; далее измельчённый чеснок в блюде. Целых зубчиков нет."
+    ],
+    "imageHash": "9efb7acc54667672576f86494ef72dee9454c19ba9959cd4a21227c941817c4b",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1773,
+  "imageHeight": 887
+}

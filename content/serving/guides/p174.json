@@ -1,0 +1,72 @@
+{
+  "productId": "p174",
+  "productName": "Куркума",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "kurkuma.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1651,
+      1652,
+      1653,
+      1654,
+      1655,
+      1656
+    ],
+    "url": "https://solidstarts.com/foods/turmeric/",
+    "checked": "2026-12-06",
+    "basis": "external-correction"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Щепотка в приготовленной еде",
+      "summary": "Добавьте немного натёртой или молотой куркумы в мягкое блюдо.",
+      "details": [
+        "Подойдут приготовленные овощи, разваренная чечевица, каша или йогурт.",
+        "Куркумой можно приправить мягкую котлетку, мясо, рыбу или темпе. Сырой корень кусочками не предлагайте."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft lentil puree lightly seasoned golden with a pinch of turmeric, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Приправа для разных блюд",
+      "summary": "Продолжайте использовать небольшое количество свежей натёртой или молотой куркумы.",
+      "details": [
+        "Её можно добавлять в оладьи, хлеб и другую выпечку.",
+        "С 12 месяцев допускается немного тёплого, не горячего напитка с куркумой из открытой чашки. До года основные молочные напитки — грудное молоко или смесь."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft cooked vegetables lightly seasoned with turmeric, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Раздел kurkuma.png описывает curry powder — смесь карри. Текст куркумы составлен отдельно по проверенной странице https://solidstarts.com/foods/turmeric/, а не как перевод ошибочного раздела."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}
