@@ -1,0 +1,200 @@
+{
+  "productId": "p19",
+  "productName": "Брюква",
+  "version": 1,
+  "rulesVersion": "1.0",
+  "status": "ready-for-app",
+  "releaseStatus": "ready-for-app",
+  "source": {
+    "url": "https://solidstarts.com/foods/rutabaga-swede/",
+    "checked": "2026-12-09",
+    "file": null,
+    "key": null
+  },
+  "note": "Возраст — ориентир: учитывайте готовность и навыки. Кормите сидя и оставайтесь рядом. Рука показывает приблизительный масштаб; мягкость проверяют у настоящей еды.",
+  "image": "assets/serving/p19-serving-v1.png",
+  "imageWidth": 1448,
+  "imageHeight": 1086,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "stages": [
+    {
+      "id": "6-plus",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "panel": 0,
+      "sourceAgeHeading": "6 months old +:",
+      "title": "Мягкие дольки и размятая брюква",
+      "summary": "Снимите кожуру, удалив возможное восковое покрытие. Приготовьте дольки до мягкости: они должны легко разминаться и быть удобными для удерживания рукой.",
+      "points": [],
+      "warning": "Твёрдые сырые или недоготовленные куски не подходят для показанной подачи.",
+      "details": [
+        "Размятую брюкву подавайте отдельно или смешивайте с приготовленными крупами, чечевицей либо измельчёнными семенами. Молодые листья приготовьте, мелко нарежьте и вмешайте в готовое блюдо."
+      ],
+      "referenceServingForms": [
+        "очищенные мягкие дольки",
+        "размятая приготовленная брюква",
+        "мелко нарезанные приготовленные молодые листья в блюде"
+      ],
+      "selectedImageForms": [
+        "очищенные мягкие дольки",
+        "размятая приготовленная брюква"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Листья и смешанные блюда оставлены текстовыми вариантами; изображён корнеплод."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Источник не задаёт сантиметры: долька для удерживания рукой. В кадре дольки примерно длиной с вытянутый палец показанной руки; это визуальный ориентир, не нормативный размер.",
+      "evidence": [
+        "https://solidstarts.com/foods/rutabaga-swede/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "id": "9-plus",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "panel": 1,
+      "sourceAgeHeading": "9 months old +:",
+      "title": "Небольшие мягкие кусочки",
+      "summary": "Когда ребёнок подбирает еду большим и указательным пальцами, предложите очищенную приготовленную брюкву небольшими кусочками на один укус.",
+      "points": [],
+      "warning": "Каждый кусочек должен легко разминаться. Возраст сам по себе не подтверждает навык захвата.",
+      "details": [
+        "Размятая приготовленная брюква остаётся подходящей альтернативой. Ещё один вариант — сырая брюква, натёртая на мелкой тёрке, отдельно или в другой еде; твёрдые кусочки в ней оставаться не должны."
+      ],
+      "referenceServingForms": [
+        "маленькие мягкие приготовленные кусочки",
+        "размятая приготовленная брюква",
+        "сырая мелко натёртая брюква"
+      ],
+      "selectedImageForms": [
+        "маленькие мягкие приготовленные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Размятая форма показана в первом кадре; сырая тёртая форма сохранена в тексте и не выдана за изображённую."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Кусочки на один укус без заданных сантиметров. В кадре они существенно меньше долек 6+, порядка ширины кончика показанного пальца; масштаб приблизительный.",
+      "evidence": [
+        "https://solidstarts.com/foods/rutabaga-swede/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "id": "12-plus",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "panel": 1,
+      "sourceAgeHeading": "12 months old +:",
+      "title": "Мягкие кусочки и семейные блюда",
+      "summary": "Продолжайте предлагать небольшие кусочки мягко приготовленной брюквы.",
+      "points": [],
+      "warning": "Показанная брюква приготовлена до мягкости. Не заменяйте её твёрдыми сырыми кусками.",
+      "details": [
+        "Размятую или натёртую приготовленную брюкву можно включать в мягкие котлетки, клёцки, оладьи, блины или фрикадельки, учитывая состав и навыки ребёнка."
+      ],
+      "referenceServingForms": [
+        "маленькие мягкие приготовленные кусочки",
+        "приготовленная брюква в мягких блюдах"
+      ],
+      "selectedImageForms": [
+        "маленькие мягкие приготовленные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Смешанные блюда оставлены в тексте. Новая форма для фотографии только ради смены возраста не создавалась."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Та же приготовленная форма на один укус, что в 9+. Новых размеров источник для неё не задаёт.",
+      "evidence": [
+        "https://solidstarts.com/foods/rutabaga-swede/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "blockedVariants": [
+    {
+      "stageId": "6-plus",
+      "status": "blocked-source-conflict",
+      "variant": "Жёсткий приготовленный лист как прорезыватель.",
+      "reason": "Не включён в пищевую инструкцию; требуется профильная оценка на фоне общих рекомендаций избегать жёсткой трудно пережёвываемой еды."
+    },
+    {
+      "stageId": "12-plus",
+      "status": "blocked-source-conflict",
+      "variant": "Сырые бумажно-тонкие ломтики после появления умения откусывать и отрывать зубами.",
+      "reason": "Сохранено в редакционной матрице, не разрешено в карточке до профильной проверки условий для твёрдого сырого корнеплода."
+    }
+  ],
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/rutabaga-swede/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотр фактических кадров встроенных видео в браузере; отдельной статичной возрастной схемы нет.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/rutabaga-swede/",
+        "caption": "Cooper, 10 months, eats spears of cooked rutabaga.",
+        "observedFrames": [
+          "00:00",
+          "00:44"
+        ],
+        "observed": "Жёлтая приготовленная долька в миске и в руках ребёнка; не круглая шайба."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/rutabaga-swede/",
+        "caption": "Mila, 7 months, eats mashed rutabaga.",
+        "observedFrames": [
+          "00:00"
+        ],
+        "observed": "Размятая жёлтая брюква в миске, ребёнок берёт её руками."
+      }
+    ],
+    "observed": "Дольки и размятая форма подтверждены видео; маленькие кусочки 9+/12+ подтверждены текстом, не выданы за отдельно просмотренную исходную иллюстрацию."
+  },
+  "promptFiles": [
+    "content/serving/prompts/p19.txt"
+  ],
+  "review": {
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Только перечисленные разрешённые формы; спорные варианты вынесены в blockedVariants и не изображены.",
+    "imageNotes": [
+      "Кожуры нет; слева две угловатые дольки с видимыми срезами и рыхлая размятая порция, справа малые угловатые кусочки; цилиндров/шайб нет.",
+      "Цвет тёплый жёлтый, как у приготовленной брюквы в просмотренных видео. Рука, её масштаб относительно ячейки, свет и фон соответствуют эталону. Пять пальцев в каждом кадре.",
+      "Визуальная оценка не подтверждает реальную мягкость и точные размеры. Большие и малые формы различимы."
+    ],
+    "imageHash": "f5236c9d0b56a4ee21555c7592325073bdf249b11c8825d2e7f31305d07de7de",
+    "textHash": "bdc1d3cedc18d5017b0c4de5ebea22085987f21a204caf8214799990c176fdbd",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844, browser mobile viewport; not a physical iPhone",
+      "ages": [
+        "6-plus",
+        "9-plus",
+        "12-plus"
+      ],
+      "panels": [
+        0,
+        1,
+        1
+      ],
+      "slowImage": "HTTP delay 20s; before complete=false, after complete=true/naturalWidth=1448; unchanged x=39 y=379.3671875 width=112 height=168",
+      "failedImage": "HTTP 404; readable fallback and unchanged 112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "report": "content/serving/reviews/2026-12-09-rutabaga.md"
+  }
+}
