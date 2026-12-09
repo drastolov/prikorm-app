@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T14:40:52.206Z",
+  "checkedAt": "2026-12-09T15:05:37.848Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
@@ -8,9 +8,11 @@
     "runtimeGuides": 149,
     "runtimeImages": 73,
     "reviewedForPreview": 8,
-    "readyForApp": 3,
+    "readyForApp": 4,
     "missingGuides": 23,
-    "technicalIssueProducts": 0
+    "technicalIssueProducts": 0,
+    "readerCopyProducts": 70,
+    "readerCopyFindings": 105
   },
   "products": [
     {
@@ -25,6 +27,9 @@
       "image": "assets/serving/p0-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "9-plus.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -39,20 +44,22 @@
       "image": "assets/serving/p1-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p2",
       "name": "Брюссельская капуста",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p2-serving-v2.png",
+      "image": "assets/serving/p2-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -67,6 +74,9 @@
       "image": "assets/serving/p3-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -81,6 +91,9 @@
       "image": "assets/serving/p4-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "9-12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -95,6 +108,7 @@
       "image": "assets/serving/p5-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -109,6 +123,12 @@
       "image": "assets/serving/p6-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.2",
+        "9-months.details.0",
+        "9-months.details.1",
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -123,6 +143,10 @@
       "image": "assets/serving/p7-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0",
+        "9-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -137,6 +161,7 @@
       "image": "assets/serving/p8-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -151,6 +176,11 @@
       "image": "assets/serving/p9-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0",
+        "24-months.details.0",
+        "24-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -165,6 +195,10 @@
       "image": "assets/serving/p10-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "9-months.details.2",
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -180,6 +214,7 @@
       "image": "assets/serving/p11-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -195,6 +230,7 @@
       "image": "assets/serving/p12-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -209,6 +245,9 @@
       "image": "assets/serving/p13-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -223,6 +262,7 @@
       "image": "assets/serving/p14-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -237,6 +277,9 @@
       "image": "assets/serving/p15-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -252,6 +295,9 @@
       "image": "assets/serving/p16-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "24-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -266,6 +312,9 @@
       "image": "assets/serving/p17-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -280,6 +329,10 @@
       "image": "assets/serving/p18-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "9-11-months.details.0",
+        "12-24-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -294,6 +347,7 @@
       "image": "assets/serving/p19-serving-v1.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -308,6 +362,9 @@
       "image": "assets/serving/p20-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "9-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -329,6 +386,9 @@
       "image": "assets/serving/p22-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "9-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -342,6 +402,9 @@
       "image": "assets/serving/p23-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -356,6 +419,10 @@
       "image": "assets/serving/p24-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.1",
+        "9-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -377,6 +444,10 @@
       "image": "assets/serving/p26-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-24-months.details.0",
+        "12-24-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -392,6 +463,9 @@
       "image": "assets/serving/p27-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -406,6 +480,7 @@
       "image": "assets/serving/p28-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -420,6 +495,7 @@
       "image": "assets/serving/p29-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -441,6 +517,10 @@
       "image": "assets/serving/p31-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0",
+        "18-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -455,6 +535,10 @@
       "image": "assets/serving/p32-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0",
+        "18-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -469,6 +553,9 @@
       "image": "assets/serving/p33-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -490,6 +577,10 @@
       "image": "assets/serving/p35-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0",
+        "12-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -504,6 +595,10 @@
       "image": "assets/serving/p36-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0",
+        "18-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -518,6 +613,10 @@
       "image": "assets/serving/p37-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "9-months.details.0",
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -546,6 +645,9 @@
       "image": "assets/serving/p40-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -567,6 +669,11 @@
       "image": "assets/serving/p42-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0",
+        "6-months.details.1",
+        "24-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -611,6 +718,10 @@
       "image": "assets/serving/p47-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.0",
+        "24-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -626,6 +737,9 @@
       "image": "assets/serving/p48-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "24-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -640,6 +754,9 @@
       "image": "assets/serving/p49-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -655,6 +772,10 @@
       "image": "assets/serving/p50-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0",
+        "18-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -669,6 +790,9 @@
       "image": "assets/serving/p51-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -683,6 +807,10 @@
       "image": "assets/serving/p52-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.1",
+        "9-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -698,6 +826,10 @@
       "image": "assets/serving/p53-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.3",
+        "18-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -713,6 +845,10 @@
       "image": "assets/serving/p54-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.3",
+        "18-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -729,6 +865,10 @@
       "image": "assets/serving/p55-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.1",
+        "24-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -744,6 +884,10 @@
       "image": "assets/serving/p56-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.3",
+        "18-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -758,6 +902,9 @@
       "image": "assets/serving/p57-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "9-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -773,6 +920,11 @@
       "image": "assets/serving/p58-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.1",
+        "9-months.details.1",
+        "24-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -787,6 +939,9 @@
       "image": "assets/serving/p59-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -801,6 +956,7 @@
       "image": "assets/serving/p60-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -816,6 +972,7 @@
       "image": "assets/serving/p61-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -831,6 +988,7 @@
       "image": "assets/serving/p62-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -844,6 +1002,7 @@
       "image": "assets/serving/p63-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -858,6 +1017,9 @@
       "image": "assets/serving/p64-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -872,6 +1034,7 @@
       "image": "assets/serving/p65-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -886,6 +1049,10 @@
       "image": "assets/serving/p66-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "9-months.details.0",
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -900,6 +1067,7 @@
       "image": "assets/serving/p67-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -921,6 +1089,7 @@
       "image": "assets/serving/p69-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -935,6 +1104,7 @@
       "image": "assets/serving/p70-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -956,6 +1126,9 @@
       "image": "assets/serving/p72-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "9-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -970,6 +1143,7 @@
       "image": "assets/serving/p73-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -984,6 +1158,7 @@
       "image": "assets/serving/p74-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -999,6 +1174,7 @@
       "image": "assets/serving/p75-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1013,6 +1189,10 @@
       "image": "assets/serving/p76-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "15-months.details.0",
+        "15-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -1027,6 +1207,7 @@
       "image": "assets/serving/p77-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1041,6 +1222,7 @@
       "image": "assets/serving/p78-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1055,6 +1237,9 @@
       "image": "assets/serving/p79-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [
+        "18-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -1069,6 +1254,7 @@
       "image": "assets/serving/p80-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1083,6 +1269,10 @@
       "image": "assets/serving/p81-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [
+        "6-months.details.1",
+        "18-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1097,6 +1287,7 @@
       "image": "assets/serving/p82-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1112,6 +1303,9 @@
       "image": "assets/serving/p83-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [
+        "6-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1127,6 +1321,9 @@
       "image": "assets/serving/p84-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "36-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1141,6 +1338,7 @@
       "image": "assets/serving/p85-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1155,6 +1353,9 @@
       "image": "assets/serving/p86-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -1168,6 +1369,7 @@
       "image": "assets/serving/p87-serving-v6.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1182,6 +1384,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1196,6 +1399,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1210,6 +1414,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "18-24-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -1224,6 +1431,9 @@
       "image": "assets/serving/p91-serving-v5.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -1238,6 +1448,7 @@
       "image": "assets/serving/p92-serving-v4.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1260,6 +1471,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1274,6 +1486,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1288,6 +1501,7 @@
       "image": "assets/serving/p96-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1303,6 +1517,9 @@
       "image": "assets/serving/p97-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1316,6 +1533,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1358,6 +1576,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "9-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1372,6 +1593,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1386,6 +1608,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1400,6 +1623,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -1414,6 +1640,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1428,6 +1655,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1442,6 +1670,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-24-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -1456,6 +1687,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1470,6 +1704,11 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-9-months.details.0",
+        "6-9-months.warning.0",
+        "12-24-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1484,6 +1723,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1497,6 +1737,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1511,6 +1752,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1525,6 +1767,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1539,6 +1782,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -1552,6 +1798,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1566,6 +1813,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1579,6 +1827,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1593,6 +1842,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.1"
+      ],
       "technicalIssues": []
     },
     {
@@ -1608,6 +1860,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "18-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1623,6 +1878,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "24-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1637,6 +1895,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-9-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1652,6 +1913,11 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "4-months.details.0",
+        "6-months.details.0",
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1666,6 +1932,10 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-9-months.details.0",
+        "9-12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1680,6 +1950,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1694,6 +1965,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1715,6 +1987,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1729,6 +2002,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1743,6 +2017,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1757,6 +2032,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1771,6 +2047,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1785,6 +2062,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1799,6 +2077,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1814,6 +2093,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1835,6 +2115,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1848,6 +2131,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-24-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -1868,6 +2154,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1882,6 +2169,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1902,6 +2190,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1916,6 +2205,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1930,6 +2220,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1944,6 +2235,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1958,6 +2250,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1972,6 +2265,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1986,6 +2280,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2001,6 +2296,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2015,6 +2311,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2029,6 +2326,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -2043,6 +2343,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2057,6 +2358,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2071,6 +2373,10 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0",
+        "18-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -2084,6 +2390,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2098,6 +2405,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2111,6 +2419,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "12-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -2126,6 +2437,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -2140,6 +2454,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2154,6 +2469,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2168,6 +2484,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2182,6 +2499,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2196,6 +2514,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2210,6 +2529,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2224,6 +2544,9 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [
+        "6-11-months.details.0"
+      ],
       "technicalIssues": []
     },
     {
@@ -2238,6 +2561,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2251,6 +2575,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2266,6 +2591,7 @@
       "image": null,
       "runtime": true,
       "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2279,6 +2605,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2292,6 +2619,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2305,6 +2633,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2318,6 +2647,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2331,6 +2661,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2344,6 +2675,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2357,6 +2689,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2370,6 +2703,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2383,6 +2717,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2397,6 +2732,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2411,6 +2747,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2424,6 +2761,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2438,6 +2776,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2451,6 +2790,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2464,6 +2804,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2477,6 +2818,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2490,6 +2832,7 @@
       "image": null,
       "runtime": false,
       "runtimeMatchesEditorial": false,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {

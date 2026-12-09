@@ -3,10 +3,13 @@ import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { PRODUCTS } from '../js/data.js';
 import { SERVING_GUIDES } from '../js/serving.js';
+import { readerCopyIssues } from './reader-copy.mjs';
 
 const root = new URL('../', import.meta.url);
 export function textFingerprint(g) {
-  return createHash('sha256').update(JSON.stringify({ source: g.source, stages: g.stages })).digest('hex');
+  const data = { source: g.source, stages: g.stages };
+  if (g.readerCopyVersion >= 1) Object.assign(data, {readerCopyVersion:g.readerCopyVersion,note:g.note});
+  return createHash('sha256').update(JSON.stringify(data)).digest('hex');
 }
 export function validateGuide(g, readImage = (path) => readFileSync(new URL(path, root))) {
   const fail = (why) => { throw Error(`${g.productId}: ${why}`); };
@@ -17,6 +20,7 @@ export function validateGuide(g, readImage = (path) => readFileSync(new URL(path
   if (v?.status !== 'approved-for-generation' || !v.pageUrl || !hasVisual || !v.viewedAt) fail('missing visual source review');
   if (g.review?.translation !== 'source-compared' || g.review?.image !== 'image-reviewed' || !Array.isArray(g.review.unresolved) || g.review.unresolved.length) fail('unfinished review');
   if (!g.review.reviewedBy || !g.review.checked || g.review.textHash !== textFingerprint(g)) fail('text changed since review');
+  if (g.readerCopyVersion >= 1 && readerCopyIssues(g).length) fail('editorial language in reader copy');
   if (!g.stages?.length) fail('empty stages');
   let previous = -1;
   const ids = new Set();
