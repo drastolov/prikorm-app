@@ -1,4 +1,5 @@
 {
+  "buildCommand": "node --test tests/*.test.js && node scripts/check-production.mjs",
   "cleanUrls": true,
   "trailingSlash": false,
   "headers": [
