@@ -1,8 +1,8 @@
 {
   "productId": "p59",
   "productName": "Апельсин",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "apelsin.png",
@@ -16,88 +16,161 @@
       488
     ],
     "url": "https://solidstarts.com/foods/orange/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Крупная очищенная долька",
+      "summary": "Вырежьте крупные дольки апельсина из плёнок, удалите кожуру и все семена. Предложите мякоть для самостоятельного захвата.",
+      "details": [
+        "Другой вариант — тщательно вымытый апельсин, разрезанный на крупные сектора с кожурой для удержания. Удалите семена и плёнки над мякотью; кожуру не предлагают для еды."
+      ],
+      "warning": "Маленькие дольки мандарина в плёнке не заменяют эту подачу.",
+      "referenceServingForms": [
+        "крупные дольки без кожуры, плёнок и семян",
+        "крупные сектора на кожуре без семян"
+      ],
+      "selectedImageForms": [
+        "крупные дольки без кожуры, плёнок и семян"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные сектора на кожуре без семян — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупная натуральная долька; точные сантиметры не установлены.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Крупная очищенная мякоть",
-      "summary": "Удалите косточки, кожуру и плёнки. Предложите крупный мягкий сегмент.",
-      "details": [
-        "В исходной базе также описана крупная долька хорошо вымытого апельсина с кожурой, за которую ребёнок держится и высасывает сок. Для иллюстрации выбран вариант с полностью очищенной мякотью: откушенные части кожуры не должны попадать в рот.",
-        "Мелкие цельные дольки мандаринов и клементинов в плотной оболочке для этой подачи не подходят."
-      ],
       "points": [],
-      "warning": "Удалите косточки и плотные плёнки. Не предлагайте мелкие цельные дольки в оболочке.",
-      "imageSpec": "Two large juicy orange supremes without any rind, membrane or seeds, elongated broad soft segments, not small round mandarin sections.",
-      "sourceParagraphs": [
-        483,
-        484
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/orange/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие кусочки мякоти",
+      "summary": "Когда появляется пинцетный захват, нарежьте очищенную от кожуры, плёнок и семян мякоть небольшими кусочками.",
+      "details": [
+        "Можно продолжать крупные очищенные дольки для практики откусывания."
+      ],
+      "warning": "Не оставляйте плотные плёнки на мелких кусочках.",
+      "referenceServingForms": [
+        "небольшие очищенные кусочки",
+        "крупные дольки без плёнок и семян"
+      ],
+      "selectedImageForms": [
+        "небольшие очищенные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные дольки без плёнок и семян — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части для захвата двумя пальцами; фиксированного размера нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Небольшие очищенные кусочки",
-      "summary": "Нарежьте мякоть без кожуры, плёнок и косточек на кусочки для захвата пальцами.",
-      "details": [
-        "Можно продолжать давать крупные очищенные сегменты, если ребёнку удобнее брать их всей ладонью. Маленькие дольки с сохранённой плотной оболочкой по-прежнему не подходят."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four small soft orange pulp pieces, each about half adult fingertip width, no membranes seeds or peel.",
-      "sourceParagraphs": [
-        485,
-        486
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/orange/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Крупные дольки по навыкам",
+      "summary": "Если ребёнок уверенно жуёт и глотает, предложите крупную дольку апельсина с плёнкой, предварительно удалив семена. Показывайте, как откусывать.",
+      "details": [
+        "Можно продолжать очищенные от плёнок кусочки или крупные сектора на кожуре. Маленькие дольки мандарина в плёнке требуют другой подготовки."
+      ],
+      "warning": "При затруднениях с жеванием продолжайте очищенную мякоть.",
+      "referenceServingForms": [
+        "крупная долька с плёнкой при уверенном жевании",
+        "небольшие очищенные кусочки",
+        "крупные сектора на кожуре"
+      ],
+      "selectedImageForms": [
+        "крупная долька с плёнкой при уверенном жевании"
+      ],
+      "omittedImageFormsWithReasons": [
+        "небольшие очищенные кусочки — текстовая альтернатива.",
+        "крупные сектора на кожуре — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупный апельсин, не целая маленькая долька мандарина.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Мякоть кусочками или дольками",
-      "summary": "Продолжайте подавать очищенную мякоть подходящими ребёнку кусочками.",
-      "details": [
-        "В базе переход к крупным апельсиновым долькам с плёнкой связан с уверенным жеванием и глотанием, а не только с возрастом. Это не означает, что небольшие дольки мандарина с оболочкой столь же удобны.",
-        "Можно оставаться на полностью очищенной мякоти: менять подачу только из-за возраста не нужно."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Several cleaned seedless orange pulp segments, one small piece on sage child fork, no rind or membranes.",
-      "sourceParagraphs": [
-        487,
-        488
-      ],
-      "panel": 2
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/orange/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p59-serving-v2.png",
+  "image": "assets/serving/p59-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
-  "editorialIssues": [
-    "Параграф 484 содержит противоречивый машинный перевод о плёнке и необоснованное успокоение о размере дыхательных путей; последнее не перенесено."
-  ],
-  "safetyOverrides": [],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Апельсин: крупные очищенные сегменты, маленькие кусочки, кусочки для вилки. Кожуры, косточек и плотной плёнки не показано."
-    ],
-    "imageHash": "10f79d6aa791c5ae41640e063e47b29063671438037202d8ccffef8c9704e3ba",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три этапа 6/9/18; различены кожура, плёнка дольки и семена. Мандарин не подменяет крупный апельсин.",
+    "report": "content/serving/reviews/2026-12-09-orange.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y357.671875 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y357.671875 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "388439b5013b849d94b7701eb7e6c9953ef3c55fa7514eb3eb93e87f71bb5f2c",
+    "imageNotes": "Три панели: крупные очищенные дольки, маленькие кусочки, крупные дольки с видимой плёнкой. Цвет оранжевый, без семян. Крупные дольки примерно длиной с соседний палец, маленькие части около ширины его подушечки. Возраст 18 не заменён добавлением вилки. Руки одинакового масштаба, без надписей; размер приблизительный.",
+    "textHash": "3045d650ebdc547437dca1e70d4403cb76de3da3ec77a6cdae625ad5ed50209d"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/orange/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/1d701744-d1c1-473d-8f38-d546f376d6c9/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена схема: 6+ крупный сектор на кожуре и очищенная от плёнки долька, 9+ небольшие очищенные части, 18+ крупные дольки с плёнкой/на кожуре. Условия навыка взяты из текста, не из краткой подписи no modifications."
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p59-v3-orange.txt"
+  ]
 }

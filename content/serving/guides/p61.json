@@ -1,8 +1,8 @@
 {
   "productId": "p61",
   "productName": "Грейпфрут",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "greypfrut.png",
@@ -18,104 +18,194 @@
       508
     ],
     "url": "https://solidstarts.com/foods/grapefruit/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Если ребёнок принимает лекарства, согласуйте этот фрукт с лечащим врачом или фармацевтом. Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Дольки без плёнок",
+      "summary": "Полностью снимите кожуру, вырежьте дольки из плотных плёнок и удалите все семена. Предложите крупные очищенные дольки.",
+      "details": [
+        "Проверяйте каждую дольку, включая мелкие семена."
+      ],
+      "warning": "Удаляйте все семена и плотные плёнки.",
+      "referenceServingForms": [
+        "крупные дольки без кожуры, плёнок и семян"
+      ],
+      "selectedImageForms": [
+        "крупные дольки без кожуры, плёнок и семян"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Размер натуральной крупной дольки; сантиметры не установлены.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Крупные очищенные сегменты",
-      "summary": "Снимите кожуру и все плёнки, удалите косточки и предложите крупные сегменты мякоти.",
-      "details": [
-        "Если ребёнок откусил много, сохраняйте спокойствие и дайте ему возможность самостоятельно выплюнуть еду. Не пытайтесь вслепую доставать её пальцами: так можно протолкнуть кусок глубже."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Two large pink grapefruit supremes, all membrane rind and seeds removed, soft juicy elongated pieces.",
-      "sourceParagraphs": [
-        501,
-        502
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/grapefruit/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Ломтики или кусочки",
+      "summary": "Очищенную от плёнок и семян мякоть нарежьте тонкими ломтиками или небольшими кусочками для пинцетного захвата.",
+      "details": [
+        "Полностью убирайте кожуру и плотные оболочки долек."
+      ],
+      "warning": "Проверяйте, не осталось ли семян.",
+      "referenceServingForms": [
+        "тонкие очищенные ломтики",
+        "небольшие очищенные кусочки"
+      ],
+      "selectedImageForms": [
+        "небольшие очищенные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "тонкие очищенные ломтики — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части по навыкам, без фиксированной нормы.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Тонкие ломтики и кусочки",
-      "summary": "Очищенную от плёнок и косточек мякоть нарежьте тонко или на небольшие кусочки.",
-      "details": [
-        "Такая подача подходит для отработки захвата большим и указательным пальцами."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four small thin pink grapefruit pulp pieces, no membrane seeds or rind, each no wider than fingertip.",
-      "sourceParagraphs": [
-        503,
-        504
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/grapefruit/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Кусочки с вилкой",
+      "summary": "Предложите небольшие кусочки мякоти без кожуры, плёнок и семян. Дайте детскую вилку для практики.",
+      "details": [
+        "При необходимости заранее наколите кусочек."
+      ],
+      "warning": "Удаляйте плотные оболочки и семена.",
+      "referenceServingForms": [
+        "небольшие очищенные кусочки с вилкой"
+      ],
+      "selectedImageForms": [
+        "небольшие очищенные кусочки с вилкой"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Небольшие кусочки, не целая долька в плёнке.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Кусочки для вилки",
-      "summary": "Предлагайте ту же очищенную мякоть кусочками, добавив детскую вилку.",
-      "details": [
-        "Можно заранее наколоть кусочек и положить вилку так, чтобы ребёнок взял её сам."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Three small pink grapefruit pieces, one on sage child fork, no membrane rind or seeds.",
-      "sourceParagraphs": [
-        505,
-        506
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/grapefruit/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+      ]
     },
     {
-      "id": "24-months",
       "minMonths": 24,
+      "title": "Половинка для ложки",
+      "summary": "Разрежьте грейпфрут поперёк пополам, удалите семена. Взрослый заранее отделяет мякоть каждой дольки ножом от плёнок, оставляя её внутри половинки. Предложите зачерпывать мякоть ложкой.",
+      "details": [
+        "Можно продолжать тонкие ломтики или небольшие очищенные кусочки."
+      ],
+      "warning": "Кожуру и плотные перегородки не едят.",
+      "referenceServingForms": [
+        "половинка с отделённой мякотью для ложки",
+        "тонкие очищенные ломтики",
+        "небольшие очищенные кусочки"
+      ],
+      "selectedImageForms": [
+        "половинка с отделённой мякотью для ложки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "тонкие очищенные ломтики — текстовая альтернатива.",
+        "небольшие очищенные кусочки — текстовая альтернатива."
+      ],
+      "sizeBasis": "Половина натурального плода; мякоть предварительно отделена.",
+      "id": "24-months",
       "maxMonths": null,
       "label": "24 мес.+",
-      "title": "Мякоть ложкой",
-      "summary": "Можно предложить половину грейпфрута с удалёнными косточками и заранее освобождёнными сегментами.",
-      "details": [
-        "Взрослый осторожно отделяет мякоть от плёнок ножом, оставляя её внутри половинки. Ребёнок пробует вынимать её ложкой или пальцами. Нож не остаётся рядом.",
-        "Если съедено мало, это не неудача: знакомство с продуктом тоже полезно. Обычные очищенные кусочки остаются подходящим вариантом."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "One grapefruit half cut across equator, no seeds, pulp segments loosened from membranes, small sage child spoon beside it, no knife.",
-      "sourceParagraphs": [
-        507,
-        508
-      ],
-      "panel": 3
+      "sourceAgeHeading": "24 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/grapefruit/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+      ]
     }
   ],
-  "image": "assets/serving/p61-serving-v2.png",
+  "image": "assets/serving/p61-serving-v3.png",
   "imagePanels": 4,
   "imageColumns": 2,
   "imageRows": 2,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Крупная очищенная мякоть, небольшие кусочки, кусочки с вилкой; последняя панель — половина с освобождённой мякотью и ложкой, без косточек и ножа."
-    ],
-    "imageHash": "8b5cb8b7b283543bd83902193192b9caceccddd73d3250cb17d6bcbaa362d33d",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Четыре этапа 6/9/12/24; очистка от кожуры, плёнок и семян; половинка с отделённой мякотью для ложки.",
+    "report": "content/serving/reviews/2026-12-09-grapefruit.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1024; рамка x39 y399.78125 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y399.78125 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "39595fb7c877df08e258b25298853c196474d93042107955f57a42cf872e34a8",
+    "imageNotes": "Четыре панели: крупные очищенные дольки, небольшие кусочки, кусочки с вилкой, половинка для ложки. У половинки восстановлены радиальные цитрусовые секции вместо кучки мякоти, затем добавлены видимые надрезы и слегка отделённая секция. Крупная долька примерно длиной с палец, небольшая часть около его ширины, диаметр половинки порядка ширины ладони. Цвет розового грейпфрута, без семян. Это иллюстрация подготовки, не проверка фактической лёгкости зачерпывания.",
+    "textHash": "304369e4e71e66dcccf34a47e26ad66b8e97e5feae450836255f6d10ac668281"
   },
   "imageWidth": 1024,
-  "imageHeight": 1536
+  "imageHeight": 1536,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/grapefruit/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/9f8dc414-6ab8-4da1-8676-a6e4819fe7a0/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Схема фактически подписана 6+/9+/12+, не 6–8/9–12 из alt: очищенные крупные дольки, небольшие части, части с вилкой. Дополнительно просмотрены кадры 00:00 и 01:00 видео Río, 26 months, eats a halved grapefruit: ребёнок зачерпывает ложкой мякоть из половинки. Этап 24 основан на тексте и видео."
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p61-v3-grapefruit.txt",
+    "content/serving/prompts/p61-v3-grapefruit-correction.txt"
+  ]
 }

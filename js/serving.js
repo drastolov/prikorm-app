@@ -10447,8 +10447,8 @@ export const SERVING_GUIDES = {
   "p58": {
     "productId": "p58",
     "productName": "Черешня",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "chereshnya.png",
@@ -10464,127 +10464,231 @@ export const SERVING_GUIDES = {
         478
       ],
       "url": "https://solidstarts.com/foods/cherry/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мелко нарезанная мякоть",
+        "summary": "Удалите плодоножки и косточки, затем очень мелко порубите спелую черешню. Подайте в миске для зачерпывания руками или добавьте в мягкую еду.",
+        "details": [
+          "Подойдут каша, йогурт или рикотта. Свежую либо замороженную черешню без косточек можно приготовить до полной мягкости, чтобы плоды распались, и подать отдельно или в блюде."
+        ],
+        "warning": "Проверяйте отсутствие косточек и их обломков.",
+        "referenceServingForms": [
+          "мелко нарезанная черешня отдельно",
+          "мелко нарезанная черешня в мягкой еде",
+          "приготовленная до мягкости распавшаяся черешня"
+        ],
+        "selectedImageForms": [
+          "мелко нарезанная черешня отдельно"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко нарезанная черешня в мягкой еде — текстовая альтернатива.",
+          "приготовленная до мягкости распавшаяся черешня — текстовая альтернатива."
+        ],
+        "sizeBasis": "Очень мелкие рубленные части; точные миллиметры не заданы.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Приготовленная и измельчённая",
-        "summary": "Удалите косточки. Свежую или замороженную черешню приготовьте до мягкости либо тщательно измельчите в мягкую смесь.",
-        "details": [
-          "В документе смешиваются названия вишни и черешни. Общая описанная форма — мягкая приготовленная мякоть без косточек, отдельно или в другом блюде, либо очень мелкая нарезка в еде для ложки.",
-          "Если угощаете блюдом с черешней, тщательно разомните или измельчите её; исходник отдельно предлагает не делать это частой подачей до более старшего возраста. Для сушёной черешни требуется полное размягчение в тёплой воде, затем измельчение и добавление в мягкое блюдо."
-        ],
         "points": [],
-        "warning": "Сушёную черешню предварительно полностью размягчайте и измельчайте.",
-        "imageSpec": "Small shallow ivory bowl of very finely chopped soft cooked sweet cherry flesh, no pits stems or intact fruit, sage spoon.",
-        "sourceParagraphs": [
-          471,
-          472
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/cherry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Четвертинки без косточек",
+        "summary": "Когда ребёнок осваивает пинцетный захват, удалите косточки и плодоножки, затем разрежьте каждую спелую черешню вдоль на четыре части.",
+        "details": [
+          "Можно продолжать мелко рубленную или приготовленную до мягкости черешню, отдельно или в блюде."
+        ],
+        "warning": "Не оставляйте плоды целыми.",
+        "referenceServingForms": [
+          "четвертинки без косточки",
+          "мелко рубленная черешня",
+          "приготовленная мягкая черешня"
+        ],
+        "selectedImageForms": [
+          "четвертинки без косточки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко рубленная черешня — текстовая альтернатива.",
+          "приготовленная мягкая черешня — текстовая альтернатива."
+        ],
+        "sizeBasis": "Четверть натурального плода вдоль, без фиксированного размера.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Четвертинки без косточки",
-        "summary": "Подойдут продольные четвертинки или полностью расплющенная мягкая мякоть.",
-        "details": [
-          "Для пинцетного захвата предлагайте мякоть без косточки, раздавленную плоско или разделённую на четыре части. Мелко нарезанную и приготовленную мякоть можно добавлять в подходящие блюда, включая мягкие паштеты и рагу.",
-          "Сушёную черешню полностью размочите до мягкости. Для более осторожной подачи дополнительно измельчайте её, даже если исходник допускает размоченную отдельно."
-        ],
         "points": [],
-        "warning": "Косточки удалите, сушёные плотные части не подавайте.",
-        "imageSpec": "Four pitted sweet cherry longitudinal quarters, small dark red cut wedges, no whole round cherries.",
-        "sourceParagraphs": [
-          473,
-          474
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/cherry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Четвертинки и мягкая мякоть",
+        "summary": "Продолжайте предлагать спелую черешню четвертинками без косточек и плодоножек.",
+        "details": [
+          "Мелко нарезанная и приготовленная мягкая черешня тоже остаются подходящими вариантами."
+        ],
+        "warning": "Проверяйте каждую порцию на косточки.",
+        "referenceServingForms": [
+          "четвертинки без косточки",
+          "мелко нарезанная черешня",
+          "приготовленная мягкая черешня"
+        ],
+        "selectedImageForms": [
+          "четвертинки без косточки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко нарезанная черешня — текстовая альтернатива.",
+          "приготовленная мягкая черешня — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжается четвертование; новые размеры не вводятся.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Расплющенная мякоть",
-        "summary": "Можно продолжать четвертинки или пробовать плоские диски из мягкой мякоти без косточки.",
-        "details": [
-          "При уверенных навыках предложите расплющенную мякоть. Если ребёнок часто выплёвывает, разделите её на меньшие плоские части либо вернитесь к четвертинкам.",
-          "Мелко нарезанная и приготовленная черешня остаётся подходящим вариантом."
-        ],
         "points": [],
-        "warning": "Сохраняйте плоскую форму и проверяйте отсутствие косточек.",
-        "imageSpec": "Three pitted sweet cherries fully flattened into irregular flat discs, no intact round spheres or pits.",
-        "sourceParagraphs": [
-          475,
-          476
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/cherry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "24-months",
-        "minMonths": 24,
-        "maxMonths": null,
-        "label": "24 мес.+",
-        "title": "Сухофрукты — с подготовкой",
-        "summary": "Продолжайте свежую мягкую мякоть или размягчённую и нарезанную сушёную черешню.",
+        "minMonths": 36,
+        "title": "Продолжаем разрезать",
+        "summary": "Удаляйте косточки и плодоножки до подачи. Разрезайте черешню вдоль на четвертинки.",
         "details": [
-          "Исходник после двух лет описывает обучение на целой сушёной вишне/черешне с показом перемещения к коренным зубам и тщательного пережёвывания, по одной-две штуки. Это не универсальный возрастной переход.",
-          "Плотные целые сухофрукты не выбраны для этой карточки: размягчайте и измельчайте их, учитывая фактические навыки ребёнка."
+          "Разрезайте даже плоды с маркировкой «без косточек» и проверяйте мякоть."
         ],
+        "warning": "Перед едой удаляйте косточки и разрезайте каждый плод.",
+        "referenceServingForms": [
+          "четвертинки без косточки"
+        ],
+        "selectedImageForms": [
+          "четвертинки без косточки"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Нарезка сохраняется по общему правилу снижения риска.",
+        "sourceAgeHeading": "3 years old +:",
+        "id": "36-months",
+        "maxMonths": null,
+        "label": "36 мес.+",
         "points": [],
-        "warning": "Не подавайте целый плотный сухофрукт только потому, что ребёнку исполнилось два года.",
-        "imageSpec": "Small shallow ivory bowl of finely chopped fully softened rehydrated dried sweet cherries, sage spoon; no whole dry chewy fruit.",
-        "sourceParagraphs": [
-          477,
-          478
-        ],
-        "panel": 3
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/cherry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p58-serving-v2.png",
+    "image": "assets/serving/p57-serving-v3.png",
     "imagePanels": 4,
     "imageColumns": 2,
     "imageRows": 2,
-    "editorialIssues": [
-      "Раздел chereshnya.png чередует «вишня» и «черешня» и содержит неуточнённое ограничение частоты."
-    ],
-    "safetyOverrides": [
-      {
-        "paragraphs": [
-          474,
-          478
-        ],
-        "sourceMeaning": "rehydrated whole dried cherries and whole unsoftened dried cherry teaching at 24 months",
-        "appChoice": "soften and chop; withhold whole-dried-fruit exercise",
-        "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-      }
-    ],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Уменьшен масштаб отдельных частей: продольные четвертинки и плоские раздавленные ягоды. В крайних стадиях — измельчённая мякоть."
-      ],
-      "imageHash": "470f074deddd22c658cde71fa7e4499f45772186ddbb69f535bfe97ee055fbf4",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Черешня: исправлен старый возраст 24 на 36, проверены 6/9/12/36 и все варианты по странице, прямо охватывающей сладкую и кислую вишню.",
+      "report": "content/serving/reviews/2026-12-09-sweet-cherry.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "36-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1024; рамка x39 y418.2109375 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y418.2109375 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "cf4173ff6b11b9f8baa197b79108a4bdfe299f62e527aa483da9ce81d97c0814",
+      "imageNotes": "Используется новая собственная схема p57 v3: источник прямо охватывает sweet и sour cherries, одинаковую подготовку. Тёмно-красная мякоть подходит и спелой черешне. Все четыре панели просмотрены заново: рубленная мякоть 6, четверти 9/12/36, без косточек и плодоножек. Четверти примерно длиной с ширину пальца, без фиксированной сантиметровой нормы. Старые диски и миска для неверного возраста 24 удалены. Новая генерация одинакового способа нарезки не нужна.",
+      "textHash": "16065053b887a7820174ba81c6800394626f8b10aab9d935030a7234f799d527"
     },
     "imageWidth": 1024,
-    "imageHeight": 1536
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/cherry/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/5ced0c28-7d6f-4973-ad27-a2f72fe11ed1/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрены реальные мелко рубленные части 6+, четвертинки 9+, раздавленные плоды 12+ и целые Varies. Добавленный этап 36 взят из полного текста, не из подписи схемы. Страница прямо включает sweet и sour cherries, поэтому применима к черешне; проверено 9 декабря."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": [
+          9,
+          12
+        ],
+        "variant": "Целые плоды без косточки, раздавленные в плоские диски",
+        "reason": "NHS явно рекомендует разрезать вишню на четверти. В приложении сохранены четвертинки и мелко измельчённые формы, а раздавленные диски не выдаются за универсальную рекомендацию.",
+        "evidence": [
+          "https://solidstarts.com/foods/cherry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "status": "blocked-source-conflict",
+        "age": 36,
+        "variant": "Обучение еде целой вишни, включая демонстрацию с косточкой и заверение о проглатывании",
+        "reason": "NHS требует удаления косточек и четвертования вишни, CDC исключает неразрезанные вишни. Упражнение не опубликовано.",
+        "evidence": [
+          "https://solidstarts.com/foods/cherry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p57-v3-cherry.txt",
+      "content/serving/prompts/p57-v3-cherry-correction.txt"
+    ]
   },
   "p59": {
     "productId": "p59",
     "productName": "Апельсин",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "apelsin.png",
@@ -10598,96 +10702,169 @@ export const SERVING_GUIDES = {
         488
       ],
       "url": "https://solidstarts.com/foods/orange/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупная очищенная долька",
+        "summary": "Вырежьте крупные дольки апельсина из плёнок, удалите кожуру и все семена. Предложите мякоть для самостоятельного захвата.",
+        "details": [
+          "Другой вариант — тщательно вымытый апельсин, разрезанный на крупные сектора с кожурой для удержания. Удалите семена и плёнки над мякотью; кожуру не предлагают для еды."
+        ],
+        "warning": "Маленькие дольки мандарина в плёнке не заменяют эту подачу.",
+        "referenceServingForms": [
+          "крупные дольки без кожуры, плёнок и семян",
+          "крупные сектора на кожуре без семян"
+        ],
+        "selectedImageForms": [
+          "крупные дольки без кожуры, плёнок и семян"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные сектора на кожуре без семян — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупная натуральная долька; точные сантиметры не установлены.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Крупная очищенная мякоть",
-        "summary": "Удалите косточки, кожуру и плёнки. Предложите крупный мягкий сегмент.",
-        "details": [
-          "В исходной базе также описана крупная долька хорошо вымытого апельсина с кожурой, за которую ребёнок держится и высасывает сок. Для иллюстрации выбран вариант с полностью очищенной мякотью: откушенные части кожуры не должны попадать в рот.",
-          "Мелкие цельные дольки мандаринов и клементинов в плотной оболочке для этой подачи не подходят."
-        ],
         "points": [],
-        "warning": "Удалите косточки и плотные плёнки. Не предлагайте мелкие цельные дольки в оболочке.",
-        "imageSpec": "Two large juicy orange supremes without any rind, membrane or seeds, elongated broad soft segments, not small round mandarin sections.",
-        "sourceParagraphs": [
-          483,
-          484
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/orange/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие кусочки мякоти",
+        "summary": "Когда появляется пинцетный захват, нарежьте очищенную от кожуры, плёнок и семян мякоть небольшими кусочками.",
+        "details": [
+          "Можно продолжать крупные очищенные дольки для практики откусывания."
+        ],
+        "warning": "Не оставляйте плотные плёнки на мелких кусочках.",
+        "referenceServingForms": [
+          "небольшие очищенные кусочки",
+          "крупные дольки без плёнок и семян"
+        ],
+        "selectedImageForms": [
+          "небольшие очищенные кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные дольки без плёнок и семян — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части для захвата двумя пальцами; фиксированного размера нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Небольшие очищенные кусочки",
-        "summary": "Нарежьте мякоть без кожуры, плёнок и косточек на кусочки для захвата пальцами.",
-        "details": [
-          "Можно продолжать давать крупные очищенные сегменты, если ребёнку удобнее брать их всей ладонью. Маленькие дольки с сохранённой плотной оболочкой по-прежнему не подходят."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four small soft orange pulp pieces, each about half adult fingertip width, no membranes seeds or peel.",
-        "sourceParagraphs": [
-          485,
-          486
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/orange/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Крупные дольки по навыкам",
+        "summary": "Если ребёнок уверенно жуёт и глотает, предложите крупную дольку апельсина с плёнкой, предварительно удалив семена. Показывайте, как откусывать.",
+        "details": [
+          "Можно продолжать очищенные от плёнок кусочки или крупные сектора на кожуре. Маленькие дольки мандарина в плёнке требуют другой подготовки."
+        ],
+        "warning": "При затруднениях с жеванием продолжайте очищенную мякоть.",
+        "referenceServingForms": [
+          "крупная долька с плёнкой при уверенном жевании",
+          "небольшие очищенные кусочки",
+          "крупные сектора на кожуре"
+        ],
+        "selectedImageForms": [
+          "крупная долька с плёнкой при уверенном жевании"
+        ],
+        "omittedImageFormsWithReasons": [
+          "небольшие очищенные кусочки — текстовая альтернатива.",
+          "крупные сектора на кожуре — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупный апельсин, не целая маленькая долька мандарина.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Мякоть кусочками или дольками",
-        "summary": "Продолжайте подавать очищенную мякоть подходящими ребёнку кусочками.",
-        "details": [
-          "В базе переход к крупным апельсиновым долькам с плёнкой связан с уверенным жеванием и глотанием, а не только с возрастом. Это не означает, что небольшие дольки мандарина с оболочкой столь же удобны.",
-          "Можно оставаться на полностью очищенной мякоти: менять подачу только из-за возраста не нужно."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Several cleaned seedless orange pulp segments, one small piece on sage child fork, no rind or membranes.",
-        "sourceParagraphs": [
-          487,
-          488
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/orange/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p59-serving-v2.png",
+    "image": "assets/serving/p59-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "Параграф 484 содержит противоречивый машинный перевод о плёнке и необоснованное успокоение о размере дыхательных путей; последнее не перенесено."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Апельсин: крупные очищенные сегменты, маленькие кусочки, кусочки для вилки. Кожуры, косточек и плотной плёнки не показано."
-      ],
-      "imageHash": "10f79d6aa791c5ae41640e063e47b29063671438037202d8ccffef8c9704e3ba",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/18; различены кожура, плёнка дольки и семена. Мандарин не подменяет крупный апельсин.",
+      "report": "content/serving/reviews/2026-12-09-orange.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y357.671875 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y357.671875 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "388439b5013b849d94b7701eb7e6c9953ef3c55fa7514eb3eb93e87f71bb5f2c",
+      "imageNotes": "Три панели: крупные очищенные дольки, маленькие кусочки, крупные дольки с видимой плёнкой. Цвет оранжевый, без семян. Крупные дольки примерно длиной с соседний палец, маленькие части около ширины его подушечки. Возраст 18 не заменён добавлением вилки. Руки одинакового масштаба, без надписей; размер приблизительный.",
+      "textHash": "3045d650ebdc547437dca1e70d4403cb76de3da3ec77a6cdae625ad5ed50209d"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/orange/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/1d701744-d1c1-473d-8f38-d546f376d6c9/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема: 6+ крупный сектор на кожуре и очищенная от плёнки долька, 9+ небольшие очищенные части, 18+ крупные дольки с плёнкой/на кожуре. Условия навыка взяты из текста, не из краткой подписи no modifications."
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p59-v3-orange.txt"
+    ]
   },
   "p60": {
     "productId": "p60",
     "productName": "Мандарин",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "mandarin.png",
@@ -10701,95 +10878,187 @@ export const SERVING_GUIDES = {
         497
       ],
       "url": "https://solidstarts.com/foods/mandarin-orange/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Размятая очищенная мякоть",
+        "summary": "Удалите кожуру, плёнки долек и семена. Разомните мякоть мандарина. Можно положить её поверх натурального йогурта, чтобы было удобнее зачерпывать.",
+        "details": [
+          "Подойдёт и размятая консервированная мякоть: предварительно проверьте, что плёнок и семян нет. Йогурт содержит молочный белок."
+        ],
+        "warning": "Не предлагайте целые маленькие дольки в плёнке.",
+        "referenceServingForms": [
+          "размятая мякоть без плёнок и семян",
+          "размятая мякоть поверх йогурта",
+          "размятая очищенная консервированная мякоть"
+        ],
+        "selectedImageForms": [
+          "размятая мякоть поверх йогурта"
+        ],
+        "omittedImageFormsWithReasons": [
+          "размятая мякоть без плёнок и семян — текстовая альтернатива.",
+          "размятая очищенная консервированная мякоть — текстовая альтернатива."
+        ],
+        "sizeBasis": "Размятая масса, без заданного размера комочков.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Размятая мякоть",
-        "summary": "Уберите кожуру, плёнки и косточки, разомните мякоть и добавьте в мягкую еду.",
-        "details": [
-          "Подойдёт, например, йогурт. Консервированные дольки без плёнок и косточек тоже нужно размять перед такой подачей. Целые маленькие дольки с оболочкой могут перекрыть дыхательные пути."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of soft plain yogurt with mashed mandarin pulp, sage spoon; no intact mandarin segments, membranes, seeds or rind.",
-        "sourceParagraphs": [
-          492,
-          493
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/mandarin-orange/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Кусочки без плёнок",
+        "summary": "Снимите кожуру. Надрежьте верх долек, выньте мякоть из каждой плёнки, удалите семена и разделите на небольшие кусочки.",
+        "details": [
+          "Предлагайте мягкие части для захвата двумя пальцами."
+        ],
+        "warning": "Удаляйте плёнки со всех кусочков.",
+        "referenceServingForms": [
+          "небольшие кусочки без плёнок и семян"
+        ],
+        "selectedImageForms": [
+          "небольшие кусочки без плёнок и семян"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Небольшие части натуральной дольки, не целая долька в оболочке.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Кусочки без плёнок",
-        "summary": "Очистите дольки от оболочек и косточек и разделите мякоть на небольшие кусочки.",
-        "details": [
-          "Размер выбирайте с учётом того, как ребёнок берёт еду и справляется с ней во рту."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four irregular small mandarin pulp pieces without membrane, seeds or rind, half adult fingertip wide, not intact whole small segments.",
-        "sourceParagraphs": [
-          494,
-          495
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/mandarin-orange/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Половинки долек по навыкам",
+        "summary": "При уверенном жевании и глотании можно предложить дольку без семян, разрезанную пополам, с сохранённой плёнкой.",
+        "details": [
+          "После освоения половинок можно учиться откусывать от целой дольки, не отправляя её целиком в рот. Можно продолжать небольшие кусочки без плёнок. Примерно с двух лет предложите вместе очистить мандарин."
+        ],
+        "warning": "Если плёнка затрудняет жевание, снимайте её.",
+        "referenceServingForms": [
+          "половинки долек с плёнкой при уверенном жевании",
+          "целые дольки после освоения половинок с откусыванием",
+          "небольшие кусочки без плёнки"
+        ],
+        "selectedImageForms": [
+          "половинки долек с плёнкой при уверенном жевании"
+        ],
+        "omittedImageFormsWithReasons": [
+          "целые дольки после освоения половинок с откусыванием — текстовая альтернатива.",
+          "небольшие кусочки без плёнки — текстовая альтернатива."
+        ],
+        "sizeBasis": "Каждая натуральная долька разрезана пополам; возраст не заменяет навык.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Очищенные кусочки",
-        "summary": "Продолжайте давать очищенную мякоть кусочками; при желании предложите вилку.",
-        "details": [
-          "База допускает половинки долек с оболочкой при развитых навыках, а целые — лишь после уверенного освоения половинок. Важно, чтобы ребёнок откусывал и жевал, а не набивал рот. В карточке оставлен вариант без оболочки.",
-          "Примерно с двух лет можно вместе очищать мандарин: это тренирует движения пальцев. Взрослый затем проверяет, не остались ли косточки и плотные плёнки."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Several small irregular clean mandarin pulp pieces beside hand, one on sage child fork, absolutely no intact membrane-covered segments.",
-        "sourceParagraphs": [
-          496,
-          497
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/mandarin-orange/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p60-serving-v2.png",
+    "image": "assets/serving/p60-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "В машинном переводе местами смешаны кожура и оболочки долек. Упражнение с апельсиновой кожурой не выбрано для иллюстрации."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Мандарин в йогурте, затем отдельная очищенная мякоть и кусочки с вилкой; плотных оболочек и косточек нет."
-      ],
-      "imageHash": "3c31a7fede77cb60ff4d7c513ca4dd2896052a47b54daf403470b563d20e5821",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/18, полное удаление плёнок сначала и условный переход при уверенном жевании позже.",
+      "report": "content/serving/reviews/2026-12-09-mandarin.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y379.3671875 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y379.3671875 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "5e326a368223469e953928fdd387a791b8c2d38ea7254a2a5bc79c1efc823613",
+      "imageNotes": "Три панели: размятая мякоть поверх йогурта, небольшие очищенные части, половинки долек с тонкой плёнкой. Первая итерация 18 отклонена: выглядела половинками целого маленького мандарина. Исправлено на плоские сужающиеся части отдельной дольки с одним срезом. Размер около ширины подушечки пальца, не калиброван. Йогурт явно указан в тексте, молочный белок обозначен.",
+      "textHash": "cde569b725fea779584996664219e419cf432d390d5eb97c24f74ea5fa9a3519"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/mandarin-orange/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "Статической схемы на странице нет; просмотрены указанные кадры двух видеопримеров. Размятое 6 и половинки с плёнкой 18 установлены по полному тексту, не приписаны видео.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/mandarin-orange/",
+          "caption": "Hawii, 11 months, eats mandarin oranges removed from the membrane.",
+          "observed": "Видны очищенная оранжевая мякоть и самостоятельный захват рукой.",
+          "observedFrames": [
+            "00:00",
+            "00:26"
+          ]
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/mandarin-orange/",
+          "caption": "Callie, 12 months, eats mandarin oranges cut into bite-size pieces.",
+          "observed": "На столике небольшие части очищенной мякоти, ребёнок берёт их пальцами.",
+          "observedFrames": [
+            "00:00",
+            "00:38"
+          ]
+        }
+      ]
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p60-v3-mandarin.txt",
+      "content/serving/prompts/p60-v3-mandarin-correction.txt"
+    ]
   },
   "p61": {
     "productId": "p61",
     "productName": "Грейпфрут",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "greypfrut.png",
@@ -10805,112 +11074,202 @@ export const SERVING_GUIDES = {
         508
       ],
       "url": "https://solidstarts.com/foods/grapefruit/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Если ребёнок принимает лекарства, согласуйте этот фрукт с лечащим врачом или фармацевтом. Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Дольки без плёнок",
+        "summary": "Полностью снимите кожуру, вырежьте дольки из плотных плёнок и удалите все семена. Предложите крупные очищенные дольки.",
+        "details": [
+          "Проверяйте каждую дольку, включая мелкие семена."
+        ],
+        "warning": "Удаляйте все семена и плотные плёнки.",
+        "referenceServingForms": [
+          "крупные дольки без кожуры, плёнок и семян"
+        ],
+        "selectedImageForms": [
+          "крупные дольки без кожуры, плёнок и семян"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Размер натуральной крупной дольки; сантиметры не установлены.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Крупные очищенные сегменты",
-        "summary": "Снимите кожуру и все плёнки, удалите косточки и предложите крупные сегменты мякоти.",
-        "details": [
-          "Если ребёнок откусил много, сохраняйте спокойствие и дайте ему возможность самостоятельно выплюнуть еду. Не пытайтесь вслепую доставать её пальцами: так можно протолкнуть кусок глубже."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Two large pink grapefruit supremes, all membrane rind and seeds removed, soft juicy elongated pieces.",
-        "sourceParagraphs": [
-          501,
-          502
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/grapefruit/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Ломтики или кусочки",
+        "summary": "Очищенную от плёнок и семян мякоть нарежьте тонкими ломтиками или небольшими кусочками для пинцетного захвата.",
+        "details": [
+          "Полностью убирайте кожуру и плотные оболочки долек."
+        ],
+        "warning": "Проверяйте, не осталось ли семян.",
+        "referenceServingForms": [
+          "тонкие очищенные ломтики",
+          "небольшие очищенные кусочки"
+        ],
+        "selectedImageForms": [
+          "небольшие очищенные кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тонкие очищенные ломтики — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части по навыкам, без фиксированной нормы.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Тонкие ломтики и кусочки",
-        "summary": "Очищенную от плёнок и косточек мякоть нарежьте тонко или на небольшие кусочки.",
-        "details": [
-          "Такая подача подходит для отработки захвата большим и указательным пальцами."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four small thin pink grapefruit pulp pieces, no membrane seeds or rind, each no wider than fingertip.",
-        "sourceParagraphs": [
-          503,
-          504
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/grapefruit/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Кусочки с вилкой",
+        "summary": "Предложите небольшие кусочки мякоти без кожуры, плёнок и семян. Дайте детскую вилку для практики.",
+        "details": [
+          "При необходимости заранее наколите кусочек."
+        ],
+        "warning": "Удаляйте плотные оболочки и семена.",
+        "referenceServingForms": [
+          "небольшие очищенные кусочки с вилкой"
+        ],
+        "selectedImageForms": [
+          "небольшие очищенные кусочки с вилкой"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Небольшие кусочки, не целая долька в плёнке.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Кусочки для вилки",
-        "summary": "Предлагайте ту же очищенную мякоть кусочками, добавив детскую вилку.",
-        "details": [
-          "Можно заранее наколоть кусочек и положить вилку так, чтобы ребёнок взял её сам."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Three small pink grapefruit pieces, one on sage child fork, no membrane rind or seeds.",
-        "sourceParagraphs": [
-          505,
-          506
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/grapefruit/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+        ]
       },
       {
-        "id": "24-months",
         "minMonths": 24,
+        "title": "Половинка для ложки",
+        "summary": "Разрежьте грейпфрут поперёк пополам, удалите семена. Взрослый заранее отделяет мякоть каждой дольки ножом от плёнок, оставляя её внутри половинки. Предложите зачерпывать мякоть ложкой.",
+        "details": [
+          "Можно продолжать тонкие ломтики или небольшие очищенные кусочки."
+        ],
+        "warning": "Кожуру и плотные перегородки не едят.",
+        "referenceServingForms": [
+          "половинка с отделённой мякотью для ложки",
+          "тонкие очищенные ломтики",
+          "небольшие очищенные кусочки"
+        ],
+        "selectedImageForms": [
+          "половинка с отделённой мякотью для ложки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тонкие очищенные ломтики — текстовая альтернатива.",
+          "небольшие очищенные кусочки — текстовая альтернатива."
+        ],
+        "sizeBasis": "Половина натурального плода; мякоть предварительно отделена.",
+        "id": "24-months",
         "maxMonths": null,
         "label": "24 мес.+",
-        "title": "Мякоть ложкой",
-        "summary": "Можно предложить половину грейпфрута с удалёнными косточками и заранее освобождёнными сегментами.",
-        "details": [
-          "Взрослый осторожно отделяет мякоть от плёнок ножом, оставляя её внутри половинки. Ребёнок пробует вынимать её ложкой или пальцами. Нож не остаётся рядом.",
-          "Если съедено мало, это не неудача: знакомство с продуктом тоже полезно. Обычные очищенные кусочки остаются подходящим вариантом."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "One grapefruit half cut across equator, no seeds, pulp segments loosened from membranes, small sage child spoon beside it, no knife.",
-        "sourceParagraphs": [
-          507,
-          508
-        ],
-        "panel": 3
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/grapefruit/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+        ]
       }
     ],
-    "image": "assets/serving/p61-serving-v2.png",
+    "image": "assets/serving/p61-serving-v3.png",
     "imagePanels": 4,
     "imageColumns": 2,
     "imageRows": 2,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Крупная очищенная мякоть, небольшие кусочки, кусочки с вилкой; последняя панель — половина с освобождённой мякотью и ложкой, без косточек и ножа."
-      ],
-      "imageHash": "8b5cb8b7b283543bd83902193192b9caceccddd73d3250cb17d6bcbaa362d33d",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Четыре этапа 6/9/12/24; очистка от кожуры, плёнок и семян; половинка с отделённой мякотью для ложки.",
+      "report": "content/serving/reviews/2026-12-09-grapefruit.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1024; рамка x39 y399.78125 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y399.78125 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "39595fb7c877df08e258b25298853c196474d93042107955f57a42cf872e34a8",
+      "imageNotes": "Четыре панели: крупные очищенные дольки, небольшие кусочки, кусочки с вилкой, половинка для ложки. У половинки восстановлены радиальные цитрусовые секции вместо кучки мякоти, затем добавлены видимые надрезы и слегка отделённая секция. Крупная долька примерно длиной с палец, небольшая часть около его ширины, диаметр половинки порядка ширины ладони. Цвет розового грейпфрута, без семян. Это иллюстрация подготовки, не проверка фактической лёгкости зачерпывания.",
+      "textHash": "304369e4e71e66dcccf34a47e26ad66b8e97e5feae450836255f6d10ac668281"
     },
     "imageWidth": 1024,
-    "imageHeight": 1536
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/grapefruit/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/9f8dc414-6ab8-4da1-8676-a6e4819fe7a0/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Схема фактически подписана 6+/9+/12+, не 6–8/9–12 из alt: очищенные крупные дольки, небольшие части, части с вилкой. Дополнительно просмотрены кадры 00:00 и 01:00 видео Río, 26 months, eats a halved grapefruit: ребёнок зачерпывает ложкой мякоть из половинки. Этап 24 основан на тексте и видео."
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p61-v3-grapefruit.txt",
+      "content/serving/prompts/p61-v3-grapefruit-correction.txt"
+    ]
   },
   "p62": {
     "productId": "p62",
     "productName": "Помело",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "pomelo.png",
@@ -10926,105 +11285,196 @@ export const SERVING_GUIDES = {
         519
       ],
       "url": "https://solidstarts.com/foods/pomelo/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Если ребёнок принимает лекарства, согласуйте этот фрукт с лечащим врачом или фармацевтом. Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупные очищенные части",
+        "summary": "Снимите толстую кожуру, удалите плотные плёнки и все семена. Предложите крупные части очищенных долек помело для захвата рукой.",
+        "details": [
+          "Проверяйте мякоть на оставшиеся семена и оболочки."
+        ],
+        "warning": "Удаляйте все семена и плотные плёнки.",
+        "referenceServingForms": [
+          "крупные части долек без кожуры, плёнок и семян"
+        ],
+        "selectedImageForms": [
+          "крупные части долек без кожуры, плёнок и семян"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Крупная часть натуральной дольки, без заданного размера в сантиметрах.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Крупная мягкая мякоть",
-        "summary": "Уберите толстую кожуру, жёсткие плёнки и косточки. Дайте крупные куски мякоти.",
-        "details": [
-          "Если откушен большой кусок, сохраняйте спокойствие и дайте ребёнку выплюнуть его самому. Не доставайте еду пальцами вслепую."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Two large soft pale pomelo pulp segments, all thick membrane rind and seeds removed, visible loose juicy vesicles.",
-        "sourceParagraphs": [
-          512,
-          513
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pomelo/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Ломтики или кусочки",
+        "summary": "Нарежьте очищенные дольки тонкими ломтиками или небольшими кусочками для пинцетного захвата.",
+        "details": [
+          "Полностью убирайте кожуру, плёнки и семена."
+        ],
+        "warning": "Не оставляйте плотную оболочку на мякоти.",
+        "referenceServingForms": [
+          "тонкие очищенные ломтики",
+          "небольшие очищенные кусочки"
+        ],
+        "selectedImageForms": [
+          "небольшие очищенные кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тонкие очищенные ломтики — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части для захвата двумя пальцами.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Небольшие тонкие кусочки",
-        "summary": "Разделите очищенную мякоть на маленькие тонкие части для захвата пальцами.",
-        "details": [
-          "В каждой порции проверяйте отсутствие плёнок и косточек."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four small thin pale pomelo pulp pieces no bigger than adult fingertip, no rind membranes or seeds.",
-        "sourceParagraphs": [
-          514,
-          515
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pomelo/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Кусочки и прибор",
+        "summary": "Продолжайте небольшие кусочки помело без кожуры, плёнок и семян. Предложите детскую вилку для практики.",
+        "details": [
+          "Ребёнок может чередовать еду руками и прибором."
+        ],
+        "warning": "Проверяйте отсутствие семян.",
+        "referenceServingForms": [
+          "небольшие очищенные кусочки с прибором"
+        ],
+        "selectedImageForms": [
+          "небольшие очищенные кусочки с прибором"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Кусочки мякоти, не миска размятой массы.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Мякоть на ложке",
-        "summary": "Предлагайте небольшие очищенные кусочки и ложку для самостоятельной еды.",
-        "details": [
-          "Мякоть помело легко распадается на волокна, поэтому ложка может оказаться удобнее вилки."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl with loose clean pomelo pulp and a sage child spoon carrying a small portion, no peel or membranes.",
-        "sourceParagraphs": [
-          516,
-          517
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pomelo/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+        ]
       },
       {
-        "id": "24-months",
         "minMonths": 24,
+        "title": "Продолжаем нарезку",
+        "summary": "Предлагайте очищенную мякоть помело небольшими кусочками или тонкими ломтиками.",
+        "details": [
+          "Можно вместе добавить подготовленные кусочки в салат и перемешать его. Остальные ингредиенты тоже подготовьте по навыкам ребёнка."
+        ],
+        "warning": "Удаляйте кожуру, плотные плёнки и семена.",
+        "referenceServingForms": [
+          "небольшие очищенные кусочки",
+          "тонкие очищенные ломтики",
+          "подготовленные кусочки в салате"
+        ],
+        "selectedImageForms": [
+          "небольшие очищенные кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тонкие очищенные ломтики — текстовая альтернатива.",
+          "подготовленные кусочки в салате — текстовая альтернатива."
+        ],
+        "sizeBasis": "Та же подтверждённая нарезка; возраст не требует новой формы.",
+        "id": "24-months",
         "maxMonths": null,
         "label": "24 мес.+",
-        "title": "Кусочки в привычных блюдах",
-        "summary": "Оставьте небольшие очищенные кусочки или тонкие ломтики; предложите добавить их в салат.",
-        "details": [
-          "В период избирательности приглашайте ребёнка перемешать салат или познакомиться с продуктом без уговоров съесть порцию."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Several small clean pomelo pulp pieces in shallow ivory bowl, sage spoon; no whole fruit or thick membranes.",
-        "sourceParagraphs": [
-          518,
-          519
-        ],
-        "panel": 3
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pomelo/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+        ]
       }
     ],
-    "image": "assets/serving/p62-serving-v2.png",
+    "image": "assets/serving/p62-serving-v3.png",
     "imagePanels": 4,
     "imageColumns": 2,
     "imageRows": 2,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Помело без кожицы, косточек и плотных плёнок: крупные сегменты, маленькие части, разрыхлённая мякоть с ложкой."
-      ],
-      "imageHash": "72081a973874c9e7f3f7a997841835e4683cbdd5579c3e975aad8137f7e18d26",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Четыре этапа 6/9/12/24; кожура, плотные плёнки и семена удалены; сохраняются тонкие ломтики и кусочки.",
+      "report": "content/serving/reviews/2026-12-09-pomelo.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1024; рамка x39 y407.3671875 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y407.3671875 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "29a201228065e3bc927a86b6c8cd0440cf2f9925020513de526b55788a652314",
+      "imageNotes": "Четыре панели: крупные очищенные части, мелкие части, кусочки с вилкой, продолжение кусочков. Миски с волокнистой массой удалены. Первая итерация с вилкой поверх запястья исправлена: прибор полностью справа от руки. Светлая мякоть помело, длинные соковые мешочки не подменены рисом. Крупные части около длины пальца, небольшие около 1–1,5 ширин пальца. Масштаб приблизительный, не сантиметровая норма.",
+      "textHash": "f8935a446061c65541caf01f709bfb90923892766939abd2cdd82a70f1fc192b"
     },
     "imageWidth": 1024,
-    "imageHeight": 1536
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/pomelo/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/302b571c-930f-4d98-ad24-1826c9cfc3d5/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема: 6+ крупные очищенные части дольки, 9+ небольшие кусочки/тонкие ломтики, 12+ кусочки с прибором. Этап 24 есть в тексте и продолжает ту же нарезку; новой формы в схеме нет."
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p62-v3-pomelo.txt",
+      "content/serving/prompts/p62-v3-pomelo-correction.txt"
+    ]
   },
   "p63": {
     "productId": "p63",
