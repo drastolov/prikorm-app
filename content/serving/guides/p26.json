@@ -1,8 +1,8 @@
 {
   "productId": "p26",
   "productName": "Топинамбур",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "topinambur.png",
@@ -15,92 +15,193 @@
       224,
       225
     ],
-    "url": "https://solidstarts.com/foods/sunchoke/",
-    "checked": "2026-12-06"
+    "url": "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-9-months",
       "minMonths": 6,
+      "title": "Мягкие приготовленные дольки",
+      "summary": "Приготовьте топинамбур до мягкости. Предложите крупные дольки, которые удобно удерживать рукой, или разомните для зачерпывания.",
+      "details": [
+        "Начните с небольшого количества и увеличивайте постепенно: топинамбур может вызывать газообразование и дискомфорт."
+      ],
+      "warning": "Сырые и недоготовленные плотные куски не подходят.",
+      "referenceServingForms": [
+        "крупные мягкие приготовленные дольки",
+        "размятый приготовленный топинамбур для рук"
+      ],
+      "selectedImageForms": [
+        "крупные мягкие приготовленные дольки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "размятый приготовленный топинамбур для рук — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупные дольки для удерживания рукой; точные сантиметры не заданы.",
       "maxMonths": 9,
       "label": "6–9 мес.",
-      "title": "Приготовленные дольки",
-      "summary": "Предлагайте мягкие приготовленные дольки топинамбура или пюре для зачерпывания.",
-      "details": [
-        "Приготовленные крупные дольки ребёнок может удерживать рукой. Если он отломил большой кусок, но продолжает свободно дышать, спокойно дайте возможность переместить еду вперёд и выплюнуть.",
-        "Размятый приготовленный топинамбур — альтернатива, если с дольками пока трудно. Защитные рефлексы не исключают риск удушья; взрослый остаётся рядом."
-      ],
+      "sourceAgeHeading": "6 to 9 months old:",
+      "id": "6-months",
       "points": [],
-      "warning": "Проверьте мягкость и оставайтесь рядом во время еды.",
-      "imageSpec": "Two large peeled soft cooked sunchoke wedges, pale beige flesh, graspable flat shape.",
-      "sourceParagraphs": [
-        220,
-        221
-      ],
-      "panel": 0
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-12-months",
       "minMonths": 9,
+      "title": "Небольшие мягкие кусочки",
+      "summary": "Когда ребёнок захватывает еду большим и указательным пальцами, предложите небольшие мягкие приготовленные кусочки.",
+      "details": [
+        "Если ребёнок набивает рот, спокойно покажите, как выплюнуть еду: высуньте язык и произнесите «а». Размятый топинамбур остаётся альтернативой."
+      ],
+      "warning": "Кусочки должны быть хорошо приготовлены и легко разминаться.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки",
+        "размятый приготовленный топинамбур"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие приготовленные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "размятый приготовленный топинамбур — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части для пинцетного захвата; фактическое видео показывает неровную плоскую нарезку.",
       "maxMonths": 12,
       "label": "9–12 мес.",
-      "title": "Небольшие мягкие кусочки",
-      "summary": "При пинцетном захвате попробуйте маленькие приготовленные кусочки. Пюре остаётся альтернативой.",
-      "details": [
-        "Когда ребёнок начинает соединять большой и указательный пальцы, предложите небольшие приготовленные кусочки. Попытки взять сразу много еды — часть обучения объёму во рту.",
-        "Не превращайте подачу в постоянное кормление строго по одному кусочку. Если ребёнок набивает рот, спокойно покажите выплёвывание, высунув язык и произнеся «а». При трудностях можно вернуться к пюре."
-      ],
+      "sourceAgeHeading": "9 to 12 months old:",
+      "id": "9-months",
       "points": [],
-      "warning": "Не оставляйте ребёнка без наблюдения при набивании рта.",
-      "imageSpec": "Three small soft cooked peeled sunchoke pieces, fingertip size, no raw knobbly whole tubers.",
-      "sourceParagraphs": [
-        222,
-        223
-      ],
-      "panel": 1
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-24-months",
       "minMonths": 12,
+      "title": "Мягкие кусочки и вилка",
+      "summary": "Предлагайте мягкие приготовленные кусочки для рук, вилки или ложки. Сырой топинамбур мелко натрите или нарежьте тонкими ломтиками.",
+      "details": [
+        "Можно чередовать приборы и руки. Не настаивайте: уверенное владение приборами развивается постепенно, часто в 18–24 месяца."
+      ],
+      "warning": "Не подавайте сырые плотные куски и толстые ломтики.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки с вилкой",
+        "небольшие мягкие приготовленные кусочки для рук или ложки",
+        "мелко натёртый сырой топинамбур",
+        "тонкие сырые ломтики"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие приготовленные кусочки с вилкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "небольшие мягкие приготовленные кусочки для рук или ложки — текстовая альтернатива.",
+        "мелко натёртый сырой топинамбур — текстовая альтернатива.",
+        "тонкие сырые ломтики — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части для самостоятельной еды; точных сантиметров нет.",
       "maxMonths": 24,
       "label": "12–24 мес.",
-      "title": "Кусочки или тонкая стружка",
-      "summary": "Приготовленные мягкие кусочки можно есть руками или прибором; сырой топинамбур — тонко нарезанным или натёртым.",
-      "details": [
-        "Источник допускает сырую тонкую нарезку и тёртый топинамбур. Приготовленные небольшие кусочки остаются вариантом для рук, вилки и ложки.",
-        "Если ребёнок предпочитает руки, не настаивайте: навык прибора развивается постепенно; в источнике назван ориентир 18–24 месяца.",
-        "В базе также упомянут очищенный топинамбур тонкими ломтиками, выдержанный в уксусе в холодильнике ради кислого вкуса. Концентрация уксуса и время хранения не уточнены, поэтому этот способ не включён в практическую инструкцию без отдельного рецепта."
-      ],
+      "sourceAgeHeading": "12 to 24 months old:",
+      "id": "12-months",
       "points": [],
-      "warning": "Не используйте неопределённый рецепт маринования из неполного описания.",
-      "imageSpec": "Small soft cooked sunchoke pieces, one on sage child fork, two alongside; no jar or vinegar.",
-      "sourceParagraphs": [
-        224,
-        225
-      ],
-      "panel": 2
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p26-serving-v2.png",
+  "image": "assets/serving/p26-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
-  "editorialIssues": [
-    "Маринование в full-strength vinegar не содержит концентрации и срока хранения; рецепт не воспроизведён."
-  ],
-  "safetyOverrides": [],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Приготовленные крупные дольки, небольшие приготовленные части, вилка.",
-      "Нет сырого узловатого клубня или неполного рецепта маринования."
-    ],
-    "imageHash": "c0e50864000130ec0f52e6e289d9425f5da6aa52059c7f753d70937f74307549",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Топинамбур: мягкие дольки, небольшие приготовленные кусочки и прибор. Уточнены сырые тонкие формы и постепенное увеличение количества.",
+    "report": "content/serving/reviews/2026-12-09-sunchoke.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "20s delay: frame 112x168 at x39 y368.921875 unchanged, naturalWidth 0→1774",
+      "failedImage": "404: visible fallback, same 112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "d01992f6850b067a3ffed8aad860cf4aefa38f5b2a731699b217dfb928dacbd2",
+    "imageNotes": "Просмотрены 3 панели: крупные мягкие дольки 6–9, небольшие плоские неровные приготовленные части 9–12 и такие же части с вилкой 12–24. Первый результат отклонён из-за сходства с макаронами-бантиками; финальная версия имеет цельную овощную мякоть без складок. Масштаб небольших частей уменьшен, толстых сырых брусков нет. Физическая мягкость не определяется фотографией.",
+    "textHash": "943589f648d668c3db0ae78a9d24e9165c52fb5824fbf0ef62f4e9b86ec93900"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+    "observed": "На странице нет статичной схемы. Просмотрены перечисленные кадры двух видео; диапазоны 6–9, 9–12, 12–24 и крупная форма 6–9 подтверждены полным текстом. Видео Amelia не используется.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+        "caption": "Wei Wei, 9 months, eats bite-sized pieces of cooked sunchoke.",
+        "observedFrames": [
+          "00:00",
+          "промежуточный кадр без видимого таймкода",
+          "00:34"
+        ],
+        "observed": "Светлые небольшие неровные плоские приготовленные кусочки на подносе, ребёнок берёт их рукой."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+        "caption": "Cooper, 13 months, eats bite-sized pieces of cooked sunchoke",
+        "observedFrames": [
+          "00:00",
+          "01:13"
+        ],
+        "observed": "Ребёнок берёт приготовленные части из миски. Состав всего блюда не переносится в базовую иллюстрацию."
+      }
+    ]
+  },
+  "blockedVariants": [
+    {
+      "stage": "12-months",
+      "form": "хранение в full-strength vinegar",
+      "status": "blocked-incomplete-recipe",
+      "reason": "Не указаны концентрация уксуса и срок хранения; самостоятельный рецепт не создаётся.",
+      "evidence": [
+        "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p26-v3-small-flat-pieces.txt"
+  ]
 }

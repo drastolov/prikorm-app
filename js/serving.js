@@ -4215,8 +4215,8 @@ export const SERVING_GUIDES = {
   "p22": {
     "productId": "p22",
     "productName": "Дайкон",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "daykon.png",
@@ -4230,96 +4230,195 @@ export const SERVING_GUIDES = {
         199
       ],
       "url": "https://solidstarts.com/foods/daikon/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупные мягкие ломтики",
+        "summary": "Приготовьте дайкон на пару, сварите или потушите до мягкости. Подайте плоскими ломтиками или дольками размером примерно с два соседних пальца взрослого.",
+        "details": [
+          "Дайкон должен легко разминаться. Можно предложить пюре для зачерпывания руками или крупные мягкие куски в подходящем супе, бульоне либо рагу."
+        ],
+        "warning": "Проверьте мягкость в середине.",
+        "referenceServingForms": [
+          "крупные мягкие приготовленные плоские ломтики",
+          "крупные мягкие приготовленные дольки",
+          "пюре для рук",
+          "крупные мягкие части в супе или рагу"
+        ],
+        "selectedImageForms": [
+          "крупные мягкие приготовленные плоские ломтики"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные мягкие приготовленные дольки — текстовая альтернатива.",
+          "пюре для рук — текстовая альтернатива.",
+          "крупные мягкие части в супе или рагу — текстовая альтернатива."
+        ],
+        "sizeBasis": "Длина и ширина примерно как два соседних пальца взрослого; прямой ориентир текста.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Мягкие плоские бруски",
-        "summary": "Приготовьте дайкон на пару, сварите или потушите до мягкости. Размер крупных частей — примерно два соседних пальца взрослого.",
-        "details": [
-          "Подавайте крупные плоские ломтики либо дольки примерно длиной и шириной в два сложенных рядом пальца взрослого. Дайкон должен легко разминаться.",
-          "Другие варианты — пюре для рук либо крупные мягкие куски в подходящем бульоне, супе или рагу."
-        ],
         "points": [],
-        "warning": "Не оставляйте плотную сырую середину.",
-        "imageSpec": "Two peeled very soft cooked daikon flat rectangular pieces, adult-finger-length and width of two adjacent fingers, ivory translucent flesh.",
-        "sourceParagraphs": [
-          194,
-          195
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/daikon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие мягкие кусочки",
+        "summary": "При захвате двумя пальцами предложите небольшие тонкие ломтики или кусочки хорошо приготовленного мягкого дайкона.",
+        "details": [
+          "Сырой дайкон мелко натрите и предложите отдельно или смешайте с соусом либо другой мягкой пищей. Так ребёнок познакомится с более острым вкусом."
+        ],
+        "warning": "Сырые и недоготовленные плотные куски и палочки не подавайте.",
+        "referenceServingForms": [
+          "небольшие тонкие приготовленные ломтики",
+          "небольшие мягкие приготовленные кусочки",
+          "мелко натёртый сырой дайкон отдельно или в мягкой пище"
+        ],
+        "selectedImageForms": [
+          "небольшие тонкие приготовленные ломтики"
+        ],
+        "omittedImageFormsWithReasons": [
+          "небольшие мягкие приготовленные кусочки — текстовая альтернатива.",
+          "мелко натёртый сырой дайкон отдельно или в мягкой пище — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие тонкие части по пинцетному захвату; точных сантиметров нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Небольшие мягкие кусочки",
-        "summary": "Предлагайте тонкие маленькие ломтики приготовленного дайкона или небольшие мягкие кусочки.",
-        "details": [
-          "При пинцетном захвате можно уменьшать размер мягкого хорошо приготовленного дайкона. Подойдут небольшие тонкие ломтики и кусочки на один укус.",
-          "Чтобы познакомить с более острым вкусом, источник допускает мелко натёртый сырой дайкон отдельно, в соусе или мягкой смеси. Сырые и недоготовленные объёмные куски и палочки не подходят."
-        ],
         "points": [],
-        "warning": "Не подавайте сырые или недоготовленные бруски и кубики.",
-        "imageSpec": "Three small thin soft cooked daikon pieces, flat translucent ivory cut faces; no raw thick sticks.",
-        "sourceParagraphs": [
-          196,
-          197
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/daikon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Мягкие кусочки и вилка",
+        "summary": "Продолжайте мягкие приготовленные кусочки. Можно предложить вилку для самостоятельной еды.",
+        "details": [
+          "Сырой дайкон подойдёт тонкими ломтиками или мелко натёртым, в том числе в ороси. Не настаивайте на приборе: можно чередовать его с пальцами, уверенный навык нередко приходит после двух лет."
+        ],
+        "warning": "Не заменяйте тонкую сырую нарезку плотными брусками.",
+        "referenceServingForms": [
+          "небольшие мягкие приготовленные кусочки с вилкой",
+          "тонкие сырые ломтики",
+          "мелко натёртый сырой дайкон"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие приготовленные кусочки с вилкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тонкие сырые ломтики — текстовая альтернатива.",
+          "мелко натёртый сырой дайкон — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части на один укус, без точных чисел.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Тонкая нарезка и вилка",
-        "summary": "Сырой дайкон — тонкими ломтиками или натёртым. Мягкие приготовленные кусочки можно есть вилкой.",
-        "details": [
-          "Предложите очень тонкие сырые ломтики либо мелко натёртый дайкон, например в ороси. Приготовленные мягкие кусочки остаются альтернативой.",
-          "Дайте подходящую вилку, но не настаивайте: чередование рук и прибора нормально, а устойчивое владение прибором часто складывается после двух лет."
-        ],
         "points": [],
-        "warning": "Плотность и форма важнее самого возраста.",
-        "imageSpec": "Three small soft cooked daikon pieces, one on sage child fork and two alongside, no raw hard chunks.",
-        "sourceParagraphs": [
-          198,
-          199
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/daikon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p22-serving-v2.png",
+    "image": "assets/serving/p22-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Дайкон 6/9/12. Простой приготовленный корнеплод; ферментированные рецепты не смешиваются с базовой подачей.",
+      "report": "content/serving/reviews/2026-12-09-daikon.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20s delay: frame 112x168 at x39 y379.3671875 unchanged, naturalWidth 0→1774",
+        "failedImage": "404: visible fallback, same 112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "f7b10d531300b802673f2b4b419146ba9f37176819bac9fe045acdd0bacd6707",
       "imageNotes": [
-        "Плоские приготовленные прямоугольные части ориентировочно в два пальца; мелкие тонкие мягкие кусочки; прибор.",
-        "Нет сырых толстых брусков или цилиндров."
+        "Просмотрены 3 панели: крупные плоские приготовленные прямоугольники примерно длиной с палец и шириной с два; уменьшенные тонкие приготовленные части 9+; маленькие части и вилка 12+. Светлая слегка просвечивающая мякоть, без плотных сырых цилиндров. Крупная плоская форма и приготовленные мелкие части сопоставлены с увиденными видеокадрами. Мягкость физически не проверяется."
       ],
-      "imageHash": "ff3af3666d79e7a125e8177519f7745a234ee07fd28752ace3fd9692dc7bee8a",
-      "checked": "2026-12-06"
+      "textHash": "1263d8865020cbf30d5342134fdce76f5839beb76b6555ccb1fda05181856ff6"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/daikon/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "На странице нет статичной схемы подачи. Просмотрены перечисленные кадры двух видеороликов; возрастные условия 6/9/12 и сырой вариант взяты из полного текста. Видео 14 месяцев с кимчи не используется.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/daikon/",
+          "caption": "Riley, 8 months, eats large cooked slices of daikon",
+          "observedFrames": [
+            "00:00",
+            "00:42"
+          ],
+          "observed": "В начале и финальном кадре видны крупные светлые плоские приготовленные ломтики на подносе и в руке ребёнка."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/daikon/",
+          "caption": "Taku, 16 months, eats bite-sized pieces of daikon cooked in soy sauce",
+          "observedFrames": [
+            "00:00",
+            "00:36"
+          ],
+          "observed": "Небольшие светлые приготовленные кусочки на подносе, ребёнок берёт их рукой. Соус не включён в базовую иллюстрацию."
+        }
+      ]
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p22-v3-small-pieces.txt"
+    ]
   },
   "p23": {
     "productId": "p23",
     "productName": "Пастернак",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "pasternak.png",
@@ -4331,78 +4430,145 @@ export const SERVING_GUIDES = {
         206
       ],
       "url": "https://solidstarts.com/foods/parsnip/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-12-months",
         "minMonths": 6,
+        "title": "Длинные мягкие части",
+        "summary": "Приготовьте пастернак до мягкости. Разрежьте вдоль на крупные длинные части, которые удобно удерживать рукой.",
+        "details": [
+          "Можно размять приготовленный пастернак и добавить немного несолёного сливочного или оливкового масла."
+        ],
+        "warning": "Не нарезайте пастернак круглыми монетками.",
+        "referenceServingForms": [
+          "крупные длинные приготовленные части с продольным разрезом",
+          "пюре с несолёным сливочным или оливковым маслом"
+        ],
+        "selectedImageForms": [
+          "крупные длинные приготовленные части с продольным разрезом"
+        ],
+        "omittedImageFormsWithReasons": [
+          "пюре с несолёным сливочным или оливковым маслом — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупные длинные части; точная длина не задана.",
         "maxMonths": 12,
         "label": "6–12 мес.",
-        "title": "Длинные приготовленные части",
-        "summary": "Пастернак приготовьте до мягкости и разрежьте вдоль на крупные длинные части.",
-        "details": [
-          "Крупные продольно разрезанные приготовленные части удобно удерживать рукой и откусывать. Источник предпочитает такую форму маленьким плотным кускам, которые могут целиком попасть в рот.",
-          "Альтернатива — пюре из приготовленного пастернака с небольшим количеством подходящего несолёного жира. Названия конкретных добавок в документе отсутствуют."
-        ],
+        "sourceAgeHeading": "6 to 12 months old:",
+        "id": "6-months",
         "points": [],
-        "warning": "Проверьте мягкость и уберите жёсткую сердцевину, если она осталась.",
-        "imageSpec": "Two long peeled soft cooked parsnip pieces cut lengthwise with flat faces; no tapered sharp tip or cylindrical coins.",
-        "sourceParagraphs": [
-          203,
-          204
-        ],
-        "panel": 0
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/parsnip/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-24-months",
         "minMonths": 12,
+        "title": "Мягкие палочки и кусочки",
+        "summary": "Предложите мягкие приготовленные тонкие палочки для еды руками или небольшие кусочки для вилки.",
+        "details": [
+          "Пюре тоже подходит. Пастернаком можно заменять другие корнеплоды в рецептах, добавлять его в салаты и блюда из круп."
+        ],
+        "warning": "Палочки должны быть приготовлены до мягкости; сырые плотные куски не подходят.",
+        "referenceServingForms": [
+          "приготовленные тонкие палочки и небольшие кусочки с вилкой",
+          "пюре",
+          "приготовленный пастернак в салатах и блюдах из круп"
+        ],
+        "selectedImageForms": [
+          "приготовленные тонкие палочки и небольшие кусочки с вилкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "пюре — текстовая альтернатива.",
+          "приготовленный пастернак в салатах и блюдах из круп — текстовая альтернатива."
+        ],
+        "sizeBasis": "Тонкие продольные палочки и небольшие части; без точных сантиметров.",
         "maxMonths": 24,
         "label": "12–24 мес.",
-        "title": "Мягкие палочки и кусочки",
-        "summary": "Используйте приготовленный пастернак как другой корнеплод: мягкие палочки, небольшие кусочки или пюре.",
-        "details": [
-          "Пастернаком можно заменять другие корнеплоды в рецептах. Подойдут тонкие приготовленные палочки для еды руками, небольшие мягкие кусочки для тренировки вилки или пюре.",
-          "Приготовленный пастернак также можно добавлять в салаты и блюда из круп."
-        ],
+        "sourceAgeHeading": "12 to 24 months old:",
+        "id": "12-months",
         "points": [],
-        "warning": "Тонкие палочки здесь приготовленные, а не сырые.",
-        "imageSpec": "Small soft cooked parsnip pieces and thin cooked matchstick-shaped strips, one small piece on sage child fork; not raw hard matchsticks.",
-        "sourceParagraphs": [
-          205,
-          206
-        ],
-        "panel": 1
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/parsnip/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p23-serving-v2.png",
+    "image": "assets/serving/p23-serving-v3.png",
     "imagePanels": 2,
     "imageColumns": 2,
     "imageRows": 1,
-    "editorialIssues": [
-      "В абзаце 204 потеряны названия добавок; не восстановлены."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Две панели, как два исходных возрастных диапазона: длинные продольные приготовленные части и мягкие кусочки/приготовленные тонкие палочки.",
-        "Не добавлен отсутствующий этап 9 месяцев."
-      ],
-      "imageHash": "38123aa340740c61dd5c9f2b5cea78e8434ba49375b6c4d76950efb2c439176a",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Пастернак: два диапазона полного текста. Сохраняются продольные приготовленные формы, пюре и маленькие части с 12.",
+      "report": "content/serving/reviews/2026-12-09-parsnip.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1
+        ],
+        "slowImage": "20s delay: frame 112x168 at x39 y350.0859375 unchanged, naturalWidth 0→1448",
+        "failedImage": "404: visible fallback, same 112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "33492caa27714cad9e11a29e0335cabefde448c8a38778688aaf10d187740330",
+      "imageNotes": "Просмотрены обе панели: длинные продольные приготовленные части 6–12, небольшие приготовленные кусочки и тонкие палочки с вилкой 12–24. Цвет исправлен на естественный светло-кремовый, без картофельно-жёлтого оттенка. Размеры и форма сохранены; круглая нарезка отсутствует. Физическую мягкость по фотографии подтвердить нельзя.",
+      "textHash": "017e4733f16067ba4e69238de07a751ddcabaab2a0318f65a915d763c402397d"
     },
     "imageWidth": 1448,
-    "imageHeight": 1086
+    "imageHeight": 1086,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/parsnip/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/76d70e00-6bad-479d-bd36-d96adcde0b8a/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема 6+ длинные продольные части, 9+ небольшие приготовленные кусочки, 12+ кусочки и вилка. Полный текст даёт только диапазоны 6–12 и 12–24 и сохраняет крупные части до 12; расхождение 9+ выделено отдельно."
+    },
+    "blockedVariants": [
+      {
+        "stage": "9-months",
+        "form": "отдельный переход к небольшим кусочкам с 9 месяцев",
+        "status": "blocked-source-conflict",
+        "reason": "Фактическая схема показывает 9+, полный текст 6–12 описывает крупные продольные части. Отдельный этап по одному изображению не добавлен; общий подтверждённый вариант сохраняется.",
+        "evidence": [
+          "https://solidstarts.com/foods/parsnip/"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p23-v3-natural-color.txt"
+    ]
   },
   "p24": {
     "productId": "p24",
     "productName": "Корень сельдерея",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "koren_seldereya.png",
@@ -4415,96 +4581,197 @@ export const SERVING_GUIDES = {
         214,
         215
       ],
-      "url": "https://solidstarts.com/foods/celery-root/",
-      "checked": "2026-12-06"
+      "url": "https://solidstarts.com/foods/celeriac-celery-root/",
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупные мягкие дольки",
+        "summary": "Очистите корень сельдерея и приготовьте до мягкости. Подайте крупными дольками или брусками размером примерно с два соседних пальца взрослого.",
+        "details": [
+          "Мякоть должна легко разминаться между большим и указательным пальцами. Можно размять её для зачерпывания руками.",
+          "Сырой корень мелко натрите и смешайте с мягкой пищей, например йогуртом."
+        ],
+        "warning": "Удалите грубую кожуру и проверьте мягкость мякоти.",
+        "referenceServingForms": [
+          "крупные очищенные приготовленные дольки",
+          "крупные очищенные приготовленные бруски",
+          "пюре для рук",
+          "мелко натёртый сырой корень в мягкой пище"
+        ],
+        "selectedImageForms": [
+          "крупные очищенные приготовленные дольки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные очищенные приготовленные бруски — текстовая альтернатива.",
+          "пюре для рук — текстовая альтернатива.",
+          "мелко натёртый сырой корень в мягкой пище — текстовая альтернатива."
+        ],
+        "sizeBasis": "Размер двух соседних пальцев взрослого прямо указан в тексте.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Очищенные мягкие дольки",
-        "summary": "Корень сельдерея очистите и приготовьте. Крупная долька или брусок — примерно размером с два соседних пальца взрослого.",
-        "details": [
-          "Предложите очищенные приготовленные крупные дольки или бруски. Они должны легко разминаться между большим и указательным пальцами. Другой вариант — приготовленный и размятый корнеплод для зачерпывания.",
-          "Источник допускает также мелко натёртый сырой корень сельдерея, вмешанный в мягкую пищу, например йогурт."
-        ],
         "points": [],
-        "warning": "Удалите грубую кожуру; мякоть должна легко разминаться.",
-        "imageSpec": "Two peeled very soft cooked celeriac flat wedges, about adult finger length and two adjacent fingers wide, no rough skin.",
-        "sourceParagraphs": [
-          210,
-          211
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/celeriac-celery-root/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие мягкие кусочки",
+        "summary": "При захвате двумя пальцами предложите небольшие кусочки очищенного, хорошо приготовленного корня сельдерея.",
+        "details": [
+          "Кусочки должны легко разминаться пальцами. Крупные мягкие дольки и пюре тоже подходят.",
+          "Сырой корень можно мелко натереть или нарезать ломтиками толщиной с бумагу для откусывания."
+        ],
+        "warning": "Не подавайте сырую мякоть плотными объёмными кусками.",
+        "referenceServingForms": [
+          "небольшие очищенные мягкие приготовленные кусочки",
+          "крупные мягкие дольки",
+          "пюре",
+          "мелко натёртый сырой корень",
+          "сырые ломтики толщиной с бумагу"
+        ],
+        "selectedImageForms": [
+          "небольшие очищенные мягкие приготовленные кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные мягкие дольки — текстовая альтернатива.",
+          "пюре — текстовая альтернатива.",
+          "мелко натёртый сырой корень — текстовая альтернатива.",
+          "сырые ломтики толщиной с бумагу — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие кусочки по пинцетному захвату; точные сантиметры не заданы.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие кусочки",
-        "summary": "Небольшие кусочки очищенного приготовленного сельдерея подойдут при пинцетном захвате.",
-        "details": [
-          "Кусочки должны легко разминаться пальцами. Крупные приготовленные дольки и пюре остаются вариантами для откусывания и зачерпывания.",
-          "Сырой корень источник допускает мелко натёртым в салате либо ломтиками толщиной с бумагу для тренировки откусывания."
-        ],
         "points": [],
-        "warning": "Сырой сельдерей не подавайте плотными объёмными кусками.",
-        "imageSpec": "Three small soft cooked peeled celeriac pieces about fingertip size, pale cream flesh.",
-        "sourceParagraphs": [
-          212,
-          213
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/celeriac-celery-root/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Тонкие полоски и мягкие блюда",
+        "summary": "Предлагайте пюре, мягкие приготовленные дольки и кусочки, а также мелко натёртый сырой корень или очень тонкие ломтики.",
+        "details": [
+          "При уверенном откусывании подойдут тонкие плоские сырые полоски шириной примерно с палец взрослого. Очистите корень перед нарезкой.",
+          "Предлагайте подходящий прибор для мягких приготовленных кусочков и пюре."
+        ],
+        "warning": "Сырые полоски должны быть тонкими и плоскими, без толстой жёсткой середины.",
+        "referenceServingForms": [
+          "тонкие плоские сырые полоски шириной с палец взрослого при уверенных навыках",
+          "пюре",
+          "мягкие приготовленные дольки и кусочки",
+          "мелко натёртый сырой корень",
+          "очень тонкие сырые ломтики"
+        ],
+        "selectedImageForms": [
+          "тонкие плоские сырые полоски шириной с палец взрослого при уверенных навыках"
+        ],
+        "omittedImageFormsWithReasons": [
+          "пюре — текстовая альтернатива.",
+          "мягкие приготовленные дольки и кусочки — текстовая альтернатива.",
+          "мелко натёртый сырой корень — текстовая альтернатива.",
+          "очень тонкие сырые ломтики — текстовая альтернатива."
+        ],
+        "sizeBasis": "Ширина примерно с палец взрослого; толщина тонкой плоской полоски, не бруска.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Несколько вариантов подачи",
-        "summary": "Подойдут пюре, мягкие дольки и кусочки, а также сырая мелкая стружка или очень тонкие ломтики по навыкам.",
-        "details": [
-          "Очищенный корнеплод можно готовить и разминать, запекать крупными дольками или небольшими кусочками. Сырая подача — мелкая тёрка или почти прозрачные ломтики.",
-          "Предложите подходящий прибор. Источник также допускает тонкие сырые полоски шириной примерно с палец взрослого при уверенных навыках; речь идёт о плоской тонкой полоске, не о толстом бруске."
-        ],
         "points": [],
-        "warning": "Не путайте ширину полоски с её толщиной: сырая подача должна оставаться тонкой.",
-        "imageSpec": "A few paper-thin flat peeled celeriac strips about one adult finger wide, translucent thin edges, not thick batons.",
-        "sourceParagraphs": [
-          214,
-          215
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/celeriac-celery-root/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p24-serving-v2.png",
+    "image": "assets/serving/p24-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "После исправления крупные ломтики около двух пальцев шириной; средние кусочки около подушечки пальца; справа тонкие плоские полоски."
-      ],
-      "imageHash": "c34ae17577d61b0d7a9838fe32fe19372ead52f76b4c2921f4e3daa7537f0327",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Корень сельдерея 6/9/18 по полному тексту. Сырые формы только мелко натёртые или тонкие плоские, не объёмные бруски.",
+      "report": "content/serving/reviews/2026-12-09-celeriac.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20s delay: frame 112x168 at x39 y368.515625 unchanged, naturalWidth 0→1774",
+        "failedImage": "404: visible fallback, same 112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "eb67ec64a9556de0b63ac13bf43532dd1d6e81428b5d018c51b7109db8925a43",
+      "imageNotes": "Просмотрены 3 панели: крупные очищенные приготовленные дольки 6+, небольшие мягкие кусочки 9+, тонкие плоские сырые полоски 18+. Средние кусочки уменьшены до размера относительно подушечки пальца. Справа видны тонкие светопроницаемые края; это не объёмные бруски. Руки и масштаб едины. Физическую мягкость и точные сантиметры фотография не подтверждает.",
+      "textHash": "717a2976010006868150fab457f364cded80fcb372db06d27e37490903118811"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/celeriac-celery-root/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/4c7841ad-da39-4f63-afd3-067cb0b0dead/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема: 6+ пюре и крупная приготовленная долька, 9+ небольшие приготовленные кусочки, 12+ кусочки и вилка. Полный текст даёт этапы 6/9/18; переход 12 по одной схеме не добавлен."
+    },
+    "blockedVariants": [
+      {
+        "stage": "12-months",
+        "form": "отдельный переход в 12 месяцев",
+        "status": "blocked-source-conflict",
+        "reason": "Схема подписана 12+, полный текст содержит 18+. Сохраняются этапы полного текста; приготовленные кусочки доступны с 9 при пинцетном захвате.",
+        "evidence": [
+          "https://solidstarts.com/foods/celeriac-celery-root/"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p24-v3-small-pieces.txt"
+    ]
   },
   "p26": {
     "productId": "p26",
     "productName": "Топинамбур",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "topinambur.png",
@@ -4517,94 +4784,195 @@ export const SERVING_GUIDES = {
         224,
         225
       ],
-      "url": "https://solidstarts.com/foods/sunchoke/",
-      "checked": "2026-12-06"
+      "url": "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-9-months",
         "minMonths": 6,
+        "title": "Мягкие приготовленные дольки",
+        "summary": "Приготовьте топинамбур до мягкости. Предложите крупные дольки, которые удобно удерживать рукой, или разомните для зачерпывания.",
+        "details": [
+          "Начните с небольшого количества и увеличивайте постепенно: топинамбур может вызывать газообразование и дискомфорт."
+        ],
+        "warning": "Сырые и недоготовленные плотные куски не подходят.",
+        "referenceServingForms": [
+          "крупные мягкие приготовленные дольки",
+          "размятый приготовленный топинамбур для рук"
+        ],
+        "selectedImageForms": [
+          "крупные мягкие приготовленные дольки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "размятый приготовленный топинамбур для рук — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупные дольки для удерживания рукой; точные сантиметры не заданы.",
         "maxMonths": 9,
         "label": "6–9 мес.",
-        "title": "Приготовленные дольки",
-        "summary": "Предлагайте мягкие приготовленные дольки топинамбура или пюре для зачерпывания.",
-        "details": [
-          "Приготовленные крупные дольки ребёнок может удерживать рукой. Если он отломил большой кусок, но продолжает свободно дышать, спокойно дайте возможность переместить еду вперёд и выплюнуть.",
-          "Размятый приготовленный топинамбур — альтернатива, если с дольками пока трудно. Защитные рефлексы не исключают риск удушья; взрослый остаётся рядом."
-        ],
+        "sourceAgeHeading": "6 to 9 months old:",
+        "id": "6-months",
         "points": [],
-        "warning": "Проверьте мягкость и оставайтесь рядом во время еды.",
-        "imageSpec": "Two large peeled soft cooked sunchoke wedges, pale beige flesh, graspable flat shape.",
-        "sourceParagraphs": [
-          220,
-          221
-        ],
-        "panel": 0
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-12-months",
         "minMonths": 9,
+        "title": "Небольшие мягкие кусочки",
+        "summary": "Когда ребёнок захватывает еду большим и указательным пальцами, предложите небольшие мягкие приготовленные кусочки.",
+        "details": [
+          "Если ребёнок набивает рот, спокойно покажите, как выплюнуть еду: высуньте язык и произнесите «а». Размятый топинамбур остаётся альтернативой."
+        ],
+        "warning": "Кусочки должны быть хорошо приготовлены и легко разминаться.",
+        "referenceServingForms": [
+          "небольшие мягкие приготовленные кусочки",
+          "размятый приготовленный топинамбур"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие приготовленные кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "размятый приготовленный топинамбур — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части для пинцетного захвата; фактическое видео показывает неровную плоскую нарезку.",
         "maxMonths": 12,
         "label": "9–12 мес.",
-        "title": "Небольшие мягкие кусочки",
-        "summary": "При пинцетном захвате попробуйте маленькие приготовленные кусочки. Пюре остаётся альтернативой.",
-        "details": [
-          "Когда ребёнок начинает соединять большой и указательный пальцы, предложите небольшие приготовленные кусочки. Попытки взять сразу много еды — часть обучения объёму во рту.",
-          "Не превращайте подачу в постоянное кормление строго по одному кусочку. Если ребёнок набивает рот, спокойно покажите выплёвывание, высунув язык и произнеся «а». При трудностях можно вернуться к пюре."
-        ],
+        "sourceAgeHeading": "9 to 12 months old:",
+        "id": "9-months",
         "points": [],
-        "warning": "Не оставляйте ребёнка без наблюдения при набивании рта.",
-        "imageSpec": "Three small soft cooked peeled sunchoke pieces, fingertip size, no raw knobbly whole tubers.",
-        "sourceParagraphs": [
-          222,
-          223
-        ],
-        "panel": 1
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-24-months",
         "minMonths": 12,
+        "title": "Мягкие кусочки и вилка",
+        "summary": "Предлагайте мягкие приготовленные кусочки для рук, вилки или ложки. Сырой топинамбур мелко натрите или нарежьте тонкими ломтиками.",
+        "details": [
+          "Можно чередовать приборы и руки. Не настаивайте: уверенное владение приборами развивается постепенно, часто в 18–24 месяца."
+        ],
+        "warning": "Не подавайте сырые плотные куски и толстые ломтики.",
+        "referenceServingForms": [
+          "небольшие мягкие приготовленные кусочки с вилкой",
+          "небольшие мягкие приготовленные кусочки для рук или ложки",
+          "мелко натёртый сырой топинамбур",
+          "тонкие сырые ломтики"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие приготовленные кусочки с вилкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "небольшие мягкие приготовленные кусочки для рук или ложки — текстовая альтернатива.",
+          "мелко натёртый сырой топинамбур — текстовая альтернатива.",
+          "тонкие сырые ломтики — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части для самостоятельной еды; точных сантиметров нет.",
         "maxMonths": 24,
         "label": "12–24 мес.",
-        "title": "Кусочки или тонкая стружка",
-        "summary": "Приготовленные мягкие кусочки можно есть руками или прибором; сырой топинамбур — тонко нарезанным или натёртым.",
-        "details": [
-          "Источник допускает сырую тонкую нарезку и тёртый топинамбур. Приготовленные небольшие кусочки остаются вариантом для рук, вилки и ложки.",
-          "Если ребёнок предпочитает руки, не настаивайте: навык прибора развивается постепенно; в источнике назван ориентир 18–24 месяца.",
-          "В базе также упомянут очищенный топинамбур тонкими ломтиками, выдержанный в уксусе в холодильнике ради кислого вкуса. Концентрация уксуса и время хранения не уточнены, поэтому этот способ не включён в практическую инструкцию без отдельного рецепта."
-        ],
+        "sourceAgeHeading": "12 to 24 months old:",
+        "id": "12-months",
         "points": [],
-        "warning": "Не используйте неопределённый рецепт маринования из неполного описания.",
-        "imageSpec": "Small soft cooked sunchoke pieces, one on sage child fork, two alongside; no jar or vinegar.",
-        "sourceParagraphs": [
-          224,
-          225
-        ],
-        "panel": 2
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p26-serving-v2.png",
+    "image": "assets/serving/p26-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "Маринование в full-strength vinegar не содержит концентрации и срока хранения; рецепт не воспроизведён."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Приготовленные крупные дольки, небольшие приготовленные части, вилка.",
-        "Нет сырого узловатого клубня или неполного рецепта маринования."
-      ],
-      "imageHash": "c0e50864000130ec0f52e6e289d9425f5da6aa52059c7f753d70937f74307549",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Топинамбур: мягкие дольки, небольшие приготовленные кусочки и прибор. Уточнены сырые тонкие формы и постепенное увеличение количества.",
+      "report": "content/serving/reviews/2026-12-09-sunchoke.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20s delay: frame 112x168 at x39 y368.921875 unchanged, naturalWidth 0→1774",
+        "failedImage": "404: visible fallback, same 112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "d01992f6850b067a3ffed8aad860cf4aefa38f5b2a731699b217dfb928dacbd2",
+      "imageNotes": "Просмотрены 3 панели: крупные мягкие дольки 6–9, небольшие плоские неровные приготовленные части 9–12 и такие же части с вилкой 12–24. Первый результат отклонён из-за сходства с макаронами-бантиками; финальная версия имеет цельную овощную мякоть без складок. Масштаб небольших частей уменьшен, толстых сырых брусков нет. Физическая мягкость не определяется фотографией.",
+      "textHash": "943589f648d668c3db0ae78a9d24e9165c52fb5824fbf0ef62f4e9b86ec93900"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "На странице нет статичной схемы. Просмотрены перечисленные кадры двух видео; диапазоны 6–9, 9–12, 12–24 и крупная форма 6–9 подтверждены полным текстом. Видео Amelia не используется.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+          "caption": "Wei Wei, 9 months, eats bite-sized pieces of cooked sunchoke.",
+          "observedFrames": [
+            "00:00",
+            "промежуточный кадр без видимого таймкода",
+            "00:34"
+          ],
+          "observed": "Светлые небольшие неровные плоские приготовленные кусочки на подносе, ребёнок берёт их рукой."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/",
+          "caption": "Cooper, 13 months, eats bite-sized pieces of cooked sunchoke",
+          "observedFrames": [
+            "00:00",
+            "01:13"
+          ],
+          "observed": "Ребёнок берёт приготовленные части из миски. Состав всего блюда не переносится в базовую иллюстрацию."
+        }
+      ]
+    },
+    "blockedVariants": [
+      {
+        "stage": "12-months",
+        "form": "хранение в full-strength vinegar",
+        "status": "blocked-incomplete-recipe",
+        "reason": "Не указаны концентрация уксуса и срок хранения; самостоятельный рецепт не создаётся.",
+        "evidence": [
+          "https://solidstarts.com/foods/sunchoke-jerusalem-artichoke/"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p26-v3-small-flat-pieces.txt"
+    ]
   },
   "p27": {
     "productId": "p27",

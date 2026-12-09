@@ -1,8 +1,8 @@
 {
   "productId": "p22",
   "productName": "Дайкон",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "daykon.png",
@@ -16,88 +16,187 @@
       199
     ],
     "url": "https://solidstarts.com/foods/daikon/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Крупные мягкие ломтики",
+      "summary": "Приготовьте дайкон на пару, сварите или потушите до мягкости. Подайте плоскими ломтиками или дольками размером примерно с два соседних пальца взрослого.",
+      "details": [
+        "Дайкон должен легко разминаться. Можно предложить пюре для зачерпывания руками или крупные мягкие куски в подходящем супе, бульоне либо рагу."
+      ],
+      "warning": "Проверьте мягкость в середине.",
+      "referenceServingForms": [
+        "крупные мягкие приготовленные плоские ломтики",
+        "крупные мягкие приготовленные дольки",
+        "пюре для рук",
+        "крупные мягкие части в супе или рагу"
+      ],
+      "selectedImageForms": [
+        "крупные мягкие приготовленные плоские ломтики"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные мягкие приготовленные дольки — текстовая альтернатива.",
+        "пюре для рук — текстовая альтернатива.",
+        "крупные мягкие части в супе или рагу — текстовая альтернатива."
+      ],
+      "sizeBasis": "Длина и ширина примерно как два соседних пальца взрослого; прямой ориентир текста.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Мягкие плоские бруски",
-      "summary": "Приготовьте дайкон на пару, сварите или потушите до мягкости. Размер крупных частей — примерно два соседних пальца взрослого.",
-      "details": [
-        "Подавайте крупные плоские ломтики либо дольки примерно длиной и шириной в два сложенных рядом пальца взрослого. Дайкон должен легко разминаться.",
-        "Другие варианты — пюре для рук либо крупные мягкие куски в подходящем бульоне, супе или рагу."
-      ],
       "points": [],
-      "warning": "Не оставляйте плотную сырую середину.",
-      "imageSpec": "Two peeled very soft cooked daikon flat rectangular pieces, adult-finger-length and width of two adjacent fingers, ivory translucent flesh.",
-      "sourceParagraphs": [
-        194,
-        195
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/daikon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие мягкие кусочки",
+      "summary": "При захвате двумя пальцами предложите небольшие тонкие ломтики или кусочки хорошо приготовленного мягкого дайкона.",
+      "details": [
+        "Сырой дайкон мелко натрите и предложите отдельно или смешайте с соусом либо другой мягкой пищей. Так ребёнок познакомится с более острым вкусом."
+      ],
+      "warning": "Сырые и недоготовленные плотные куски и палочки не подавайте.",
+      "referenceServingForms": [
+        "небольшие тонкие приготовленные ломтики",
+        "небольшие мягкие приготовленные кусочки",
+        "мелко натёртый сырой дайкон отдельно или в мягкой пище"
+      ],
+      "selectedImageForms": [
+        "небольшие тонкие приготовленные ломтики"
+      ],
+      "omittedImageFormsWithReasons": [
+        "небольшие мягкие приготовленные кусочки — текстовая альтернатива.",
+        "мелко натёртый сырой дайкон отдельно или в мягкой пище — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие тонкие части по пинцетному захвату; точных сантиметров нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Небольшие мягкие кусочки",
-      "summary": "Предлагайте тонкие маленькие ломтики приготовленного дайкона или небольшие мягкие кусочки.",
-      "details": [
-        "При пинцетном захвате можно уменьшать размер мягкого хорошо приготовленного дайкона. Подойдут небольшие тонкие ломтики и кусочки на один укус.",
-        "Чтобы познакомить с более острым вкусом, источник допускает мелко натёртый сырой дайкон отдельно, в соусе или мягкой смеси. Сырые и недоготовленные объёмные куски и палочки не подходят."
-      ],
       "points": [],
-      "warning": "Не подавайте сырые или недоготовленные бруски и кубики.",
-      "imageSpec": "Three small thin soft cooked daikon pieces, flat translucent ivory cut faces; no raw thick sticks.",
-      "sourceParagraphs": [
-        196,
-        197
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/daikon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Мягкие кусочки и вилка",
+      "summary": "Продолжайте мягкие приготовленные кусочки. Можно предложить вилку для самостоятельной еды.",
+      "details": [
+        "Сырой дайкон подойдёт тонкими ломтиками или мелко натёртым, в том числе в ороси. Не настаивайте на приборе: можно чередовать его с пальцами, уверенный навык нередко приходит после двух лет."
+      ],
+      "warning": "Не заменяйте тонкую сырую нарезку плотными брусками.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки с вилкой",
+        "тонкие сырые ломтики",
+        "мелко натёртый сырой дайкон"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие приготовленные кусочки с вилкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "тонкие сырые ломтики — текстовая альтернатива.",
+        "мелко натёртый сырой дайкон — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части на один укус, без точных чисел.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Тонкая нарезка и вилка",
-      "summary": "Сырой дайкон — тонкими ломтиками или натёртым. Мягкие приготовленные кусочки можно есть вилкой.",
-      "details": [
-        "Предложите очень тонкие сырые ломтики либо мелко натёртый дайкон, например в ороси. Приготовленные мягкие кусочки остаются альтернативой.",
-        "Дайте подходящую вилку, но не настаивайте: чередование рук и прибора нормально, а устойчивое владение прибором часто складывается после двух лет."
-      ],
       "points": [],
-      "warning": "Плотность и форма важнее самого возраста.",
-      "imageSpec": "Three small soft cooked daikon pieces, one on sage child fork and two alongside, no raw hard chunks.",
-      "sourceParagraphs": [
-        198,
-        199
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/daikon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p22-serving-v2.png",
+  "image": "assets/serving/p22-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Дайкон 6/9/12. Простой приготовленный корнеплод; ферментированные рецепты не смешиваются с базовой подачей.",
+    "report": "content/serving/reviews/2026-12-09-daikon.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "20s delay: frame 112x168 at x39 y379.3671875 unchanged, naturalWidth 0→1774",
+      "failedImage": "404: visible fallback, same 112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "f7b10d531300b802673f2b4b419146ba9f37176819bac9fe045acdd0bacd6707",
     "imageNotes": [
-      "Плоские приготовленные прямоугольные части ориентировочно в два пальца; мелкие тонкие мягкие кусочки; прибор.",
-      "Нет сырых толстых брусков или цилиндров."
+      "Просмотрены 3 панели: крупные плоские приготовленные прямоугольники примерно длиной с палец и шириной с два; уменьшенные тонкие приготовленные части 9+; маленькие части и вилка 12+. Светлая слегка просвечивающая мякоть, без плотных сырых цилиндров. Крупная плоская форма и приготовленные мелкие части сопоставлены с увиденными видеокадрами. Мягкость физически не проверяется."
     ],
-    "imageHash": "ff3af3666d79e7a125e8177519f7745a234ee07fd28752ace3fd9692dc7bee8a",
-    "checked": "2026-12-06"
+    "textHash": "1263d8865020cbf30d5342134fdce76f5839beb76b6555ccb1fda05181856ff6"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/daikon/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+    "observed": "На странице нет статичной схемы подачи. Просмотрены перечисленные кадры двух видеороликов; возрастные условия 6/9/12 и сырой вариант взяты из полного текста. Видео 14 месяцев с кимчи не используется.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/daikon/",
+        "caption": "Riley, 8 months, eats large cooked slices of daikon",
+        "observedFrames": [
+          "00:00",
+          "00:42"
+        ],
+        "observed": "В начале и финальном кадре видны крупные светлые плоские приготовленные ломтики на подносе и в руке ребёнка."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/daikon/",
+        "caption": "Taku, 16 months, eats bite-sized pieces of daikon cooked in soy sauce",
+        "observedFrames": [
+          "00:00",
+          "00:36"
+        ],
+        "observed": "Небольшие светлые приготовленные кусочки на подносе, ребёнок берёт их рукой. Соус не включён в базовую иллюстрацию."
+      }
+    ]
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p22-v3-small-pieces.txt"
+  ]
 }
