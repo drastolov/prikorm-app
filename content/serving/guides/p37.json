@@ -1,8 +1,8 @@
 {
   "productId": "p37",
   "productName": "Шпинат",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "shpinat.png",
@@ -16,87 +16,165 @@
       314
     ],
     "url": "https://solidstarts.com/foods/spinach/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Шпинат в полоске омлета",
+      "summary": "Вымойте шпинат, приготовьте и мелко порубите. Добавьте в мягкий омлет, нарезанный полосками.",
+      "details": [
+        "Подойдут также мягкие мясные котлетки, овощное пюре или каша с мелко нарезанным приготовленным шпинатом.",
+        "Отдельные листья могут прилипать к языку и нёбу; смешанная мягкая еда удобнее для начала. Стебли съедобны, но ребёнок может их выплёвывать."
+      ],
+      "warning": "Омлет содержит яйцо.",
+      "referenceServingForms": [
+        "приготовленный мелко нарезанный шпинат в полосках омлета",
+        "приготовленный мелко нарезанный шпинат в мясных котлетках",
+        "приготовленный мелко нарезанный шпинат в пюре или каше"
+      ],
+      "selectedImageForms": [
+        "приготовленный мелко нарезанный шпинат в полосках омлета"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленный мелко нарезанный шпинат в мясных котлетках — текстовая альтернатива.",
+        "приготовленный мелко нарезанный шпинат в пюре или каше — текстовая альтернатива."
+      ],
+      "sizeBasis": "Полоска для удерживания ладонью; точных сантиметров нет.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Шпинат в мягкой смеси",
-      "summary": "Приготовленный шпинат мелко порубите и смешайте с пюре, кашей или другой мягкой едой.",
-      "details": [
-        "Подойдёт мягкая смесь для зачерпывания, а также полоски омлета или мясная котлетка с мелко нарезанным шпинатом. Отдельные даже хорошо приготовленные листочки могут прилипать к языку и слизистой; смешивание уменьшает кашель и рвотный рефлекс.",
-        "Стебельки съедобны. Ребёнок может выплёвывать их, пока не научится перетирать пищу коренными зубами."
-      ],
       "points": [],
-      "warning": "Листья измельчайте; смесь с мягкой пищей часто удобнее отдельных листочков.",
-      "imageSpec": "Small shallow ivory bowl of soft vegetable mash with finely chopped cooked spinach, sage spoon; no intact large leaf.",
-      "sourceParagraphs": [
-        309,
-        310
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/spinach/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Нарезанные листья в блюде",
+      "summary": "Вымойте шпинат и нарежьте небольшими частями или тонкими лентами. Сырой либо приготовленный шпинат вмешайте в мягкую еду, например картофельное пюре.",
+      "details": [
+        "Можно продолжать мелко рубить приготовленный шпинат и добавлять в знакомые блюда и соусы."
+      ],
+      "warning": "Листья могут прилипать во рту; предлагайте их вместе с мягкой едой.",
+      "referenceServingForms": [
+        "небольшие части или тонкие ленты сырого или приготовленного шпината в мягкой еде",
+        "мелко нарезанный приготовленный шпинат в блюдах и соусах"
+      ],
+      "selectedImageForms": [
+        "небольшие части или тонкие ленты сырого или приготовленного шпината в мягкой еде"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мелко нарезанный приготовленный шпинат в блюдах и соусах — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части листа, не новая точная размерная норма.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мелкие части и тонкие ленты",
-      "summary": "Измельчённый шпинат добавляйте в мягкие блюда, соусы или готовую еду.",
-      "details": [
-        "Источник допускает приготовленный и сырой шпинат мелкими частями или тонкими лентами, смешанными с мягкой едой. Можно продолжать использовать только мелко порубленный приготовленный шпинат.",
-        "Отдельные листовые части могут прилипать во рту и вызывать рвотный рефлекс. Стебельки съедобны, но ребёнок может пока выплёвывать их."
-      ],
       "points": [],
-      "warning": "Если листья прилипают, вмешайте их в мягкую смесь.",
-      "imageSpec": "Small loose portion of finely chopped cooked spinach with short thin ribbons, no long thick stems.",
-      "sourceParagraphs": [
-        311,
-        312
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/spinach/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Листья и практика с вилкой",
+      "summary": "Предлагайте вымытый шпинат сырым или приготовленным, отдельно либо в блюде. Дайте вилку; при необходимости заранее наколите лист и положите прибор рядом.",
+      "details": [
+        "Ребёнок может сначала жевать и выплёвывать листья. Освоение этой текстуры требует практики."
+      ],
+      "warning": "Оставайтесь рядом и учитывайте навыки жевания.",
+      "referenceServingForms": [
+        "сырой или приготовленный шпинат отдельно с вилкой",
+        "шпинат в семейных блюдах"
+      ],
+      "selectedImageForms": [
+        "сырой или приготовленный шпинат отдельно с вилкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "шпинат в семейных блюдах — текстовая альтернатива."
+      ],
+      "sizeBasis": "Целый мягкий лист или части по навыкам, без выдуманного размера.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Шпинат и столовый прибор",
-      "summary": "Предлагайте приготовленный шпинат отдельно или в блюде и помогайте пользоваться прибором.",
-      "details": [
-        "Источник допускает приготовленную и сырую подачу, отдельно либо в составе блюда. Выплёвывание может сохраняться, а с развитием жевания и появлением коренных зубов обычно становится легче.",
-        "При необходимости заранее наберите маленькую порцию на подходящую вилку и положите её рядом с едой."
-      ],
       "points": [],
-      "warning": "Подбирайте листовую текстуру по навыкам, не требуйте проглатывать всё.",
-      "imageSpec": "Small cooked spinach portion on sage child fork, another small soft chopped portion beside it.",
-      "sourceParagraphs": [
-        313,
-        314
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/spinach/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p37-serving-v2.png",
+  "image": "assets/serving/p37-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три этапа 6/9/12, сырая и приготовленная зелень по возрасту, мытьё и смешивание с мягкой едой; без заявления, что любое покашливание безвредно.",
+    "report": "content/serving/reviews/2026-12-09-spinach.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y350.0859375 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y350.0859375 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "d0e253c17d027215b3cf9a318f2a551b375315cbd7487a708fec19f90826af89",
     "imageNotes": [
-      "Шпинат мелко нарезан во всех панелях, длинных стеблей нет; справа небольшая порция на вилке."
+      "Все панели просмотрены. Тёплый фон, правая ладонь слева, одинаковый масштаб, без подписей. Относительные размеры оценены визуально; фотография не подтверждает сантиметры или мягкость. Клиническая проверка не проводилась.",
+      "6: гладкие полоски омлета с мелкой зеленью, примерно 230 пикселей длиной при длине пальца около 240, не зерновые батончики. 9: короткие нарезанные листья в светлом пюре. 12: два целых листа шпината и приготовленный лист на вилке."
     ],
-    "imageHash": "a45e5177f1d8196b6c010dd372c9b5251d0e72697e9d4ebd623222aaca809641",
-    "checked": "2026-12-06"
+    "textHash": "0c4bc20dd3f0f8f80f6c69d14ff8c0dcc39380013b0618715852f800aecbc3f6"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/spinach/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/ab90684e-66af-4d51-ab8a-ee04350faaee/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактически просмотрена схема: 6+ мелко нарезанный приготовленный шпинат; 9+ небольшие сырые/приготовленные части; 12+ целый лист. Текст уточняет смешивание с мягкой пищей и практику вилки."
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p37-v3-spinach-forms.txt"
+  ]
 }

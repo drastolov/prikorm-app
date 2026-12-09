@@ -1,0 +1,175 @@
+{
+  "productId": "p39",
+  "productName": "Салат ромен",
+  "version": 1,
+  "source": {
+    "url": "https://solidstarts.com/foods/romaine/",
+    "checked": "2026-12-09"
+  },
+  "status": "ready-for-app",
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
+  "image": "assets/serving/p39-serving-v1.png",
+  "stages": [
+    {
+      "minMonths": 6,
+      "title": "Приготовленные листья в мягком блюде",
+      "summary": "Промойте ромэн под проточной водой, приготовьте и очень мелко нарежьте. Вмешайте в мягкую еду, которую удобно зачерпывать, например овощное пюре.",
+      "details": [
+        "Начинайте с небольшого количества зелени в знакомом блюде."
+      ],
+      "warning": "Жёсткие сырые рёбра не предлагайте для жевания.",
+      "referenceServingForms": [
+        "приготовленный мелко нарезанный ромэн в мягкой еде"
+      ],
+      "selectedImageForms": [
+        "приготовленный мелко нарезанный ромэн в мягкой еде"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Точных размеров нет; зелень очень мелко нарезана.",
+      "id": "6-months",
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "points": [],
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/romaine/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "minMonths": 9,
+      "title": "Мелко нарезанные листья и рёбра",
+      "summary": "Когда ребёнок осваивает пинцетный захват, предлагайте вымытый ромэн мелкими кусочками. Нарезайте и лист, и центральное ребро.",
+      "details": [
+        "Небольшое количество заправки помогает увлажнить зелень. Можно предложить крупный лист для практики откусывания; ребёнок может жевать и выплёвывать его."
+      ],
+      "warning": "Листья могут прилипать к нёбу; не торопите ребёнка.",
+      "referenceServingForms": [
+        "мелкие части листа и ребра с заправкой",
+        "крупный лист для практики откусывания"
+      ],
+      "selectedImageForms": [
+        "мелкие части листа и ребра с заправкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупный лист для практики откусывания — текстовая альтернатива."
+      ],
+      "sizeBasis": "Мелкая нарезка для пинцетного захвата; число миллиметров не задано.",
+      "id": "9-months",
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "points": [],
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/romaine/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "minMonths": 12,
+      "title": "Кусочки для рук и вилки",
+      "summary": "Нарежьте вымытые листья и рёбра на кусочки, которые ребёнку удобно брать руками или вилкой.",
+      "details": [
+        "Можно продолжать предлагать целый лист. Показывайте, как откусывать и жевать, без давления."
+      ],
+      "warning": "Подбирайте нарезку по навыкам жевания.",
+      "referenceServingForms": [
+        "кусочки листа и ребра для рук или вилки",
+        "целый лист для откусывания"
+      ],
+      "selectedImageForms": [
+        "кусочки листа и ребра для рук или вилки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "целый лист для откусывания — текстовая альтернатива."
+      ],
+      "sizeBasis": "Кусочки на укус по навыкам, без фиксированной сантиметровой нормы.",
+      "id": "12-months",
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "points": [],
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/romaine/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    }
+  ],
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/romaine/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/21bf06d5-943a-4a6b-9f89-e8b36c5f320b/original.jpg?width=3840&quality=75&format=webp&upscaling=off&crop=2550%2C2550"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена схема: 6+ крупные сырые рёбра с удалённой большей частью листа, 9+ мелкая нарезка, 12+ кусочки. Приготовленная мелкая нарезка в мягкой еде взята из полного текста, не приписана схеме."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 6,
+      "variant": "Крупные сырые жёсткие рёбра как прорезыватель",
+      "reason": "Продуктовый текст допускает упражнение, общие NHS/CDC рекомендуют размягчать твёрдые овощи. В приложении используется подтверждённая приготовленная альтернатива.",
+      "evidence": [
+        "https://solidstarts.com/foods/romaine/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "editorialIssues": [],
+  "promptFiles": [
+    "content/serving/prompts/p39-v1-romaine.txt"
+  ],
+  "review": {
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "6/9/12, мытьё, приготовленная альтернатива 6, мелкая и более крупная нарезка. Сырой жёсткий черешок 6 выделен как спорный вариант, не заменён выдуманным возрастом.",
+    "report": "content/serving/reviews/2026-12-09-romaine.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y379.765625 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y379.765625 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "edee8363b5f32168d7c0f450335f70f3fd0181ba31e8a06b79fbaf3aec4f6b89",
+    "imageNotes": [
+      "Все панели просмотрены. Тёплый фон, правая ладонь слева, одинаковый масштаб, без подписей. Относительные размеры оценены визуально; фотография не подтверждает сантиметры или мягкость. Клиническая проверка не проводилась.",
+      "6: мелкая приготовленная зелень в пюре, не сырой жёсткий черешок. 9: мелкая нарезка листа и ребра; две корректировки устранили звёздчатые детали, похожие на сельдерей. 12: кусочки листа с небольшими частями ребра и вилкой, без целого кочана."
+    ],
+    "textHash": "4a559e4b0a8f562e78bbb6a715eef752d3a529953b34c5e860a0ac5823f99487"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1
+}

@@ -6582,8 +6582,8 @@ export const SERVING_GUIDES = {
   "p37": {
     "productId": "p37",
     "productName": "Шпинат",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "shpinat.png",
@@ -6597,95 +6597,348 @@ export const SERVING_GUIDES = {
         314
       ],
       "url": "https://solidstarts.com/foods/spinach/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Шпинат в полоске омлета",
+        "summary": "Вымойте шпинат, приготовьте и мелко порубите. Добавьте в мягкий омлет, нарезанный полосками.",
+        "details": [
+          "Подойдут также мягкие мясные котлетки, овощное пюре или каша с мелко нарезанным приготовленным шпинатом.",
+          "Отдельные листья могут прилипать к языку и нёбу; смешанная мягкая еда удобнее для начала. Стебли съедобны, но ребёнок может их выплёвывать."
+        ],
+        "warning": "Омлет содержит яйцо.",
+        "referenceServingForms": [
+          "приготовленный мелко нарезанный шпинат в полосках омлета",
+          "приготовленный мелко нарезанный шпинат в мясных котлетках",
+          "приготовленный мелко нарезанный шпинат в пюре или каше"
+        ],
+        "selectedImageForms": [
+          "приготовленный мелко нарезанный шпинат в полосках омлета"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленный мелко нарезанный шпинат в мясных котлетках — текстовая альтернатива.",
+          "приготовленный мелко нарезанный шпинат в пюре или каше — текстовая альтернатива."
+        ],
+        "sizeBasis": "Полоска для удерживания ладонью; точных сантиметров нет.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Шпинат в мягкой смеси",
-        "summary": "Приготовленный шпинат мелко порубите и смешайте с пюре, кашей или другой мягкой едой.",
-        "details": [
-          "Подойдёт мягкая смесь для зачерпывания, а также полоски омлета или мясная котлетка с мелко нарезанным шпинатом. Отдельные даже хорошо приготовленные листочки могут прилипать к языку и слизистой; смешивание уменьшает кашель и рвотный рефлекс.",
-          "Стебельки съедобны. Ребёнок может выплёвывать их, пока не научится перетирать пищу коренными зубами."
-        ],
         "points": [],
-        "warning": "Листья измельчайте; смесь с мягкой пищей часто удобнее отдельных листочков.",
-        "imageSpec": "Small shallow ivory bowl of soft vegetable mash with finely chopped cooked spinach, sage spoon; no intact large leaf.",
-        "sourceParagraphs": [
-          309,
-          310
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/spinach/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Нарезанные листья в блюде",
+        "summary": "Вымойте шпинат и нарежьте небольшими частями или тонкими лентами. Сырой либо приготовленный шпинат вмешайте в мягкую еду, например картофельное пюре.",
+        "details": [
+          "Можно продолжать мелко рубить приготовленный шпинат и добавлять в знакомые блюда и соусы."
+        ],
+        "warning": "Листья могут прилипать во рту; предлагайте их вместе с мягкой едой.",
+        "referenceServingForms": [
+          "небольшие части или тонкие ленты сырого или приготовленного шпината в мягкой еде",
+          "мелко нарезанный приготовленный шпинат в блюдах и соусах"
+        ],
+        "selectedImageForms": [
+          "небольшие части или тонкие ленты сырого или приготовленного шпината в мягкой еде"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко нарезанный приготовленный шпинат в блюдах и соусах — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части листа, не новая точная размерная норма.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мелкие части и тонкие ленты",
-        "summary": "Измельчённый шпинат добавляйте в мягкие блюда, соусы или готовую еду.",
-        "details": [
-          "Источник допускает приготовленный и сырой шпинат мелкими частями или тонкими лентами, смешанными с мягкой едой. Можно продолжать использовать только мелко порубленный приготовленный шпинат.",
-          "Отдельные листовые части могут прилипать во рту и вызывать рвотный рефлекс. Стебельки съедобны, но ребёнок может пока выплёвывать их."
-        ],
         "points": [],
-        "warning": "Если листья прилипают, вмешайте их в мягкую смесь.",
-        "imageSpec": "Small loose portion of finely chopped cooked spinach with short thin ribbons, no long thick stems.",
-        "sourceParagraphs": [
-          311,
-          312
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/spinach/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Листья и практика с вилкой",
+        "summary": "Предлагайте вымытый шпинат сырым или приготовленным, отдельно либо в блюде. Дайте вилку; при необходимости заранее наколите лист и положите прибор рядом.",
+        "details": [
+          "Ребёнок может сначала жевать и выплёвывать листья. Освоение этой текстуры требует практики."
+        ],
+        "warning": "Оставайтесь рядом и учитывайте навыки жевания.",
+        "referenceServingForms": [
+          "сырой или приготовленный шпинат отдельно с вилкой",
+          "шпинат в семейных блюдах"
+        ],
+        "selectedImageForms": [
+          "сырой или приготовленный шпинат отдельно с вилкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "шпинат в семейных блюдах — текстовая альтернатива."
+        ],
+        "sizeBasis": "Целый мягкий лист или части по навыкам, без выдуманного размера.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Шпинат и столовый прибор",
-        "summary": "Предлагайте приготовленный шпинат отдельно или в блюде и помогайте пользоваться прибором.",
-        "details": [
-          "Источник допускает приготовленную и сырую подачу, отдельно либо в составе блюда. Выплёвывание может сохраняться, а с развитием жевания и появлением коренных зубов обычно становится легче.",
-          "При необходимости заранее наберите маленькую порцию на подходящую вилку и положите её рядом с едой."
-        ],
         "points": [],
-        "warning": "Подбирайте листовую текстуру по навыкам, не требуйте проглатывать всё.",
-        "imageSpec": "Small cooked spinach portion on sage child fork, another small soft chopped portion beside it.",
-        "sourceParagraphs": [
-          313,
-          314
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/spinach/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p37-serving-v2.png",
+    "image": "assets/serving/p37-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/12, сырая и приготовленная зелень по возрасту, мытьё и смешивание с мягкой едой; без заявления, что любое покашливание безвредно.",
+      "report": "content/serving/reviews/2026-12-09-spinach.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y350.0859375 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y350.0859375 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "d0e253c17d027215b3cf9a318f2a551b375315cbd7487a708fec19f90826af89",
       "imageNotes": [
-        "Шпинат мелко нарезан во всех панелях, длинных стеблей нет; справа небольшая порция на вилке."
+        "Все панели просмотрены. Тёплый фон, правая ладонь слева, одинаковый масштаб, без подписей. Относительные размеры оценены визуально; фотография не подтверждает сантиметры или мягкость. Клиническая проверка не проводилась.",
+        "6: гладкие полоски омлета с мелкой зеленью, примерно 230 пикселей длиной при длине пальца около 240, не зерновые батончики. 9: короткие нарезанные листья в светлом пюре. 12: два целых листа шпината и приготовленный лист на вилке."
       ],
-      "imageHash": "a45e5177f1d8196b6c010dd372c9b5251d0e72697e9d4ebd623222aaca809641",
-      "checked": "2026-12-06"
+      "textHash": "0c4bc20dd3f0f8f80f6c69d14ff8c0dcc39380013b0618715852f800aecbc3f6"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/spinach/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/ab90684e-66af-4d51-ab8a-ee04350faaee/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактически просмотрена схема: 6+ мелко нарезанный приготовленный шпинат; 9+ небольшие сырые/приготовленные части; 12+ целый лист. Текст уточняет смешивание с мягкой пищей и практику вилки."
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p37-v3-spinach-forms.txt"
+    ]
+  },
+  "p39": {
+    "productId": "p39",
+    "productName": "Салат ромен",
+    "version": 1,
+    "source": {
+      "url": "https://solidstarts.com/foods/romaine/",
+      "checked": "2026-12-09"
+    },
+    "status": "ready-for-app",
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
+    "image": "assets/serving/p39-serving-v1.png",
+    "stages": [
+      {
+        "minMonths": 6,
+        "title": "Приготовленные листья в мягком блюде",
+        "summary": "Промойте ромэн под проточной водой, приготовьте и очень мелко нарежьте. Вмешайте в мягкую еду, которую удобно зачерпывать, например овощное пюре.",
+        "details": [
+          "Начинайте с небольшого количества зелени в знакомом блюде."
+        ],
+        "warning": "Жёсткие сырые рёбра не предлагайте для жевания.",
+        "referenceServingForms": [
+          "приготовленный мелко нарезанный ромэн в мягкой еде"
+        ],
+        "selectedImageForms": [
+          "приготовленный мелко нарезанный ромэн в мягкой еде"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Точных размеров нет; зелень очень мелко нарезана.",
+        "id": "6-months",
+        "maxMonths": null,
+        "label": "6 мес.+",
+        "points": [],
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/romaine/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "minMonths": 9,
+        "title": "Мелко нарезанные листья и рёбра",
+        "summary": "Когда ребёнок осваивает пинцетный захват, предлагайте вымытый ромэн мелкими кусочками. Нарезайте и лист, и центральное ребро.",
+        "details": [
+          "Небольшое количество заправки помогает увлажнить зелень. Можно предложить крупный лист для практики откусывания; ребёнок может жевать и выплёвывать его."
+        ],
+        "warning": "Листья могут прилипать к нёбу; не торопите ребёнка.",
+        "referenceServingForms": [
+          "мелкие части листа и ребра с заправкой",
+          "крупный лист для практики откусывания"
+        ],
+        "selectedImageForms": [
+          "мелкие части листа и ребра с заправкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупный лист для практики откусывания — текстовая альтернатива."
+        ],
+        "sizeBasis": "Мелкая нарезка для пинцетного захвата; число миллиметров не задано.",
+        "id": "9-months",
+        "maxMonths": null,
+        "label": "9 мес.+",
+        "points": [],
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/romaine/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "minMonths": 12,
+        "title": "Кусочки для рук и вилки",
+        "summary": "Нарежьте вымытые листья и рёбра на кусочки, которые ребёнку удобно брать руками или вилкой.",
+        "details": [
+          "Можно продолжать предлагать целый лист. Показывайте, как откусывать и жевать, без давления."
+        ],
+        "warning": "Подбирайте нарезку по навыкам жевания.",
+        "referenceServingForms": [
+          "кусочки листа и ребра для рук или вилки",
+          "целый лист для откусывания"
+        ],
+        "selectedImageForms": [
+          "кусочки листа и ребра для рук или вилки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "целый лист для откусывания — текстовая альтернатива."
+        ],
+        "sizeBasis": "Кусочки на укус по навыкам, без фиксированной сантиметровой нормы.",
+        "id": "12-months",
+        "maxMonths": null,
+        "label": "12 мес.+",
+        "points": [],
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/romaine/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      }
+    ],
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/romaine/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/21bf06d5-943a-4a6b-9f89-e8b36c5f320b/original.jpg?width=3840&quality=75&format=webp&upscaling=off&crop=2550%2C2550"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема: 6+ крупные сырые рёбра с удалённой большей частью листа, 9+ мелкая нарезка, 12+ кусочки. Приготовленная мелкая нарезка в мягкой еде взята из полного текста, не приписана схеме."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 6,
+        "variant": "Крупные сырые жёсткие рёбра как прорезыватель",
+        "reason": "Продуктовый текст допускает упражнение, общие NHS/CDC рекомендуют размягчать твёрдые овощи. В приложении используется подтверждённая приготовленная альтернатива.",
+        "evidence": [
+          "https://solidstarts.com/foods/romaine/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "editorialIssues": [],
+    "promptFiles": [
+      "content/serving/prompts/p39-v1-romaine.txt"
+    ],
+    "review": {
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "6/9/12, мытьё, приготовленная альтернатива 6, мелкая и более крупная нарезка. Сырой жёсткий черешок 6 выделен как спорный вариант, не заменён выдуманным возрастом.",
+      "report": "content/serving/reviews/2026-12-09-romaine.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y379.765625 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y379.765625 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "edee8363b5f32168d7c0f450335f70f3fd0181ba31e8a06b79fbaf3aec4f6b89",
+      "imageNotes": [
+        "Все панели просмотрены. Тёплый фон, правая ладонь слева, одинаковый масштаб, без подписей. Относительные размеры оценены визуально; фотография не подтверждает сантиметры или мягкость. Клиническая проверка не проводилась.",
+        "6: мелкая приготовленная зелень в пюре, не сырой жёсткий черешок. 9: мелкая нарезка листа и ребра; две корректировки устранили звёздчатые детали, похожие на сельдерей. 12: кусочки листа с небольшими частями ребра и вилкой, без целого кочана."
+      ],
+      "textHash": "4a559e4b0a8f562e78bbb6a715eef752d3a529953b34c5e860a0ac5823f99487"
+    },
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "imagePanels": 3,
+    "imageColumns": 3,
+    "imageRows": 1
   },
   "p40": {
     "productId": "p40",
     "productName": "Руккола",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "rukkola.png",
@@ -6698,96 +6951,192 @@ export const SERVING_GUIDES = {
         322,
         323
       ],
-      "url": "https://solidstarts.com/foods/arugula/",
-      "checked": "2026-12-06"
+      "url": "https://solidstarts.com/foods/arugula-rocket/",
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Руккола в омлете или соусе",
+        "summary": "Вымойте рукколу, мелко порубите и добавьте в мягкий омлет, нарезанный полосками.",
+        "details": [
+          "Другие варианты — мягкие мясные котлетки или овощные оладьи с мелко нарезанной зеленью. Рукколу также можно измельчить в соус и добавить к знакомой еде. Начинайте с небольшого количества: вкус пряный."
+        ],
+        "warning": "Омлет содержит яйцо.",
+        "referenceServingForms": [
+          "мелко нарезанная руккола в полосках омлета",
+          "руккола в мягких мясных котлетках или овощных оладьях",
+          "соус из рукколы на знакомой еде"
+        ],
+        "selectedImageForms": [
+          "мелко нарезанная руккола в полосках омлета"
+        ],
+        "omittedImageFormsWithReasons": [
+          "руккола в мягких мясных котлетках или овощных оладьях — текстовая альтернатива.",
+          "соус из рукколы на знакомой еде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Полоска для ладонного захвата; точный размер не задан.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Руккола в соусе",
-        "summary": "Мелко порубите или измельчите рукколу в соус и добавьте совсем немного к знакомой еде.",
-        "details": [
-          "Сырые листья трудно пережёвывать и перемещать во рту. Соус или песто из рукколы позволяет познакомиться с её перечным вкусом; начните с небольшого количества.",
-          "Мелко порубленные листья можно также добавить в полоски омлета, мясные котлетки или овощные оладьи."
-        ],
         "points": [],
-        "warning": "Учитывайте состав соуса и знакомство с его ингредиентами.",
-        "imageSpec": "Small shallow ivory bowl with smooth finely blended arugula sauce, sage spoon with tiny smear, no intact raw leaves.",
-        "sourceParagraphs": [
-          318,
-          319
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/arugula-rocket/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Мелко нарезанная зелень",
+        "summary": "Продолжайте добавлять соус из рукколы к еде или мелко рубить вымытые листья и вмешивать в блюда.",
+        "details": [
+          "Если предлагаете нарезанную зелень отдельно, слегка увлажните её оливковым маслом, заправкой или соусом."
+        ],
+        "warning": "Сухие листья могут прилипать во рту; ребёнок может их выплёвывать.",
+        "referenceServingForms": [
+          "соус из рукколы на еде",
+          "мелко нарезанные листья в блюде",
+          "мелко нарезанные листья с маслом или заправкой"
+        ],
+        "selectedImageForms": [
+          "мелко нарезанные листья с маслом или заправкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "соус из рукколы на еде — текстовая альтернатива.",
+          "мелко нарезанные листья в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Мелкая нарезка без придуманного порога в миллиметрах.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Измельчённые листья",
-        "summary": "Продолжайте соус или вмешивайте мелко нарезанную рукколу в блюда.",
-        "details": [
-          "Можно предложить и отдельные нарезанные листья, но ребёнок может их выплёвывать. Они иногда прилипают к языку и слизистой, вызывая рвотный рефлекс.",
-          "Немного оливкового масла, подходящей заправки или соуса помогает листьям меньше прилипать. При необходимости предложите немного питья из открытой чашки. Небольшое количество съеденного ожидаемо: ребёнок осваивает откусывание, отрывание и перемещение листовой текстуры."
-        ],
         "points": [],
-        "warning": "При трудностях вернитесь к мелко измельчённому соусу.",
-        "imageSpec": "Small portion of finely chopped tender arugula lightly coated in sauce, short leaf pieces, no large handful of whole leaves.",
-        "sourceParagraphs": [
-          320,
-          321
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/arugula-rocket/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Целые или крупно нарезанные листья",
+        "summary": "Предлагайте вымытую рукколу целыми листьями или крупно нарезанной. Молодые листья обычно нежнее и мягче на вкус.",
+        "details": [
+          "Дайте детскую вилку. Если захватывать листья сложно, заранее наколите их и положите прибор рядом."
+        ],
+        "warning": "Учитывайте навыки жевания и оставайтесь рядом.",
+        "referenceServingForms": [
+          "целые молодые листья",
+          "крупно нарезанные листья с вилкой"
+        ],
+        "selectedImageForms": [
+          "целые молодые листья",
+          "крупно нарезанные листья с вилкой"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Натуральный молодой лист, без точного размерного стандарта.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Нежные молодые листья",
-        "summary": "Молодую рукколу можно нарезать крупнее для практики откусывания и предложить с вилкой.",
-        "details": [
-          "Источник допускает крупно нарезанные и целые листья. Молодая руккола обычно нежнее и мягче по вкусу, чем крупные зрелые листья, поэтому с ней бывает проще.",
-          "Выплёвывание ещё возможно. По мере развития жевания и появления коренных зубов ребёнок может съедать больше. Для тренировки прибора заранее наберите немного рукколы на вилку и положите рядом."
-        ],
         "points": [],
-        "warning": "Нежные молодые листья не равны грубым зрелым стеблям.",
-        "imageSpec": "A few small tender young arugula leaves, some roughly chopped, small portion on sage child fork, no tough large mature stalks.",
-        "sourceParagraphs": [
-          322,
-          323
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/arugula-rocket/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p40-serving-v2.png",
+    "image": "assets/serving/p40-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "6/9/12: соус как добавка к еде, мелкая зелень и целые/крупные листья; омлет — подтверждённая текстовая альтернатива.",
+      "report": "content/serving/reviews/2026-12-09-arugula.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y350.0859375 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y350.0859375 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "2095f1fa25073634b569ead92587306c103f16dfe2fdb9d59f2d2cd08b74cf99",
       "imageNotes": [
-        "Соус, мелко нарезанные листья, затем небольшие нежные листочки. Крупных жёстких стеблей нет."
+        "Все панели просмотрены. Тёплый фон, правая ладонь слева, одинаковый масштаб, без подписей. Относительные размеры оценены визуально; фотография не подтверждает сантиметры или мягкость. Клиническая проверка не проводилась.",
+        "6: гладкие полоски омлета с мелкой рукколой вместо отдельной миски соуса; длина примерно сопоставима с пальцем. 9: мелкая увлажнённая зелень. 12: целые и нарезанные молодые лопастные листья, вилка."
       ],
-      "imageHash": "95cbe3f67a763c3a7b292a10c3820a92fca587de120c07720a70081672b763a0",
-      "checked": "2026-12-06"
+      "textHash": "f323a91a8c827b8ac88ba522a4faa1f360bd2cb65bbaeb2a8fdf35e1b0803626"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/arugula-rocket/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "Статической схемы нет; просмотрены видеопримеры соуса на еде. Омлет и листья по возрастам подтверждены текстом, не выдаются за показанные в этих видео.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/arugula-rocket/",
+          "caption": "Mikey, 7 months, eats arugula sauce on chicken",
+          "observedFrames": [
+            "00:00",
+            "01:33"
+          ],
+          "observed": "Просмотрены начальный и последний кадры: крупный кусок курицы в миске; соус на кадрах не позволяет оценить толщину слоя."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/arugula-rocket/",
+          "caption": "Arabelle, 9 months, eats arugula sauce on salmon.",
+          "observedFrames": [
+            "00:00",
+            "00:36"
+          ],
+          "observed": "Зелёный соус на частях рыбы на подносе."
+        }
+      ]
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p40-v3-arugula.txt"
+    ]
   },
   "p42": {
     "productId": "p42",
     "productName": "Мангольд",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "mangold.png",
@@ -6801,91 +7150,198 @@ export const SERVING_GUIDES = {
         331
       ],
       "url": "https://solidstarts.com/foods/swiss-chard/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мягкий приготовленный стебель",
+        "summary": "Вымойте мангольд. Отделите листовую часть и приготовьте целый стебель до мягкости, чтобы ребёнок мог держать его и пробовать жевать.",
+        "details": [
+          "Листья можно приготовить, очень мелко порубить и добавить в полоски омлета, овощное пюре, кашу или йогурт."
+        ],
+        "warning": "Стебель должен легко сминаться; жёсткий сырой стебель не подходит.",
+        "referenceServingForms": [
+          "целый приготовленный мягкий стебель без листа",
+          "приготовленные мелко нарезанные листья в омлете или мягкой еде"
+        ],
+        "selectedImageForms": [
+          "целый приготовленный мягкий стебель без листа"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные мелко нарезанные листья в омлете или мягкой еде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Целый мягкий стебель для захвата ладонью; сантиметры не установлены.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Приготовленный мангольд",
-        "summary": "Мелко порубленный приготовленный мангольд вмешайте в мягкую еду; возможен крупный мягкий черешок без листьев.",
-        "details": [
-          "Добавьте приготовленный измельчённый мангольд в омлетные полоски, кашу, овощное пюре или йогурт. Другой вариант из источника — целый черешок, приготовленный до мягкости, с удалёнными листьями.",
-          "Если ребёнок отломил часть, но свободно дышит, спокойно наблюдайте и показывайте выплёвывание. Не пытайтесь вслепую извлекать еду пальцами. Описанный в исходнике приём наклона ребёнка для выплёвывания не является инструкцией по первой помощи при удушье."
-        ],
         "points": [],
-        "warning": "Черешок должен быть мягким; действия при удушье отличаются от помощи с выплёвыванием.",
-        "imageSpec": "One whole cooked soft Swiss chard stalk with all leafy parts removed, pale pink-white flat rib, no raw fibrous stalk.",
-        "sourceParagraphs": [
-          326,
-          327
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/swiss-chard/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие кусочки и ленты",
+        "summary": "При появлении пинцетного захвата нарежьте приготовленные до мягкости листья и стебли небольшими кусочками или короткими лентами.",
+        "details": [
+          "Можно продолжать вмешивать мелко нарезанный приготовленный мангольд в знакомую еду."
+        ],
+        "warning": "Листья могут прилипать к нёбу; следите, как ребёнок справляется с текстурой.",
+        "referenceServingForms": [
+          "небольшие приготовленные кусочки листа и стебля",
+          "короткие приготовленные ленты",
+          "мелко нарезанная приготовленная зелень в еде"
+        ],
+        "selectedImageForms": [
+          "небольшие приготовленные кусочки листа и стебля"
+        ],
+        "omittedImageFormsWithReasons": [
+          "короткие приготовленные ленты — текстовая альтернатива.",
+          "мелко нарезанная приготовленная зелень в еде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части для пинцетного захвата, без точных миллиметров.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие короткие ленты",
-        "summary": "Приготовленные листья и черешки нарежьте мелкими частями или короткими тонкими полосками.",
-        "details": [
-          "Когда развивается захват двумя пальцами, можно предлагать нарезанные листья и черешки, приготовленные до мягкости.",
-          "Продолжайте вмешивать мелко порубленную приготовленную зелень в подходящие блюда. Отдельные листовые части могут прилипать во рту и вызывать рвотный рефлекс."
-        ],
         "points": [],
-        "warning": "Если отдельные листья мешают, добавьте их в мягкую смесь.",
-        "imageSpec": "Short thin cooked Swiss chard leaf ribbons and small soft pale pink stem pieces, no round or raw woody segments.",
-        "sourceParagraphs": [
-          328,
-          329
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/swiss-chard/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "24-months",
         "minMonths": 24,
+        "title": "Приготовленная зелень в блюдах",
+        "summary": "Подавайте нарезанный приготовленный мангольд отдельно или добавляйте в блюда.",
+        "details": [
+          "Когда ребёнок уверенно жуёт, перемещает еду во рту, глотает и умеет выплёвывать, можно предлагать более крупные приготовленные части. Крупные сырые листья также требуют этих навыков."
+        ],
+        "warning": "Жёсткие сырые стебли не предлагайте.",
+        "referenceServingForms": [
+          "приготовленный нарезанный мангольд отдельно или в блюде",
+          "более крупные приготовленные части при развитом жевании",
+          "крупные сырые листья при развитом жевании"
+        ],
+        "selectedImageForms": [
+          "приготовленный нарезанный мангольд отдельно или в блюде"
+        ],
+        "omittedImageFormsWithReasons": [
+          "более крупные приготовленные части при развитом жевании — текстовая альтернатива.",
+          "крупные сырые листья при развитом жевании — текстовая альтернатива."
+        ],
+        "sizeBasis": "Сохраняется небольшая приготовленная нарезка; увеличение размера не обязательно.",
+        "id": "24-months",
         "maxMonths": null,
         "label": "24 мес.+",
-        "title": "Зелень по навыкам жевания",
-        "summary": "Приготовленный нарезанный мангольд подходит отдельно и в блюдах. Более крупные части вводите постепенно.",
-        "details": [
-          "По мере согласованного жевания, перемещения пищи и умения выплёвывать можно пробовать более крупные листовые части.",
-          "Источник допускает и сырые листья с сырыми черешками, отдельно отмечая, что черешок опаснее листа. Для карточки выбран приготовленный нарезанный вариант. Первоначальное жевание с последующим выплёвыванием не означает неудачу."
-        ],
         "points": [],
-        "warning": "Сырые плотные черешки не добавляйте автоматически после двух лет.",
-        "imageSpec": "Cooked chopped Swiss chard leaves and soft split stalk pieces, one small portion on sage child fork; no raw stalk.",
-        "sourceParagraphs": [
-          330,
-          331
-        ],
-        "panel": 2
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/swiss-chard/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p42-serving-v2.png",
+    "image": "assets/serving/p42-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "Приём наклона ребёнка из абзаца 327 не перенесён как инструкция первой помощи."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "6/9/24, приготовленные мягкие стебли и листья; сырой жёсткий стебель выделен как спорный вариант.",
+      "report": "content/serving/reviews/2026-12-09-swiss-chard.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y379.765625 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y379.765625 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "36eed492154b00868909096f7a9ff6880607570882ca6c7c7115d0b3039aa5aa",
       "imageNotes": [
-        "Лист удалён с первого мягкого черешка; далее короткие приготовленные части листа и черешка, последняя порция на вилке."
+        "Все панели просмотрены. Тёплый фон, правая ладонь слева, одинаковый масштаб, без подписей. Относительные размеры оценены визуально; фотография не подтверждает сантиметры или мягкость. Клиническая проверка не проводилась.",
+        "6: цельный приготовленный стебель без листа, с естественным изгибом вместо жёсткого прямоугольника. 9: небольшие части листа/стебля, примерно меньше подушечки пальца. 24: приготовленная нарезка с вилкой. Розовая окраска допустима для этого вида, лист тёмно-зелёный."
       ],
-      "imageHash": "cfdb0586ff546875881d9ef4f5cb4d0236b5f05f8330a2d51dd136cc34071935",
-      "checked": "2026-12-06"
+      "textHash": "6844592475ed5e9b3e15c68f7fe1317d84212c14f63eed0dd50cde2152f9c205"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/swiss-chard/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "Просмотрены два видеопримера нарезанной приготовленной зелени. 6 и 24 месяца подтверждены полным текстом, не подменены возрастами видео. Кадр Callie 17 месяцев с сырым стеблем не используется как рекомендация еды.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/swiss-chard/",
+          "caption": "Malden, 9 months, eats pieces of cooked, chopped Swiss chard",
+          "observedFrames": [
+            "00:00",
+            "около 00:20"
+          ],
+          "observed": "Тёмные приготовленные нарезанные листья на подносе, ребёнок держит часть зелени."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/swiss-chard/",
+          "caption": "Cooper, 11 months, eats pieces of cooked, chopped Swiss chard",
+          "observedFrames": [
+            "00:00",
+            "около 00:20"
+          ],
+          "observed": "Нарезанная приготовленная зелень в миске, ребёнок берёт её руками."
+        }
+      ]
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 24,
+        "variant": "Крупный сырой жёсткий стебель",
+        "reason": "Продуктовая страница признаёт повышенный риск; общие NHS/CDC рекомендуют размягчение твёрдых овощей. Сохранены приготовленные формы.",
+        "evidence": [
+          "https://solidstarts.com/foods/swiss-chard/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p42-v3-chard.txt"
+    ]
   },
   "p43": {
     "productId": "p43",
@@ -7462,8 +7918,8 @@ export const SERVING_GUIDES = {
   "p47": {
     "productId": "p47",
     "productName": "Оливки",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "olive.png",
@@ -7484,142 +7940,262 @@ export const SERVING_GUIDES = {
         360
       ],
       "url": "https://solidstarts.com/foods/olives/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Тонкий слой оливковой пасты",
+        "summary": "Проверьте каждую оливку, удалите косточки и измельчите мякоть. Тонко намажьте пасту на полоску тоста.",
+        "details": [
+          "Мелко рубленные оливки или пасту можно вмешать в овощное пюре. Для намазывания также подходят детские продукты для прорезывания зубов, соответствующие возрасту."
+        ],
+        "warning": "Проверяйте и оливки с маркировкой «без косточек». Тост содержит пшеницу.",
+        "referenceServingForms": [
+          "паста на полоске тоста",
+          "паста на подходящем детском продукте для прорезывания зубов",
+          "мелко нарезанные или протёртые оливки в мягкой еде"
+        ],
+        "selectedImageForms": [
+          "паста на полоске тоста"
+        ],
+        "omittedImageFormsWithReasons": [
+          "паста на подходящем детском продукте для прорезывания зубов — текстовая альтернатива.",
+          "мелко нарезанные или протёртые оливки в мягкой еде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Тонкий слой, тост для ладонного захвата; точный размер не задан.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Оливковая намазка",
-        "summary": "Полностью удалите косточки, затем измельчите оливки в пасту или очень мелко порубите.",
-        "details": [
-          "Пасту или тапенаду можно тонко намазать на полоску тоста либо смешать с овощным пюре. Источник также упоминает специальные продукты для прорезывания зубов; твёрдые обычные сушки не являются универсальной заменой.",
-          "Очень мелко нарезанные оливки без косточек можно вмешать в мягкую еду для зачерпывания."
-        ],
         "points": [],
-        "warning": "Проверяйте отсутствие косточек даже у оливок с маркировкой «без косточек».",
-        "imageSpec": "One narrow lightly toasted bread strip with thin smooth olive tapenade, no whole olives or pits.",
-        "sourceParagraphs": [
-          345,
-          346
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/olives/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Тонкие открытые колечки",
+        "summary": "Удалите косточки и нарежьте оливки тонкими колечками для пинцетного захвата.",
+        "details": [
+          "Можно продолжать мелкую нарезку в мягкой еде или тонкий слой пасты на тосте."
+        ],
+        "warning": "Удаляйте косточки и их обломки.",
+        "referenceServingForms": [
+          "тонкие кольца без косточки",
+          "мелкая нарезка в мягкой еде",
+          "оливковая паста на тосте"
+        ],
+        "selectedImageForms": [
+          "тонкие кольца без косточки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелкая нарезка в мягкой еде — текстовая альтернатива.",
+          "оливковая паста на тосте — текстовая альтернатива."
+        ],
+        "sizeBasis": "Тонкие открытые кольца, не толстые круглые куски.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Тонкие колечки",
-        "summary": "Оливки без косточек нарежьте тонкими колечками или продолжайте измельчать в пасту.",
-        "details": [
-          "Тонкие кольца из оливок без косточек подходят для пинцетного захвата. Альтернативы — очень мелкая нарезка в мягкой смеси или паста, тонко нанесённая на другую еду."
-        ],
         "points": [],
-        "warning": "Косточки и их обломки удалите; кольца должны быть тонкими.",
-        "imageSpec": "Several very thin pitted olive rings, flat narrow rings with obvious open holes, not whole olives or thick chunks.",
-        "sourceParagraphs": [
-          347,
-          348
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/olives/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Продольная нарезка",
+        "summary": "Нарежьте оливки без косточек вдоль на четвертинки или половинки. Предложите вилку, при необходимости заранее наколите кусочек.",
+        "details": [
+          "Тонкие колечки и оливковая паста остаются подходящими вариантами."
+        ],
+        "warning": "Проверяйте каждую оливку перед нарезкой.",
+        "referenceServingForms": [
+          "продольные четвертинки",
+          "продольные половинки",
+          "тонкие кольца",
+          "оливковая паста"
+        ],
+        "selectedImageForms": [
+          "продольные четвертинки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "продольные половинки — текстовая альтернатива.",
+          "тонкие кольца — текстовая альтернатива.",
+          "оливковая паста — текстовая альтернатива."
+        ],
+        "sizeBasis": "Четверть натуральной оливки вдоль, без выдуманной размерной нормы.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Продольные четвертинки",
-        "summary": "Продолжайте тонкие колечки или нарезайте оливки вдоль на четвертинки, удаляя косточки.",
-        "details": [
-          "Источник допускает кольца, тапенаду, другие оливковые намазки, а также продольные половинки и четвертинки. Для фото выбраны четвертинки.",
-          "Можно предложить подходящую вилку, заранее наколоть кусочек и положить её у края посуды либо передать ручкой вперёд."
-        ],
         "points": [],
-        "warning": "Продольные четвертинки — более осторожный выбор, чем целые оливки.",
-        "imageSpec": "Four pitted olive LONGITUDINAL QUARTER strips, one on sage child fork, no whole oval olives or pits.",
-        "sourceParagraphs": [
-          349,
-          350
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/olives/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "24-months",
         "minMonths": 24,
+        "title": "Продолжаем разрезать",
+        "summary": "Подавайте оливки без косточек тонкими ломтиками, продольными половинками или четвертинками.",
+        "details": [
+          "Целая оливка может перекрыть дыхательные пути. Заранее разрезайте её, даже если ребёнок уже хорошо жуёт."
+        ],
+        "warning": "Не предлагайте целые оливки.",
+        "referenceServingForms": [
+          "тонкие ломтики",
+          "продольные половинки",
+          "продольные четвертинки"
+        ],
+        "selectedImageForms": [
+          "продольные четвертинки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тонкие ломтики — текстовая альтернатива.",
+          "продольные половинки — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжается продольная нарезка.",
+        "id": "24-months",
         "maxMonths": null,
         "label": "24 мес.+",
-        "title": "Сохраняем нарезку",
-        "summary": "Продолжайте тонкие ломтики или продольные четвертинки без косточек.",
-        "details": [
-          "В источнике описано обучение еде целых оливок без косточки при зрелых навыках, выполнении инструкций и постоянном наблюдении. Одновременно автор признаёт риск удушья.",
-          "Этот эксперимент не включён в родительскую рекомендацию. Сохраняйте нарезку и проверяйте каждую оливку: даже в продукте «без косточек» они иногда остаются. Не следует считать проглатывание косточки заведомо безопасным."
-        ],
         "points": [],
-        "warning": "Целые оливки и косточки не предлагаются как учебное упражнение.",
-        "imageSpec": "Four narrow pitted olive longitudinal quarters, no whole olives or pits.",
-        "sourceParagraphs": [
-          351,
-          352,
-          353
-        ],
-        "panel": 3
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/olives/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "36-months",
         "minMonths": 36,
+        "title": "Без косточек и целых оливок",
+        "summary": "Удаляйте косточки до подачи и продолжайте разрезать оливки вдоль на четвертинки.",
+        "details": [
+          "Проверку и нарезку выполняет взрослый. Не оставляйте косточку внутри для обучения ребёнка."
+        ],
+        "warning": "Косточки и целые оливки не подходят для такой практики.",
+        "referenceServingForms": [
+          "продольные четвертинки без косточки"
+        ],
+        "selectedImageForms": [
+          "продольные четвертинки без косточки"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Продолжение нарезки по общему правилу снижения риска; новое разрешение на целые не добавляется.",
+        "sourceAgeHeading": "3 years old +:",
+        "evidence": [
+          "https://solidstarts.com/foods/olives/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ],
+        "id": "36-months",
         "maxMonths": null,
         "label": "36 мес.+",
-        "title": "Косточки по-прежнему удаляем",
-        "summary": "Для трёхлетнего ребёнка продолжайте удалять косточки и разрезать оливки.",
-        "details": [
-          "В базе есть отдельный этап с трёх лет: обучение еде целой оливки с косточкой при предварительном опыте и выполнении инструкций. Он противоречит осторожному правилу удалять твёрдые косточки до подачи.",
-          "Практические шаги этого упражнения не опубликованы в карточке. Взрослый заранее проверяет продукт, удаляет косточку и выбирает продольную нарезку."
-        ],
         "points": [],
-        "warning": "Косточки удаляет взрослый до подачи.",
-        "imageSpec": "Several pitted olive longitudinal quarters, clearly cut and empty of pits, no whole olives or stone demonstration.",
-        "sourceParagraphs": [
-          354,
-          355,
-          356
-        ],
-        "panel": 4
+        "panel": 4,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed"
       }
     ],
-    "image": "assets/serving/p47-serving-v2.png",
+    "image": "assets/serving/p47-serving-v3.png",
     "imagePanels": 5,
     "imageColumns": 3,
     "imageRows": 2,
     "editorialIssues": [],
-    "safetyOverrides": [
-      {
-        "paragraphs": [
-          352,
-          353,
-          355,
-          356
-        ],
-        "sourceMeaning": "whole-olive teaching at 24 months and olives with pits at 3 years, including claim that a pit can be swallowed safely",
-        "appChoice": "withhold exercises and swallowing reassurance; remove pits and retain cutting",
-        "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-      }
-    ],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Сохранены пять этапов 6/9/12/24/36; косточки удаляются до подачи; спорные упражнения не публикуются, нарезка продолжается. Удалён редакционный язык.",
+      "report": "content/serving/reviews/2026-12-09-olives.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "24-months",
+          "36-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1254; рамка x39 y399.78125 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y399.78125 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "0e78379855317fcd3fa574a9e11c42dbe2da20acee56208b666b98a68a745d70",
       "imageNotes": [
-        "Пять отдельных стадий: тонкий слой пасты, тонкие открытые кольца, далее продольные четвертинки без косточек. Целых оливок нет."
+        "Все панели просмотрены. Тёплый фон, правая ладонь слева, одинаковый масштаб, без подписей. Относительные размеры оценены визуально; фотография не подтверждает сантиметры или мягкость. Клиническая проверка не проводилась.",
+        "Пять панелей, сетка 3×2 с пустой нижней правой ячейкой. 6: тонкая паста на тосте. 9: открытые тонкие кольца, низкий боковой край. 12/24/36: узкие продольные четвертинки, косточек и целых оливок нет. Четвертинки уменьшены относительно рук; примерно 50–70 пикселей длиной, ширина пальца около 35–40. Это ориентир композиции, не норматив размера."
       ],
-      "imageHash": "2544751b16a32081f909ad7d601e8674678c45061b1b2e30bb37a79fc7d37df2",
-      "checked": "2026-12-06"
+      "textHash": "61818f9835d0f2c3b905843ebaf1e24fbfcc8725c39c4e2e95c0a113e881c6d4"
     },
     "imageWidth": 1254,
-    "imageHeight": 1254
+    "imageHeight": 1254,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/olives/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/bf205359-132e-4fd9-91d9-546966e6e06b/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактически просмотрена схема: 6+ измельчённые оливки, 9+ тонкие кольца, 12+ половинки/четвертинки, Varies целая без косточки. Возрасты 24 и 36 взяты из текста, не из подписи Varies."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 24,
+        "variant": "Обучение еде целой оливки без косточки",
+        "reason": "Источник прямо признаёт риск удушья; сохранена нарезка в соответствии с общими правилами маленьких круглых продуктов.",
+        "evidence": [
+          "https://solidstarts.com/foods/olives/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "status": "blocked-source-conflict",
+        "age": 36,
+        "variant": "Обучение еде целой оливки с косточкой и заверение о безопасном проглатывании косточки",
+        "reason": "Косточки удаляются до подачи; проглатывание не объявляется безопасным.",
+        "evidence": [
+          "https://solidstarts.com/foods/olives/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p47-v3-olives.txt"
+    ]
   },
   "p48": {
     "productId": "p48",
