@@ -20,13 +20,11 @@ import {
   resolveReaction,
 } from "./core.js";
 import { ARTICLES } from "./materials.js";
+import { connectPlatform } from "./platform.js";
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
-const tg = window.Telegram?.WebApp;
-try {
-  tg?.ready();
-  tg?.expand();
-} catch {}
+const platform = connectPlatform();
+const tg = platform.telegram;
 const account = tg?.initDataUnsafe?.user?.id
   ? String(tg.initDataUnsafe.user.id)
   : "local";
@@ -262,6 +260,7 @@ function modal(title, html) {
   const d = $("#modal");
   if (!d.open) d.showModal();
   d.scrollTop = 0;
+  platform.syncBackButton();
 }
 function close() {
   $("#modal").close();
@@ -316,7 +315,7 @@ function logHTML(l) {
   const names = l.pids
     .map((id) => product(id)?.name || "Продукт из прежнего каталога")
     .join(", ");
-  return `<div class="log"><div class="log-icon">${e(product(l.pids[0])?.em || "🥣")}</div><div class="log-body"><b>${e(names)}</b><p>${e(l.time || "")}${l.author ? " · " + e(l.author) : ""} ${e(reactions[l.reaction] || "Отмечено")}${l.texture && l.texture !== "Не указана" ? " · " + e(l.texture) : ""}</p>${l.symptoms.length ? `<span class="badge rose">${e(l.symptoms.map((k) => symptoms[k] || k).join(", "))}</span>${l.symptomAt ? `<p>Заметили: ${e(l.symptomAt.replace("T", " "))}</p>` : ""}` : ""}${l.note ? `<p>${e(l.note)}</p>` : ""}</div>${btn("↻", "repeat-log", l.id, "icon-button")}${btn("✎", "edit-log", l.id, "icon-button")}</div>`;
+  return `<div class="log entry-log"><div class="log-icon">${e(product(l.pids[0])?.em || "🥣")}</div><div class="log-body"><b>${e(names)}</b><p>${e(l.time || "")}${l.author ? " · " + e(l.author) : ""} ${e(reactions[l.reaction] || "Отмечено")}${l.texture && l.texture !== "Не указана" ? " · " + e(l.texture) : ""}</p>${l.symptoms.length ? `<span class="badge rose">${e(l.symptoms.map((k) => symptoms[k] || k).join(", "))}</span>${l.symptomAt ? `<p>Заметили: ${e(l.symptomAt.replace("T", " "))}</p>` : ""}` : ""}${l.note ? `<p>${e(l.note)}</p>` : ""}</div><div class="log-actions">${btn("↻", "repeat-log", l.id, "icon-button")}${btn("✎", "edit-log", l.id, "icon-button")}</div></div>`;
 }
 function renderHome() {
   const ps = products(),
