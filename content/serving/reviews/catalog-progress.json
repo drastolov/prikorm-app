@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-09T16:38:39.021Z",
+  "checkedAt": "2026-12-09T16:49:20.300Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
-    "guides": 167,
-    "images": 80,
-    "runtimeGuides": 150,
-    "runtimeImages": 74,
+    "guides": 168,
+    "images": 81,
+    "runtimeGuides": 151,
+    "runtimeImages": 75,
     "reviewedForPreview": 8,
-    "readyForApp": 15,
-    "missingGuides": 22,
+    "readyForApp": 18,
+    "missingGuides": 21,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 64,
-    "readerCopyFindings": 92
+    "readerCopyProducts": 63,
+    "readerCopyFindings": 91
   },
   "products": [
     {
@@ -219,7 +219,7 @@
     {
       "id": "p13",
       "name": "Тыква",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
@@ -228,15 +228,13 @@
       "image": "assets/serving/p13-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "6-months.details.1"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p14",
       "name": "Батат",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
@@ -684,8 +682,16 @@
     {
       "id": "p45",
       "name": "Окра",
-      "status": "missing-guide",
-      "runtime": false,
+      "status": "ready-for-app",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p45-serving-v1.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {

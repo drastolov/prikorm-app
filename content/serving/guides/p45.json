@@ -1,0 +1,180 @@
+{
+  "productId": "p45",
+  "productName": "Окра",
+  "version": 1,
+  "source": {
+    "url": "https://solidstarts.com/foods/okra/",
+    "checked": "2026-12-09"
+  },
+  "status": "ready-for-app",
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
+  "image": "assets/serving/p45-serving-v1.png",
+  "stages": [
+    {
+      "minMonths": 6,
+      "title": "Мягкий крупный стручок",
+      "summary": "Удалите плодоножку и приготовьте крупный стручок до мягкости: он должен легко разминаться между большим и указательным пальцами.",
+      "details": [
+        "Можно мелко нарезать приготовленную окру и добавить в кашу, рагу или густой суп для еды руками либо с наполненной ложки.",
+        "Семена съедобны. Если ребёнку трудно собрать их во рту, выдавите семена из приготовленного стручка и разверните мягкую оболочку."
+      ],
+      "warning": "Проверьте мягкость всего стручка; плотную плодоножку удалите.",
+      "referenceServingForms": [
+        "крупный мягкий приготовленный стручок без плодоножки",
+        "мелко нарезанная приготовленная окра в густом блюде",
+        "развёрнутая мягкая оболочка без семян"
+      ],
+      "selectedImageForms": [
+        "крупный мягкий приготовленный стручок без плодоножки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мелко нарезанная приготовленная окра в густом блюде — сохранено в тексте.",
+        "развёрнутая мягкая оболочка без семян — сохранено в тексте."
+      ],
+      "sizeBasis": "Крупный стручок для захвата ладонью; точная длина не задана.",
+      "id": "6-months",
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "points": [],
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/okra/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "minMonths": 9,
+      "title": "Мягкие небольшие части",
+      "summary": "При захвате двумя пальцами предложите небольшие мягкие кусочки: нарежьте приготовленный стручок поперёк и разделите срезы пополам.",
+      "details": [
+        "Удалите плодоножку. Кусочки должны легко разминаться пальцами. Можно обвалять скользкую окру в мелких хлебных крошках или добавить измельчённой в мягкое блюдо."
+      ],
+      "warning": "Семена можно оставить или убрать, если ребёнку трудно с ними справиться.",
+      "referenceServingForms": [
+        "небольшие мягкие половинки поперечных срезов",
+        "мягкие кусочки с хлебными крошками",
+        "мелко нарезанная окра в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие половинки поперечных срезов"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мягкие кусочки с хлебными крошками — сохранено в тексте.",
+        "мелко нарезанная окра в мягком блюде — сохранено в тексте."
+      ],
+      "sizeBasis": "Небольшие части для пинцетного захвата; точные сантиметры не заданы.",
+      "id": "9-months",
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "points": [],
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/okra/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "minMonths": 18,
+      "title": "Мягкие части для откусывания",
+      "summary": "Предлагайте приготовленную окру небольшими кусочками или более длинными мягкими частями для откусывания.",
+      "details": [
+        "Плотные волокна могут быть трудны для жевания. Если ребёнок жуёт и выплёвывает, приготовьте окру мягче или измельчите."
+      ],
+      "warning": "Удалите плодоножку и проверьте, легко ли разминается мякоть.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки",
+        "более длинные мягкие приготовленные части"
+      ],
+      "selectedImageForms": [
+        "более длинные мягкие приготовленные части"
+      ],
+      "omittedImageFormsWithReasons": [
+        "небольшие мягкие приготовленные кусочки — сохранено в тексте."
+      ],
+      "sizeBasis": "Более длинные части для откусывания; точная длина не задана.",
+      "id": "18-months",
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "points": [],
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/okra/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    }
+  ],
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/okra/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/c4f3f7f6-fee8-40b9-b7e9-14f1d70c85a0/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактически просмотрены: 6+ целый крупный приготовленный стручок без плодоножки; 9+ небольшие поперечные части с семенами; 18+ более длинные части, в том числе разрезанные вдоль. Для 9+ из полного текста выбраны половинки поперечных срезов."
+  },
+  "blockedVariants": [
+    {
+      "stage": "18-months",
+      "form": "плотная обжаренная окра",
+      "status": "blocked-source-conflict",
+      "reason": "Форма firmer sautéed/stir-fried не выбрана: округлый плотный волокнистый овощ сопоставлен с общими ограничениями CDC. Публикуются только мягкие приготовленные формы.",
+      "evidence": [
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "editorialIssues": [],
+  "promptFiles": [
+    "content/serving/prompts/p45-v1-soft-okra.txt"
+  ],
+  "review": {
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Новая подробная карточка существующего p45. Возраста 6/9/18+, без выдуманного этапа 12+.",
+    "report": "content/serving/reviews/2026-12-09-okra.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y357.671875 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "f01fe49408c930c00c8718b0c4dfd0592ef3884902cf7c0728d61dd1306ba7b1",
+    "imageNotes": [
+      "Просмотрены все три панели после исправления масштаба середины. 6+ крупный целый стручок без жёсткой плодоножки; 9+ пять небольших половинок поперечных срезов, с плоской гранью, без замкнутых колец; 18+ две продольные открытые части с естественными светлыми семенами. Цвет оливково-зелёный, поверхность приготовленная без корочки. Руки, фон и освещение соответствуют шаблону p0. Размер примерно относительно пальцев; физическая мягкость и точные сантиметры из картинки не определяются."
+    ],
+    "textHash": "7bc59b43f20120682987794642e2a32174c11697a370a54230b48bcbaafefc6b"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1
+}

@@ -1,8 +1,8 @@
 {
   "productId": "p14",
   "productName": "Батат",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "batat.png",
@@ -16,70 +16,109 @@
       143
     ],
     "url": "https://solidstarts.com/foods/sweet-potato/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Мягкие крупные дольки",
+      "summary": "Полностью приготовьте батат и подайте крупными мягкими дольками или пюре. Кожицу можно снять или оставить.",
+      "details": [
+        "В пюре можно добавить грудное молоко или смесь, сливочное масло, йогурт либо немного молотых специй. Учитывайте состав и переносимость добавок.",
+        "Наполненную ложку положите рядом или передайте ребёнку, чтобы он взял её сам."
+      ],
+      "warning": "Проверьте мягкость в середине дольки.",
+      "referenceServingForms": [
+        "крупные мягкие приготовленные дольки",
+        "пюре с наполненной ложки"
+      ],
+      "selectedImageForms": [
+        "крупные мягкие приготовленные дольки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "пюре с наполненной ложки — описано текстом."
+      ],
+      "sizeBasis": "Крупные дольки для захвата ладонью; точные размеры не заданы.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Мягкие дольки",
-      "summary": "Полностью приготовьте батат и подайте мягкими крупными дольками или пюре.",
-      "details": [
-        "Крупные дольки полностью приготовленного мягкого батата можно удерживать рукой. Кожицу оставляйте или снимайте.",
-        "В размятый батат можно добавить подходящие ингредиенты для вкуса и питательности: грудное молоко или смесь, сливочное масло либо йогурт, немного молотых специй. Учитывайте уже знакомые ребёнку ингредиенты.",
-        "Чтобы предложить ложку, заранее наберите пюре и положите прибор рядом либо передайте ручкой вперёд."
-      ],
       "points": [],
-      "warning": "Батат должен быть полностью приготовлен и мягок внутри.",
-      "imageSpec": "Two large soft cooked orange sweet potato wedges, skin removed, long graspable pieces, no raw tuber.",
-      "sourceParagraphs": [
-        138,
-        139
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/sweet-potato/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Кусочки для двух пальцев",
+      "summary": "При захвате большим и указательным пальцами предложите небольшие мягкие кусочки приготовленного батата.",
+      "details": [
+        "Крупные мягкие дольки подходят для откусывания. Пюре можно есть руками или ложкой.",
+        "Кожица необязательна. Ребёнок может пожевать и выплюнуть её; проглатывать её не требуется."
+      ],
+      "warning": "Если с кожицей трудно справиться, снимите её.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки",
+        "крупные мягкие дольки для откусывания",
+        "пюре руками или ложкой"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие приготовленные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные мягкие дольки для откусывания — описано текстом.",
+        "пюре руками или ложкой — описано текстом."
+      ],
+      "sizeBasis": "Небольшие кусочки на один укус; точных сантиметров нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Небольшие кусочки",
-      "summary": "Мягкие приготовленные кусочки удобны для захвата двумя пальцами; крупные дольки и пюре тоже подходят.",
-      "details": [
-        "Нарежьте мягкий приготовленный батат на один укус для тренировки захвата большим и указательным пальцами. Продольные крупные дольки можно оставить для откусывания.",
-        "Кожицу можно не снимать, если ребёнок справляется. Он может пожевать и выплюнуть её — это знакомство с текстурой, а не обязательное проглатывание. Пюре можно есть руками или ложкой."
-      ],
       "points": [],
-      "warning": "Кожицу, с которой трудно справиться, удаляйте.",
-      "imageSpec": "Three small soft cooked sweet potato pieces about fingertip size, orange flesh, no hard skin.",
-      "sourceParagraphs": [
-        140,
-        141
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/sweet-potato/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Осваиваем вилку",
+      "summary": "Продолжайте мягкие кусочки и крупные дольки. Покажите, как пользоваться вилкой, или заранее наколите небольшой кусочек.",
+      "details": [
+        "Дайте ребёнку взять прибор самому. Можно чередовать вилку и пальцы: уверенное владение приборами нередко складывается после двух лет."
+      ],
+      "warning": "Не настаивайте на вилке, если ребёнку удобнее есть руками.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки на вилке",
+        "крупные мягкие приготовленные дольки"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие приготовленные кусочки на вилке"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные мягкие приготовленные дольки — описано текстом."
+      ],
+      "sizeBasis": "Небольшие мягкие части; точные размеры не заданы.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Осваиваем приборы",
-      "summary": "Подойдут мягкие кусочки и крупные дольки. Можно заранее наколоть маленький кусочек на вилку.",
-      "details": [
-        "Продолжайте подавать мягкий приготовленный батат в удобной форме. Покажите, как наколоть кусочек на вилку, или подготовьте прибор за ребёнка. Можно превратить накалывание в спокойную игру со звуком.",
-        "Если ребёнок чередует вилку и пальцы, это нормально: приборы пока требуют много усилий. Не настаивайте; устойчивое самостоятельное использование часто складывается уже после двух лет."
-      ],
       "points": [],
-      "warning": "Не заставляйте пользоваться вилкой; еда руками остаётся допустимой.",
-      "imageSpec": "Small soft cooked sweet potato pieces, one on sage child fork, others beside hand.",
-      "sourceParagraphs": [
-        142,
-        143
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/sweet-potato/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
   "image": "assets/serving/p14-serving-v2.png",
@@ -87,18 +126,53 @@
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Приготовленные крупные дольки и маленькие кусочки; середина визуально приготовлена, кожуры нет.",
-      "Форма и размер соответствуют выбранным вариантам; источник точные сантиметры не задаёт."
-    ],
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Батат, 6/9/12+. Прежнее изображение сохранено после повторной визуальной проверки.",
+    "report": "content/serving/reviews/2026-12-09-sweet-potato.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y350.0859375 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
     "imageHash": "ae810b264f1454038c2c3f87d5537fbf65f22adba6b5b45ea3db36de39ffb66e",
-    "checked": "2026-12-06"
+    "imageNotes": [
+      "Повторно просмотрены три панели существующего v2: крупные приготовленные дольки, небольшие приготовленные части, кусочки и вилка. Оранжевая мякоть, кожица снята. Малые части примерно с подушечку пальца, большие доступны ладонному захвату; сантиметры не выводятся. Мягкость проверяют перед кормлением."
+    ],
+    "textHash": "c30328220cb1ea6ad5e5751589768777ce21dab185f30e19f09c174ed84b00d7"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/sweet-potato/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/be1880f8-11ea-489e-ba22-5b89aad24f8e/original.jpg?crop=1275%2C1275&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена фактическая схема с тремя возрастами: 6+ пюре и крупная долька, 9+ небольшие кусочки, 12+ кусочки и вилка. Alt-текст перечисляет не все панели."
+  },
+  "blockedVariants": [],
+  "promptFiles": []
 }
