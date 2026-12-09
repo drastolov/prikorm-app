@@ -1,8 +1,8 @@
 {
   "productId": "p51",
   "productName": "Авокадо",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "avokado.png",
@@ -16,68 +16,115 @@
       400
     ],
     "url": "https://solidstarts.com/foods/avocado/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Крупные мягкие дольки",
+      "summary": "У спелого мягкого авокадо удалите косточку и кожуру. Предлагайте крупную половинку или толстые продольные дольки.",
+      "details": [
+        "Можно размять мякоть и подать на наполненной ложке либо намазать на полоску тоста. Если долька скользит в руке, немного мелкой кокосовой стружки улучшит захват."
+      ],
+      "warning": "Используйте мягкую спелую мякоть.",
+      "referenceServingForms": [
+        "крупная очищенная половинка",
+        "толстые очищенные дольки",
+        "размятая мякоть на ложке или тосте",
+        "дольки с мелкой кокосовой стружкой"
+      ],
+      "selectedImageForms": [
+        "толстые очищенные дольки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупная очищенная половинка — текстовая альтернатива.",
+        "размятая мякоть на ложке или тосте — текстовая альтернатива.",
+        "дольки с мелкой кокосовой стружкой — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупные дольки для ладонного захвата; точные сантиметры не установлены.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Мягкие крупные дольки",
-      "summary": "Удалите кожуру и косточку. Подойдут крупные половинки или толстые дольки спелого мягкого авокадо.",
-      "details": [
-        "Авокадо можно также размять и предложить с ложки или тонко намазать на другую еду, например тост.",
-        "Если мякоть скользит в руке, источник предлагает немного очищенных семян конопли или мелкой кокосовой стружки для сцепления. Учитывайте знакомство ребёнка с добавкой."
-      ],
       "points": [],
-      "warning": "Косточку и кожуру удалите до подачи.",
-      "imageSpec": "Two thick ripe soft avocado wedges, all peel and pit removed, pale green flesh, no intact pit.",
-      "sourceParagraphs": [
-        395,
-        396
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/avocado/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие кусочки",
+      "summary": "При появлении пинцетного захвата нарежьте мягкую мякоть без косточки и кожуры небольшими кусочками.",
+      "details": [
+        "Если маленькие кусочки пока трудно брать, продолжайте крупные дольки или размятое авокадо."
+      ],
+      "warning": "Проверяйте мягкость мякоти.",
+      "referenceServingForms": [
+        "небольшие очищенные кусочки",
+        "крупные дольки",
+        "размятая мякоть"
+      ],
+      "selectedImageForms": [
+        "небольшие очищенные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные дольки — текстовая альтернатива.",
+        "размятая мякоть — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части по захвату, без миллиметровой нормы.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Маленькие мягкие кусочки",
-      "summary": "При пинцетном захвате попробуйте небольшие части спелого авокадо.",
-      "details": [
-        "Маленькие мягкие кусочки удобно поднимать большим и указательным пальцами. Если захват пока труден, продолжайте крупные дольки либо пюре."
-      ],
       "points": [],
-      "warning": "Слишком скользкие мелкие кусочки можно заменить крупной долькой или пюре.",
-      "imageSpec": "Three small ripe soft avocado pieces, no skin or pit, fingertip size.",
-      "sourceParagraphs": [
-        397,
-        398
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/avocado/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Половинка для ложки",
+      "summary": "Удалите косточку и предложите половинку спелого авокадо в кожуре, чтобы ребёнок учился зачерпывать мякоть ложкой.",
+      "details": [
+        "Дольки, небольшие кусочки и размятое авокадо также остаются подходящими вариантами."
+      ],
+      "warning": "Кожура служит оболочкой; её не едят.",
+      "referenceServingForms": [
+        "половинка в кожуре без косточки для зачерпывания",
+        "дольки",
+        "небольшие кусочки",
+        "размятая мякоть"
+      ],
+      "selectedImageForms": [
+        "половинка в кожуре без косточки для зачерпывания"
+      ],
+      "omittedImageFormsWithReasons": [
+        "дольки — текстовая альтернатива.",
+        "небольшие кусочки — текстовая альтернатива.",
+        "размятая мякоть — текстовая альтернатива."
+      ],
+      "sizeBasis": "Половинка натурального плода.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Пробуем вычерпывать",
-      "summary": "Подойдут удобные кусочки, пюре или спелая половинка в кожуре без косточки для работы ложкой.",
-      "details": [
-        "Для практики прибора можно предложить спелый авокадо, разрезанный пополам и оставленный в кожуре. Косточку обязательно удалите; ребёнок вычерпывает мягкую мякоть.",
-        "Кусочки и пюре остаются равно подходящими вариантами."
-      ],
       "points": [],
-      "warning": "Кожура служит оболочкой, а не частью для еды.",
-      "imageSpec": "One ripe avocado half IN skin with pit completely removed and hollow visible, sage child spoon beside soft flesh; no loose pit.",
-      "sourceParagraphs": [
-        399,
-        400
-      ],
-      "panel": 2
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/avocado/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
   "image": "assets/serving/p51-serving-v2.png",
@@ -85,17 +132,66 @@
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Первые две стадии без кожуры и косточки; последняя — половина в кожуре для вычерпывания ложкой, косточки нет."
-    ],
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "6/9/18, мягкая зрелость, удаление косточки, кожура только как оболочка для зачерпывания в 18.",
+    "report": "content/serving/reviews/2026-12-09-avocado.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y357.671875 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y357.671875 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
     "imageHash": "9cdf3a3110d86079bba11106098f1faf9150829b4e1d813237de9c2c1503fbf4",
-    "checked": "2026-12-06"
+    "imageNotes": [
+      "Все панели просмотрены после источника: тёплый фон, правая ладонь слева, собственное изображение без подписей. Масштаб приблизительный, мягкость проверяют перед едой, клиническая проверка не проводилась.",
+      "v2 повторно просмотрена: крупные очищенные дольки без тёмной кожуры; небольшие очищенные части; половина в кожуре без косточки, ложка. Последняя панель именно 18, а не стандартные 12 месяцев."
+    ],
+    "textHash": "b37dca2d7409ab7be21e2ba05adad1eaddde724bcad67a5553f39689b2c7a036"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/avocado/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/1a3e948e-7381-411e-bacc-3e67333064df/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактически просмотрены крупные очищенные дольки 6+, маленькие части 9+, половина в кожуре с ложкой 18+."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 6,
+      "variant": "Обваливание в целых/рубленых семенах, включая описанные конопляные семена",
+      "reason": "CDC отдельно относит whole or chopped nuts and seeds к рискам. Не подменяем это утверждением о проверенной безопасности любых семян; в родительской альтернативе оставлена мелкая кокосовая стружка.",
+      "evidence": [
+        "https://solidstarts.com/foods/avocado/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    }
+  ],
+  "promptFiles": []
 }

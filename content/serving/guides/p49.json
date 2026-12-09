@@ -1,8 +1,8 @@
 {
   "productId": "p49",
   "productName": "Груша",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "grusha.png",
@@ -16,86 +16,170 @@
       380
     ],
     "url": "https://solidstarts.com/foods/pear/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Мягкая половинка",
+      "summary": "Удалите сердцевину и семена. Приготовьте половинку груши до мягкости; кожицу можно оставить или снять.",
+      "details": [
+        "Очень спелую грушу можно не готовить, если мякоть легко сминается между пальцами при лёгком нажатии. Подойдут также крупные тонкие ломтики мягкой груши или тёртая/размятая мякоть в каше либо йогурте."
+      ],
+      "warning": "Твёрдую грушу сначала приготовьте.",
+      "referenceServingForms": [
+        "приготовленная мягкая половинка",
+        "очень спелая мягкая половинка",
+        "крупные тонкие ломтики мягкой груши",
+        "тёртая или размятая груша в мягкой еде"
+      ],
+      "selectedImageForms": [
+        "приготовленная мягкая половинка"
+      ],
+      "omittedImageFormsWithReasons": [
+        "очень спелая мягкая половинка — текстовая альтернатива.",
+        "крупные тонкие ломтики мягкой груши — текстовая альтернатива.",
+        "тёртая или размятая груша в мягкой еде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Половинка для ладонного захвата; число сантиметров не задано.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Очень мягкая половинка",
-      "summary": "Удалите сердцевину. Плотную грушу приготовьте; очень спелую мягкую можно предложить без приготовления.",
-      "details": [
-        "Половинку груши без сердцевины сварите или иначе приготовьте до мягкости и предложите взять из вашей руки. Кожицу можно оставить или снять.",
-        "Если груша очень спелая и легко поддаётся лёгкому нажатию пальцев, её можно не готовить: подойдут половинка или крупные тонкие ломтики. Другой вариант — натереть или размять мякоть и вмешать в кашу либо йогурт."
-      ],
       "points": [],
-      "warning": "Проверьте мягкость лёгким нажатием пальцев.",
-      "imageSpec": "One very ripe soft pear half with core and seeds removed, peeled, visibly tender not a hard green pear.",
-      "sourceParagraphs": [
-        375,
-        376
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pear/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие плоские кусочки",
+      "summary": "При пинцетном захвате предлагайте мягкую спелую грушу небольшими плоскими кусочками, с кожицей или без.",
+      "details": [
+        "Можно продолжать мягкие тонкие ломтики, половинки без сердцевины или приготовленные половинки."
+      ],
+      "warning": "Мякоть должна легко сминаться; избегайте твёрдых кубиков.",
+      "referenceServingForms": [
+        "небольшие плоские кусочки мягкой груши",
+        "мягкие тонкие ломтики или половинки",
+        "приготовленные половинки"
+      ],
+      "selectedImageForms": [
+        "небольшие плоские кусочки мягкой груши"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мягкие тонкие ломтики или половинки — текстовая альтернатива.",
+        "приготовленные половинки — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие плоские кусочки, не кубики; точных миллиметров нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Небольшие плоские кусочки",
-      "summary": "Спелую мягкую грушу нарежьте небольшими плоскими частями, а не кубиками.",
-      "details": [
-        "При пинцетном захвате подойдут небольшие мягкие плоские кусочки с кожицей или без. Тонкие ломтики, половинки без сердцевины и приготовленные половинки остаются альтернативами."
-      ],
       "points": [],
-      "warning": "Выбирайте плоскую нарезку; твёрдую грушу предварительно размягчайте.",
-      "imageSpec": "Three small thin flat soft pear pieces, no skin seeds or core, not chunky cubes.",
-      "sourceParagraphs": [
-        377,
-        378
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pear/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Четвертинки и кусочки",
+      "summary": "Предлагайте мягкую спелую грушу четвертинками без сердцевины и семян либо небольшими кусочками.",
+      "details": [
+        "Когда ребёнок готов к откусыванию, можно дать целую очень мягкую спелую грушу. Твёрдые семена и сердцевину удалите заранее. Кожицу ребёнок может сначала жевать и выплёвывать."
+      ],
+      "warning": "Мягкость проверяйте у каждой груши.",
+      "referenceServingForms": [
+        "четвертинки мягкой спелой груши",
+        "небольшие кусочки мягкой груши",
+        "целая очень мягкая спелая груша при готовности к откусыванию"
+      ],
+      "selectedImageForms": [
+        "четвертинки мягкой спелой груши"
+      ],
+      "omittedImageFormsWithReasons": [
+        "небольшие кусочки мягкой груши — текстовая альтернатива.",
+        "целая очень мягкая спелая груша при готовности к откусыванию — текстовая альтернатива."
+      ],
+      "sizeBasis": "Четвертинки по естественной форме плода, без заданного числа сантиметров.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Мягкие дольки и кусочки",
-      "summary": "Подойдут четвертинки мягкой спелой груши без сердцевины и семян или маленькие плоские кусочки.",
-      "details": [
-        "Источник допускает также целую мягкую спелую грушу с кожицей при готовности ребёнка. Для фото выбрана четвертинка без сердцевины.",
-        "Кожицу ребёнок может выплёвывать. Перетирать её коренными зубами обычно становится легче ближе к 18–24 месяцам."
-      ],
       "points": [],
-      "warning": "Мягкость обязательна для всех перечисленных форм.",
-      "imageSpec": "Two soft ripe pear quarter wedges, core and seeds removed, no hard unripe flesh; one small piece beside sage child fork.",
-      "sourceParagraphs": [
-        379,
-        380
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pear/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p49-serving-v2.png",
+  "image": "assets/serving/p49-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "6/9/12: мягкость, приготовление твёрдой груши, плоские небольшие части вместо кубиков; четвертинки и целый мягкий плод по навыкам.",
+    "report": "content/serving/reviews/2026-12-09-pear.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y350.0859375 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y350.0859375 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "0af1e1209b6c147df9e4677b0b81afec76772b04d63320015ef00548079709a5",
     "imageNotes": [
-      "Крупная мягкая половина без сердцевины; затем тонкие плоские части; справа мягкие дольки и вилка."
+      "Все панели просмотрены после источника: тёплый фон, правая ладонь слева, собственное изображение без подписей. Масштаб приблизительный, мягкость проверяют перед едой, клиническая проверка не проводилась.",
+      "v3: приготовленная половинка; небольшие плоские части мягкой спелой груши вместо длинных приготовленных полосок; свежие очищенные четвертинки. Уменьшена средняя нарезка относительно руки: большая часть кусочков около ширины подушечки пальца, без кубиков. Светлая мякоть, семян/сердцевины нет."
     ],
-    "imageHash": "4900aac38d8424514a663bc881d860c76d57d8a44e301d88cf01542e3a73011b",
-    "checked": "2026-12-06"
+    "textHash": "0695d06cf7127741fee3de28044ae1bc37facadbe542f1f073cc38e6c45dfc06"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/pear/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/4e3aab60-3b9c-4de0-be05-9a555223d66e/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Открыта схема: приготовленная половинка 6+, небольшие части 9+, целая спелая мягкая груша 12+. Четвертинки 12 подтверждены полным текстом."
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p49-v3-pear.txt"
+  ]
 }

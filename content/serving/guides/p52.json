@@ -1,8 +1,8 @@
 {
   "productId": "p52",
   "productName": "Манго",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "mango.png",
@@ -16,68 +16,104 @@
       410
     ],
     "url": "https://solidstarts.com/foods/mango/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Длинные мягкие дольки",
+      "summary": "Выберите спелое манго: мякоть должна легко сминаться при лёгком нажатии между пальцами. Удалите кожуру и косточку, нарежьте длинными дольками.",
+      "details": [
+        "Можно размять мякоть и вмешать в мягкую еду, например йогурт или рикотту. Эти молочные продукты содержат молоко."
+      ],
+      "warning": "Жёсткая неспелая мякоть и косточка не подходят.",
+      "referenceServingForms": [
+        "длинные очищенные дольки спелого мягкого манго",
+        "размятая мякоть в мягкой еде"
+      ],
+      "selectedImageForms": [
+        "длинные очищенные дольки спелого мягкого манго"
+      ],
+      "omittedImageFormsWithReasons": [
+        "размятая мякоть в мягкой еде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Длинная долька для ладонного захвата; точный размер не задан.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Спелые мягкие дольки",
-      "summary": "Предлагайте длинные дольки очищенного манго или пюре. Мякоть должна легко разминаться пальцами.",
-      "details": [
-        "Проверьте спелость лёгким сжатием большого и указательного пальцев. Очищенные длинные дольки можно держать рукой, а пюре — смешивать с йогуртом, рикоттой или другой подходящей мягкой едой.",
-        "Исходник первым вариантом называет очищенную крупную косточку с большей частью мякоти, снятой для грызения, и предлагает насечки или обсыпку кокосом, конопляными сердцевинами либо детскими хлопьями для сцепления. Этот вариант не перенесён в родительский сценарий: фото показывает мякоть без косточки."
-      ],
       "points": [],
-      "warning": "Косточка не показана как предмет для самостоятельного грызения.",
-      "imageSpec": "Two long very ripe soft peeled mango wedges, yellow-orange flesh, NO pit or skin anywhere.",
-      "sourceParagraphs": [
-        405,
-        406
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/mango/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие кусочки",
+      "summary": "Когда ребёнок освоит пинцетный захват, предлагайте небольшие кусочки спелого мягкого манго без кожуры и косточки.",
+      "details": [
+        "Можно дать заранее наполненную вилку или продолжать длинные мягкие дольки и размятую мякоть в знакомом блюде."
+      ],
+      "warning": "Каждый кусочек должен легко сминаться между пальцами.",
+      "referenceServingForms": [
+        "небольшие кусочки для рук или наполненной вилки",
+        "длинные мягкие дольки",
+        "размятая мякоть в блюде"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки для рук или наполненной вилки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "длинные мягкие дольки — текстовая альтернатива.",
+        "размятая мякоть в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части по навыкам, без фиксированной сантиметровой нормы.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие кусочки",
-      "summary": "При захвате двумя пальцами можно предлагать небольшие части мягкого манго, руками или на подготовленной вилке.",
-      "details": [
-        "Крупные очищенные дольки остаются вариантом. Манго по-прежнему должно легко разминаться лёгким нажатием пальцев.",
-        "Пюре в йогурте, рикотте или другой мягкой пище подходит и дальше. Упомянутая в исходнике косточка как предмет для грызения не используется в этой карточке."
-      ],
       "points": [],
-      "warning": "Удалите кожуру и косточку; проверьте мягкость.",
-      "imageSpec": "Three small very ripe soft mango pieces, peeled and pit-free, not hard unripe cubes.",
-      "sourceParagraphs": [
-        407,
-        408
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/mango/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Практика с вилкой",
+      "summary": "Предлагайте небольшие кусочки спелого манго и детскую вилку. Кожуру и косточку удалите заранее.",
+      "details": [
+        "Если ребёнку трудно наколоть мякоть, наполните вилку и положите рядом с фруктом, чтобы он взял её сам."
+      ],
+      "warning": "Манго должно оставаться мягким.",
+      "referenceServingForms": [
+        "небольшие кусочки с вилкой"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки с вилкой"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Небольшие части без придуманного размера.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Кусочек на вилке",
-      "summary": "Наколите небольшой мягкий кусочек манго и положите вилку рядом, чтобы ребёнок взял её сам.",
-      "details": [
-        "Небольшие части спелого манго подходят для знакомства с вилкой. Когда навык только развивается, взрослый может заранее наколоть мякоть и положить прибор возле еды."
-      ],
       "points": [],
-      "warning": "Манго должно легко раздавливаться, а не быть плотным.",
-      "imageSpec": "Small soft ripe mango pieces, one on sage child fork, no pit or peel.",
-      "sourceParagraphs": [
-        409,
-        410
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/mango/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
   "image": "assets/serving/p52-serving-v2.png",
@@ -85,27 +121,69 @@
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [
-    {
-      "paragraphs": [
-        406,
-        408
-      ],
-      "sourceMeaning": "whole mango pit with most flesh removed as teether",
-      "appChoice": "use peeled soft flesh; withhold pit-teether image",
-      "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-    }
-  ],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Манго очищено: крупные мягкие дольки, затем маленькие кусочки, последняя стадия с вилкой. Косточки и кожуры нет."
-    ],
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "6/9/12: мягкие очищенные дольки, затем маленькие кусочки при пинцетном захвате, вилка; косточка отделена как конфликт.",
+    "report": "content/serving/reviews/2026-12-09-mango.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y368.515625 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y368.515625 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
     "imageHash": "a7c95effa788d98b82cd18f9e7cb3a60dbda4c35b35294a7c17d6fa96be9306b",
-    "checked": "2026-12-06"
+    "imageNotes": [
+      "Все панели просмотрены после источника: тёплый фон, правая ладонь слева, собственное изображение без подписей. Масштаб приблизительный, мягкость проверяют перед едой, клиническая проверка не проводилась.",
+      "v2 повторно просмотрена: длинные очищенные дольки, маленькие кусочки, кусочки и вилка. Натуральная жёлто-оранжевая мякоть, косточек/кожуры нет. Косточка-прорезыватель не изображена."
+    ],
+    "textHash": "de9c589e7c5ac672bfea3e876e713d4c0a920d61e12d1ef6f42c9ade7794d2bb"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/mango/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/132b0985-4d2a-49d7-aa69-b9ed9c14fab2/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактически просмотрены 6+ косточка с минимумом мякоти и длинная долька, 9+ небольшие кусочки и долька, 12+ кусочки и вилка. Косточка не выбрана для приложения."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": [
+        6,
+        9
+      ],
+      "variant": "Целая косточка с остатком мякоти для жевания",
+      "reason": "NHS требует удалять твёрдые косточки до подачи. Доступны подтверждённые мягкие дольки и пюре. Риск реакций на семя у чувствительных к кешью/фисташке дополнительно не позволяет универсальную рекомендацию.",
+      "evidence": [
+        "https://solidstarts.com/foods/mango/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": []
 }

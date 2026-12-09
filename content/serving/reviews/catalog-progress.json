@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T18:17:08.797Z",
+  "checkedAt": "2026-12-09T18:27:54.999Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
@@ -8,11 +8,11 @@
     "runtimeGuides": 154,
     "runtimeImages": 78,
     "reviewedForPreview": 0,
-    "readyForApp": 50,
+    "readyForApp": 55,
     "missingGuides": 18,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 40,
-    "readerCopyFindings": 57
+    "readerCopyProducts": 35,
+    "readerCopyFindings": 50
   },
   "products": [
     {
@@ -692,42 +692,38 @@
     {
       "id": "p48",
       "name": "Яблоко",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "18 мес.+",
         "24 мес.+"
       ],
-      "image": "assets/serving/p48-serving-v2.png",
+      "image": "assets/serving/p48-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "24-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p49",
       "name": "Груша",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p49-serving-v2.png",
+      "image": "assets/serving/p49-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "12-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p50",
       "name": "Банан",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
@@ -737,16 +733,13 @@
       "image": "assets/serving/p50-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "6-months.details.0",
-        "18-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p51",
       "name": "Авокадо",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
@@ -755,15 +748,13 @@
       "image": "assets/serving/p51-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "6-months.details.1"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p52",
       "name": "Манго",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
@@ -772,10 +763,7 @@
       "image": "assets/serving/p52-serving-v2.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "6-months.details.1",
-        "9-months.details.1"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {

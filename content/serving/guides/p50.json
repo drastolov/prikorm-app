@@ -1,8 +1,8 @@
 {
   "productId": "p50",
   "productName": "Банан",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "banan.png",
@@ -18,87 +18,140 @@
       391
     ],
     "url": "https://solidstarts.com/foods/banana/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Продольные трети",
+      "summary": "Очистите банан. Надавите пальцем на торец мякоти и разделите её вдоль по естественным линиям на три части.",
+      "details": [
+        "Можно предложить половину очищенного банана или размять мякоть и наполнить ею ложку, которую ребёнок возьмёт сам. Если банан сильно прилипает к нёбу, попробуйте продольные части."
+      ],
+      "warning": "Предлагайте еду сидя и оставайтесь рядом.",
+      "referenceServingForms": [
+        "банан, разделённый вдоль на трети",
+        "половина очищенного банана",
+        "размятый банан на наполненной ложке"
+      ],
+      "selectedImageForms": [
+        "банан, разделённый вдоль на трети"
+      ],
+      "omittedImageFormsWithReasons": [
+        "половина очищенного банана — текстовая альтернатива.",
+        "размятый банан на наполненной ложке — текстовая альтернатива."
+      ],
+      "sizeBasis": "Естественные продольные трети, без заданного числа сантиметров.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Продольные части",
-      "summary": "Очищенный банан можно разделить вдоль на три части или размять для ложки.",
-      "details": [
-        "Источник допускает половину очищенного банана, продольные трети или пюре на заранее наполненной ложке. Чтобы разделить вдоль, надавите пальцем в торец очищенного плода: он расходится на три естественные части.",
-        "Банан мягкий и липкий, поэтому может прилипать к нёбу и вызывать выраженный рвотный рефлекс. В таком случае продольные трети могут быть удобнее толстого целого куска; мягкий банан не даёт того же ощущения формы, что более плотная крупная пища."
-      ],
       "points": [],
-      "warning": "При прилипании к нёбу выбирайте продольные части вместо толстого круглого куска.",
-      "imageSpec": "Three longitudinal thirds from a peeled ripe banana, flat ridged natural split faces, no thick round banana coins or peel.",
-      "sourceParagraphs": [
-        384,
-        385
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/banana/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие части",
+      "summary": "Продолжайте продольные трети. Если ребёнок набивает рот, отламывайте от них небольшие кусочки: неровная поверхность облегчает захват.",
+      "details": [
+        "Для пинцетного захвата подходят и ломтики банана. Их можно добавить в йогурт, овсянку или другую кашу."
+      ],
+      "warning": "Предлагайте размер, с которым ребёнок справляется.",
+      "referenceServingForms": [
+        "продольные трети",
+        "небольшие отломленные части продольных третей",
+        "ломтики банана отдельно или в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "небольшие отломленные части продольных третей"
+      ],
+      "omittedImageFormsWithReasons": [
+        "продольные трети — текстовая альтернатива.",
+        "ломтики банана отдельно или в мягком блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие кусочки, не фиксированные кубики.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Кусочки продольных долек",
-      "summary": "Продолжайте продольные трети. При набивании рта разделите их на небольшие кусочки.",
-      "details": [
-        "Небольшие части, отломленные от продольной трети, обычно менее скользкие и их проще подхватить. Они подходят, если ребёнок пытается затолкнуть много еды сразу.",
-        "Источник также допускает ломтики для пинцетного захвата и добавления в йогурт, овсянку или кашу. На фото показаны небольшие части продольных долек."
-      ],
       "points": [],
-      "warning": "Не выкладывайте большой липкий комок банана.",
-      "imageSpec": "Four small irregular pieces broken from longitudinal banana thirds, ridged flat faces, not intact round coin slices.",
-      "sourceParagraphs": [
-        386,
-        387
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/banana/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Кусочки или продольные части",
+      "summary": "Предлагайте небольшие кусочки банана. По навыкам можно продолжать продольные части или дать целый очищенный банан.",
+      "details": [
+        "Размер подбирайте так, чтобы ребёнок уверенно откусывал и жевал."
+      ],
+      "warning": "Наблюдайте за размером укусов.",
+      "referenceServingForms": [
+        "небольшие кусочки",
+        "продольные части",
+        "целый очищенный банан по навыкам"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "продольные части — текстовая альтернатива.",
+        "целый очищенный банан по навыкам — текстовая альтернатива."
+      ],
+      "sizeBasis": "Размер по навыкам, числовой нормы нет.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Кусочки по навыкам",
-      "summary": "Предлагайте маленькие части, продольные дольки или более крупную форму, с которой ребёнок уверенно справляется.",
-      "details": [
-        "Источник оставляет выбор между кусочками на один укус, продольными дольками и целым очищенным бананом. Удобный размер зависит от навыков и влияет на то, сколько ребёнок сможет съесть."
-      ],
       "points": [],
-      "warning": "Следите за захватом, откусыванием и склонностью набивать рот.",
-      "imageSpec": "Small ripe banana pieces from split thirds, one on sage child fork, no peel or thick round coin.",
-      "sourceParagraphs": [
-        388,
-        389
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/banana/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Учимся снимать кожуру",
+      "summary": "Предложите целый банан и покажите, как раскрывать кожуру и откусывать мякоть.",
+      "details": [
+        "Помогайте с кожурой по мере необходимости."
+      ],
+      "warning": "Кожуру не едят.",
+      "referenceServingForms": [
+        "целый банан с обучением очищению"
+      ],
+      "selectedImageForms": [
+        "целый банан с обучением очищению"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Целый плод, кожура раскрывается для еды.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Учимся чистить банан",
-      "summary": "По навыкам можно предложить банан более крупной формой и показать, как снимать кожуру.",
-      "details": [
-        "Источник предлагает вернуться к целому банану, если ребёнок справляется, и учить его очищать плод. Это также упражнение для рук; кожура не предназначена для еды."
-      ],
       "points": [],
-      "warning": "Помогайте с кожурой и показывайте небольшие укусы.",
-      "imageSpec": "One whole ripe banana partly peeled with peel folded fully away from edible end, suitable for learning to peel, no loose peel pieces.",
-      "sourceParagraphs": [
-        390,
-        391
-      ],
-      "panel": 3
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/banana/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
   "image": "assets/serving/p50-serving-v2.png",
@@ -106,17 +159,56 @@
   "imageColumns": 2,
   "imageRows": 2,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Продольные трети; маленькие части из третей; небольшие кусочки с вилкой; банан для обучения очищению. Круглых шайб нет."
-    ],
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Четыре этапа 6/9/12/18, продольные трети, размятая мякоть на ложке, небольшие части, обучение снятию кожуры.",
+    "report": "content/serving/reviews/2026-12-09-banana.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1024; рамка x39 y399.78125 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y399.78125 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
     "imageHash": "7ea4218a61e712643add25a49876dd6847fcab3cfa837a242d94bbfe0b56811b",
-    "checked": "2026-12-06"
+    "imageNotes": [
+      "Все панели просмотрены после источника: тёплый фон, правая ладонь слева, собственное изображение без подписей. Масштаб приблизительный, мягкость проверяют перед едой, клиническая проверка не проводилась.",
+      "v2 повторно просмотрена и сохранена: три естественные продольные части; отломленные небольшие части; кусочки с вилкой; целый банан с раскрываемой кожурой. 12 месяцев не потеряны из-за отсутствия отдельной панели исходной схемы. Примерная длина начальных частей около длины взрослого пальца или чуть больше; точного норматива источник не задаёт."
+    ],
+    "textHash": "911d8f07cc17934b8142c8ea3e49d14f98492de534110182471ddee0308649dd"
   },
   "imageWidth": 1024,
-  "imageHeight": 1536
+  "imageHeight": 1536,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/banana/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/3fb1e7c6-6dd3-40ad-bafa-f5220f03b585/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактически просмотрена схема: очищенная половина 6+, кружочки и небольшие части 9+, обучение очищению 18+. Этап 12 и продольные трети — из текста."
+  },
+  "blockedVariants": [],
+  "promptFiles": []
 }
