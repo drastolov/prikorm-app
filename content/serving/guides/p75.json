@@ -1,8 +1,8 @@
 {
   "productId": "p75",
   "productName": "Дыня",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "dynya.png",
@@ -23,110 +23,205 @@
       621
     ],
     "url": "https://solidstarts.com/foods/honeydew-melon/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Длинные плоские ломтики",
+      "summary": "Удалите семена и кожуру мягкой спелой дыни. Нарежьте мякоть длинными плоскими полумесяцами или прямоугольниками.",
+      "details": [
+        "Можно держать ломтик перед ребёнком, чтобы он сам взял его и поднёс ко рту. Даже спелая дыня требует усилий при жевании."
+      ],
+      "warning": "Шарики и крупные объёмные куски не предлагайте.",
+      "referenceServingForms": [
+        "длинные плоские полумесяцы",
+        "длинные плоские прямоугольники"
+      ],
+      "selectedImageForms": [
+        "длинные плоские полумесяцы"
+      ],
+      "omittedImageFormsWithReasons": [
+        "длинные плоские прямоугольники — текстовая альтернатива."
+      ],
+      "sizeBasis": "Длинная плоская форма для ладонного захвата; сантиметры не заданы.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Длинные плоские ломтики",
-      "summary": "Уберите семена и кожуру мягкой спелой дыни. Нарежьте мякоть длинными плоскими прямоугольниками или полумесяцами.",
-      "details": [
-        "Можно держать ломтик перед ребёнком, чтобы он сам взял его и поднёс ко рту. Даже спелую дыню бывает трудно жевать, поэтому небольшое съеденное количество нормально.",
-        "Не используйте шарики и крупные объёмные куски: плотная скользкая мякоть повышает риск удушья."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Two long flat pale green honeydew melon strips, seeds and rind removed, broad thin rectangles, not balls or cubes.",
-      "sourceParagraphs": [
-        609,
-        610
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/honeydew-melon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Плоские прямоугольники",
+      "summary": "Предлагайте мягкую мякоть без семян и кожуры плоскими прямоугольниками размером примерно с два сложенных пальца взрослого.",
+      "details": [
+        "Длинные плоские полумесяцы тоже подходят."
+      ],
+      "warning": "Избегайте шариков и крупных объёмных кусков.",
+      "referenceServingForms": [
+        "плоские прямоугольники",
+        "длинные плоские полумесяцы"
+      ],
+      "selectedImageForms": [
+        "плоские прямоугольники"
+      ],
+      "omittedImageFormsWithReasons": [
+        "длинные плоские полумесяцы — текстовая альтернатива."
+      ],
+      "sizeBasis": "Прямой ориентир текста: два сложенных пальца взрослого.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Плоские прямоугольники",
-      "summary": "Предлагайте мягкую мякоть без семян и кожуры плоскими ломтиками размером с два сложенных пальца взрослого.",
-      "details": [
-        "Подойдут и длинные плоские полумесяцы. Шарики и крупные объёмные куски по-прежнему не подходят."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Two flat rectangular honeydew melon strips, adult finger length and two adjacent fingers wide, no rind seeds round balls or chunky cubes.",
-      "sourceParagraphs": [
-        611,
-        612
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/honeydew-melon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Учимся откусывать мякоть",
+      "summary": "Продолжайте длинные плоские ломтики. Если ребёнок тщательно жуёт и понимает подсказки, можно предложить крупную дольку на корке.",
+      "details": [
+        "Перед нарезкой вымойте дыню и удалите семена. Покажите, как откусывать мякоть, не затрагивая корку; при необходимости придерживайте её."
+      ],
+      "warning": "Мякоть должна быть спелой и мягкой.",
+      "referenceServingForms": [
+        "длинные плоские ломтики без корки",
+        "крупная долька на корке при уверенном жевании и понимании подсказок"
+      ],
+      "selectedImageForms": [
+        "крупная долька на корке при уверенном жевании и понимании подсказок"
+      ],
+      "omittedImageFormsWithReasons": [
+        "длинные плоские ломтики без корки — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупная долька для откусывания; условие навыков сохранено.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Учимся откусывать",
-      "summary": "Продолжайте давать длинные плоские ломтики мягкой спелой дыни.",
-      "details": [
-        "При уверенном жевании и понимании подсказок в базе допускается крупная долька на кожуре. Перед нарезкой кожуру моют, семена удаляют; взрослый показывает, как откусывать только мякоть, и при необходимости придерживает корку. Для изображения выбран вариант без кожуры."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Two long flat ripe melon crescents with all rind and seeds removed, no thick blocks.",
-      "sourceParagraphs": [
-        613,
-        614
-      ],
-      "panel": 2
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/honeydew-melon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "24-months",
       "minMonths": 24,
+      "title": "Продолжаем плоскую подачу",
+      "summary": "Подавайте мягкую спелую дыню длинными плоскими ломтиками. Долька на корке подходит при уверенном откусывании и жевании.",
+      "details": [
+        "Показывайте, как откусить небольшую часть и тщательно прожевать. Удаляйте семена, мойте кожуру перед нарезкой."
+      ],
+      "warning": "Шарики и крупные объёмные куски не предлагайте.",
+      "referenceServingForms": [
+        "длинные плоские ломтики",
+        "крупная долька на корке при уверенных навыках"
+      ],
+      "selectedImageForms": [
+        "длинные плоские ломтики"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупная долька на корке при уверенных навыках — текстовая альтернатива."
+      ],
+      "sizeBasis": "Продолжение плоских ломтиков, без новой произвольной вилки.",
+      "id": "24-months",
       "maxMonths": null,
       "label": "24 мес.+",
-      "title": "По умению откусывать и жевать",
-      "summary": "Плоские ломтики остаются подходящими; новую форму выбирайте по навыкам, а не только по возрасту.",
-      "details": [
-        "Крупные готовые куски дыни могут оказаться размером со весь рот. В базе переход к ним связан с умением откусывать меньшую часть, переносить еду языком к коренным зубам, разжёвывать перед глотанием и при необходимости выплёвывать.",
-        "Показывайте откусывание и жевание своим примером. Не помещайте еду ребёнку в рот. Для карточки сохранены плоские ломтики."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Soft ripe melon in flat elongated slices without rind or seeds, one small thin portion beside sage child fork, no balls or thick chunks.",
-      "sourceParagraphs": [
-        615,
-        616,
-        617,
-        618,
-        619,
-        620,
-        621
-      ],
-      "panel": 3
+      "sourceAgeHeading": "24 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/honeydew-melon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p75-serving-v2.png",
+  "image": "assets/serving/p75-serving-v3.png",
   "imagePanels": 4,
   "imageColumns": 2,
   "imageRows": 2,
-  "editorialIssues": [
-    "Исходный раздел относится к медовой дыне; нельзя переносить мягкость на все сорта без проверки."
-  ],
-  "safetyOverrides": [],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": "Четыре возрастных панели: длинные плоские ломтики, прямоугольники, полумесяцы, ломтик с вилкой. Нет кожуры, семян, шариков и толстых кубиков.",
-    "imageHash": "e5a2dc0c819f2497daf39193fea5fe9e4964a57e89e311bd1690c96821a915ef",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Четыре этапа 6/9/18/24, сохранены плоские формы и условная подача на корке, исправлен масштаб старых длинных брусков.",
+    "report": "content/serving/reviews/2026-12-09-melon.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "18-months",
+        "24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "20-second delayed image: frame x39 y407.3671875 112x168 before/after, complete true naturalWidth1024 after loading; all 4 age panels and expanded text viewed.",
+      "failedImage": "404 image: frame x39 y407.3671875 112x168, readable fallback text, age text remains available.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "9a76bb09d59b0d58e8893e826ce797150101207d8dbda610eabe0f385b3bf2f1",
+    "imageNotes": "Четыре панели просмотрены в порядке верхний левый, верхний правый, нижний левый, нижний правый. Плоский очищенный полумесяц; прямоугольники примерно две ширины соседнего пальца; крупная долька на гладкой корке; плоские очищенные полумесяцы. Первые слишком широкие прямоугольники сужены, сетчатая корка исправлена на гладкую светлую honeydew. Вилка удалена. Толщина плоская, абсолютный размер не измерен.",
+    "textHash": "c7d67da3169499b8a53b1a481853cd814da2aa7f4939147c480aeb14efd333e6"
   },
   "imageWidth": 1024,
-  "imageHeight": 1536
+  "imageHeight": 1536,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/honeydew-melon/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/ca1746a1-10cb-41a1-80aa-a3712dea98ae/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактическая схема: 6 плоский полумесяц, 9 плоские прямоугольники, 18 дольки на корке. Четвёртый этап 24 описан текстом."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 24,
+      "variant": "Крупные объёмные готовые куски дыни по навыкам",
+      "reason": "NHS рекомендует дыню ломтиками, а не объёмными кусками. Сохранены длинные плоские формы.",
+      "evidence": [
+        "https://solidstarts.com/foods/honeydew-melon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p75-v3-melon.txt",
+    "content/serving/prompts/p75-v3-melon-correction.txt"
+  ]
 }

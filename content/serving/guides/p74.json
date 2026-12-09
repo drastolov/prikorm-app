@@ -1,8 +1,8 @@
 {
   "productId": "p74",
   "productName": "Ананас",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "ananas.png",
@@ -17,92 +17,171 @@
       606
     ],
     "url": "https://solidstarts.com/foods/pineapple/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Длинные плоские полоски",
+      "summary": "Удалите кожуру, глазки и жёсткую сердцевину. Нарежьте мягкую спелую мякоть длинными плоскими полосками размером примерно с два сложенных пальца взрослого.",
+      "details": [
+        "Ломтик должен легко поддаваться нажатию между большим и указательным пальцами. Подайте рядом натуральный йогурт или кокосовое молоко, чтобы смягчить ощущение кислоты.",
+        "Готовые кубики и консервированные кусочки мелко измельчайте. Мягкое консервированное кольцо можно предложить целиком: если оно распадается в руках, ребёнок может пробовать получившиеся мягкие части."
+      ],
+      "warning": "Плотную мякоть и жёсткую сердцевину не предлагайте.",
+      "referenceServingForms": [
+        "длинные плоские полоски мягкого ананаса",
+        "мелко измельчённые готовые кубики",
+        "целое мягкое консервированное кольцо"
+      ],
+      "selectedImageForms": [
+        "длинные плоские полоски мягкого ананаса"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мелко измельчённые готовые кубики — текстовая альтернатива.",
+        "целое мягкое консервированное кольцо — текстовая альтернатива."
+      ],
+      "sizeBasis": "Прямой ориентир текста: два сложенных пальца взрослого, без сантиметров.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Длинные плоские ломтики",
-      "summary": "Удалите кожуру и жёсткую сердцевину. Нарежьте мягкую спелую мякоть полосками размером примерно с два сложенных пальца взрослого.",
-      "details": [
-        "Ломтик должен поддаваться лёгкому нажатию между большим и указательным пальцами. Йогурт или кокосовое молоко могут смягчить ощущение кислоты и пощипывания.",
-        "Плотные кубики, в том числе консервированные, мелко измельчайте. В базе также описаны целые консервированные кольца, если они достаточно мягкие; они могут распадаться в руках — это не мешает самостоятельной еде."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Two long flat soft ripe pineapple strips, adult index finger long and two finger widths wide, all peel eyes and hard central core removed, no cubes.",
-      "sourceParagraphs": [
-        600,
-        601,
-        602
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pineapple/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие мягкие кусочки",
+      "summary": "Нарежьте мягкий спелый ананас небольшими кусочками для захвата двумя пальцами. Предлагайте отдельно или добавляйте в блюдо.",
+      "details": [
+        "Продолжайте проверять мягкость лёгким нажатием. Длинные плоские полоски тоже подходят."
+      ],
+      "warning": "Удаляйте кожуру, глазки и жёсткую сердцевину.",
+      "referenceServingForms": [
+        "небольшие мягкие кусочки отдельно или в блюде",
+        "длинные плоские полоски"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие кусочки отдельно или в блюде"
+      ],
+      "omittedImageFormsWithReasons": [
+        "длинные плоские полоски — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие кусочки по навыкам, численного норматива нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие небольшие кусочки",
-      "summary": "Дайте мягкую спелую мякоть маленькими кусочками отдельно или в блюде.",
-      "details": [
-        "Сохраняйте проверку лёгким нажатием. Если ребёнку удобнее крупная подача, можно продолжать предлагать длинные плоские ломтики без сердцевины."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four small soft ripe pineapple pieces no wider than fingertip, no skin eyes or central core.",
-      "sourceParagraphs": [
-        603,
-        604
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pineapple/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Кусочки и знакомство с вилкой",
+      "summary": "Продолжайте подавать небольшие мягкие кусочки. Можно предложить вилку для самостоятельных попыток.",
+      "details": [
+        "Ребёнок может чередовать прибор и руки; уверенное использование вилки развивается постепенно."
+      ],
+      "warning": "Проверяйте мягкость каждой порции.",
+      "referenceServingForms": [
+        "небольшие мягкие кусочки для рук или прибора"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие кусочки для рук или прибора"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Продолжение предыдущей формы, прибор не обязателен.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Кусочки и ложка",
-      "summary": "Продолжайте подавать мягкие кусочки, предложив детскую ложку.",
-      "details": [
-        "Чередовать руки и приборы нормально. Освоение приборов требует времени; уверенная работа вилкой у многих детей появляется ближе к трём годам."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of soft pineapple pieces with sage child spoon, no skin or core.",
-      "sourceParagraphs": [
-        605,
-        606
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pineapple/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p74-serving-v2.png",
+  "image": "assets/serving/p74-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
-  "editorialIssues": [
-    "Параграф 604 ошибочно говорит не слишком мягкий; следующая проверка подтверждает необходимость мягкости."
-  ],
-  "safetyOverrides": [
-    {
-      "original": "Сердцевина как прорезыватель с 6 месяцев.",
-      "decision": "Жёсткая сердцевина исключена из рекомендуемой подачи и изображения.",
-      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-    }
-  ],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": "Кожура и сердцевина отсутствуют; слева полоски примерно с два пальца, по центру небольшие мягкие кусочки, справа кусочки с ложкой.",
-    "imageHash": "95f95bc4d52d6a5e42ffef22c082c38e04bbd13af6a43981ee7b4f1755350612",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три этапа 6/9/12, удалены редакционные фразы и подмена вилки ложкой.",
+    "report": "content/serving/reviews/2026-12-09-pineapple.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "20-second delayed image: frame x39 y379.3671875 112x168 before/after, complete true naturalWidth1774 after loading; all 3 age panels and expanded text viewed.",
+      "failedImage": "404 image: frame x39 y379.3671875 112x168, readable fallback text, age text remains available.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "9cb572e9fbe1a5cfc4bab8c934f6450271502facee3483d086003f1c4da1b93c",
+    "imageNotes": "Три панели просмотрены. Длинные плоские очищенные полоски примерно две ширины пальца, небольшие кусочки около одной-полутора ширин пальца, затем кусочки с вилкой. Последняя миска с ложкой заменена на подтверждённый способ с вилкой. Сердцевина и кожура не показаны. Размер приблизительный, мягкость проверяется отдельно.",
+    "textHash": "548aabba561076800a72c6be9e3cd9dfa285e06f8d959e9f925d77f4fb3ebd74"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/pineapple/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/805eef8c-c10a-4f73-bc7d-49f97cf76b65/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена схема: 6 длинные плоские полоски/сердцевина, 9 небольшие кусочки, 12 кусочки с вилкой."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 6,
+      "variant": "Жёсткая сердцевина как пищевой прорезыватель, также продолжение с 9 месяцев",
+      "reason": "Solid Starts допускает до возможности откусить; NHS/CDC рекомендуют размягчать плотные фрукты. Опубликована мягкая мякоть без сердцевины.",
+      "evidence": [
+        "https://solidstarts.com/foods/pineapple/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p74-v3-pineapple.txt"
+  ]
 }

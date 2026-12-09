@@ -1,8 +1,8 @@
 {
   "productId": "p76",
   "productName": "Арбуз",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "arbuz.png",
@@ -18,93 +18,189 @@
       632
     ],
     "url": "https://solidstarts.com/foods/watermelon/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Прямоугольные ломтики",
+      "summary": "Удалите кожуру и все косточки. Нарежьте мякоть прямоугольниками шириной примерно с два сложенных пальца взрослого и толщиной с один палец.",
+      "details": [
+        "Ломтик должен держать форму, не сгибаясь и не распадаясь от собственного веса. Арбуз сочетает мякоть и много сока; освоение такой консистенции требует практики."
+      ],
+      "warning": "Проверьте, что косточек не осталось.",
+      "referenceServingForms": [
+        "прямоугольные ломтики без корки и косточек"
+      ],
+      "selectedImageForms": [
+        "прямоугольные ломтики без корки и косточек"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Ширина два пальца, толщина один палец — прямой ориентир текста.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Прямоугольные ломтики мякоти",
-      "summary": "Уберите кожуру и все косточки. Сделайте ломтик примерно с два сложенных пальца взрослого и толщиной с один палец.",
-      "details": [
-        "Он должен держать форму, а не ломаться от собственного веса. Арбуз сочетает мякоть и много жидкости: ребёнку требуется время, чтобы освоить такую консистенцию. Кашель или рвотный рефлекс могут возникать, но требуют внимания к состоянию ребёнка."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Two seedless red watermelon rectangular batons, two adult finger widths across and finger length, all rind removed, not large cubes or balls.",
-      "sourceParagraphs": [
-        625,
-        626,
-        627,
-        628
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/watermelon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Палочки или небольшие ломтики",
+      "summary": "Продолжайте прямоугольные палочки прежнего размера или нарежьте мякоть небольшими плоскими ломтиками для захвата пальцами.",
+      "details": [
+        "Всегда удаляйте косточки. Выбирайте подачу, которую ребёнку удобно брать и пережёвывать."
+      ],
+      "warning": "Не оставляйте крупные объёмные куски.",
+      "referenceServingForms": [
+        "прямоугольные палочки",
+        "небольшие плоские кусочки мякоти"
+      ],
+      "selectedImageForms": [
+        "небольшие плоские кусочки мякоти"
+      ],
+      "omittedImageFormsWithReasons": [
+        "прямоугольные палочки — текстовая альтернатива."
+      ],
+      "sizeBasis": "Маленькие кусочки сохранены, плоская геометрия согласована с NHS.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Палочки или небольшие кусочки",
-      "summary": "Предлагайте мякоть без косточек палочками прежнего размера либо небольшими кусочками.",
-      "details": [
-        "Если ребёнок откусил много, дайте ему возможность самостоятельно выплюнуть еду; не доставайте её пальцами вслепую. Подбирайте размер по его навыкам."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four small soft seedless watermelon pieces about fingertip width, no rind black seeds balls or huge chunks.",
-      "sourceParagraphs": [
-        629,
-        630
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/watermelon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "15-months",
       "minMonths": 15,
+      "title": "Треугольная долька или ломтики",
+      "summary": "Предлагайте небольшие ломтики мякоти либо треугольную дольку на корке для откусывания. Удалите все косточки.",
+      "details": [
+        "Если ребёнок откусывает крупные части корки, уберите её и продолжайте очищенную мякоть."
+      ],
+      "warning": "Следите, чтобы ребёнок не откусывал корку.",
+      "referenceServingForms": [
+        "небольшие кусочки мякоти",
+        "треугольная долька на корке"
+      ],
+      "selectedImageForms": [
+        "треугольная долька на корке"
+      ],
+      "omittedImageFormsWithReasons": [
+        "небольшие кусочки мякоти — текстовая альтернатива."
+      ],
+      "sizeBasis": "Долька для откусывания, не кусок целиком в рот; точных сантиметров нет.",
+      "id": "15-months",
       "maxMonths": null,
       "label": "15 мес.+",
-      "title": "Мякоть удобными кусочками",
-      "summary": "Продолжайте давать небольшие кусочки без косточек и кожуры.",
-      "details": [
-        "В базе есть вариант треугольной дольки на корке; если ребёнок может откусить от корки крупный кусок, её убирают. В карточке показана очищенная мякоть.",
-        "Из арбузного пюре в исходнике предложено делать замороженное лакомство; точный вид формы в документе утрачен, поэтому это не включено в иллюстрацию."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Three small soft seedless watermelon pieces, one on sage child fork, no rind or seeds.",
-      "sourceParagraphs": [
-        631,
-        632
-      ],
-      "panel": 2
+      "sourceAgeHeading": "15 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/watermelon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p76-serving-v2.png",
+  "image": "assets/serving/p76-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
-  "editorialIssues": [
-    "Параграф 632 содержит утраченную ссылку на форму замороженного лакомства; не восстановлена догадкой."
-  ],
-  "safetyOverrides": [
-    {
-      "original": "Арбузная корка как прорезыватель и утверждение, что её можно без опасений грызть.",
-      "decision": "Для подачи выбрана очищенная мякоть; кусочки жёсткой корки исключены.",
-      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-    }
-  ],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": "Полоски арбуза без корки и косточек; маленькие кусочки в следующих панелях, вилка в последней. Масштаб оценён относительно руки.",
-    "imageHash": "95ce46891c0bb451563d93eefe8c3dc4a49eb5cf73fe61b921c0b13cd5bcda2d",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три этапа 6/9/15. Сохранены размеры пальцами и поздняя долька на корке с условием прекращения при откусывании корки.",
+    "report": "content/serving/reviews/2026-12-09-watermelon.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "15-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "20-second delayed image: frame x39 y368.515625 112x168 before/after, complete true naturalWidth1774 after loading; all 3 age panels and expanded text viewed.",
+      "failedImage": "404 image: frame x39 y368.515625 112x168, readable fallback text, age text remains available.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "6a2fe871ba4f0bc302bf4fb019075b043bdb18d06936b65136ba5079db8323f1",
+    "imageNotes": "Три панели просмотрены: очищенные прямоугольные ломтики, маленькие плоские кусочки, треугольная долька на корке. Первые итерации отклонены за повторяющуюся искусственную фактуру; пересоздано по просмотренной фактической схеме и отдельному стилевому референсу. У прямоугольников ширина около двух соседних пальцев, небольшие кусочки около одной-полутора ширин, поздняя долька шире ладони для откусывания. Косточек не видно. Мягкость физически не проверялась.",
+    "textHash": "d3c3bb9f05c460f6143a2e8fc80e54cb8131dea351338076c88a6fa834fab4ba"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/watermelon/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/d0520751-cc6a-4cf0-9694-a412f941fd88/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Схема просмотрена: 6 корка и прямоугольник мякоти, 9 небольшие кусочки, 15 треугольная долька на корке."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 6,
+      "variant": "Жёсткая корка как пищевой прорезыватель, продолжение с 9 месяцев",
+      "reason": "Общие рекомендации NHS/CDC предлагают мягкие подготовленные плоды; оставлена мякоть. Поздняя долька держится за корку, а не предлагается как самостоятельная еда.",
+      "evidence": [
+        "https://solidstarts.com/foods/watermelon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    },
+    {
+      "status": "blocked-source-conflict",
+      "age": 9,
+      "variant": "Объёмные кубики мякоти",
+      "reason": "NHS рекомендует дынные плоды ломтиками, а не объёмными кусками. Небольшие порции нарезаны плоско.",
+      "evidence": [
+        "https://solidstarts.com/foods/watermelon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "status": "pending-visual-reference",
+      "age": 15,
+      "variant": "Замороженное арбузное пюре или долька на палочке",
+      "reason": "Полный текст содержит вариант со ссылкой на popsicles. Конкретная форма замороженной подачи и отдельное руководство ещё не проверены; не добавлено как произвольная иллюстрация.",
+      "evidence": [
+        "https://solidstarts.com/foods/watermelon/"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p76-v3-watermelon.txt",
+    "content/serving/prompts/p76-v3-watermelon-correction.txt",
+    "content/serving/prompts/p76-v3-watermelon-source-reference.txt"
+  ]
 }

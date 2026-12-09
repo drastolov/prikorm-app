@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-09T20:08:40.194Z",
+  "checkedAt": "2026-12-09T20:33:36.682Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
     "guides": 172,
     "images": 85,
     "runtimeGuides": 155,
-    "runtimeImages": 79,
+    "runtimeImages": 80,
     "reviewedForPreview": 0,
-    "readyForApp": 75,
+    "readyForApp": 80,
     "missingGuides": 17,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 25,
-    "readerCopyFindings": 33
+    "readerCopyProducts": 24,
+    "readerCopyFindings": 31
   },
   "products": [
     {
@@ -1084,13 +1084,13 @@
     {
       "id": "p74",
       "name": "Ананас",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p74-serving-v2.png",
+      "image": "assets/serving/p74-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -1099,14 +1099,14 @@
     {
       "id": "p75",
       "name": "Дыня",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "18 мес.+",
         "24 мес.+"
       ],
-      "image": "assets/serving/p75-serving-v2.png",
+      "image": "assets/serving/p75-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -1115,31 +1115,28 @@
     {
       "id": "p76",
       "name": "Арбуз",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "15 мес.+"
       ],
-      "image": "assets/serving/p76-serving-v2.png",
+      "image": "assets/serving/p76-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "15-months.details.0",
-        "15-months.details.1"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p77",
       "name": "Хурма",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "18 мес.+"
       ],
-      "image": "assets/serving/p77-serving-v2.png",
+      "image": "assets/serving/p77-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -1148,15 +1145,15 @@
     {
       "id": "p78",
       "name": "Гранат",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p78-serving-v2.png",
+      "image": "assets/serving/p78-serving-v3.png",
       "runtime": true,
-      "runtimeMatchesEditorial": false,
+      "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
       "technicalIssues": []
     },

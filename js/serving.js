@@ -13386,8 +13386,8 @@ export const SERVING_GUIDES = {
   "p74": {
     "productId": "p74",
     "productName": "Ананас",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "ananas.png",
@@ -13402,100 +13402,179 @@ export const SERVING_GUIDES = {
         606
       ],
       "url": "https://solidstarts.com/foods/pineapple/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Длинные плоские полоски",
+        "summary": "Удалите кожуру, глазки и жёсткую сердцевину. Нарежьте мягкую спелую мякоть длинными плоскими полосками размером примерно с два сложенных пальца взрослого.",
+        "details": [
+          "Ломтик должен легко поддаваться нажатию между большим и указательным пальцами. Подайте рядом натуральный йогурт или кокосовое молоко, чтобы смягчить ощущение кислоты.",
+          "Готовые кубики и консервированные кусочки мелко измельчайте. Мягкое консервированное кольцо можно предложить целиком: если оно распадается в руках, ребёнок может пробовать получившиеся мягкие части."
+        ],
+        "warning": "Плотную мякоть и жёсткую сердцевину не предлагайте.",
+        "referenceServingForms": [
+          "длинные плоские полоски мягкого ананаса",
+          "мелко измельчённые готовые кубики",
+          "целое мягкое консервированное кольцо"
+        ],
+        "selectedImageForms": [
+          "длинные плоские полоски мягкого ананаса"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко измельчённые готовые кубики — текстовая альтернатива.",
+          "целое мягкое консервированное кольцо — текстовая альтернатива."
+        ],
+        "sizeBasis": "Прямой ориентир текста: два сложенных пальца взрослого, без сантиметров.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Длинные плоские ломтики",
-        "summary": "Удалите кожуру и жёсткую сердцевину. Нарежьте мягкую спелую мякоть полосками размером примерно с два сложенных пальца взрослого.",
-        "details": [
-          "Ломтик должен поддаваться лёгкому нажатию между большим и указательным пальцами. Йогурт или кокосовое молоко могут смягчить ощущение кислоты и пощипывания.",
-          "Плотные кубики, в том числе консервированные, мелко измельчайте. В базе также описаны целые консервированные кольца, если они достаточно мягкие; они могут распадаться в руках — это не мешает самостоятельной еде."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Two long flat soft ripe pineapple strips, adult index finger long and two finger widths wide, all peel eyes and hard central core removed, no cubes.",
-        "sourceParagraphs": [
-          600,
-          601,
-          602
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pineapple/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие мягкие кусочки",
+        "summary": "Нарежьте мягкий спелый ананас небольшими кусочками для захвата двумя пальцами. Предлагайте отдельно или добавляйте в блюдо.",
+        "details": [
+          "Продолжайте проверять мягкость лёгким нажатием. Длинные плоские полоски тоже подходят."
+        ],
+        "warning": "Удаляйте кожуру, глазки и жёсткую сердцевину.",
+        "referenceServingForms": [
+          "небольшие мягкие кусочки отдельно или в блюде",
+          "длинные плоские полоски"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие кусочки отдельно или в блюде"
+        ],
+        "omittedImageFormsWithReasons": [
+          "длинные плоские полоски — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие кусочки по навыкам, численного норматива нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие небольшие кусочки",
-        "summary": "Дайте мягкую спелую мякоть маленькими кусочками отдельно или в блюде.",
-        "details": [
-          "Сохраняйте проверку лёгким нажатием. Если ребёнку удобнее крупная подача, можно продолжать предлагать длинные плоские ломтики без сердцевины."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four small soft ripe pineapple pieces no wider than fingertip, no skin eyes or central core.",
-        "sourceParagraphs": [
-          603,
-          604
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pineapple/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Кусочки и знакомство с вилкой",
+        "summary": "Продолжайте подавать небольшие мягкие кусочки. Можно предложить вилку для самостоятельных попыток.",
+        "details": [
+          "Ребёнок может чередовать прибор и руки; уверенное использование вилки развивается постепенно."
+        ],
+        "warning": "Проверяйте мягкость каждой порции.",
+        "referenceServingForms": [
+          "небольшие мягкие кусочки для рук или прибора"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие кусочки для рук или прибора"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Продолжение предыдущей формы, прибор не обязателен.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Кусочки и ложка",
-        "summary": "Продолжайте подавать мягкие кусочки, предложив детскую ложку.",
-        "details": [
-          "Чередовать руки и приборы нормально. Освоение приборов требует времени; уверенная работа вилкой у многих детей появляется ближе к трём годам."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of soft pineapple pieces with sage child spoon, no skin or core.",
-        "sourceParagraphs": [
-          605,
-          606
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pineapple/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p74-serving-v2.png",
+    "image": "assets/serving/p74-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "Параграф 604 ошибочно говорит не слишком мягкий; следующая проверка подтверждает необходимость мягкости."
-    ],
-    "safetyOverrides": [
-      {
-        "original": "Сердцевина как прорезыватель с 6 месяцев.",
-        "decision": "Жёсткая сердцевина исключена из рекомендуемой подачи и изображения.",
-        "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-      }
-    ],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": "Кожура и сердцевина отсутствуют; слева полоски примерно с два пальца, по центру небольшие мягкие кусочки, справа кусочки с ложкой.",
-      "imageHash": "95f95bc4d52d6a5e42ffef22c082c38e04bbd13af6a43981ee7b4f1755350612",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/12, удалены редакционные фразы и подмена вилки ложкой.",
+      "report": "content/serving/reviews/2026-12-09-pineapple.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20-second delayed image: frame x39 y379.3671875 112x168 before/after, complete true naturalWidth1774 after loading; all 3 age panels and expanded text viewed.",
+        "failedImage": "404 image: frame x39 y379.3671875 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "9cb572e9fbe1a5cfc4bab8c934f6450271502facee3483d086003f1c4da1b93c",
+      "imageNotes": "Три панели просмотрены. Длинные плоские очищенные полоски примерно две ширины пальца, небольшие кусочки около одной-полутора ширин пальца, затем кусочки с вилкой. Последняя миска с ложкой заменена на подтверждённый способ с вилкой. Сердцевина и кожура не показаны. Размер приблизительный, мягкость проверяется отдельно.",
+      "textHash": "548aabba561076800a72c6be9e3cd9dfa285e06f8d959e9f925d77f4fb3ebd74"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/pineapple/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/805eef8c-c10a-4f73-bc7d-49f97cf76b65/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема: 6 длинные плоские полоски/сердцевина, 9 небольшие кусочки, 12 кусочки с вилкой."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 6,
+        "variant": "Жёсткая сердцевина как пищевой прорезыватель, также продолжение с 9 месяцев",
+        "reason": "Solid Starts допускает до возможности откусить; NHS/CDC рекомендуют размягчать плотные фрукты. Опубликована мягкая мякоть без сердцевины.",
+        "evidence": [
+          "https://solidstarts.com/foods/pineapple/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p74-v3-pineapple.txt"
+    ]
   },
   "p75": {
     "productId": "p75",
     "productName": "Дыня",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "dynya.png",
@@ -13516,118 +13595,213 @@ export const SERVING_GUIDES = {
         621
       ],
       "url": "https://solidstarts.com/foods/honeydew-melon/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Длинные плоские ломтики",
+        "summary": "Удалите семена и кожуру мягкой спелой дыни. Нарежьте мякоть длинными плоскими полумесяцами или прямоугольниками.",
+        "details": [
+          "Можно держать ломтик перед ребёнком, чтобы он сам взял его и поднёс ко рту. Даже спелая дыня требует усилий при жевании."
+        ],
+        "warning": "Шарики и крупные объёмные куски не предлагайте.",
+        "referenceServingForms": [
+          "длинные плоские полумесяцы",
+          "длинные плоские прямоугольники"
+        ],
+        "selectedImageForms": [
+          "длинные плоские полумесяцы"
+        ],
+        "omittedImageFormsWithReasons": [
+          "длинные плоские прямоугольники — текстовая альтернатива."
+        ],
+        "sizeBasis": "Длинная плоская форма для ладонного захвата; сантиметры не заданы.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Длинные плоские ломтики",
-        "summary": "Уберите семена и кожуру мягкой спелой дыни. Нарежьте мякоть длинными плоскими прямоугольниками или полумесяцами.",
-        "details": [
-          "Можно держать ломтик перед ребёнком, чтобы он сам взял его и поднёс ко рту. Даже спелую дыню бывает трудно жевать, поэтому небольшое съеденное количество нормально.",
-          "Не используйте шарики и крупные объёмные куски: плотная скользкая мякоть повышает риск удушья."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Two long flat pale green honeydew melon strips, seeds and rind removed, broad thin rectangles, not balls or cubes.",
-        "sourceParagraphs": [
-          609,
-          610
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/honeydew-melon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Плоские прямоугольники",
+        "summary": "Предлагайте мягкую мякоть без семян и кожуры плоскими прямоугольниками размером примерно с два сложенных пальца взрослого.",
+        "details": [
+          "Длинные плоские полумесяцы тоже подходят."
+        ],
+        "warning": "Избегайте шариков и крупных объёмных кусков.",
+        "referenceServingForms": [
+          "плоские прямоугольники",
+          "длинные плоские полумесяцы"
+        ],
+        "selectedImageForms": [
+          "плоские прямоугольники"
+        ],
+        "omittedImageFormsWithReasons": [
+          "длинные плоские полумесяцы — текстовая альтернатива."
+        ],
+        "sizeBasis": "Прямой ориентир текста: два сложенных пальца взрослого.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Плоские прямоугольники",
-        "summary": "Предлагайте мягкую мякоть без семян и кожуры плоскими ломтиками размером с два сложенных пальца взрослого.",
-        "details": [
-          "Подойдут и длинные плоские полумесяцы. Шарики и крупные объёмные куски по-прежнему не подходят."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Two flat rectangular honeydew melon strips, adult finger length and two adjacent fingers wide, no rind seeds round balls or chunky cubes.",
-        "sourceParagraphs": [
-          611,
-          612
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/honeydew-melon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Учимся откусывать мякоть",
+        "summary": "Продолжайте длинные плоские ломтики. Если ребёнок тщательно жуёт и понимает подсказки, можно предложить крупную дольку на корке.",
+        "details": [
+          "Перед нарезкой вымойте дыню и удалите семена. Покажите, как откусывать мякоть, не затрагивая корку; при необходимости придерживайте её."
+        ],
+        "warning": "Мякоть должна быть спелой и мягкой.",
+        "referenceServingForms": [
+          "длинные плоские ломтики без корки",
+          "крупная долька на корке при уверенном жевании и понимании подсказок"
+        ],
+        "selectedImageForms": [
+          "крупная долька на корке при уверенном жевании и понимании подсказок"
+        ],
+        "omittedImageFormsWithReasons": [
+          "длинные плоские ломтики без корки — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупная долька для откусывания; условие навыков сохранено.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Учимся откусывать",
-        "summary": "Продолжайте давать длинные плоские ломтики мягкой спелой дыни.",
-        "details": [
-          "При уверенном жевании и понимании подсказок в базе допускается крупная долька на кожуре. Перед нарезкой кожуру моют, семена удаляют; взрослый показывает, как откусывать только мякоть, и при необходимости придерживает корку. Для изображения выбран вариант без кожуры."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Two long flat ripe melon crescents with all rind and seeds removed, no thick blocks.",
-        "sourceParagraphs": [
-          613,
-          614
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/honeydew-melon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "24-months",
         "minMonths": 24,
+        "title": "Продолжаем плоскую подачу",
+        "summary": "Подавайте мягкую спелую дыню длинными плоскими ломтиками. Долька на корке подходит при уверенном откусывании и жевании.",
+        "details": [
+          "Показывайте, как откусить небольшую часть и тщательно прожевать. Удаляйте семена, мойте кожуру перед нарезкой."
+        ],
+        "warning": "Шарики и крупные объёмные куски не предлагайте.",
+        "referenceServingForms": [
+          "длинные плоские ломтики",
+          "крупная долька на корке при уверенных навыках"
+        ],
+        "selectedImageForms": [
+          "длинные плоские ломтики"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупная долька на корке при уверенных навыках — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжение плоских ломтиков, без новой произвольной вилки.",
+        "id": "24-months",
         "maxMonths": null,
         "label": "24 мес.+",
-        "title": "По умению откусывать и жевать",
-        "summary": "Плоские ломтики остаются подходящими; новую форму выбирайте по навыкам, а не только по возрасту.",
-        "details": [
-          "Крупные готовые куски дыни могут оказаться размером со весь рот. В базе переход к ним связан с умением откусывать меньшую часть, переносить еду языком к коренным зубам, разжёвывать перед глотанием и при необходимости выплёвывать.",
-          "Показывайте откусывание и жевание своим примером. Не помещайте еду ребёнку в рот. Для карточки сохранены плоские ломтики."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Soft ripe melon in flat elongated slices without rind or seeds, one small thin portion beside sage child fork, no balls or thick chunks.",
-        "sourceParagraphs": [
-          615,
-          616,
-          617,
-          618,
-          619,
-          620,
-          621
-        ],
-        "panel": 3
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/honeydew-melon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p75-serving-v2.png",
+    "image": "assets/serving/p75-serving-v3.png",
     "imagePanels": 4,
     "imageColumns": 2,
     "imageRows": 2,
-    "editorialIssues": [
-      "Исходный раздел относится к медовой дыне; нельзя переносить мягкость на все сорта без проверки."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": "Четыре возрастных панели: длинные плоские ломтики, прямоугольники, полумесяцы, ломтик с вилкой. Нет кожуры, семян, шариков и толстых кубиков.",
-      "imageHash": "e5a2dc0c819f2497daf39193fea5fe9e4964a57e89e311bd1690c96821a915ef",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Четыре этапа 6/9/18/24, сохранены плоские формы и условная подача на корке, исправлен масштаб старых длинных брусков.",
+      "report": "content/serving/reviews/2026-12-09-melon.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months",
+          "24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "20-second delayed image: frame x39 y407.3671875 112x168 before/after, complete true naturalWidth1024 after loading; all 4 age panels and expanded text viewed.",
+        "failedImage": "404 image: frame x39 y407.3671875 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "9a76bb09d59b0d58e8893e826ce797150101207d8dbda610eabe0f385b3bf2f1",
+      "imageNotes": "Четыре панели просмотрены в порядке верхний левый, верхний правый, нижний левый, нижний правый. Плоский очищенный полумесяц; прямоугольники примерно две ширины соседнего пальца; крупная долька на гладкой корке; плоские очищенные полумесяцы. Первые слишком широкие прямоугольники сужены, сетчатая корка исправлена на гладкую светлую honeydew. Вилка удалена. Толщина плоская, абсолютный размер не измерен.",
+      "textHash": "c7d67da3169499b8a53b1a481853cd814da2aa7f4939147c480aeb14efd333e6"
     },
     "imageWidth": 1024,
-    "imageHeight": 1536
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/honeydew-melon/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/ca1746a1-10cb-41a1-80aa-a3712dea98ae/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактическая схема: 6 плоский полумесяц, 9 плоские прямоугольники, 18 дольки на корке. Четвёртый этап 24 описан текстом."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 24,
+        "variant": "Крупные объёмные готовые куски дыни по навыкам",
+        "reason": "NHS рекомендует дыню ломтиками, а не объёмными кусками. Сохранены длинные плоские формы.",
+        "evidence": [
+          "https://solidstarts.com/foods/honeydew-melon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p75-v3-melon.txt",
+      "content/serving/prompts/p75-v3-melon-correction.txt"
+    ]
   },
   "p76": {
     "productId": "p76",
     "productName": "Арбуз",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "arbuz.png",
@@ -13643,101 +13817,197 @@ export const SERVING_GUIDES = {
         632
       ],
       "url": "https://solidstarts.com/foods/watermelon/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Прямоугольные ломтики",
+        "summary": "Удалите кожуру и все косточки. Нарежьте мякоть прямоугольниками шириной примерно с два сложенных пальца взрослого и толщиной с один палец.",
+        "details": [
+          "Ломтик должен держать форму, не сгибаясь и не распадаясь от собственного веса. Арбуз сочетает мякоть и много сока; освоение такой консистенции требует практики."
+        ],
+        "warning": "Проверьте, что косточек не осталось.",
+        "referenceServingForms": [
+          "прямоугольные ломтики без корки и косточек"
+        ],
+        "selectedImageForms": [
+          "прямоугольные ломтики без корки и косточек"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Ширина два пальца, толщина один палец — прямой ориентир текста.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Прямоугольные ломтики мякоти",
-        "summary": "Уберите кожуру и все косточки. Сделайте ломтик примерно с два сложенных пальца взрослого и толщиной с один палец.",
-        "details": [
-          "Он должен держать форму, а не ломаться от собственного веса. Арбуз сочетает мякоть и много жидкости: ребёнку требуется время, чтобы освоить такую консистенцию. Кашель или рвотный рефлекс могут возникать, но требуют внимания к состоянию ребёнка."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Two seedless red watermelon rectangular batons, two adult finger widths across and finger length, all rind removed, not large cubes or balls.",
-        "sourceParagraphs": [
-          625,
-          626,
-          627,
-          628
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/watermelon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Палочки или небольшие ломтики",
+        "summary": "Продолжайте прямоугольные палочки прежнего размера или нарежьте мякоть небольшими плоскими ломтиками для захвата пальцами.",
+        "details": [
+          "Всегда удаляйте косточки. Выбирайте подачу, которую ребёнку удобно брать и пережёвывать."
+        ],
+        "warning": "Не оставляйте крупные объёмные куски.",
+        "referenceServingForms": [
+          "прямоугольные палочки",
+          "небольшие плоские кусочки мякоти"
+        ],
+        "selectedImageForms": [
+          "небольшие плоские кусочки мякоти"
+        ],
+        "omittedImageFormsWithReasons": [
+          "прямоугольные палочки — текстовая альтернатива."
+        ],
+        "sizeBasis": "Маленькие кусочки сохранены, плоская геометрия согласована с NHS.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Палочки или небольшие кусочки",
-        "summary": "Предлагайте мякоть без косточек палочками прежнего размера либо небольшими кусочками.",
-        "details": [
-          "Если ребёнок откусил много, дайте ему возможность самостоятельно выплюнуть еду; не доставайте её пальцами вслепую. Подбирайте размер по его навыкам."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four small soft seedless watermelon pieces about fingertip width, no rind black seeds balls or huge chunks.",
-        "sourceParagraphs": [
-          629,
-          630
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/watermelon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "15-months",
         "minMonths": 15,
+        "title": "Треугольная долька или ломтики",
+        "summary": "Предлагайте небольшие ломтики мякоти либо треугольную дольку на корке для откусывания. Удалите все косточки.",
+        "details": [
+          "Если ребёнок откусывает крупные части корки, уберите её и продолжайте очищенную мякоть."
+        ],
+        "warning": "Следите, чтобы ребёнок не откусывал корку.",
+        "referenceServingForms": [
+          "небольшие кусочки мякоти",
+          "треугольная долька на корке"
+        ],
+        "selectedImageForms": [
+          "треугольная долька на корке"
+        ],
+        "omittedImageFormsWithReasons": [
+          "небольшие кусочки мякоти — текстовая альтернатива."
+        ],
+        "sizeBasis": "Долька для откусывания, не кусок целиком в рот; точных сантиметров нет.",
+        "id": "15-months",
         "maxMonths": null,
         "label": "15 мес.+",
-        "title": "Мякоть удобными кусочками",
-        "summary": "Продолжайте давать небольшие кусочки без косточек и кожуры.",
-        "details": [
-          "В базе есть вариант треугольной дольки на корке; если ребёнок может откусить от корки крупный кусок, её убирают. В карточке показана очищенная мякоть.",
-          "Из арбузного пюре в исходнике предложено делать замороженное лакомство; точный вид формы в документе утрачен, поэтому это не включено в иллюстрацию."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Three small soft seedless watermelon pieces, one on sage child fork, no rind or seeds.",
-        "sourceParagraphs": [
-          631,
-          632
-        ],
-        "panel": 2
+        "sourceAgeHeading": "15 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/watermelon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p76-serving-v2.png",
+    "image": "assets/serving/p76-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "Параграф 632 содержит утраченную ссылку на форму замороженного лакомства; не восстановлена догадкой."
-    ],
-    "safetyOverrides": [
-      {
-        "original": "Арбузная корка как прорезыватель и утверждение, что её можно без опасений грызть.",
-        "decision": "Для подачи выбрана очищенная мякоть; кусочки жёсткой корки исключены.",
-        "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-      }
-    ],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": "Полоски арбуза без корки и косточек; маленькие кусочки в следующих панелях, вилка в последней. Масштаб оценён относительно руки.",
-      "imageHash": "95ce46891c0bb451563d93eefe8c3dc4a49eb5cf73fe61b921c0b13cd5bcda2d",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/15. Сохранены размеры пальцами и поздняя долька на корке с условием прекращения при откусывании корки.",
+      "report": "content/serving/reviews/2026-12-09-watermelon.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "15-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20-second delayed image: frame x39 y368.515625 112x168 before/after, complete true naturalWidth1774 after loading; all 3 age panels and expanded text viewed.",
+        "failedImage": "404 image: frame x39 y368.515625 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "6a2fe871ba4f0bc302bf4fb019075b043bdb18d06936b65136ba5079db8323f1",
+      "imageNotes": "Три панели просмотрены: очищенные прямоугольные ломтики, маленькие плоские кусочки, треугольная долька на корке. Первые итерации отклонены за повторяющуюся искусственную фактуру; пересоздано по просмотренной фактической схеме и отдельному стилевому референсу. У прямоугольников ширина около двух соседних пальцев, небольшие кусочки около одной-полутора ширин, поздняя долька шире ладони для откусывания. Косточек не видно. Мягкость физически не проверялась.",
+      "textHash": "d3c3bb9f05c460f6143a2e8fc80e54cb8131dea351338076c88a6fa834fab4ba"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/watermelon/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/d0520751-cc6a-4cf0-9694-a412f941fd88/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Схема просмотрена: 6 корка и прямоугольник мякоти, 9 небольшие кусочки, 15 треугольная долька на корке."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 6,
+        "variant": "Жёсткая корка как пищевой прорезыватель, продолжение с 9 месяцев",
+        "reason": "Общие рекомендации NHS/CDC предлагают мягкие подготовленные плоды; оставлена мякоть. Поздняя долька держится за корку, а не предлагается как самостоятельная еда.",
+        "evidence": [
+          "https://solidstarts.com/foods/watermelon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "status": "blocked-source-conflict",
+        "age": 9,
+        "variant": "Объёмные кубики мякоти",
+        "reason": "NHS рекомендует дынные плоды ломтиками, а не объёмными кусками. Небольшие порции нарезаны плоско.",
+        "evidence": [
+          "https://solidstarts.com/foods/watermelon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "status": "pending-visual-reference",
+        "age": 15,
+        "variant": "Замороженное арбузное пюре или долька на палочке",
+        "reason": "Полный текст содержит вариант со ссылкой на popsicles. Конкретная форма замороженной подачи и отдельное руководство ещё не проверены; не добавлено как произвольная иллюстрация.",
+        "evidence": [
+          "https://solidstarts.com/foods/watermelon/"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p76-v3-watermelon.txt",
+      "content/serving/prompts/p76-v3-watermelon-correction.txt",
+      "content/serving/prompts/p76-v3-watermelon-source-reference.txt"
+    ]
   },
   "p77": {
     "productId": "p77",
     "productName": "Хурма",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "khurma.png",
@@ -13751,96 +14021,187 @@ export const SERVING_GUIDES = {
         640
       ],
       "url": "https://solidstarts.com/foods/persimmon/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мякоть или крупная мягкая долька",
+        "summary": "Сердцевидную хачия дождитесь кремовой спелости. Разрежьте, удалите косточки и выложите мякоть в миску для рук или заранее наполненной ложки.",
+        "details": [
+          "Фуйю оставьте дозревать, пока она легко не разминается при лёгком нажатии; предложите крупную мягкую дольку без косточек. Половинки можно приготовить до мягкости, проверить вилкой и подать кусочком либо размять в соус."
+        ],
+        "warning": "Твёрдая хурма не подходит, даже если выглядит спелой.",
+        "referenceServingForms": [
+          "кремовая мякоть хачия в миске",
+          "крупная мягкая долька фуйю",
+          "приготовленные до мягкости половинки",
+          "размятая хурма в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "кремовая мякоть хачия в миске",
+          "крупная мягкая долька фуйю"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные до мягкости половинки — текстовая альтернатива.",
+          "размятая хурма в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупная долька для ладонного захвата; мягкость проверяется отдельно.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Очень мягкая мякоть",
-        "summary": "Хурму хачия дождитесь кремовой спелости, разрежьте и выньте мякоть из кожицы в миску.",
-        "details": [
-          "Более плотную фуйю тоже доведите до состояния, когда она легко разминается пальцами. Можно дать крупный мягкий кусок без косточек либо приготовить половинки до мягкости, проверяемой вилкой. Размятая хурма подходит для добавления в другие мягкие блюда."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of very ripe custard-soft orange persimmon pulp, sage spoon, no seeds firm skin or hard chunks.",
-        "sourceParagraphs": [
-          635,
-          636
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/persimmon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Кусочки или половинка для ложки",
+        "summary": "Кремовую хачия разрежьте пополам, удалите косточки и предложите вычерпывать мякоть ложкой. Мягкую фуйю подавайте небольшими кусочками.",
+        "details": [
+          "Фуйю должна стать мягкой, как спелая груша. Подойдут также четвертинки, тонкие ломтики или половинки; кожуру можно снять."
+        ],
+        "warning": "Удаляйте косточки и проверяйте мягкость.",
+        "referenceServingForms": [
+          "половинка кремовой хачия для ложки",
+          "небольшие мягкие кусочки фуйю",
+          "мягкие четвертинки, тонкие ломтики или половинки фуйю"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие кусочки фуйю"
+        ],
+        "omittedImageFormsWithReasons": [
+          "половинка кремовой хачия для ложки — текстовая альтернатива.",
+          "мягкие четвертинки, тонкие ломтики или половинки фуйю — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие мягкие кусочки, без сантиметров.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Кремовая мякоть или мягкие дольки",
-        "summary": "Кремовую хачия предложите вычерпывать ложкой; мягкую фуйю — удобными ребёнку кусочками без косточек.",
-        "details": [
-          "Фуйю оставляют при комнатной температуре до мягкости спелой груши. В базе перечислены кусочки, четвертинки, тонкие срезы и более крупные формы; выбирайте по навыкам. Кожуру можно удалить. Если она вызывает трудности, ребёнок может её выплюнуть."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Three soft peeled seedless persimmon wedges with glossy tender orange flesh, no hard unripe chunks.",
-        "sourceParagraphs": [
-          637,
-          638
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/persimmon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Мягкие четвертинки и ломтики",
+        "summary": "Подавайте мягкую спелую хурму без косточек четвертинками или тонкими ломтиками.",
+        "details": [
+          "Если кожица мешает жевать, снимите её полностью или частично полосками. Кремовую мякоть можно продолжать предлагать ложкой."
+        ],
+        "warning": "Проверяйте мягкость независимо от сорта.",
+        "referenceServingForms": [
+          "мягкие четвертинки фуйю",
+          "тонкие ломтики фуйю",
+          "кремовая мякоть хачия"
+        ],
+        "selectedImageForms": [
+          "тонкие ломтики фуйю"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мягкие четвертинки фуйю — текстовая альтернатива.",
+          "кремовая мякоть хачия — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжение мягких нарезанных форм; прибор не добавлен.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Мягкие четвертинки и ломтики",
-        "summary": "Подавайте спелую мягкую хурму без косточек четвертинками или тонкими ломтиками.",
-        "details": [
-          "Если кожица мешает жевать, снимите её полностью или частично полосками. Мягкость проверяйте у любого сорта; более старший возраст не делает твёрдую хурму мягкой."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Three thin peeled seedless ripe persimmon slices, one on sage child fork, no whole fruit or pits.",
-        "sourceParagraphs": [
-          639,
-          640
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/persimmon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p77-serving-v2.png",
+    "image": "assets/serving/p77-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [
-      {
-        "original": "Целая хурма с обучением выплёвыванию косточек в 18 месяцев.",
-        "decision": "Косточки удаляются взрослым до подачи; выбран мягкий нарезанный вариант.",
-        "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-      }
-    ],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": "Кремовая мякоть в миске, мягкие дольки и тонкие ломтики с вилкой; нет косточек или жёсткой кожицы.",
-      "imageHash": "7ed2cb4c56a615fdf8dab5e5212c6ac302108a0b8ca63040f3727250fbf80c7d",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/18. Восстановлены различия сортов и крупная долька наряду с мякотью; убрана произвольная поздняя вилка.",
+      "report": "content/serving/reviews/2026-12-09-persimmon.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20-second delayed image: frame x39 y368.515625 112x168 before/after, complete true naturalWidth1774 after loading; all 3 age panels and expanded text viewed.",
+        "failedImage": "404 image: frame x39 y368.515625 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "6405f2683066142cb57249e6c2d4a7219f32c1e276fbccda2b9fc59d2d889a08",
+      "imageNotes": "Все три панели просмотрены. Первая показывает две текстовые альтернативы: кремовую мякоть в миске и крупную мягкую дольку. Вторая — маленькие кусочки, уменьшенные после первой итерации до примерно одной ширины пальца. Третья — тонкие ломтики без произвольной вилки. Косточек нет; структура не подменена цитрусовыми сегментами. Спелость и мягкость требуют проверки реальной еды.",
+      "textHash": "2e905d8fce825adedcef8b3709b4e44043a8293c011c57d5e714224252e9a2f5"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/persimmon/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/ff4f4054-d0d6-467b-9cde-08ba14073e29/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема: 6 крупная долька, 9 небольшие кусочки, 18 целый плод. Полный текст различает кремовую хачия и мягкую фуйю и содержит дополнительные формы."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 18,
+        "variant": "Целый плод с возможными косточками и обучением их выплёвыванию",
+        "reason": "NHS рекомендует удалить косточки заранее. Опубликованы формы, позволяющие проверить мякоть и удалить косточки. Целый плод из раздела 9 также не выбран.",
+        "evidence": [
+          "https://solidstarts.com/foods/persimmon/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p77-v3-persimmon.txt",
+      "content/serving/prompts/p77-v3-persimmon-correction.txt"
+    ]
   },
   "p78": {
     "productId": "p78",
     "productName": "Гранат",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "granat.png",
@@ -13854,86 +14215,168 @@ export const SERVING_GUIDES = {
         648
       ],
       "url": "https://solidstarts.com/foods/pomegranate/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Тщательно раздавленные зёрна",
+        "summary": "Тщательно раздавите гранатовые зёрна или полностью расплющите их. Смешайте с кашей, соусом или натуральным йогуртом.",
+        "details": [
+          "Проверьте, чтобы в блюде не осталось целых плотных зёрен. Йогурт содержит молочный белок."
+        ],
+        "warning": "Целые зёрна маленькие, плотные и скользкие.",
+        "referenceServingForms": [
+          "полностью раздавленные или расплющенные зёрна в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "полностью раздавленные или расплющенные зёрна в мягком блюде"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Мелкая раздавленная масса, без целых зёрен.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Полностью измельчённые зёрна",
-        "summary": "Тщательно измельчите или разомните гранатовые зёрна и вмешайте в соус, кашу или йогурт.",
-        "details": [
-          "Целые зёрна маленькие, скользкие и плотные, поэтому для этой подачи они не подходят."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of yogurt with thoroughly crushed pomegranate pulp, sage spoon, absolutely no intact ruby arils.",
-        "sourceParagraphs": [
-          643,
-          644
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pomegranate/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Расплющенные зёрна по отдельности",
+        "summary": "Полностью расплющите или раздавите зёрна. Разложите подготовленные зёрна отдельно для захвата двумя пальцами.",
+        "details": [
+          "Если их трудно брать, смешайте раздавленный гранат с соусом или мягким блюдом."
+        ],
+        "warning": "Не оставляйте целую плотную форму.",
+        "referenceServingForms": [
+          "отдельные полностью расплющенные или раздавленные зёрна",
+          "раздавленные зёрна в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "отдельные полностью расплющенные или раздавленные зёрна"
+        ],
+        "omittedImageFormsWithReasons": [
+          "раздавленные зёрна в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Маленькие отдельные подготовленные зёрна, не общий круг пюре.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Размятые зёрна",
-        "summary": "Предлагайте полностью раздавленные зёрна отдельно либо в мягком блюде.",
-        "details": [
-          "Если маленькую скользкую мякоть трудно захватывать, добавляйте её в соус или еду для ложки."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small loose portion of finely crushed pomegranate pulp with visibly broken arils, no intact round arils, sage spoon.",
-        "sourceParagraphs": [
-          645,
-          646
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pomegranate/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Раздавленный гранат в блюде",
+        "summary": "Продолжайте добавлять тщательно раздавленный гранат в кашу, соусы и другие мягкие блюда.",
+        "details": [
+          "Распределяйте измельчённую мякоть равномерно, проверяя, чтобы целых зёрен не осталось."
+        ],
+        "warning": "Не прячьте целые плотные зёрна в мягкой еде.",
+        "referenceServingForms": [
+          "тщательно раздавленные зёрна в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "тщательно раздавленные зёрна в мягком блюде"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Продолжение подготовленной формы, без новой возрастной геометрии.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Сохраняйте измельчение",
-        "summary": "Продолжайте добавлять измельчённый гранат в мягкую еду.",
-        "details": [
-          "В базе целые зёрна разрешены лишь при зрелом жевании, отсутствии набивания рта и умении выплёвывать. Их предлагают по нескольку отдельно, а не скрывают в смешанном блюде: сочетать разные консистенции сложнее.",
-          "Для карточки сохранены раздавленные зёрна; возраст 12 или 18 месяцев не заменяет оценку навыков."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of soft porridge with crushed pomegranate pulp, sage spoon, no whole intact arils.",
-        "sourceParagraphs": [
-          647,
-          648
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pomegranate/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p78-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [
+    "review": {
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/12. Исправлена средняя фотография: отдельные подготовленные зёрна для захвата вместо общего диска пюре.",
+      "report": "content/serving/reviews/2026-12-09-pomegranate.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20-second delayed image: frame x39 y368.921875 112x168 before/after, complete true naturalWidth1774 after loading; all 3 age panels and expanded text viewed.",
+        "failedImage": "404 image: frame x39 y368.921875 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "7633794d695ac72eece40ecff82b00a387c001b0e9ba859c3809c85679eeabad",
+      "imageNotes": "Три панели просмотрены. Первая — тщательно измельчённый гранат в йогурте, средняя — отдельные полностью раздавленные зёрна, последняя — измельчённый гранат в каше. Первая генерация с цветочками отклонена; пересоздано с фактическим референсом, затем уменьшены отдельные зёрна и дополнительно измельчена мякоть в йогурте. Размер отдельных подготовленных зёрен около половины ширины соседнего пальца, без целой объёмной оболочки. Это приблизительный масштаб, не сантиметры.",
+      "textHash": "20d87b49d67fc44ebd0566d0160bb2c6eab193469686c65e7fcc958557ce98b8"
+    },
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/pomegranate/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/35e13cf8-86c9-4023-804d-c971d8ee4d86/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Схема просмотрена: 6 полностью раздавленные зёрна в мягком блюде, 9 отдельные расплющенные зёрна, целые Varies. Поздний текстовый этап 12 с упоминанием 18 для смешанных блюд."
+    },
+    "blockedVariants": [
       {
-        "original": "Целые зёрна с 12 месяцев при развитых навыках, в смешанных блюдах ближе к 18.",
-        "decision": "Изображение и основная рекомендация сохраняют измельчённую форму; условия исходника отражены в деталях.",
-        "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        "status": "blocked-source-conflict",
+        "age": 12,
+        "variant": "Целые зёрна отдельно с 12 и в смешанном блюде ближе к 18 по навыкам",
+        "reason": "CDC относит целые семена к риску; источник также описывает плотные скользкие зёрна. Сохранено тщательное раздавливание.",
+        "evidence": [
+          "https://solidstarts.com/foods/pomegranate/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
       }
     ],
-    "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+    "promptFiles": [
+      "content/serving/prompts/p78-v3-pomegranate.txt",
+      "content/serving/prompts/p78-v3-pomegranate-source-reference.txt",
+      "content/serving/prompts/p78-v3-pomegranate-correction.txt"
+    ]
   },
   "p79": {
     "productId": "p79",
