@@ -29,7 +29,7 @@
     "optionalUtensil": "muted sage handle, stainless steel"
   },
   "hand": {
-    "side": "adult left",
+    "side": "adult right (palm up, thumb on image left), matching the approved reference",
     "pose": "palm up, five relaxed extended fingers",
     "position": "left half of every panel, wrist enters from bottom",
     "nails": "short, no polish",
@@ -74,5 +74,6 @@
     "If the reference is absent, ambiguous or disagrees with safety guidance, record the gap and do not invent a replacement.",
     "No invented centimetre measurements from an uncalibrated source photograph.",
     "Compare the generated result to the original food reference as well as the style reference; inspect shape, approximate scale, texture cues, preparation and age mapping."
-  ]
+  ],
+  "orientationCorrection": "2026-12-09: corrected the written hand-side label to match the approved image; the image and hand orientation are unchanged."
 }

@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-12-09T14:17:57.978Z",
+  "checkedAt": "2026-12-09T14:33:47.335Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
-    "guides": 165,
-    "images": 78,
-    "runtimeGuides": 148,
-    "runtimeImages": 72,
+    "guides": 166,
+    "images": 79,
+    "runtimeGuides": 149,
+    "runtimeImages": 73,
     "reviewedForPreview": 8,
-    "readyForApp": 1,
-    "missingGuides": 24,
+    "readyForApp": 2,
+    "missingGuides": 23,
     "technicalIssueProducts": 0
   },
   "products": [
@@ -285,8 +285,15 @@
     {
       "id": "p19",
       "name": "Брюква",
-      "status": "missing-guide",
-      "runtime": false,
+      "status": "ready-for-app",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p19-serving-v1.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
       "technicalIssues": []
     },
     {
