@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T14:33:47.335Z",
+  "checkedAt": "2026-12-09T14:40:52.206Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
@@ -8,7 +8,7 @@
     "runtimeGuides": 149,
     "runtimeImages": 73,
     "reviewedForPreview": 8,
-    "readyForApp": 2,
+    "readyForApp": 3,
     "missingGuides": 23,
     "technicalIssueProducts": 0
   },
@@ -30,7 +30,7 @@
     {
       "id": "p1",
       "name": "Цветная капуста",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
