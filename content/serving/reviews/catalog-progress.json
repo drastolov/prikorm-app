@@ -1,0 +1,2496 @@
+{
+  "checkedAt": "2026-12-09T12:04:08.444Z",
+  "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
+  "counts": {
+    "products": 189,
+    "guides": 165,
+    "images": 78,
+    "runtimeGuides": 148,
+    "runtimeImages": 72,
+    "reviewedForPreview": 8,
+    "readyForApp": 0,
+    "missingGuides": 24,
+    "technicalIssueProducts": 0
+  },
+  "products": [
+    {
+      "id": "p0",
+      "name": "Брокколи",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p0-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p1",
+      "name": "Цветная капуста",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p1-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p2",
+      "name": "Брюссельская капуста",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p2-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p3",
+      "name": "Белокочанная капуста",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p3-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p4",
+      "name": "Кольраби",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–8 мес.",
+        "9–12 мес.",
+        "12–24 мес."
+      ],
+      "image": "assets/serving/p4-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p5",
+      "name": "Пак-чой",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p5-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p6",
+      "name": "Кале",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p6-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p7",
+      "name": "Болгарский перец",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p7-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p8",
+      "name": "Баклажан",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p8-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p9",
+      "name": "Помидор",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p9-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p10",
+      "name": "Огурец",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "9 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p10-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p11",
+      "name": "Цукини",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p11-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p12",
+      "name": "Кабачок",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p12-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p13",
+      "name": "Тыква",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p13-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p14",
+      "name": "Батат",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p14-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p15",
+      "name": "Картофель",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p15-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p16",
+      "name": "Морковь",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p16-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p17",
+      "name": "Свёкла",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p17-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p18",
+      "name": "Репа",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–8 мес.",
+        "9–11 мес.",
+        "12–24 мес."
+      ],
+      "image": "assets/serving/p18-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p19",
+      "name": "Брюква",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p20",
+      "name": "Редис",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p20-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p21",
+      "name": "Редька",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p22",
+      "name": "Дайкон",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p22-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p23",
+      "name": "Пастернак",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–12 мес.",
+        "12–24 мес."
+      ],
+      "image": "assets/serving/p23-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p24",
+      "name": "Корень сельдерея",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p24-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p25",
+      "name": "Корень петрушки",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p26",
+      "name": "Топинамбур",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–9 мес.",
+        "9–12 мес.",
+        "12–24 мес."
+      ],
+      "image": "assets/serving/p26-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p27",
+      "name": "Репчатый лук",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p27-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p28",
+      "name": "Лук-порей",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p28-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p29",
+      "name": "Чеснок",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p29-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p30",
+      "name": "Черемша",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p31",
+      "name": "Спаржа",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p31-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p32",
+      "name": "Стручковая фасоль",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p32-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p33",
+      "name": "Зелёный горошек",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p33-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p34",
+      "name": "Стручковый горошек",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p35",
+      "name": "Кукуруза",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p35-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p36",
+      "name": "Грибы (шампиньоны)",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p36-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p37",
+      "name": "Шпинат",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p37-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p38",
+      "name": "Щавель",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p39",
+      "name": "Салат ромен",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p40",
+      "name": "Руккола",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p40-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p41",
+      "name": "Кресс-салат",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p42",
+      "name": "Мангольд",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p42-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p43",
+      "name": "Фенхель",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p44",
+      "name": "Артишок",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p45",
+      "name": "Окра",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p46",
+      "name": "Свекольная ботва",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p47",
+      "name": "Оливки",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "24 мес.+",
+        "36 мес.+"
+      ],
+      "image": "assets/serving/p47-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p48",
+      "name": "Яблоко",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p48-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p49",
+      "name": "Груша",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p49-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p50",
+      "name": "Банан",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p50-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p51",
+      "name": "Авокадо",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p51-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p52",
+      "name": "Манго",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p52-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p53",
+      "name": "Персик",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p53-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p54",
+      "name": "Нектарин",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p54-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p55",
+      "name": "Абрикос",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "18 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p55-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p56",
+      "name": "Слива",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p56-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p57",
+      "name": "Вишня",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p57-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p58",
+      "name": "Черешня",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p58-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p59",
+      "name": "Апельсин",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p59-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p60",
+      "name": "Мандарин",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p60-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p61",
+      "name": "Грейпфрут",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p61-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p62",
+      "name": "Помело",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p62-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p63",
+      "name": "Лимон",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p63-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p64",
+      "name": "Клубника",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–8 мес.",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p64-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p65",
+      "name": "Малина",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p65-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p66",
+      "name": "Ежевика",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p66-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p67",
+      "name": "Голубика",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p67-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p68",
+      "name": "Черника",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p69",
+      "name": "Крыжовник",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p69-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p70",
+      "name": "Чёрная смородина",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p70-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p71",
+      "name": "Красная смородина",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p72",
+      "name": "Клюква",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p72-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p73",
+      "name": "Киви",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p73-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p74",
+      "name": "Ананас",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p74-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p75",
+      "name": "Дыня",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p75-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p76",
+      "name": "Арбуз",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "15 мес.+"
+      ],
+      "image": "assets/serving/p76-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p77",
+      "name": "Хурма",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p77-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p78",
+      "name": "Гранат",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p78-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p79",
+      "name": "Инжир",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p79-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p80",
+      "name": "Папайя",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p80-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p81",
+      "name": "Финики",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p81-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p82",
+      "name": "Маракуйя",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–9 мес.",
+        "9–18 мес.",
+        "18–24 мес."
+      ],
+      "image": "assets/serving/p82-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p83",
+      "name": "Виноград",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p83-serving-v2.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p84",
+      "name": "Рис",
+      "status": "ready-for-preview",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+",
+        "36 мес.+"
+      ],
+      "image": "assets/serving/p84-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p85",
+      "name": "Гречка",
+      "status": "ready-for-preview",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p85-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p86",
+      "name": "Овсянка",
+      "status": "ready-for-preview",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p86-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p87",
+      "name": "Киноа",
+      "status": "ready-for-preview",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p87-serving-v6.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p88",
+      "name": "Кукурузная крупа",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p89",
+      "name": "Пшено",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p90",
+      "name": "Амарант",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–12 мес.",
+        "12–18 мес.",
+        "18–24 мес."
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p91",
+      "name": "Сорго",
+      "status": "ready-for-preview",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p91-serving-v5.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p92",
+      "name": "Тефф",
+      "status": "ready-for-preview",
+      "ages": [
+        "6–9 мес.",
+        "9–12 мес.",
+        "12–24 мес."
+      ],
+      "image": "assets/serving/p92-serving-v4.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p93",
+      "name": "Тапиока",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p94",
+      "name": "Хлеб",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p95",
+      "name": "Паста",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p96",
+      "name": "Булгур",
+      "status": "ready-for-preview",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p96-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p97",
+      "name": "Полба",
+      "status": "ready-for-preview",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": "assets/serving/p97-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p98",
+      "name": "Кускус",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–12 мес.",
+        "12–24 мес."
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p99",
+      "name": "Манная крупа",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p100",
+      "name": "Рожь",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p101",
+      "name": "Ячневая крупа",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p102",
+      "name": "Перловка",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p103",
+      "name": "Курица",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p104",
+      "name": "Индейка",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p105",
+      "name": "Говядина",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p106",
+      "name": "Телятина",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p107",
+      "name": "Свинина",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p108",
+      "name": "Баранина",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p109",
+      "name": "Кролик",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–8 мес.",
+        "9–11 мес.",
+        "12–24 мес."
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p110",
+      "name": "Утка",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p111",
+      "name": "Печень",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–9 мес.",
+        "9–12 мес.",
+        "12–24 мес."
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p112",
+      "name": "Треска",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p113",
+      "name": "Пикша",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–12 мес.",
+        "12–24 мес."
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p114",
+      "name": "Лосось",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p115",
+      "name": "Форель",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–9 мес.",
+        "9–12 мес.",
+        "12–24 мес."
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p116",
+      "name": "Скумбрия",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p117",
+      "name": "Сельдь",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–12 мес.",
+        "12–24 мес."
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p118",
+      "name": "Сардины",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p119",
+      "name": "Тилапия",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–12 мес.",
+        "12–24 мес."
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p120",
+      "name": "Тунец",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "36 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p121",
+      "name": "Креветки",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+",
+        "36 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p122",
+      "name": "Мидии",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p123",
+      "name": "Кальмар",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–9 мес.",
+        "9–18 мес.",
+        "18 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p124",
+      "name": "Яйцо куриное",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "4 мес.+",
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p125",
+      "name": "Яйцо перепелиное",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–9 мес.",
+        "9–12 мес.",
+        "12–24 мес."
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p126",
+      "name": "Чечевица",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p127",
+      "name": "Нут",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p128",
+      "name": "Горох",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p129",
+      "name": "Маш",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p130",
+      "name": "Белая фасоль",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p131",
+      "name": "Красная фасоль",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p132",
+      "name": "Чёрная фасоль",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p133",
+      "name": "Фасоль лима",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p134",
+      "name": "Бобы фава",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p135",
+      "name": "Тофу",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p136",
+      "name": "Эдамаме",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p137",
+      "name": "Темпе",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p138",
+      "name": "Йогурт",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p139",
+      "name": "Кефир",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–12 мес.",
+        "12–24 мес."
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p140",
+      "name": "Ряженка",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p141",
+      "name": "Творог",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p142",
+      "name": "Сметана",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p143",
+      "name": "Сливки",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p144",
+      "name": "Сливочное масло",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p145",
+      "name": "Крем-сыр",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p146",
+      "name": "Рикотта",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p147",
+      "name": "Моцарелла",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p148",
+      "name": "Маскарпоне",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p149",
+      "name": "Козий сыр",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p150",
+      "name": "Фета",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p151",
+      "name": "Твёрдый сыр",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p152",
+      "name": "Панир",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p153",
+      "name": "Семена чиа",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p154",
+      "name": "Тыквенные семечки",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p155",
+      "name": "Семечки подсолнуха",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p156",
+      "name": "Семена льна",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "18 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p157",
+      "name": "Семена конопли",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "18 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p158",
+      "name": "Мак",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p159",
+      "name": "Кунжут / тахини",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p160",
+      "name": "Арахисовая паста",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "4 мес.+",
+        "6 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p161",
+      "name": "Миндаль",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "36 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p162",
+      "name": "Грецкий орех",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p163",
+      "name": "Фундук",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "36 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p164",
+      "name": "Кешью",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p165",
+      "name": "Пекан",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p166",
+      "name": "Фисташки",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "36 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p167",
+      "name": "Бразильский орех",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6–11 мес.",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p168",
+      "name": "Макадамия",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "36 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p169",
+      "name": "Кедровые орехи",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p170",
+      "name": "Кокос",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": null,
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "technicalIssues": []
+    },
+    {
+      "id": "p171",
+      "name": "Оливковое масло",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p172",
+      "name": "Масло авокадо",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p173",
+      "name": "Кокосовое масло",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p174",
+      "name": "Куркума",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p175",
+      "name": "Зира",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p176",
+      "name": "Кориандр",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p177",
+      "name": "Паприка",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p178",
+      "name": "Орегано",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p179",
+      "name": "Корица",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p180",
+      "name": "Имбирь",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+",
+        "18 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p181",
+      "name": "Базилик",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p182",
+      "name": "Укроп",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p183",
+      "name": "Мята",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p184",
+      "name": "Тимьян",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p185",
+      "name": "Розмарин",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p186",
+      "name": "Кардамон",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "12 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p187",
+      "name": "Ваниль",
+      "status": "needs-source-and-image-review",
+      "ages": [
+        "6 мес.+",
+        "24 мес.+"
+      ],
+      "image": null,
+      "runtime": false,
+      "runtimeMatchesEditorial": false,
+      "technicalIssues": []
+    },
+    {
+      "id": "p188",
+      "name": "Мёд",
+      "status": "missing-guide",
+      "runtime": false,
+      "technicalIssues": []
+    }
+  ]
+}

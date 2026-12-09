@@ -86,14 +86,21 @@
   "nextStep": "Согласовать предметное содержимое кадра с фактически просмотренными изображениями и текстом каждого продукта; затем перегенерировать нужные кадры. Массовую генерацию не возобновлять по старым промптам.",
   "followUp": {
     "date": "2026-12-09",
-    "status": "first-three-corrected-preview",
+    "status": "eight-grains-corrected-preview",
     "products": [
       "p84",
+      "p85",
       "p86",
-      "p87"
+      "p87",
+      "p91",
+      "p92",
+      "p96",
+      "p97"
     ],
     "report": "reviews/2026-12-09-grains-01.md",
     "historicalFindingsPreserved": true,
-    "remainingCatalog": "pending-source-and-visual-review"
+    "remainingCatalog": "pending-source-and-visual-review",
+    "additionalReport": "reviews/2026-12-09-grains-02.md",
+    "currentInventory": "reviews/catalog-progress.json"
   }
 }
