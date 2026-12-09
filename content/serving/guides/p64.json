@@ -1,8 +1,8 @@
 {
   "productId": "p64",
   "productName": "Клубника",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "klubnika.png",
@@ -16,85 +16,175 @@
       534
     ],
     "url": "https://solidstarts.com/foods/strawberry/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-8-months",
       "minMonths": 6,
+      "title": "Размятая мягкая клубника",
+      "summary": "Удалите плодоножку. Разомните спелую мягкую клубнику; твёрдые ягоды сначала приготовьте до размягчения.",
+      "details": [
+        "Мякоть можно смешать с натуральным йогуртом или тёплой кашей. Если ягода не поддаётся лёгкому нажатию пальцами, она слишком плотная для сырой подачи."
+      ],
+      "warning": "Проверяйте мягкость, не оставляйте твёрдых кусочков.",
+      "referenceServingForms": [
+        "размятая мягкая ягода",
+        "приготовленная до мягкости мякоть",
+        "размятая клубника в йогурте или каше"
+      ],
+      "selectedImageForms": [
+        "размятая мягкая ягода"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленная до мягкости мякоть — текстовая альтернатива.",
+        "размятая клубника в йогурте или каше — текстовая альтернатива."
+      ],
+      "sizeBasis": "Размятая масса; точные размеры не нужны.",
       "maxMonths": 8,
       "label": "6–8 мес.",
-      "title": "Очень мягкая крупная ягода",
-      "summary": "Выберите крупную спелую клубнику, удалите плодоножку и проверьте мягкость лёгким нажатием.",
-      "details": [
-        "Целую ягоду можно предложить только тогда, когда она слишком большая, чтобы целиком поместиться во рту, и легко поддаётся пальцам. При желании срежьте заострённый кончик. Если нужно сильно давить, ягода слишком твёрдая.",
-        "Когда ягода обкусана до неудобного маленького размера, замените её новой крупной. Небольшие ягоды разомните или приготовьте до мягкости; размятую клубнику можно смешать с йогуртом или тёплой кашей."
-      ],
+      "sourceAgeHeading": "6 to 8 months:",
+      "id": "6-months",
       "points": [],
-      "warning": "",
-      "imageSpec": "One very large ripe soft strawberry with green stem removed and pointed tip cut off, about three adult finger widths across, visibly juicy soft flesh; no small whole berries.",
-      "sourceParagraphs": [
-        529,
-        530
-      ],
-      "panel": 0
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/strawberry/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Тонкие ломтики",
+      "summary": "Удалите плодоножку и нарежьте спелую мягкую клубнику тонкими ломтиками.",
+      "details": [
+        "Ломтик должен сохранять форму, чтобы его можно было взять пальцами."
+      ],
+      "warning": "Не делайте срезы почти прозрачными: они могут прилипать к языку и нёбу.",
+      "referenceServingForms": [
+        "тонкие, но не бумажные ломтики"
+      ],
+      "selectedImageForms": [
+        "тонкие, но не бумажные ломтики"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Тонкие срезы без заданных миллиметров.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Тонкие ломтики",
-      "summary": "Нарежьте спелую мягкую клубнику тонкими ломтиками.",
-      "details": [
-        "Слишком тонкие, почти прозрачные срезы трудно взять. Они могут прилипать к языку или нёбу и провоцировать рвотный рефлекс."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Three thin lengthwise strawberry slices with broad cut faces, not paper thin, no green stems or whole berries.",
-      "sourceParagraphs": [
-        531,
-        532
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/strawberry/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Ломтики или четвертинки",
+      "summary": "Продолжайте мягкие ломтики или разрежьте спелую мягкую ягоду вдоль на четыре части. Удалите плодоножку.",
+      "details": [
+        "Выбирайте ягоды, которые легко поддаются лёгкому нажатию."
+      ],
+      "warning": "Не предлагайте твёрдые и целые маленькие ягоды.",
+      "referenceServingForms": [
+        "ломтики",
+        "продольные четвертинки мягкой ягоды"
+      ],
+      "selectedImageForms": [
+        "продольные четвертинки мягкой ягоды"
+      ],
+      "omittedImageFormsWithReasons": [
+        "ломтики — текстовая альтернатива."
+      ],
+      "sizeBasis": "Естественные четверти мягкой ягоды; фиксированного размера нет.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Ломтики или четвертинки",
-      "summary": "Продолжайте подавать ломтики; при уверенных навыках подойдут продольные четвертинки крупной ягоды.",
-      "details": [
-        "В базе также описан возврат к очень крупным целым ягодам, когда ребёнок готов откусывать. Чем ягода мягче и спелее, тем легче её разжевать. Для фотографии выбраны четвертинки."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four longitudinal quarters of one large ripe strawberry, green stem removed, one quarter on sage child fork.",
-      "sourceParagraphs": [
-        533,
-        534
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/strawberry/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p64-serving-v2.png",
+  "image": "assets/serving/p64-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Крупная клубника без плодоножки; затем продольные тонкие ломтики и четвертинки. Кончик первой ягоды закруглён, дополнительное срезание кончика описано как необязательный вариант."
-    ],
-    "imageHash": "030c99f8ae9158126ce17780fd1636054740c8db980caa2949cc615d8318fb4b",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три этапа; диапазон 6–8 сохранён. Целые ягоды выделены отдельно из-за расхождения NHS/CDC.",
+    "report": "content/serving/reviews/2026-12-09-strawberry.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y350.0859375 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y350.0859375 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "c893251c65c708751a4beca3ad53d92b17aa4eee79829ce2069fb66684d0cea7",
+    "imageNotes": "Три панели просмотрены: размятая мякоть, тонкие непрозрачные ломтики и узкие продольные четверти с двумя гранями. Крупная целая ягода и произвольная вилка удалены. Первая попытка замены вилки на ложку не сработала; окончательно прибор убран. Длина четвертей около двух-трёх ширин пальца, поперечник менее ширины пальца. Масштаб приблизительный, мягкость не доказана фото.",
+    "textHash": "7973da867a3490c12c51db3cbaab471979338f3072ab4a41dcb324dc28cfc2bb"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/strawberry/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/f41e6dc0-8d40-43a9-a276-c9b7231f19f1/original.jpg?crop=1275%2C1275&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактически 6–8: крупная ягода без плодоножки; 9+: плоские ломтики; поздняя целая ягода с подписью Varies. Размятая форма и четверти подтверждены полным текстом."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": [
+        6,
+        12
+      ],
+      "variant": "Целая крупная мягкая клубника",
+      "reason": "Solid Starts допускает при условиях размера и мягкости, NHS рекомендует четвертовать ягоды, CDC относит неразрезанные ягоды к рискам. В приложение включены размятая форма, ломтики и четверти.",
+      "evidence": [
+        "https://solidstarts.com/foods/strawberry/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p64-v3-strawberry.txt",
+    "content/serving/prompts/p64-v3-strawberry-correction.txt",
+    "content/serving/prompts/p64-v3-strawberry-remove-utensil.txt"
+  ]
 }

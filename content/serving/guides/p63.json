@@ -1,8 +1,8 @@
 {
   "productId": "p63",
   "productName": "Лимон",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "limon.png",
@@ -14,66 +14,145 @@
       526
     ],
     "url": "https://solidstarts.com/foods/lemon/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Крупная половинка для знакомства",
+      "summary": "Для знакомства с кислым вкусом можно предложить половинку крупного лимона без семян. Она должна быть больше рта ребёнка и не помещаться в него целиком.",
+      "details": [
+        "Сок или мелкую цедру добавляйте как приправу в подготовленные по возрасту овощи, фрукты, крупы и другие блюда. Лимон можно сочетать с бобовыми и зеленью."
+      ],
+      "warning": "Удалите все семена. Кожура нужна для удержания, её не предлагают для еды.",
+      "referenceServingForms": [
+        "крупная половинка без семян больше рта ребёнка",
+        "сок или мелкая цедра как приправа"
+      ],
+      "selectedImageForms": [
+        "крупная половинка без семян больше рта ребёнка"
+      ],
+      "omittedImageFormsWithReasons": [
+        "сок или мелкая цедра как приправа — текстовая альтернатива."
+      ],
+      "sizeBasis": "Подтверждённое сравнение — больше рта ребёнка; фото руки даёт только примерный масштаб.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Немного сока или цедры",
-      "summary": "Добавляйте лимонный сок или мелкую цедру в овощи, фрукты или кашу как приправу.",
-      "details": [
-        "Витамин C помогает усваивать железо из растительных продуктов. Для знакомства с кислым вкусом достаточно небольшого количества лимона в еде.",
-        "В базе есть вариант попробовать большую половинку лимона без косточек. Здесь для изображения выбрана приправа в блюде. Можно назвать вкус словом «кислый», наблюдая за реакцией ребёнка."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of soft vegetable mash with tiny fine lemon zest flecks, sage spoon, no whole lemon, lemon wedge, seeds or thick peel.",
-      "sourceParagraphs": [
-        523,
-        524
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/lemon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Долька для выжимания",
+      "summary": "Предложите крупную дольку лимона без семян и покажите, как выжать немного сока на еду.",
+      "details": [
+        "Продолжайте использовать сок и мелкую цедру как приправу. В блюдах с консервированным лимоном заранее удаляйте семена и режьте его небольшими кусочками."
+      ],
+      "warning": "Проверяйте отсутствие семян в дольке и готовом блюде.",
+      "referenceServingForms": [
+        "крупная долька без семян для выжимания",
+        "сок или мелкая цедра как приправа",
+        "консервированный лимон мелкими кусочками в блюде"
+      ],
+      "selectedImageForms": [
+        "крупная долька без семян для выжимания"
+      ],
+      "omittedImageFormsWithReasons": [
+        "сок или мелкая цедра как приправа — текстовая альтернатива.",
+        "консервированный лимон мелкими кусочками в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупный сектор; точного размера в сантиметрах нет.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Лимон как приправа",
-      "summary": "Продолжайте добавлять сок и мелкую цедру в еду. Можно вместе выжимать сок из крупной дольки без косточек.",
-      "details": [
-        "Взрослый заранее проверяет дольку и готовое блюдо. Если в семейном рецепте используется солёный консервированный лимон, его режут на подходящие ребёнку маленькие кусочки и полностью убирают косточки."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of soft food with fine lemon zest, one large seedless lemon wedge placed separately for adult-assisted squeezing, sage spoon; no loose seeds.",
-      "sourceParagraphs": [
-        525,
-        526
-      ],
-      "panel": 1
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/lemon/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p63-serving-v2.png",
+  "image": "assets/serving/p63-serving-v3.png",
   "imagePanels": 2,
   "imageColumns": 2,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Лимон представлен небольшим количеством цедры в мягком блюде; на второй стадии отдельно долька без видимых косточек для совместного выжимания."
-    ],
-    "imageHash": "dacd3f5ee0311225040b287a7d1e164da311892bed3d29367631416f13554068",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Два возраста 6/12, приправа и крупные части различены; убраны редакционные обороты.",
+    "report": "content/serving/reviews/2026-12-09-lemon.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1446; рамка x39 y368.328125 112×168.3828125 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y368.328125 112×168.3828125, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "4dc2f01a09a79eef7b830efb12e43bb03d93081bccd9cc9b1fb55666d8ff1c91",
+    "imageNotes": "Две панели просмотрены: большая поперечная половинка с кожурой, затем крупный сектор для выжимания. Семян не видно. Половинка примерно шириной с ладонь/четыре соседних пальца, это не измерение рта ребёнка. Нет мисок, маскирующих фрукт. Натуральная светло-жёлтая мякоть, жёлтая кожура. Условие размера больше рта задано текстом.",
+    "textHash": "e3296e648db587ea013ad8bef07075108a32e70311f5c8c935cc88c310076d33"
   },
-  "imageWidth": 1447,
-  "imageHeight": 1087
+  "imageWidth": 1446,
+  "imageHeight": 1087,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/lemon/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+    "observed": "Реальные кадры двух видео; выжимание сока в позднем этапе подтверждено текстом, не выдано за действие в этих кадрах.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/lemon/",
+        "caption": "Río, 7 months, tastes lemon for the first time.",
+        "observedFrames": [
+          "00:00",
+          "00:27"
+        ],
+        "observed": "Крупная часть лимона в миске, затем ребёнок держит её двумя руками и пробует."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/lemon/",
+        "caption": "Beth, 16 months, tastes a de-seeded slice of lemon.",
+        "observedFrames": [
+          "00:00",
+          "00:26"
+        ],
+        "observed": "Крупная долька лимона на кожуре в руках ребёнка; видно, как пробует мякоть."
+      }
+    ]
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p63-v3-lemon.txt"
+  ]
 }

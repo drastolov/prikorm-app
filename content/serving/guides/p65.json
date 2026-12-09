@@ -1,8 +1,8 @@
 {
   "productId": "p65",
   "productName": "Малина",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "malina.png",
@@ -16,84 +16,173 @@
       543
     ],
     "url": "https://solidstarts.com/foods/raspberry/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Размятая малина",
+      "summary": "Разомните спелую мягкую малину. Предложите отдельно или смешайте с кашей либо натуральным йогуртом.",
+      "details": [
+        "Расплющенные ягоды можно предложить, когда ребёнок уверенно берёт небольшую еду пальцами."
+      ],
+      "warning": "Выбирайте мягкие спелые ягоды.",
+      "referenceServingForms": [
+        "размятая малина отдельно",
+        "размятая малина в мягком блюде",
+        "расплющенная малина при уверенном захвате мелкой еды"
+      ],
+      "selectedImageForms": [
+        "размятая малина отдельно"
+      ],
+      "omittedImageFormsWithReasons": [
+        "размятая малина в мягком блюде — текстовая альтернатива.",
+        "расплющенная малина при уверенном захвате мелкой еды — текстовая альтернатива."
+      ],
+      "sizeBasis": "Размятая масса; точные размеры не нужны.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Размятая малина",
-      "summary": "Разомните ягоды и предложите отдельно или смешайте с кашей либо йогуртом.",
-      "details": [
-        "Можно расплющить малину пальцами или обратной стороной вилки. Но маленькие части сначала трудно захватывать: такую самостоятельную подачу выбирайте, когда ребёнок уверенно берёт мелкую еду."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of mashed red raspberries with sage spoon; no whole berries.",
-      "sourceParagraphs": [
-        538,
-        539
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/raspberry/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Расплющенные ягоды",
+      "summary": "Расплющите мягкие спелые ягоды пальцами или обратной стороной вилки. Предложите для самостоятельного захвата большим и указательным пальцами.",
+      "details": [
+        "Можно продолжать размятую малину отдельно или в мягком блюде."
+      ],
+      "warning": "Ягода должна потерять целую объёмную форму.",
+      "referenceServingForms": [
+        "расплющенная мягкая малина",
+        "размятая малина отдельно или в блюде"
+      ],
+      "selectedImageForms": [
+        "расплющенная мягкая малина"
+      ],
+      "omittedImageFormsWithReasons": [
+        "размятая малина отдельно или в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Естественный размер расплющенной ягоды; фиксированных сантиметров нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие расплющенные ягоды",
-      "summary": "Слегка расплющите спелую мягкую малину для захвата двумя пальцами.",
-      "details": [
-        "Размятая малина отдельно или в мягком блюде остаётся подходящим вариантом."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four softly flattened ripe raspberries, open crushed flat shapes about one adult fingertip wide, no intact round berries.",
-      "sourceParagraphs": [
-        540,
-        541
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/raspberry/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Продолжаем расплющивать",
+      "summary": "Продолжайте расплющивать спелую мягкую малину перед подачей.",
+      "details": [
+        "Размятая мякоть также подходит для добавления в мягкие блюда."
+      ],
+      "warning": "Не оставляйте твёрдые или целые объёмные ягоды.",
+      "referenceServingForms": [
+        "расплющенная мягкая малина",
+        "размятая малина в блюде"
+      ],
+      "selectedImageForms": [
+        "расплющенная мягкая малина"
+      ],
+      "omittedImageFormsWithReasons": [
+        "размятая малина в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Сохранение освоенной формы; возраст не требует искусственного укрупнения.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "По навыкам ребёнка",
-      "summary": "Можно предложить спелую мягкую малину целиком, если ребёнок уверенно справляется с ней.",
-      "details": [
-        "Если целые ягоды пока неудобны, продолжайте расплющивать их. По мере развития навыков можно делать это чуть меньше; переход не обязан совпадать с днём рождения."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Three very soft ripe red raspberries gently flattened, crushed open profiles, one on sage child fork; no firm unripe berries.",
-      "sourceParagraphs": [
-        542,
-        543
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/raspberry/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p65-serving-v2.png",
+  "image": "assets/serving/p65-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "После коррекции размер отдельных раздавленных ягод близок к ширине подушечки взрослого пальца. Ягоды плоские, первая стадия размята в миске."
-    ],
-    "imageHash": "5da507c64965012abdb9cd566fd3efbd0b3486ea470814c8c01250106ccfbf95",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три возраста 6/9/12, реальные формы размятого и расплющенного различены, произвольная вилка убрана.",
+    "report": "content/serving/reviews/2026-12-09-raspberry.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y350.0859375 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y350.0859375 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "3cc63cae680645f83189cdee6a95714aa43af5615632de6926f5684859e06d30",
+    "imageNotes": "Три панели: размятая малина с ложкой, раскрытые расплющенные ягоды и продолжение той же формы. Вилка последней панели удалена, новой формы для 12 месяцев не придумано. Ягоды около одной-полутора ширин соседнего пальца; видна открытая полость и потеря объёмного конуса. Красный цвет и отдельные костянки узнаваемы.",
+    "textHash": "183e73974c0be83bfb5a6f3e33a148aa44420a0237fcc53169738630694e4aa8"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/raspberry/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/2fa75560-ab5a-4cc9-95f5-e1630221a552/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Вся схема просмотрена: 6 размятая масса, 9 сплющенные ягоды с раскрытой полостью, 12 целые при мягкости/спелости. Последний вариант отдельно сопоставлен с NHS/CDC."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 12,
+      "variant": "Целая спелая мягкая малина",
+      "reason": "Solid Starts допускает целые ягоды, CDC относит неразрезанные ягоды к риску, NHS рекомендует четвертовать мелкие круглые плоды. Сохранено подтверждённое раздавливание с устранением целой объёмной формы.",
+      "evidence": [
+        "https://solidstarts.com/foods/raspberry/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p65-v3-raspberry.txt"
+  ]
 }
