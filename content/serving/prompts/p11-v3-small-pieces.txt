@@ -1,0 +1,4 @@
+Mode: built-in imagegen, precise-object-edit. Target: assets/serving/p11-serving-v2.png.
+Keep the four-panel grid, all hands, ivory background, camera, light and TOP LEFT and BOTTOM RIGHT panels unchanged.
+Correct only cooked zucchini pieces in TOP RIGHT and BOTTOM LEFT: shrink each to about 60% of existing width and length, keep them flat, irregular, moist, with soft pale yellow-green cooked flesh and a thin dark-green skin edge on some pieces. Top right five small pieces, bottom left two small pieces on table and one small piece on existing sage-handled stainless fork. No raw hard cubes. No labels or decorations. Hands stay identical and full scale.
+Reason: bite-size pieces were too large relative to neighboring fingers. Large cooked two-finger-size sticks and thin raw 18+ slices remain valid and unchanged. Actual reference scheme f0db5cf9 viewed; its last visible age is 18+, despite inaccurate alt text.

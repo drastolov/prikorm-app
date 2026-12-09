@@ -1,8 +1,8 @@
 {
   "productId": "p9",
   "productName": "Помидор",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "pomidor.png",
@@ -17,102 +17,175 @@
       92
     ],
     "url": "https://solidstarts.com/foods/tomato/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Долька большого спелого помидора",
+      "summary": "Разрежьте крупный спелый помидор на четыре части и предложите дольку для захвата ладонью.",
+      "details": [
+        "Если отделившаяся кожица мешает, уберите её и предложите новую дольку. Мякоть, сок, семена и кожица дают разные ощущения во рту.",
+        "Кислый сок может раздражать кожу. При чувствительности попробуйте приготовленный помидор или простое блюдо с томатным соусом."
+      ],
+      "warning": "Не подавайте целые черри и другие маленькие помидоры.",
+      "referenceServingForms": [
+        "четвертинка крупного спелого помидора",
+        "целый крупный спелый помидор",
+        "приготовленный помидор или томатный соус"
+      ],
+      "selectedImageForms": [
+        "четвертинка крупного спелого помидора"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Целый крупный плод не выбран: четвертинка нагляднее показывает подготовку. Приготовленная альтернатива сохранена текстом."
+      ],
+      "sizeBasis": "Четверть крупного плода; сантиметры не заданы.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Дольки крупного помидора",
-      "summary": "Спелый крупный помидор разрежьте на четыре части. Мешающий лоскут кожицы заменяйте новой долькой.",
-      "details": [
-        "Источник предлагает четвертинки большого спелого помидора для обсасывания и откусывания, а также целый большой спелый плод, как персик. Для фото выбран вариант с четвертинкой. Если кожица мешает, уберите отделившийся лоскут и предложите свежую дольку.",
-        "В помидоре сочетаются скользкая кожица, мягкая мякоть, семена и сок. Такая смесь текстур может вызывать кашель и рвотный рефлекс.",
-        "Кислый сок иногда раздражает кожу вокруг рта и может усиливать раздражение в области подгузника. Не предлагайте слишком много сразу. При чувствительности можно попробовать приготовленный помидор или другое блюдо с простым томатным соусом."
-      ],
       "points": [],
-      "warning": "Кожицу, с которой ребёнок не справляется, уберите. Не используйте целые мелкие помидоры.",
-      "imageSpec": "One large ripe tomato quarter wedge with soft red flesh, cut lengthwise from a large tomato; wedge about finger length, no cherry tomato.",
-      "sourceParagraphs": [
-        86,
-        87
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/tomato/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Продольные четвертинки черри",
+      "summary": "Разрежьте каждый черри вдоль на четыре части. Предложите брать пальцами или заранее наколите четвертинку на детскую вилку.",
+      "details": [
+        "Если кожица отделилась, покажите, как её выплюнуть. Подойдут также крупные спелые дольки обычного помидора, его тонкие круглые ломтики или блюдо с томатным соусом."
+      ],
+      "warning": "Черри должны быть разрезаны вдоль, не поперечными кружками.",
+      "referenceServingForms": [
+        "продольные четвертинки черри на вилке и отдельно",
+        "крупные спелые дольки",
+        "тонкие круглые ломтики крупного помидора",
+        "томатный соус"
+      ],
+      "selectedImageForms": [
+        "продольные четвертинки черри на вилке и отдельно"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Крупная долька показана в 6+; прочие варианты перечислены в тексте."
+      ],
+      "sizeBasis": "Четверть маленького продолговатого черри, две продольные плоскости среза; сантиметры не заданы.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Черри — на четвертинки",
-      "summary": "Помидоры черри разрезайте вдоль на четыре части. Можно подать пальцами или на заранее подготовленной вилке.",
-      "details": [
-        "Продольные четвертинки черри подходят для самостоятельного захвата либо еды с детской вилки, на которую взрослый заранее наколол кусочек.",
-        "Если кожица отделилась и остаётся во рту, покажите, как её выплюнуть, высунув язык. Другие варианты — крупные спелые дольки обычного помидора, его тонкие круглые ломтики или блюда с томатным соусом."
-      ],
       "points": [],
-      "warning": "Черри режьте вдоль на четвертинки; не подавайте целиком.",
-      "imageSpec": "Four lengthwise quarter wedges cut from a SMALL cherry tomato, elongated cut faces, no whole tomatoes or round cross-section coins; one quarter on sage child fork.",
-      "sourceParagraphs": [
-        88,
-        89
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/tomato/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "24-months",
       "minMonths": 24,
+      "title": "Черри по-прежнему разрезаем",
+      "summary": "Продолжайте разрезать черри вдоль на четыре части. Предлагайте небольшие порции и показывайте спокойное тщательное жевание.",
+      "details": [
+        "Ребёнок ест сидя под наблюдением взрослого. Если кожица мешает, помогите её выплюнуть. Целый маленький помидор остаётся опасной округлой формой."
+      ],
+      "warning": "Не заменяйте четвертинки целыми черри.",
+      "referenceServingForms": [
+        "продольные четвертинки черри"
+      ],
+      "selectedImageForms": [
+        "продольные четвертинки черри"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Целые плоды из последней схемы не показаны из-за отдельного конфликта рекомендаций."
+      ],
+      "sizeBasis": "Продольная четверть маленького черри; точного числа нет.",
+      "id": "24-months",
       "maxMonths": null,
       "label": "24 мес.+",
-      "title": "Продолжаем резать черри",
-      "summary": "Сохраняйте продольные четвертинки черри и подбирайте порцию по навыкам ребёнка.",
-      "details": [
-        "Исходный материал после двух лет описывает обучение еде целых черри при сочетании зрелых навыков: небольшие укусы зубами, перемещение еды к боковым зубам, тщательное пережёвывание, отсутствие набивания рта и умение выплёвывать плохо пережёванное. Он также требует устойчивого сидения и постоянного сопровождения взрослого.",
-        "Это расходится с более консервативной рекомендацией NHS разрезать маленькие круглые плоды на четвертинки. Поэтому инструкция по обучению на целых черри не перенесена в родительский сценарий: продолжайте продольную нарезку на четыре части. Полное исходное описание сохранено в локальной базе для редакционной проверки."
-      ],
       "points": [],
-      "warning": "Целые черри не показаны и не предлагаются: возраст два года сам по себе не устраняет риск.",
-      "imageSpec": "Four lengthwise cherry tomato quarters, clearly small elongated wedges, all cut and separated; no whole cherries or spheres.",
-      "sourceParagraphs": [
-        90,
-        91,
-        92
-      ],
-      "panel": 2
+      "sourceAgeHeading": "24 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/tomato/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p9-serving-v3.png",
+  "image": "assets/serving/p9-serving-v4.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [
-    {
-      "paragraphs": [
-        90,
-        91,
-        92
-      ],
-      "sourceMeaning": "whole cherry tomato teaching after 24 months with detailed skill conditions, modelling and supervision",
-      "appChoice": "keep lengthwise quarters; withhold whole-tomato exercise",
-      "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-    }
-  ],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три возраста 6/9/24; разрешённые нарезанные формы. Целые мелкие помидоры не одобрены.",
+    "report": "content/serving/reviews/2026-12-09-tomato.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y350.0859375 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "74943a80b75d6d9974138a3aaca35d754257fa369b561d013675b1dad89f2331",
     "imageNotes": [
-      "Крупная долька обычного помидора; в следующих панелях продольные узкие четвертинки черри.",
-      "Нет целых мелких плодов; этап 24+ сохраняет четвертинки по более осторожной рекомендации.",
-      "Три равные панели, одна и та же рука с пятью пальцами, без подписей; масштаб приблизительный."
+      "All panels viewed: large ripe quarter; smaller longitudinal cherry wedges with narrow curved skin and visible intersecting cut edges, one on fork; four longitudinal wedges. No whole small tomatoes or cross-cut discs. Middle/right width below neighboring thumb; natural red flesh and seed gel. Approximate scale only."
     ],
-    "imageHash": "4fc4d9b51e7d8e02a6eb9123ed919715a0d74ca1c3e148a0b8472d411cffb4df",
-    "checked": "2026-12-06"
+    "textHash": "8c836d3ba46c3bb82776e8720f1efc12eee7bc1a127d624a06b6cf4ebef0ee5d"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/tomato/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/08e126b0-d242-4d17-8456-16b05b58205a/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "6+: крупная долька; 9+: четвертинки черри; последний кадр Varies содержит целые черри. Текст задаёт 24+ с подробными навыками; этот целый вариант заблокирован, сохраняется прямо разрешённая продольная четвертинка."
+  },
+  "blockedVariants": [
+    {
+      "stage": "24-months",
+      "form": "целые черри и промежуточные продольные половины",
+      "status": "blocked-source-conflict",
+      "reason": "Полный источник описывает обучение при зрелом жевании, малых укусах, перемещении еды, отсутствии набивания рта, умении выплёвывать, лёгкой еде четвертинок и прямом наблюдении. NHS и CDC требуют нарезки мелких круглых плодов; обучение целым не включено.",
+      "evidence": [
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p9-v4-smaller-quarters.txt"
+  ]
 }

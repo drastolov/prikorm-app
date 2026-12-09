@@ -1,8 +1,8 @@
 {
   "productId": "p10",
   "productName": "Огурец",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "ogurec.png",
@@ -17,93 +17,220 @@
       101
     ],
     "url": "https://solidstarts.com/foods/cucumber/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "9-months",
+      "minMonths": 6,
+      "title": "Натёртый огурец в мягкой смеси",
+      "summary": "Мелко натрите огурец и вмешайте в натуральный йогурт или другую мягкую пищу, которую удобно зачерпывать.",
+      "details": [
+        "Предложите смесь на заранее наполненной ложке. Выбирайте основу с подходящим ребёнку составом; йогурт содержит молоко. Мягкие семена удалять не нужно."
+      ],
+      "warning": "Не заменяйте натёртый огурец твёрдыми кубиками.",
+      "referenceServingForms": [
+        "натёртый огурец в мягкой смеси",
+        "длинные широкие тонкие прямоугольные ломтики"
+      ],
+      "selectedImageForms": [
+        "натёртый огурец в мягкой смеси"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Тонкие прямоугольники оставлены вне первого кадра, чтобы показать удобную мягкую смесь. Крупные плотные формы отдельно заблокированы."
+      ],
+      "sizeBasis": "Мелкая тёрка; числового размера нет.",
+      "id": "6-months",
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "points": [],
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/cucumber/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
       "minMonths": 9,
+      "title": "Тонкие четвертинки ломтика",
+      "summary": "При захвате большим и указательным пальцами предложите тонкие полукружья или разрежьте их ещё пополам.",
+      "details": [
+        "Кожицу можно снять. Семена оставьте. Натёртый огурец по-прежнему подходит. Тонкие круглые ломтики требуют контроля переполнения рта; показывайте, как выплюнуть лишнее."
+      ],
+      "warning": "Нарезка должна быть плоской, без толстых объёмных частей.",
+      "referenceServingForms": [
+        "тонкие четверти кружка",
+        "тонкие полукружья",
+        "натёртый огурец",
+        "тонкие круглые ломтики"
+      ],
+      "selectedImageForms": [
+        "тонкие четверти кружка"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Полукружья показаны позже; натёртый вариант в 6+; круглые ломтики оставлены в тексте с ограничением."
+      ],
+      "sizeBasis": "Тонкие плоские ломтики; точная толщина и длина не заданы. Не кубики и не объёмные бруски.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Тонкие полукружья",
-      "summary": "При уверенном захвате пальцами предлагайте тонкие полукружья огурца или плоские четвертинки таких ломтиков.",
-      "details": [
-        "Когда ребёнок освоил захват кончиками большого и указательного пальцев, огурец можно нарезать тонкими полукружьями. Если разрезать их ещё пополам, получатся небольшие плоские части. Кожицу можно снять, если с ней трудно справляться; мягкие семена обычно убирать не требуется.",
-        "Можно продолжать подавать натёртый огурец. Источник также описывает крупный огурец, разрезанный вдоль пополам, с кожицей для упражнений в откусывании.",
-        "Тонкие круглые ломтики из общей еды в исходнике допускаются для знакомства со вкусом, даже если ребёнок почти ничего не съест. Автор предостерегает от слишком гибких ломтиков, которые легко целиком затолкнуть в рот. В этой карточке для наглядности выбраны плоские четвертинки; если рот переполнен, спокойно показывайте выплёвывание."
-      ],
       "points": [],
-      "warning": "Подача начинается с 9 месяцев в предоставленном разделе. Не заменяйте тонкие ломтики толстыми кусками.",
-      "imageSpec": "Four very thin flat cucumber quarter-moon slices, pale translucent centers and thin dark green edge; not cubes, spears, or round discs.",
-      "sourceParagraphs": [
-        95,
-        96,
-        97
-      ],
-      "panel": 0
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/cucumber/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Длинные плоские ломтики",
+      "summary": "Нарежьте огурец длинными тонкими прямоугольными ломтиками. Кожицу оставьте или снимите.",
+      "details": [
+        "Можно продолжать тонкие полукружья и круглые ломтики. Плотные кусочки и бруски, от которых отламываются объёмные части, пока не подходят."
+      ],
+      "warning": "Не подавайте толстые бруски и кубики.",
+      "referenceServingForms": [
+        "длинные тонкие прямоугольные ломтики",
+        "тонкие полукружья",
+        "тонкие круглые ломтики"
+      ],
+      "selectedImageForms": [
+        "длинные тонкие прямоугольные ломтики"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Другие плоские формы описаны в тексте; кадр показывает продольную нарезку."
+      ],
+      "sizeBasis": "Тонкие плоские ломтики; точная толщина и длина не заданы. Не кубики и не объёмные бруски.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Плоские тонкие ломтики",
-      "summary": "Подойдут тонкие полукружья и длинные тонкие прямоугольные ломтики, с кожицей или без.",
-      "details": [
-        "Источник допускает тонкие кружки, полукружья и длинные тонкие прямоугольные ломтики. Кожицу оставляйте или снимайте по тому, как ребёнок с ней справляется.",
-        "Кубики и толстые бруски огурца пока не подходят: от них можно отломить плотный объёмный кусок, с которым сложнее справиться. Для иллюстрации выбраны тонкие плоские прямоугольные ломтики."
-      ],
       "points": [],
-      "warning": "Не подавайте плотные кубики и бруски, от которых отламываются объёмные куски.",
-      "imageSpec": "Three long paper-thin flat rectangular cucumber slices, clearly flat with delicate translucent edges; not thick sticks or cubes.",
-      "sourceParagraphs": [
-        98,
-        99
-      ],
-      "panel": 1
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/cucumber/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Тонкие полукружья и четвертинки",
+      "summary": "Продолжайте плоскую нарезку: тонкие полукружья, их четвертинки или прямоугольные ломтики.",
+      "details": [
+        "Показывайте небольшие укусы и тщательное жевание. Еда — сидя; если ребёнок отвлёкся или встаёт, остановите кормление. Кожицу можно снять."
+      ],
+      "warning": "Плотные кубики и объёмные куски по-прежнему не подходят.",
+      "referenceServingForms": [
+        "тонкие полукружья",
+        "тонкие четверти кружка",
+        "тонкие прямоугольные ломтики",
+        "тонкие круглые ломтики"
+      ],
+      "selectedImageForms": [
+        "тонкие полукружья",
+        "тонкие четверти кружка"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Прямоугольники показаны в 12+; круглые ломтики не выбраны; плотные дольки отдельно заблокированы."
+      ],
+      "sizeBasis": "Тонкие плоские ломтики; точная толщина и длина не заданы. Не кубики и не объёмные бруски.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Разные плоские формы",
-      "summary": "Продолжайте тонкие прямоугольные ломтики, полукружья или их четвертинки. Показывайте небольшие укусы.",
-      "details": [
-        "С кожицей или без неё можно предлагать тонкие прямоугольные ломтики, кружки, полукружья и четвертинки полукружий. Плоская нарезка остаётся предпочтительной по риску.",
-        "Источник дополнительно рассматривает целые мини-огурцы с удалёнными округлыми концами или длинные дольки большого огурца без сужающихся концов — только при опыте откусывания и отрывания. Эти более сложные варианты не показаны на фото и требуют отдельной оценки навыков.",
-        "Медленно покажите небольшой укус и тщательное жевание. Еда — только сидя и без отвлечений; при потере внимания остановитесь. Плотные кубики и объёмные куски по-прежнему не подходят: для них нужно хорошо перетирать пищу зубами."
-      ],
       "points": [],
-      "warning": "Сохраняйте плоскую нарезку; не ориентируйтесь только на возраст.",
-      "imageSpec": "Four thin flat cucumber half-moon and quarter-moon slices, no whole cucumber or thick chunks.",
-      "sourceParagraphs": [
-        100,
-        101
-      ],
-      "panel": 2
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/cucumber/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p10-serving-v2.png",
-  "imagePanels": 3,
-  "imageColumns": 3,
-  "imageRows": 1,
-  "editorialIssues": [
-    "В исходнике нет этапа 6 месяцев; он не придуман. В абзаце 97 отсутствует ссылка на действие, добавлено отдельное пояснение о выплёвывании."
-  ],
-  "safetyOverrides": [],
+  "image": "assets/serving/p10-serving-v3.png",
+  "imagePanels": 4,
+  "imageColumns": 2,
+  "imageRows": 2,
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Добавлен отсутствовавший в документе 6+ из текущей полной страницы. Четыре возраста и плоские формы, крупные плотные формы заблокированы отдельно.",
+    "report": "content/serving/reviews/2026-12-09-cucumber.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1024; unchanged x39 y399.78125 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "1a57390991c26e1cb5ebd5cb24c723efdeb7498a3511949bf00b89f73e29ee49",
     "imageNotes": [
-      "Плоские четвертинки полукружий, тонкие прямоугольные ломтики и тонкие полукружья; объёмных кубиков нет.",
-      "Три этапа 9/12/18, одинаковая рука; длина ломтиков не объявляется точным сантиметровым размером."
+      "Four panels viewed in reading order: finely grated cucumber in yogurt on spoon; four thin quarters; two thin flat rectangular sheets; half-moons and quarters. Very thin cut edges, no cubes, thick spears or whole cucumber. Natural pale flesh/green skin, soft seeds visible. Rectangle length approximately adjacent index finger, width around one finger; scale is approximate, not a physical measurement. All hands remain at matching scale with five fingers."
     ],
-    "imageHash": "98dc94b0743eb6fb05fe43d3b2c610bb602e1bdffaeff80cb7d1c27a71235d5d",
-    "checked": "2026-12-06"
+    "textHash": "0e073697d2ddc37238dd80ddd4bf6de075ee03538085403ee24c7d62e57f2cbb"
   },
-  "imageWidth": 1774,
-  "imageHeight": 887
+  "imageWidth": 1024,
+  "imageHeight": 1536,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/cucumber/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/39b797ce-5f3e-4bbd-98cd-ac411348ff73/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Схема: 6+ крупные продольные половины с кожицей; 9+ тонкие половины/четверти кружка; 12+ тонкие кружки; Varies продольная долька без концов. Полный текст дополнительно подтверждает натёртый вариант в 6+, прямоугольные тонкие ломтики в 12+ и плоскую нарезку в 18+."
+  },
+  "blockedVariants": [
+    {
+      "stage": "6-months",
+      "form": "крупная сырая лодочка, целый мини-огурец",
+      "status": "blocked-source-conflict",
+      "reason": "Плотная сырая форма сопоставлена с общими ограничениями CDC. Для начала прикорма выбран прямо описанный натёртый вариант.",
+      "evidence": [
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    },
+    {
+      "stage": "18-months",
+      "form": "целый мини-огурец и плотные продольные дольки без сужающихся концов",
+      "status": "blocked-source-conflict",
+      "reason": "Текст допускает при опыте откусывания/отрывания и с удалёнными концами; из-за плотной формы до профильной проверки сохраняется плоская нарезка.",
+      "evidence": [
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p10-v3-four-ages.txt"
+  ]
 }
