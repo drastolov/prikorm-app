@@ -1,8 +1,8 @@
 {
   "productId": "p86",
   "productName": "Овсянка",
-  "version": 3,
-  "status": "image-reviewed",
+  "version": 4,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "ovsyanka.png",
@@ -18,7 +18,7 @@
     "url": "https://solidstarts.com/foods/oatmeal/",
     "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
       "id": "6-months",
@@ -29,7 +29,7 @@
       "summary": "Сварите овсянку до мягкости. Наполните ложку и предложите ребёнку взять её; из более густой каши можно сформовать мягкий шарик.",
       "details": [
         "Для приготовления подойдут вода, грудное молоко, смесь или коровье молоко как ингредиент блюда. При варке без крышки каша становится гуще и лучше удерживается на ложке; мягкую густую порцию можно скатать в шарик. Не нужно поднимать ложку над головой ребёнка.",
-        "Гранолу без мёда в исходной базе предлагают только после измельчения до полностью мелкого порошка, вмешанного в яблочное пюре или йогурт. Цельные твёрдые кусочки гранолы не заменяют кашу."
+        "Гранолу без мёда сначала измельчите до мелкого порошка без твёрдых кусочков и вмешайте в яблочное пюре или йогурт. Цельные твёрдые кусочки гранолы не заменяют кашу."
       ],
       "points": [],
       "warning": "До 12 месяцев не добавляйте мёд и продукты с ним: это связано с риском младенческого ботулизма.",
@@ -71,7 +71,7 @@
         "Овёс или овсяную муку также используют в подходящих ребёнку оладьях, зерновых шариках, фрикадельках и маффинах. Это варианты других блюд; их состав и текстуру нужно оценивать отдельно."
       ],
       "points": [],
-      "warning": "До года — без мёда. Твёрдая гранола и плотные овсяные батончики не подходят вместо изображённых мягких вариантов.",
+      "warning": "До года — без мёда. Твёрдая гранола и плотные овсяные батончики не подходят вместо мягкой каши или шариков.",
       "imageSpec": "One LARGE rounded soft oatmeal ball above a small shallow ivory bowl of scoopable soft oatmeal. Both clearly shown together, not alternatives hidden in one bowl. Beige cooked oat flakes, moist irregular rounded ball substantial enough to grasp, no crust, no tiny flat oatmeal dollop. No spoon in this cell, no honey, no other ingredients.",
       "sourceParagraphs": [
         735,
@@ -107,7 +107,7 @@
       "summary": "Подавайте мягкую овсянку с детской ложкой, чтобы ребёнок пробовал зачерпывать сам.",
       "details": [
         "Можно продолжать есть руками, одновременно предлагая прибор без давления. Уверенный навык обычно формируется постепенно и может появиться после двух лет.",
-        "Другие варианты из базы — подходящие по возрасту ломтики хлеба, маффины и другая выпечка из овса или овсяной муки. Не подменяйте ими требуемую мягкую текстуру каши без отдельной оценки блюда."
+        "Можно предложить подходящие по навыкам ломтики хлеба, маффины и другую выпечку из овса или овсяной муки. Проверяйте мягкость, состав и форму каждого блюда."
       ],
       "points": [],
       "warning": "Твёрдые овсяные батончики и гранола не равнозначны мягкой каше.",
@@ -152,12 +152,21 @@
     "checked": "2026-12-09",
     "unresolved": [],
     "ui": {
-      "status": "mobile-stages-checked",
-      "date": "2026-12-09",
-      "width": 390,
-      "method": "Browser iframe at 390 CSS pixels; every age selected, image load and panel offsets inspected; screenshots viewed. Desktop rice also inspected.",
-      "slowNetwork": "not simulated",
-      "imageFailure": "not simulated"
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "Frame x39 y368.515625 w112 h168; width0 before and1774 after loading, unchanged geometry.",
+      "failedImage": "404 fallback visible, same geometry.",
+      "checked": "2026-12-09"
     },
     "imageHash": "15be73f9c42a1c9cbd6d9c0c51321ee3ddc97831838790f28c80c4cd56f71ed2",
     "visualScope": "Shape, approximate relative scale, oat appearance, color and style; no physical softness or calibrated dimensions verified.",
@@ -167,7 +176,11 @@
       "Third cell shows porridge and loaded spoon. Recognizable beige oat flakes, no honey or unlisted ingredients.",
       "Hands match the style reference; balls are about three adjacent finger widths, not a medical size requirement."
     ],
-    "textHash": "69fdd67d03a292c78dfb426f69269d0f13a29c5a106b5c04ce8648615f3ac0b2"
+    "textHash": "1965ddaaf355bbe2e98d1d3262a1d70600a8f3942358d32d0b336e2825e62fab",
+    "readerCopyPass": {
+      "date": "2026-12-09",
+      "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+    }
   },
   "imageWidth": 1774,
   "imageHeight": 887,
@@ -183,5 +196,6 @@
     "method": "Enlarged source image visually inspected in browser; every age section compared with provided DOCX and live page."
   },
   "rulesVersion": "1.0",
-  "releaseStatus": "ready-for-preview"
+  "releaseStatus": "ready-for-app",
+  "readerCopyVersion": 1
 }

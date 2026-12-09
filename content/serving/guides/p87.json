@@ -1,8 +1,8 @@
 {
   "productId": "p87",
   "productName": "Киноа",
-  "version": 3,
-  "status": "image-reviewed",
+  "version": 4,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "kinoa.png",
@@ -16,7 +16,7 @@
     "url": "https://solidstarts.com/foods/quinoa/",
     "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
       "id": "6-months",
@@ -27,7 +27,7 @@
       "summary": "Сваренную киноа предложите кашей либо сформуйте крупный мягкий шарик или котлетку. Семена должны удерживаться вместе, а порция — оставаться мягкой.",
       "details": [
         "Киноа можно вмешать в другое мягкое блюдо, которое удобно зачерпывать. Варианты с кашей и сформованной порцией помогают удержать мелкие семена вместе.",
-        "В базе также названы подходящие по возрасту каши и выпечка из хлопьев или вспученной киноа. Отдельные семена могут рассыпаться во рту и вызвать рвотный рефлекс; это не основание считать любой кашель или затруднение дыхания безвредным."
+        "Подойдут также каши и выпечка из хлопьев или вспученной киноа с подходящей для ребёнка текстурой. Отдельные семена могут рассыпаться во рту и вызвать рвотный рефлекс; это не основание считать любой кашель или затруднение дыхания безвредным."
       ],
       "points": [],
       "warning": "Не делайте плотную сухую массу или твёрдую корочку. Мягкость реальной порции нужно проверить перед подачей.",
@@ -69,7 +69,7 @@
       "summary": "Предлагайте приготовленную киноа с ложкой; мягкие шарики и котлетки также остаются вариантами для откусывания.",
       "details": [
         "Зачерпывать мелкие семена трудно, поэтому уверенное использование ложки может появиться ближе к двум–трём годам. Может помочь прибор с более глубокой чашей; при необходимости предложите уже наполненную ложку.",
-        "Чтобы семена лучше держались вместе, в базе предложены соус, небольшое количество расплавленного сыра, йогурта или оливкового масла. Учитывайте состав добавки; на фотографии показана влажная киноа без неоговорённых добавок. Подходящая выпечка из хлопьев или вспученной киноа остаётся отдельной альтернативой."
+        "Чтобы семена лучше держались вместе, добавьте соус, немного расплавленного сыра, йогурта или оливкового масла. Учитывайте переносимость ингредиентов. Подходящая выпечка из хлопьев или вспученной киноа остаётся отдельной альтернативой."
       ],
       "points": [],
       "warning": "Не заменяйте мягкую порцию твёрдым запечённым или жареным комком.",
@@ -118,12 +118,19 @@
     "checked": "2026-12-09",
     "unresolved": [],
     "ui": {
-      "status": "mobile-stages-checked",
-      "date": "2026-12-09",
-      "width": 390,
-      "method": "Browser iframe at 390 CSS pixels; every age selected, image load and panel offsets inspected; screenshots viewed. Desktop rice also inspected.",
-      "slowNetwork": "not simulated",
-      "imageFailure": "not simulated"
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1
+      ],
+      "slowImage": "Frame x39 y379.3671875 w112 h168; width0 before and1448 after loading, unchanged geometry.",
+      "failedImage": "404 fallback visible, same geometry.",
+      "checked": "2026-12-09"
     },
     "imageHash": "6edcd0be2144527e25068a3949c6721be2951d36809f2aab5d427120eee9a258",
     "visualScope": "Shape, approximate relative scale, recognizable quinoa texture, natural mixed quinoa colors and style only; physical softness and calibrated size are not verified.",
@@ -143,7 +150,11 @@
         "reason": "All-sage spoon heads departed from fixed steel utensil style."
       }
     ],
-    "textHash": "c634003febab5599b92b4c59fb9de351aa3ddbce36a52edfc19f7cdab8a466ee"
+    "textHash": "9f0ca346236160808660123c5d65a2eb209b924f5c0e8f163f199fc2696d1de6",
+    "readerCopyPass": {
+      "date": "2026-12-09",
+      "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+    }
   },
   "imageWidth": 1448,
   "imageHeight": 1086,
@@ -159,11 +170,12 @@
     "method": "Enlarged source image visually inspected in browser; every age section compared with provided DOCX and live page."
   },
   "rulesVersion": "1.0",
-  "releaseStatus": "ready-for-preview",
+  "releaseStatus": "ready-for-app",
   "promptFiles": [
     "content/serving/prompts/p87.txt",
     "content/serving/prompts/p87-v4-texture-correction.txt",
     "content/serving/prompts/p87-v5-source-texture.txt",
     "content/serving/prompts/p87-v6-utensils.txt"
-  ]
+  ],
+  "readerCopyVersion": 1
 }
