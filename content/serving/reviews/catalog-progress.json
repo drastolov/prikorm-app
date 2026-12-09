@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T18:27:54.999Z",
+  "checkedAt": "2026-12-09T18:43:26.807Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
@@ -8,11 +8,11 @@
     "runtimeGuides": 154,
     "runtimeImages": 78,
     "reviewedForPreview": 0,
-    "readyForApp": 55,
+    "readyForApp": 60,
     "missingGuides": 18,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 35,
-    "readerCopyFindings": 50
+    "readerCopyProducts": 30,
+    "readerCopyFindings": 41
   },
   "products": [
     {
@@ -769,45 +769,39 @@
     {
       "id": "p53",
       "name": "Персик",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+",
         "18 мес.+"
       ],
-      "image": "assets/serving/p53-serving-v2.png",
+      "image": "assets/serving/p53-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "6-months.details.3",
-        "18-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p54",
       "name": "Нектарин",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+",
         "18 мес.+"
       ],
-      "image": "assets/serving/p54-serving-v2.png",
+      "image": "assets/serving/p54-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "6-months.details.3",
-        "18-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p55",
       "name": "Абрикос",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
@@ -815,49 +809,42 @@
         "18 мес.+",
         "24 мес.+"
       ],
-      "image": "assets/serving/p55-serving-v2.png",
+      "image": "assets/serving/p55-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "12-months.details.1",
-        "24-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p56",
       "name": "Слива",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+",
         "18 мес.+"
       ],
-      "image": "assets/serving/p56-serving-v2.png",
+      "image": "assets/serving/p56-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "6-months.details.3",
-        "18-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p57",
       "name": "Вишня",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
-        "12 мес.+"
+        "12 мес.+",
+        "36 мес.+"
       ],
-      "image": "assets/serving/p57-serving-v2.png",
+      "image": "assets/serving/p57-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "9-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {

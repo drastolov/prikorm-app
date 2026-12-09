@@ -1,8 +1,8 @@
 {
   "productId": "p55",
   "productName": "Абрикос",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "abrikos.png",
@@ -21,137 +21,258 @@
       446
     ],
     "url": "https://solidstarts.com/foods/apricot/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Мягкая половинка",
+      "summary": "Удалите косточку. Предложите половинку очень спелого абрикоса с кожицей: мякоть должна легко сминаться между пальцами. Плотный плод приготовьте до мягкости.",
+      "details": [
+        "Очищенную половинку можно слегка обвалять в мелкой кокосовой стружке или тонко молотых орехах/семенах, учитывая аллергию. Размятую мякоть можно добавить в кашу или йогурт."
+      ],
+      "warning": "Удаляйте косточку и её обломки.",
+      "referenceServingForms": [
+        "мягкая половинка с кожицей",
+        "очищенная половинка с добавкой для захвата",
+        "размятая мякоть в мягкой еде"
+      ],
+      "selectedImageForms": [
+        "мягкая половинка с кожицей"
+      ],
+      "omittedImageFormsWithReasons": [
+        "очищенная половинка с добавкой для захвата — текстовая альтернатива.",
+        "размятая мякоть в мягкой еде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Половина натурального плода, без выдуманной размерной нормы.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Мягкая половинка без косточки",
-      "summary": "Очень спелый абрикос разрежьте пополам. Удалите косточку и проверьте мягкость.",
-      "details": [
-        "Очень спелый мягкий абрикос разрежьте пополам и удалите косточку. Мякоть должна легко разминаться лёгким нажатием большого и указательного пальцев. Кожица помогает удерживать скользкую половинку; при необходимости снимите её.",
-        "Чтобы очищенная мякоть меньше скользила, можно использовать немного мелкой кокосовой стружки, тонко молотых орехов или семян с учётом знакомства с этими продуктами. Альтернатива — размять абрикос и смешать с кашей или другой мягкой едой.",
-        "Если ребёнок откусил много, но свободно дышит, сохраняйте спокойствие и показывайте выплёвывание. Не засовывайте пальцы в рот вслепую. Защитный рвотный рефлекс не исключает удушья."
-      ],
       "points": [],
-      "warning": "Косточку удаляет взрослый до подачи.",
-      "imageSpec": "One half of a very ripe soft apricot, pit completely removed and empty cavity visible, skin retained on outside, no loose pit; use a large fruit half, not hard unripe flesh.",
-      "sourceParagraphs": [
-        436,
-        437
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/apricot/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Тонкие ломтики",
+      "summary": "Нарежьте мягкий спелый абрикос без косточки тонкими ломтиками, с кожицей или без.",
+      "details": [
+        "Можно продолжать половинки. Мелкие скользкие кусочки легче брать с небольшим количеством кокосовой стружки или тонко молотых орехов, учитывая аллергию."
+      ],
+      "warning": "Проверьте мягкость мякоти.",
+      "referenceServingForms": [
+        "тонкие мягкие ломтики",
+        "половинки без косточки",
+        "небольшие кусочки с добавкой для захвата"
+      ],
+      "selectedImageForms": [
+        "тонкие мягкие ломтики"
+      ],
+      "omittedImageFormsWithReasons": [
+        "половинки без косточки — текстовая альтернатива.",
+        "небольшие кусочки с добавкой для захвата — текстовая альтернатива."
+      ],
+      "sizeBasis": "Тонкие ломтики, точная толщина не задана.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Тонкие мягкие ломтики",
-      "summary": "Предлагайте тонкие ломтики спелого мягкого абрикоса, с кожицей или без.",
-      "details": [
-        "Мякоть по-прежнему должна легко разминаться пальцами. Если ребёнку трудно брать тонкие ломтики, продолжайте половинки без косточки. Если небольшие части скользят, можно добавить немного мелкой кокосовой стружки или тонко молотых орехов с учётом знакомства с аллергенами."
-      ],
       "points": [],
-      "warning": "Не используйте плотный недозрелый плод.",
-      "imageSpec": "Three thin slices of very ripe soft apricot, no pit or loose stone, skin only along thin outer edge.",
-      "sourceParagraphs": [
-        438,
-        439
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/apricot/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Кусочки и вилка",
+      "summary": "Предложите небольшие кусочки мягкого абрикоса без косточки, при необходимости на заранее наполненной вилке.",
+      "details": [
+        "Тонкие ломтики и половинки также подходят для практики откусывания."
+      ],
+      "warning": "Не оставляйте косточку внутри.",
+      "referenceServingForms": [
+        "небольшие кусочки с вилкой",
+        "тонкие ломтики",
+        "мягкие половинки"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки с вилкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "тонкие ломтики — текстовая альтернатива.",
+        "мягкие половинки — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части по навыкам.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Кусочки для вилки",
-      "summary": "Предлагайте мягкие ломтики, половинки без косточки или небольшие кусочки для прибора.",
-      "details": [
-        "Продолжайте тонкие ломтики либо мягкие половинки абрикоса без косточки для тренировки откусывания. Другой вариант — небольшие мягкие кусочки, которые удобно наколоть вилкой.",
-        "Если ребёнок положил в рот всю половинку, но свободно дышит, спокойно наблюдайте и при необходимости покажите выплёвывание. В исходнике ссылка на это действие утрачена; не пытайтесь протолкнуть или вслепую достать еду."
-      ],
       "points": [],
-      "warning": "Косточка и её обломки должны быть полностью удалены.",
-      "imageSpec": "Three small ripe soft apricot pieces, one on sage child fork, no pit, no whole fruit.",
-      "sourceParagraphs": [
-        440,
-        441
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/apricot/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Мягкий абрикос",
+      "summary": "Продолжайте мягкие половинки, ломтики или небольшие кусочки без косточки.",
+      "details": [
+        "Курагу предварительно размочите до полной мягкости, затем мелко порубите или измельчите и вмешайте в блюдо."
+      ],
+      "warning": "Целая сухая курага требует сложного жевания; не предлагайте её в таком виде.",
+      "referenceServingForms": [
+        "мягкие половинки",
+        "мягкие ломтики или кусочки",
+        "размоченная мелко измельчённая курага в блюде"
+      ],
+      "selectedImageForms": [
+        "мягкие половинки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мягкие ломтики или кусочки — текстовая альтернатива.",
+        "размоченная мелко измельчённая курага в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Не имитируем новый размер для отдельного возраста.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Свежий мягкий абрикос",
-      "summary": "Продолжайте мягкие половинки, дольки и небольшие кусочки без косточки.",
-      "details": [
-        "Источник также допускает целую курагу без косточки при зрелых навыках откусывания, измельчения, жевания и глотания, отдельно отмечая риск сухофруктов.",
-        "Как общий переход по возрасту целая плотная курага не используется. Для более осторожной подачи размочите сухофрукт до мягкости, мелко нарежьте и вмешайте в мягкую еду; свежий мягкий абрикос остаётся альтернативой."
-      ],
       "points": [],
-      "warning": "Целый плотный сухофрукт не равен мягкому свежему абрикосу.",
-      "imageSpec": "Two very ripe soft fresh apricot halves, pits completely removed, no whole dried apricot.",
-      "sourceParagraphs": [
-        442,
-        443
-      ],
-      "panel": 3
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/apricot/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "24-months",
       "minMonths": 24,
+      "title": "Нарезка без косточки",
+      "summary": "Удаляйте косточки заранее и продолжайте подавать мягкий абрикос ломтиками или кусочками.",
+      "details": [
+        "Взрослый проверяет каждую порцию, включая отсутствие обломков косточки."
+      ],
+      "warning": "Косточку и её обломки удаляет взрослый до подачи.",
+      "referenceServingForms": [
+        "мягкие ломтики без косточки",
+        "мягкие кусочки без косточки"
+      ],
+      "selectedImageForms": [
+        "мягкие ломтики без косточки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мягкие кусочки без косточки — текстовая альтернатива."
+      ],
+      "sizeBasis": "Продолжение мягкой нарезки вместо спорного целого плода.",
+      "id": "24-months",
       "maxMonths": null,
       "label": "24 мес.+",
-      "title": "Косточку удаляем заранее",
-      "summary": "Продолжайте мягкий абрикос без косточки, в удобной ребёнку нарезке.",
-      "details": [
-        "Исходный материал на этом этапе описывает обучение еде целого абрикоса с обходом косточки, показом взрослого и выплёвыванием. Эта практика не включена в родительский сценарий: заранее удаляйте твёрдую косточку.",
-        "Не предлагайте ребёнку косточку для тренировки и не демонстрируйте её удерживание во рту. Утверждение, что косточку можно безопасно проглотить или обязательно вытолкнуть рефлексом, не используется как рекомендация."
-      ],
       "points": [],
-      "warning": "Твёрдые косточки не предназначены для еды или обучения.",
-      "imageSpec": "Four small ripe soft apricot wedges, pit completely removed, no whole fruit or loose stone.",
-      "sourceParagraphs": [
-        444,
-        445,
-        446
-      ],
-      "panel": 4
+      "sourceAgeHeading": "24 months old +:",
+      "panel": 4,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/apricot/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p55-serving-v2.png",
+  "image": "assets/serving/p55-serving-v3.png",
   "imagePanels": 5,
   "imageColumns": 3,
   "imageRows": 2,
-  "editorialIssues": [
-    "В раннем разделе отсутствует одно название мягкой пищевой основы; не восстановлено догадкой."
-  ],
-  "safetyOverrides": [
-    {
-      "scope": "pit exposure / whole dried fruit where applicable",
-      "sourceMeaning": "source permits whole fruit with pit and supervised teaching at later stage; apricot also whole dried fruit",
-      "appChoice": "remove pits before serving, withhold teaching exercise; soften and chop dried fruit",
-      "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-    }
-  ],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Абрикос: половина, ломтики, маленькие кусочки, свежие мягкие половинки и четвертинки. Косточек и целого сухофрукта нет."
-    ],
-    "imageHash": "18956cd0232f9bd3c94007007e5b644d87fb639acd91a7704cdf4da5cfe4b7e6",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Все пять этапов 6/9/12/18/24; мягкая зрелость и нарезка без косточки; целая курага и плод с косточкой отделены.",
+    "report": "content/serving/reviews/2026-12-09-apricot.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "18-months",
+        "24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1254; рамка x39 y406.9609375 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y406.9609375 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "f3e0dd0bd2e98f521c7b5ac45e84b5311b39c1ce08fb67180f0eb3707964fee1",
+    "imageNotes": "Пять панелей 3×2, последняя ячейка пустая: половинка, тонкие ломтики, небольшие кусочки с вилкой, свежие половинки, мягкие дольки. Натуральная оранжевая мякоть абрикоса; косточек и кураги нет. Половинка в раннем кадре около 3 ширин соседнего пальца, кусочки около одной; масштабы приблизительны. Все пять рук нормальной анатомии.",
+    "textHash": "e3053e2b885d5bd49df12be640b3e3a67db07b7e4c063dcec22a658ef59115fb"
   },
   "imageWidth": 1254,
-  "imageHeight": 1254
+  "imageHeight": 1254,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/apricot/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/3bebfd32-631c-40b9-955b-8dccd9faa826/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена схема: 6+ половинка, 9+ тонкие дольки и кусочки, целый плод Varies. 12/18/24 подтверждены полным текстом; схема не подписана диапазонами 6–8/9–12, несмотря на старый alt."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 18,
+      "variant": "Целая сухая курага для практики откусывания",
+      "reason": "CDC относит необработанные сухофрукты к рискам; NHS рекомендует нарезать сухофрукты. Сохранены мягкий свежий абрикос и размоченная мелко измельчённая курага.",
+      "evidence": [
+        "https://solidstarts.com/foods/apricot/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    },
+    {
+      "status": "blocked-source-conflict",
+      "age": 24,
+      "variant": "Целый абрикос с косточкой и заверение о безопасном проглатывании косточки",
+      "reason": "Косточки удаляются до подачи. Обучение и заверение не публикуются.",
+      "evidence": [
+        "https://solidstarts.com/foods/apricot/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p55-v3-apricot.txt"
+  ]
 }
