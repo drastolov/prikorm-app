@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T15:27:59.433Z",
+  "checkedAt": "2026-12-09T16:26:13.484Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
@@ -8,11 +8,11 @@
     "runtimeGuides": 150,
     "runtimeImages": 74,
     "reviewedForPreview": 8,
-    "readyForApp": 8,
+    "readyForApp": 11,
     "missingGuides": 22,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 68,
-    "readerCopyFindings": 103
+    "readerCopyProducts": 66,
+    "readerCopyFindings": 97
   },
   "products": [
     {
@@ -111,51 +111,43 @@
     {
       "id": "p6",
       "name": "Кале",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p6-serving-v3.png",
+      "image": "assets/serving/p6-serving-v4.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "6-months.details.2",
-        "9-months.details.0",
-        "9-months.details.1",
-        "12-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p7",
       "name": "Болгарский перец",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "18 мес.+"
       ],
-      "image": "assets/serving/p7-serving-v3.png",
+      "image": "assets/serving/p7-serving-v4.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "6-months.details.0",
-        "9-months.details.1"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p8",
       "name": "Баклажан",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p8-serving-v3.png",
+      "image": "assets/serving/p8-serving-v4.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],

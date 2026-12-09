@@ -1225,8 +1225,8 @@ export const SERVING_GUIDES = {
   "p6": {
     "productId": "p6",
     "productName": "Кале",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "kale.png",
@@ -1241,106 +1241,189 @@ export const SERVING_GUIDES = {
         63
       ],
       "url": "https://solidstarts.com/foods/kale/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мелкая зелень в мягкой еде",
+        "summary": "Приготовьте листья до мягкости, мелко порубите и смешайте с овощным пюре или кашей. Предложите руками или на ложке.",
+        "details": [
+          "Можно вмешать кале в полоски омлета или мягкие мясные котлетки. Отдельные листочки могут прилипать к языку и нёбу; в мягкой смеси их легче перемещать во рту."
+        ],
+        "warning": "Жёсткие стебли удалите.",
+        "referenceServingForms": [
+          "приготовленная мелко рубленая зелень в мягкой смеси",
+          "омлет с кале",
+          "мягкие мясные котлетки с кале"
+        ],
+        "selectedImageForms": [
+          "приготовленная мелко рубленая зелень в мягкой смеси"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Омлет и котлетки оставлены текстовыми альтернативами: состав основы требует отдельного рецепта."
+        ],
+        "sizeBasis": "Мелкая рубка; числового размера нет.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Мелко нарезанная зелень",
-        "summary": "Приготовленную кейл мелко порубите и вмешайте в пюре, кашу или другую мягкую пищу.",
-        "details": [
-          "Хорошо приготовленные листья нарежьте мелко или тонкой шинковкой. Смешайте с овощным пюре, кашей или другой едой, которую удобно зачерпывать. Отдельные части могут прилипать к языку и слизистой рта.",
-          "Добавление зелени в мягкую смесь, полоски омлета или мясную котлетку помогает уменьшить кашель и рвотный рефлекс от отдельных листочков.",
-          "Источник также рассматривает толстый сырой стебель как пищевой прорезыватель только для ребёнка без зубов. Этот вариант вынесен на редакционную проверку и не показан как рекомендация: сырая твёрдая еда требует отдельной оценки риска."
-        ],
         "points": [],
-        "warning": "Не подавайте жёсткий сырой стебель как универсальный способ для этого возраста.",
-        "imageSpec": "Small shallow ivory bowl with smooth vegetable mash containing very finely chopped cooked kale, sage child spoon; no raw stalk.",
-        "sourceParagraphs": [
-          57,
-          58,
-          59
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/kale/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Тонкие полоски листьев",
+        "summary": "Тонко нашинкуйте приготовленные листья и предложите брать пальцами. Мелко рубленую зелень можно продолжать добавлять в мягкие блюда.",
+        "details": [
+          "Тонкие сырые полоски требуют более уверенного жевания и перемещения еды во рту. Подбирайте текстуру по навыкам ребёнка."
+        ],
+        "warning": "Уберите плотные стебли; длинные жёсткие части не подходят.",
+        "referenceServingForms": [
+          "тонкие приготовленные полоски листьев",
+          "тонкая сырая шинковка",
+          "приготовленная зелень в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "тонкие приготовленные полоски листьев"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Сырая шинковка и смесь описаны как альтернативы; выбран приготовленный вариант с видимой формой полосок."
+        ],
+        "sizeBasis": "Тонкая шинковка; точная длина не задана.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Тонкая шинковка",
-        "summary": "Предложите тонкие полоски приготовленной кейл или продолжайте добавлять мелко порубленные листья в блюда.",
-        "details": [
-          "Источник допускает тонко нашинкованные приготовленные и сырые листья для захвата пальцами. Сырые листья сложнее пережёвывать и перемещать во рту, поэтому вводите такую текстуру по навыкам ребёнка.",
-          "Можно продолжать смешивать мелко нарезанную приготовленную зелень с другой пищей. В исходнике также упомянуты чипсы из кейл, но без описания мягкости и приготовления; этот вариант не включён в фото и оставлен для уточнения."
-        ],
         "points": [],
-        "warning": "Жёсткие стебли уберите; сухие ломкие чипсы не равны мягким листьям.",
-        "imageSpec": "Small loose pile of thin short ribbons of tender cooked kale, no crisp chips or thick raw stalk.",
-        "sourceParagraphs": [
-          60,
-          61
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/kale/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Рубленые листья и вилка",
+        "summary": "Предлагайте приготовленную кале рубленой или нашинкованной. Дайте вилку; при необходимости заранее наберите на неё немного еды.",
+        "details": [
+          "По навыкам подходят и более крупные листовые части либо сырая зелень. Коренные зубы помогают справляться с волокнистой текстурой; ребёнок ещё может выплёвывать часть листьев."
+        ],
+        "warning": "Жёсткие стебли удалите.",
+        "referenceServingForms": [
+          "приготовленная рубленая зелень на приборе",
+          "приготовленная шинковка",
+          "крупные приготовленные листовые части",
+          "сырая рубленая зелень"
+        ],
+        "selectedImageForms": [
+          "приготовленная рубленая зелень на приборе"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Другие формы перечислены в тексте; кадр показывает самостоятельную еду прибором."
+        ],
+        "sizeBasis": "Рубленые листья; числового размера нет.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Зелень в удобной форме",
-        "summary": "Предлагайте приготовленные листья нарезанными и помогайте пользоваться прибором.",
-        "details": [
-          "Источник допускает приготовленную или сырую кейл — рубленую, нашинкованную или более крупными листовыми частями. Выбирайте форму по навыкам жевания; выплёвывание по-прежнему возможно.",
-          "С появлением коренных зубов ребёнку легче справляться со сложной текстурой. Для самостоятельной еды заранее наберите зелень на подходящий прибор и положите его рядом."
-        ],
         "points": [],
-        "warning": "Откусывание и жевание важнее возрастной отметки.",
-        "imageSpec": "Small mound of cooked chopped kale with a sage-handled child fork carrying a little cooked kale.",
-        "sourceParagraphs": [
-          62,
-          63
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/kale/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p6-serving-v3.png",
+    "image": "assets/serving/p6-serving-v4.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [
-      {
-        "paragraph": 59,
-        "sourceMeaning": "thick raw kale stem as teether for toothless baby",
-        "appChoice": "withhold teether recommendation and image pending review",
-        "basis": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
-      }
-    ],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Все три возраста; приготовленная зелень, мягкие смеси и нарезка. Сырой стебель исключён из разрешающих рекомендаций.",
+      "report": "content/serving/reviews/2026-12-09-kale.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y357.671875 width112 height168",
+        "failedImage": "HTTP404; readable fallback in112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "2d21fb03913f25c8a70d5c87535dfea53de503213cff61541a5a5f0217c67490",
       "imageNotes": [
-        "Показаны мягкая смесь, приготовленная шинковка и зелень на приборе.",
-        "Сырой жёсткий стебель и сухие чипсы не изображены.",
-        "Три равные панели, одна и та же рука с пятью пальцами, без подписей; масштаб приблизительный."
+        "All three panels viewed: pale mash with fine kale flecks and loaded spoon; cooked narrow leaf ribbons; cooked minced kale and fork. No stems or chips. Adult hand framing matches reference. Leaf ribbons narrower than adjacent fingers. Approximate scale only; physical softness not inferred."
       ],
-      "imageHash": "3c4cc4c6740a9c0812d43d4422b097522f15007f24e69f557efd63ffe99a1832",
-      "checked": "2026-12-06"
+      "textHash": "b8b14fbda41e3d849188c1e31253ee737d53bb4f1e3166dff23d0bc7ec93e4be"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/kale/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/77f5c0b8-8872-4495-bd9f-4808fa65ed4e/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "6+: рубленая приготовленная зелень и сырой листовой стебель; 9+: тонкая сырая/приготовленная шинковка; 12+: сырые рубленые листья. Для собственных кадров выбраны приготовленные варианты, разрешённые полным текстом."
+    },
+    "blockedVariants": [
+      {
+        "stage": "6-months",
+        "form": "сырой толстый стебель для ребёнка без зубов",
+        "status": "blocked-source-conflict",
+        "reason": "Твёрдый сырой стебель сопоставлен с общими ограничениями CDC; до профильного разрешения не предлагается.",
+        "evidence": [
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "stage": "9-months",
+        "form": "чипсы из кале",
+        "status": "pending-texture-review",
+        "reason": "Страница уточняет: легко рассыпаются от минимального давления, крупные части удобнее для самостоятельной еды. Не подтверждена конкретная рецептура; жёсткие сухие снеки исключены."
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p6-v4-visible-mash.txt"
+    ]
   },
   "p7": {
     "productId": "p7",
     "productName": "Болгарский перец",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "bolgarskiy_perec.png",
@@ -1354,99 +1437,184 @@ export const SERVING_GUIDES = {
         72
       ],
       "url": "https://solidstarts.com/foods/bell-pepper/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мягкая половинка без семян",
+        "summary": "Приготовьте половинку перца до мягкости. Удалите плодоножку, семена, белые перегородки и кожицу.",
+        "details": [
+          "Кожица может прилипать во рту. Чтобы её легче снять, оставьте горячий приготовленный перец в закрытой ёмкости на 15 минут.",
+          "Подойдут также консервированные перцы с подходящим составом, соус или намазка из приготовленного перца."
+        ],
+        "warning": "Проверьте мягкость мякоти.",
+        "referenceServingForms": [
+          "приготовленная очищенная половинка",
+          "соус или намазка из приготовленного перца"
+        ],
+        "selectedImageForms": [
+          "приготовленная очищенная половинка"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Соус и намазка сохранены в тексте; кадр показывает форму половинки. Кожица необязательна по источнику, выбран очищенный вариант."
+        ],
+        "sizeBasis": "Половина плода; сантиметры не заданы.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Приготовленная половинка",
-        "summary": "Приготовьте половинку перца, удалите плодоножку, семена и белые перегородки. Кожицу можно снять.",
-        "details": [
-          "Предлагайте мягкую приготовленную половинку болгарского перца без семян, сердцевины и плодоножки. В исходнике для этой подачи предлагается снять кожицу; далее уточняется, что это не обязательно, но кожица может прилипать во рту и мешать.",
-          "Чтобы кожица легче отошла, сразу после приготовления положите перец в закрытую ёмкость на 15 минут. Скопившийся пар отделит её от мякоти. Подойдут также консервированные перцы с подходящим составом.",
-          "Альтернатива — соус, намазка или дип из приготовленного перца."
-        ],
         "points": [],
-        "warning": "Удалите семена, белые перегородки и плодоножку; при трудностях снимите кожицу.",
-        "imageSpec": "One soft cooked red bell pepper HALF, peeled, no stem seeds or white pith, large curved flat section about adult-finger-length.",
-        "sourceParagraphs": [
-          67,
-          68
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/bell-pepper/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Маленькие мягкие кусочки",
+        "summary": "Приготовленный перец очистите от кожицы, семян и перегородок. Нарежьте небольшими плоскими кусочками для захвата пальцами.",
+        "details": [
+          "Для тренировки откусывания можно оставить крупные приготовленные части. Соусы и намазки тоже подходят.",
+          "Сырой перец нарезайте только почти прозрачными, бумажно-тонкими ломтиками; кожицу можно снять. Ребёнок ещё может выплёвывать трудные для жевания части."
+        ],
+        "warning": "Не заменяйте тонкие сырые ломтики толстыми кусками.",
+        "referenceServingForms": [
+          "маленькие приготовленные плоские кусочки",
+          "крупные приготовленные части",
+          "бумажно-тонкие сырые ломтики",
+          "соус или намазка"
+        ],
+        "selectedImageForms": [
+          "маленькие приготовленные плоские кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Крупная приготовленная форма показана в 6+; сырые ломтики и соусы описаны в тексте."
+        ],
+        "sizeBasis": "Небольшие части для пальцев; числового размера нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие кусочки",
-        "summary": "Предлагайте приготовленный перец крупными частями для откусывания или небольшими кусочками.",
-        "details": [
-          "У приготовленного перца уберите кожицу, семена и белые перегородки. Можно оставить крупные части для откусывания и отрывания либо нарезать на один укус.",
-          "Сырой перец источник допускает только очень тонкими, почти бумажными ломтиками; кожицу можно оставить или убрать. Пока жевание развивается, особенно с сырым перцем, выплёвывание ожидаемо.",
-          "Соусы, дипы и намазки из запечённого перца остаются альтернативой."
-        ],
         "points": [],
-        "warning": "Сырой перец на этом этапе — только очень тонкими ломтиками.",
-        "imageSpec": "Three small soft cooked peeled red bell pepper pieces, flat irregular pieces about fingertip size; no seeds.",
-        "sourceParagraphs": [
-          69,
-          70
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/bell-pepper/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Мягкие полоски и общие блюда",
+        "summary": "Предлагайте приготовленный перец полосками или небольшими кусочками, отдельно или в семейном блюде.",
+        "details": [
+          "Уберите плодоножку, семена и белые перегородки. Если кожица мешает жевать, снимите её. Можно продолжать подавать соусы и намазки из запечённого перца."
+        ],
+        "warning": "Выбирайте мягкую мякоть без плотных частей.",
+        "referenceServingForms": [
+          "приготовленные полоски",
+          "маленькие приготовленные кусочки",
+          "соус или намазка"
+        ],
+        "selectedImageForms": [
+          "приготовленные полоски"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Мелкая нарезка показана в 9+; соусы описаны в тексте; крупная сырая половинка заблокирована отдельно."
+        ],
+        "sizeBasis": "Полоски из приготовленного плода; точный размер не задан.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Полоски и семейные блюда",
-        "summary": "По навыкам можно пробовать более крупные части сырого перца; приготовленные полоски и мелкие кусочки тоже подходят.",
-        "details": [
-          "Многие дети к этому этапу могут осваивать более крупные ломтики или половину сырого перца без семян и белых перегородок. Это не обязательный переход по дате рождения.",
-          "Приготовленный перец без сердцевины, семян и плодоножки подавайте полосками, кусочками на один укус или в общем блюде. Можно продолжать использовать соусы и намазки из запечённого перца."
-        ],
         "points": [],
-        "warning": "Плотную сырую текстуру вводите только при уверенном жевании.",
-        "imageSpec": "Two cooked soft red bell pepper strips with no seeds pith or stem; about adult-finger length and one finger wide. No raw thick chunk.",
-        "sourceParagraphs": [
-          71,
-          72
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/bell-pepper/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p7-serving-v3.png",
+    "image": "assets/serving/p7-serving-v4.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три возраста 6/9/18 месяцев; приготовленные формы. Крупный сырой вариант заблокирован отдельно.",
+      "report": "content/serving/reviews/2026-12-09-bell-pepper.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y350.0859375 width112 height168",
+        "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "abefa1583539cdb23556776334e42737195e4a8128ee471eba37a2244f237aed",
       "imageNotes": [
-        "Приготовленная половинка без семян/перегородок → небольшие плоские кусочки → приготовленные полоски.",
-        "Нет семян и плодоножки; крупные части не округлые.",
-        "Три равные панели, одна и та же рука с пятью пальцами, без подписей; масштаб приблизительный."
+        "All three panels viewed. Identifiable cooked peeled half with two connected lobes, five small flat cooked pieces narrower than adjacent thumb, two cooked strips. No seeds, stem, pith, raw thick pieces. Natural red-orange flesh, same five-finger hands and scale. Approximate relative scale only; physical softness not inferred."
       ],
-      "imageHash": "41612ad717fe195a1c056159b4f75c440b14b4bada190a719779dab4cfe326de",
-      "checked": "2026-12-06"
+      "textHash": "be35318ee938115ddef420df979b39a4706d0e6639202aa4c916d6929b31d69a"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/bell-pepper/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/dbc0f05c-2cf1-4a17-91f2-4a745687764d/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "6+: приготовленная половина с двумя соединёнными долями; 9+: небольшие приготовленные кусочки и тонкие сырые полоски; 18+: сырая половинка. Кадр 18+ использует приготовленные полоски из полного текста."
+    },
+    "blockedVariants": [
+      {
+        "stage": "18-months",
+        "form": "крупные части и половинка сырого перца",
+        "status": "blocked-source-conflict",
+        "reason": "Твёрдые сырые крупные части конфликтуют с общими ограничениями CDC; выбран приготовленный вариант.",
+        "evidence": [
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p7-v4-half-and-small-pieces.txt"
+    ]
   },
   "p8": {
     "productId": "p8",
     "productName": "Баклажан",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "baklazan.png",
@@ -1460,91 +1628,169 @@ export const SERVING_GUIDES = {
         81
       ],
       "url": "https://solidstarts.com/foods/eggplant/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Длинные мягкие дольки",
+        "summary": "Приготовьте баклажан до мягкости. Предложите длинные дольки или крупные плоские круглые ломтики для захвата ладонью.",
+        "details": [
+          "Кожица удерживает мякоть вместе. Снимите её, если ребёнку трудно с ней справиться. Мелкие семена удалять не нужно.",
+          "Размятый баклажан можно зачерпывать руками или предложить на заранее наполненной ложке."
+        ],
+        "warning": "Сырой и недоготовленный плотный баклажан не подходит.",
+        "referenceServingForms": [
+          "длинные приготовленные мягкие дольки",
+          "крупные приготовленные плоские круглые ломтики",
+          "размятый приготовленный баклажан"
+        ],
+        "selectedImageForms": [
+          "длинные приготовленные мягкие дольки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Ломтики и размятая мякоть описаны в тексте; кадр соответствует длинной дольке из схемы."
+        ],
+        "sizeBasis": "Длинная долька для ладони; точных сантиметров нет.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Мягкие дольки",
-        "summary": "Приготовьте баклажан до мягкости и предложите длинными дольками или крупными плоскими ломтиками.",
-        "details": [
-          "Длинные мягкие дольки или большие плоские круглые ломтики приготовленного баклажана подходят для удерживания рукой. Кожица помогает сохранить форму, но её можно снять, если ребёнку трудно с ней справиться.",
-          "Мелкие семена обычно не нужно убирать. Альтернатива — размятый баклажан, например баба-гануш, который можно зачерпывать руками или есть с заранее наполненной ложки."
-        ],
         "points": [],
-        "warning": "Мякоть должна быть мягкой; кожицу при необходимости снимите.",
-        "imageSpec": "Two long soft cooked eggplant wedges, dark purple skin on one outer edge, cream cooked flesh, long enough for baby fist.",
-        "sourceParagraphs": [
-          76,
-          77
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/eggplant/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Мелкие кусочки для пальцев",
+        "summary": "Когда ребёнок берёт еду большим и указательным пальцами, нарежьте мягкий приготовленный баклажан небольшими кусочками.",
+        "details": [
+          "Подавайте отдельно, с пастой, в омлете, запеканке или другом мягком блюде. Крупные приготовленные дольки и ломтики остаются вариантом для откусывания.",
+          "Кожицу ребёнок может выплёвывать: без коренных зубов её трудно измельчать. При необходимости уберите её."
+        ],
+        "warning": "Каждый кусочек должен быть мягким, без плотной середины.",
+        "referenceServingForms": [
+          "маленькие приготовленные мягкие кусочки",
+          "длинные приготовленные дольки",
+          "крупные приготовленные ломтики",
+          "кусочки в мягких блюдах"
+        ],
+        "selectedImageForms": [
+          "маленькие приготовленные мягкие кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Крупная форма показана в 6+; смешанные блюда сохранены в инструкции."
+        ],
+        "sizeBasis": "Мелкие части для пинцетного захвата; числового размера нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Небольшие мягкие кусочки",
-        "summary": "Нарежьте приготовленный баклажан на кусочки для захвата пальцами. Крупные мягкие дольки можно оставить.",
-        "details": [
-          "Мелкие кусочки мягкого приготовленного баклажана удобно поднимать большим и указательным пальцами. Их можно подавать отдельно, с пастой, в омлете, запеканке или других блюдах.",
-          "Крупные приготовленные дольки и ломтики остаются вариантом для тренировки откусывания. Кожицу ребёнок может выплёвывать: без коренных зубов её трудно измельчить, а выплёвывание тоже часть освоения еды."
-        ],
         "points": [],
-        "warning": "Не требуйте проглатывать кожицу; уберите её, если она мешает.",
-        "imageSpec": "Three soft cooked eggplant bite-size pieces about fingertip size, a little thin purple skin, no raw hard chunks.",
-        "sourceParagraphs": [
-          79,
-          78
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/eggplant/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Мягкие кусочки на вилке",
+        "summary": "Предлагайте приготовленный баклажан небольшими мягкими кусочками или длинными дольками. Дайте вилку для самостоятельной еды.",
+        "details": [
+          "Можно подать приготовленную фаршированную половинку: начинку и мягкую мякоть ребёнок вычерпывает прибором или руками. Состав начинки и её текстура должны подходить ребёнку."
+        ],
+        "warning": "Проверьте мягкость мякоти; мешающую кожицу снимите.",
+        "referenceServingForms": [
+          "маленькие приготовленные кусочки на вилке",
+          "длинные приготовленные дольки",
+          "приготовленная фаршированная половинка"
+        ],
+        "selectedImageForms": [
+          "маленькие приготовленные кусочки на вилке"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Половинка-лодочка описана текстом: вместо произвольной начинки показаны кусочки и вилка из фактической схемы."
+        ],
+        "sizeBasis": "Небольшие мягкие части на приборе; точный размер не задан.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Кусочки и лодочка",
-        "summary": "Подойдут мягкие кусочки, длинные дольки или приготовленная половинка, из которой можно вычерпывать мякоть.",
-        "details": [
-          "Подавайте мягкий приготовленный баклажан небольшими кусочками, длинными дольками или в подходящем семейном блюде.",
-          "Можно предложить приготовленную фаршированную половинку-лодочку. Ребёнок сможет доставать начинку и мягкую мякоть из кожицы ложкой либо руками."
-        ],
         "points": [],
-        "warning": "Проверьте мягкость мякоти и подходящий состав начинки.",
-        "imageSpec": "One small cooked eggplant half boat, very soft scooped flesh visible, child spoon with sage handle beside it; no invented filling or ingredients.",
-        "sourceParagraphs": [
-          80,
-          81
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/eggplant/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p8-serving-v3.png",
+    "image": "assets/serving/p8-serving-v4.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Все три возраста; готовность мякоти, кожица, семена, мелкая нарезка и альтернативные формы.",
+      "report": "content/serving/reviews/2026-12-09-eggplant.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y357.671875 width112 height168",
+        "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "0bfad7d82e57162fa3c79413c13feada25f03cb04806dfea7856484249a6fa58",
       "imageNotes": [
-        "Видна приготовленная мякоть, кожица оставлена согласно допустимому варианту.",
-        "Показаны длинные дольки, небольшие кусочки и мягкая лодочка с ложкой; начинка не выдумана.",
-        "Три равные панели, одна и та же рука с пятью пальцами, без подписей; масштаб приблизительный."
+        "All three panels viewed. Long cooked wedges preserved; small moist cooked pieces with thin purple skin edges in middle and right, fork with one piece. Middle pieces narrower than neighboring adult thumb; no raw white firm cubes or filling. Hand scale, five fingers, ivory background unchanged. Physical softness not inferred."
       ],
-      "imageHash": "b542fb9ff367b7b1ca066a2d3c1fbea8cb91259a921b340868cba48fd599ad26",
-      "checked": "2026-12-06"
+      "textHash": "d967afea724247a4c6959e7f5ba938cafef94ac1e095e9a0079ab245e5a33163"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/eggplant/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/323fd589-1d2b-44dd-8fee-343c0f1068fc/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "6+: длинные приготовленные дольки с кожицей; 9+: небольшие кусочки; 12+: небольшие кусочки рядом с вилкой. Все три возраста и формы сопоставлены с текстом."
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p8-v4-small-pieces-fork.txt"
+    ]
   },
   "p9": {
     "productId": "p9",

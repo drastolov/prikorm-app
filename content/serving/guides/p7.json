@@ -1,8 +1,8 @@
 {
   "productId": "p7",
   "productName": "Болгарский перец",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "bolgarskiy_perec.png",
@@ -16,91 +16,176 @@
       72
     ],
     "url": "https://solidstarts.com/foods/bell-pepper/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Мягкая половинка без семян",
+      "summary": "Приготовьте половинку перца до мягкости. Удалите плодоножку, семена, белые перегородки и кожицу.",
+      "details": [
+        "Кожица может прилипать во рту. Чтобы её легче снять, оставьте горячий приготовленный перец в закрытой ёмкости на 15 минут.",
+        "Подойдут также консервированные перцы с подходящим составом, соус или намазка из приготовленного перца."
+      ],
+      "warning": "Проверьте мягкость мякоти.",
+      "referenceServingForms": [
+        "приготовленная очищенная половинка",
+        "соус или намазка из приготовленного перца"
+      ],
+      "selectedImageForms": [
+        "приготовленная очищенная половинка"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Соус и намазка сохранены в тексте; кадр показывает форму половинки. Кожица необязательна по источнику, выбран очищенный вариант."
+      ],
+      "sizeBasis": "Половина плода; сантиметры не заданы.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Приготовленная половинка",
-      "summary": "Приготовьте половинку перца, удалите плодоножку, семена и белые перегородки. Кожицу можно снять.",
-      "details": [
-        "Предлагайте мягкую приготовленную половинку болгарского перца без семян, сердцевины и плодоножки. В исходнике для этой подачи предлагается снять кожицу; далее уточняется, что это не обязательно, но кожица может прилипать во рту и мешать.",
-        "Чтобы кожица легче отошла, сразу после приготовления положите перец в закрытую ёмкость на 15 минут. Скопившийся пар отделит её от мякоти. Подойдут также консервированные перцы с подходящим составом.",
-        "Альтернатива — соус, намазка или дип из приготовленного перца."
-      ],
       "points": [],
-      "warning": "Удалите семена, белые перегородки и плодоножку; при трудностях снимите кожицу.",
-      "imageSpec": "One soft cooked red bell pepper HALF, peeled, no stem seeds or white pith, large curved flat section about adult-finger-length.",
-      "sourceParagraphs": [
-        67,
-        68
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/bell-pepper/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Маленькие мягкие кусочки",
+      "summary": "Приготовленный перец очистите от кожицы, семян и перегородок. Нарежьте небольшими плоскими кусочками для захвата пальцами.",
+      "details": [
+        "Для тренировки откусывания можно оставить крупные приготовленные части. Соусы и намазки тоже подходят.",
+        "Сырой перец нарезайте только почти прозрачными, бумажно-тонкими ломтиками; кожицу можно снять. Ребёнок ещё может выплёвывать трудные для жевания части."
+      ],
+      "warning": "Не заменяйте тонкие сырые ломтики толстыми кусками.",
+      "referenceServingForms": [
+        "маленькие приготовленные плоские кусочки",
+        "крупные приготовленные части",
+        "бумажно-тонкие сырые ломтики",
+        "соус или намазка"
+      ],
+      "selectedImageForms": [
+        "маленькие приготовленные плоские кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Крупная приготовленная форма показана в 6+; сырые ломтики и соусы описаны в тексте."
+      ],
+      "sizeBasis": "Небольшие части для пальцев; числового размера нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие кусочки",
-      "summary": "Предлагайте приготовленный перец крупными частями для откусывания или небольшими кусочками.",
-      "details": [
-        "У приготовленного перца уберите кожицу, семена и белые перегородки. Можно оставить крупные части для откусывания и отрывания либо нарезать на один укус.",
-        "Сырой перец источник допускает только очень тонкими, почти бумажными ломтиками; кожицу можно оставить или убрать. Пока жевание развивается, особенно с сырым перцем, выплёвывание ожидаемо.",
-        "Соусы, дипы и намазки из запечённого перца остаются альтернативой."
-      ],
       "points": [],
-      "warning": "Сырой перец на этом этапе — только очень тонкими ломтиками.",
-      "imageSpec": "Three small soft cooked peeled red bell pepper pieces, flat irregular pieces about fingertip size; no seeds.",
-      "sourceParagraphs": [
-        69,
-        70
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/bell-pepper/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Мягкие полоски и общие блюда",
+      "summary": "Предлагайте приготовленный перец полосками или небольшими кусочками, отдельно или в семейном блюде.",
+      "details": [
+        "Уберите плодоножку, семена и белые перегородки. Если кожица мешает жевать, снимите её. Можно продолжать подавать соусы и намазки из запечённого перца."
+      ],
+      "warning": "Выбирайте мягкую мякоть без плотных частей.",
+      "referenceServingForms": [
+        "приготовленные полоски",
+        "маленькие приготовленные кусочки",
+        "соус или намазка"
+      ],
+      "selectedImageForms": [
+        "приготовленные полоски"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Мелкая нарезка показана в 9+; соусы описаны в тексте; крупная сырая половинка заблокирована отдельно."
+      ],
+      "sizeBasis": "Полоски из приготовленного плода; точный размер не задан.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Полоски и семейные блюда",
-      "summary": "По навыкам можно пробовать более крупные части сырого перца; приготовленные полоски и мелкие кусочки тоже подходят.",
-      "details": [
-        "Многие дети к этому этапу могут осваивать более крупные ломтики или половину сырого перца без семян и белых перегородок. Это не обязательный переход по дате рождения.",
-        "Приготовленный перец без сердцевины, семян и плодоножки подавайте полосками, кусочками на один укус или в общем блюде. Можно продолжать использовать соусы и намазки из запечённого перца."
-      ],
       "points": [],
-      "warning": "Плотную сырую текстуру вводите только при уверенном жевании.",
-      "imageSpec": "Two cooked soft red bell pepper strips with no seeds pith or stem; about adult-finger length and one finger wide. No raw thick chunk.",
-      "sourceParagraphs": [
-        71,
-        72
-      ],
-      "panel": 2
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/bell-pepper/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p7-serving-v3.png",
+  "image": "assets/serving/p7-serving-v4.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три возраста 6/9/18 месяцев; приготовленные формы. Крупный сырой вариант заблокирован отдельно.",
+    "report": "content/serving/reviews/2026-12-09-bell-pepper.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y350.0859375 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "abefa1583539cdb23556776334e42737195e4a8128ee471eba37a2244f237aed",
     "imageNotes": [
-      "Приготовленная половинка без семян/перегородок → небольшие плоские кусочки → приготовленные полоски.",
-      "Нет семян и плодоножки; крупные части не округлые.",
-      "Три равные панели, одна и та же рука с пятью пальцами, без подписей; масштаб приблизительный."
+      "All three panels viewed. Identifiable cooked peeled half with two connected lobes, five small flat cooked pieces narrower than adjacent thumb, two cooked strips. No seeds, stem, pith, raw thick pieces. Natural red-orange flesh, same five-finger hands and scale. Approximate relative scale only; physical softness not inferred."
     ],
-    "imageHash": "41612ad717fe195a1c056159b4f75c440b14b4bada190a719779dab4cfe326de",
-    "checked": "2026-12-06"
+    "textHash": "be35318ee938115ddef420df979b39a4706d0e6639202aa4c916d6929b31d69a"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/bell-pepper/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/dbc0f05c-2cf1-4a17-91f2-4a745687764d/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "6+: приготовленная половина с двумя соединёнными долями; 9+: небольшие приготовленные кусочки и тонкие сырые полоски; 18+: сырая половинка. Кадр 18+ использует приготовленные полоски из полного текста."
+  },
+  "blockedVariants": [
+    {
+      "stage": "18-months",
+      "form": "крупные части и половинка сырого перца",
+      "status": "blocked-source-conflict",
+      "reason": "Твёрдые сырые крупные части конфликтуют с общими ограничениями CDC; выбран приготовленный вариант.",
+      "evidence": [
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p7-v4-half-and-small-pieces.txt"
+  ]
 }

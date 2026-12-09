@@ -1,0 +1,6 @@
+Mode: built-in imagegen, precise-object-edit. Target: assets/serving/p8-serving-v3.png.
+Keep three equal portrait panels, all three hands, overhead camera, ivory background and soft light unchanged. Keep left panel long cooked eggplant wedges unchanged.
+Middle panel: five much smaller cooked eggplant pieces, each no wider than half the neighboring adult thumb, moist collapsed beige-gold flesh with only a tiny thin purple skin edge on some pieces. No firm white raw cubes.
+Right panel: replace eggplant boat and spoon with three small soft cooked eggplant pieces and one piece on a stainless child fork with the same muted sage handle. Fork at right, food to right of palm, same plane. Pieces similar to middle panel. No invented stuffing.
+No text, labels, measurements or decorations. Five fingers in every hand, unchanged scale.
+Reason: center pieces were oversized relative to the hand; third panel now reproduces the form actually viewed in the 12+ diagram, while the stuffed boat remains a text alternative.
