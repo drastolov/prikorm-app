@@ -1,8 +1,8 @@
 {
   "productId": "p95",
   "productName": "Паста",
-  "version": 2,
-  "status": "text-reviewed-image-pending",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "pasta.png",
@@ -16,77 +16,166 @@
       828
     ],
     "url": "https://solidstarts.com/foods/pasta/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Крупные трубочки или нарезанная лапша",
+      "summary": "Сварите пасту до мягкости. Предложите целые крупные трубочки, например ригатони или пенне, либо крупные куски широкой плоской лапши.",
+      "details": [
+        "Тонкую лапшу и спагетти можно коротко нарезать в миске для зачерпывания рукой. Добавьте соус или немного масла, чтобы еду было легче проглатывать."
+      ],
+      "warning": "Проверьте состав: паста часто содержит пшеницу и яйцо.",
+      "referenceServingForms": [
+        "целые крупные трубочки",
+        "крупная широкая плоская лапша",
+        "коротко нарезанная тонкая лапша в миске"
+      ],
+      "selectedImageForms": [
+        "целые крупные трубочки",
+        "коротко нарезанная тонкая лапша в миске"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупная широкая плоская лапша — текстовая альтернатива; в кадре показаны два существенно разных подтверждённых способа."
+      ],
+      "sizeBasis": "Крупные формы для захвата ладонью; точного числа в источнике нет.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Крупная мягкая паста",
-      "summary": "Хорошо приготовьте широкую плоскую лапшу или крупные трубочки — пенне, ригатони, зити.",
-      "details": [
-        "Скользкую пасту может быть трудно удерживать. Тонкую лапшу и спагетти можно укоротить и предложить в миске для еды руками. Удобно разрезать их кухонными ножницами уже в тарелке; ножницы затем убирают."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Three large fully cooked soft rigatoni pasta tubes, moist not raw, adult finger-width scale, no scissors.",
-      "sourceParagraphs": [
-        823,
-        824
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pasta/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие кусочки пасты",
+      "summary": "Когда ребёнок берёт еду двумя пальцами, разрежьте крупные трубочки пополам. Подойдут также небольшие макароны, равиоли на четвертинки или нарезанная лапша.",
+      "details": [
+        "Если небольшие кусочки пока трудно брать, продолжайте подавать целые крупные трубочки. Пасту подавайте приготовленной, с соусом или небольшим количеством масла."
+      ],
+      "warning": "Учитывайте аллергены в тесте, начинке и соусе.",
+      "referenceServingForms": [
+        "крупные трубочки, разрезанные пополам",
+        "небольшие макароны",
+        "равиоли на четвертинки",
+        "нарезанная лапша",
+        "целые крупные трубочки при трудностях захвата"
+      ],
+      "selectedImageForms": [
+        "крупные трубочки, разрезанные пополам"
+      ],
+      "omittedImageFormsWithReasons": [
+        "небольшие макароны — текстовая альтернатива.",
+        "равиоли на четвертинки — текстовая альтернатива.",
+        "нарезанная лапша — текстовая альтернатива.",
+        "целые крупные трубочки при трудностях захвата — текстовая альтернатива."
+      ],
+      "sizeBasis": "Половина длины той же крупной трубочки, без произвольного диаметра.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Небольшие части",
-      "summary": "Разделите крупные трубочки пополам, равиоли — на четыре части, либо предложите короткую лапшу.",
-      "details": [
-        "Если мелкую пасту пока трудно брать, можно сохранить крупные мягкие трубочки для откусывания и жевания."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four small halves of fully cooked soft rigatoni, clear open tubes, no raw dry pasta.",
-      "sourceParagraphs": [
-        825,
-        826
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pasta/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Разные формы и длинная лапша",
+      "summary": "Предлагайте разные формы приготовленной пасты, в том числе длинную тонкую лапшу. Укорачивайте её, если ребёнку так удобнее справляться.",
+      "details": [
+        "Предложите подходящий прибор для практики. Есть пасту руками тоже можно. Соус или немного масла помогают избежать сухой подачи."
+      ],
+      "warning": "Проверьте состав пасты и соуса.",
+      "referenceServingForms": [
+        "длинная тонкая лапша с укорачиванием по необходимости",
+        "разные формы приготовленной пасты"
+      ],
+      "selectedImageForms": [
+        "длинная тонкая лапша с укорачиванием по необходимости",
+        "разные формы приготовленной пасты"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Длина зависит от навыков, точного норматива нет.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Паста и приборы",
-      "summary": "Пробуйте разные формы мягкой пасты; длинную тонкую лапшу укорачивайте по необходимости.",
-      "details": [
-        "Некоторые дети уже справляются со спагетти, раменом и рисовой лапшой. Предлагайте подходящие приборы, но разрешайте чередовать их с едой руками."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of soft cooked short spaghetti with sage child fork, no long hanging strands or dry pasta.",
-      "sourceParagraphs": [
-        827,
-        828
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pasta/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": null,
+  "image": "assets/serving/p95-serving-v1.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "pending",
-    "clinical": "not performed"
-  }
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три возраста 6/9/12, восстановлены разные формы пасты и условия при трудностях захвата.",
+    "report": "content/serving/reviews/2026-12-09-pasta.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "Проверена реальная задержка 20 секунд: до/после x39 y379.765625 width112 height168; после complete=true naturalWidth=1774, смещения нет.",
+      "failedImage": "Проверен HTTP 404: место фото сохранено 112x168, naturalWidth=0, показана подсказка; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "e79fec83ec26da7eb18c2a0d0222548c261ef41a860b152b2a14c34b18a51f96",
+    "imageNotes": "Просмотрены 3 панели: крупные трубочки и короткая тонкая лапша; половинки трубочек; длинная тонкая лапша и трубочки. Первая генерация отклонена за чрезмерную толщину/размер. Финальные трубочки диаметром примерно с палец, половинки около половины длины исходных; спагетти значительно тоньше. Нет сухих сырых макарон, твёрдость по изображению не установлена.",
+    "textHash": "add6834d631ee2968c339ceb5e661decd30a2a1bb60a979082fd4e2750a4205b"
+  },
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/pasta/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/4ba59c48-8ffc-49d3-a134-b162abcdf293/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактическая схема: 6 целые крупные трубочки и коротко нарезанные спагетти; 9 укороченные трубочки/лапша; 12 целые трубочки и длинные спагетти."
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p95-v1-pasta.txt"
+  ],
+  "imageWidth": 1774,
+  "imageHeight": 887
 }

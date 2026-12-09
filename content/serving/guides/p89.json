@@ -1,8 +1,8 @@
 {
   "productId": "p89",
   "productName": "Пшено",
-  "version": 2,
-  "status": "text-reviewed-image-pending",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "psheno.png",
@@ -18,79 +18,186 @@
       770
     ],
     "url": "https://solidstarts.com/foods/millet/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Мягкая связная смесь",
+      "summary": "Хорошо приготовьте пшено. Смешайте с размятыми овощами, мягкой тушёной зеленью или натуральным йогуртом, чтобы мелкие крупинки удерживались вместе.",
+      "details": [
+        "Подходит также мягкая пшённая каша. Приготовленное пшено можно использовать в оладьях, блинах и мягких котлетках."
+      ],
+      "warning": "Не подавайте сухую недоваренную крупу.",
+      "referenceServingForms": [
+        "приготовленное пшено с мягкой связывающей пищей",
+        "пшённая каша",
+        "пшено в мягких оладьях, блинах или котлетках"
+      ],
+      "selectedImageForms": [
+        "приготовленное пшено с мягкой связывающей пищей"
+      ],
+      "omittedImageFormsWithReasons": [
+        "пшённая каша — текстовая альтернатива.",
+        "пшено в мягких оладьях, блинах или котлетках — текстовая альтернатива."
+      ],
+      "sizeBasis": "Мелкие разваренные крупинки, без заданного численного размера.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Влажная пшённая каша",
-      "summary": "Смешайте хорошо приготовленное пшено с овощным пюре, тушёной зеленью, райтой или йогуртом.",
-      "details": [
-        "Так мелкие зёрна удерживаются вместе. Подойдут и обычная пшённая каша, и пшено как связующий ингредиент мягких блинов, доса, оладий, фрикаделек или котлет."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft millet porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
-      "sourceParagraphs": [
-        765,
-        766
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/millet/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Каша или мягкие кусочки",
+      "summary": "Продолжайте мягкую кашу либо предложите приготовленное пшено, слегка прижав его обратной стороной вилки: так крупинки легче собрать.",
+      "details": [
+        "Оладьи, блины, идли и мягкие котлетки с пшеном разделяйте на небольшие кусочки для захвата двумя пальцами. Можно продолжать смешивать крупу с мягкими блюдами."
+      ],
+      "warning": "Если крупинки рассыпаются во рту и вызывают трудности, разомните их или добавьте соус либо бульон.",
+      "referenceServingForms": [
+        "пшённая каша",
+        "приготовленное пшено, прижатое вилкой",
+        "небольшие кусочки мягких изделий с пшеном",
+        "пшено с мягким блюдом"
+      ],
+      "selectedImageForms": [
+        "пшённая каша"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленное пшено, прижатое вилкой — текстовая альтернатива.",
+        "небольшие кусочки мягких изделий с пшеном — текстовая альтернатива.",
+        "пшено с мягким блюдом — текстовая альтернатива."
+      ],
+      "sizeBasis": "Каша без условных шариков; для кусочков точного размера в источнике нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие зёрна и блюда для пальцев",
-      "summary": "Предлагайте мягкое варёное пшено или небольшие кусочки подходящих блюд с ним: доса, идли, блинов, оладий, фрикаделек.",
-      "details": [
-        "Отдельные зёрна прижмите вилкой, чтобы они лучше держались вместе. Каша и пшено в мягком блюде остаются подходящими."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft soft millet lightly mashed with fork, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
-      "sourceParagraphs": [
-        767,
-        768
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/millet/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Пшено с соусом",
+      "summary": "Подавайте приготовленное пшено с соусом или мягким рагу. Слегка прижмите крупинки вилкой, чтобы они лучше удерживались вместе, и предложите ложку или вилку.",
+      "details": [
+        "Ребёнок может чередовать прибор и руки. При необходимости добавьте немного бульона, кокосового молока или соуса для более связной консистенции."
+      ],
+      "warning": "Крупа должна быть полностью приготовлена.",
+      "referenceServingForms": [
+        "приготовленное пшено с соусом или рагу",
+        "приготовленное пшено, прижатое вилкой, с прибором"
+      ],
+      "selectedImageForms": [
+        "приготовленное пшено с соусом или рагу"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленное пшено, прижатое вилкой, с прибором — текстовая альтернатива."
+      ],
+      "sizeBasis": "Та же приготовленная крупа, без увеличения зерна по возрасту.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "С соусом и ложкой",
-      "summary": "Подавайте пшено с соусами, рагу или другими подходящими семейными блюдами.",
-      "details": [
-        "При необходимости слегка разомните вилкой для связности и предложите ложку. Предлагайте ложку без давления. Чередовать руки и приборы нормально; уверенное использование приборов часто приходит после двух лет."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft millet with soft vegetable sauce, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
-      "sourceParagraphs": [
-        769,
-        770
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/millet/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": null,
+  "image": "assets/serving/p89-serving-v1.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
-  "editorialIssues": [
-    "В параграфе 768 пшено ошибочно названо рисом."
-  ],
-  "safetyOverrides": [],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "pending",
-    "clinical": "not performed"
-  }
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три этапа 6/9/12, сохранены приготовленная крупа и блюда с ней. Для русского пшена выбран естественный светло-жёлтый цвет, а не неподтверждённая окраска среднего видео.",
+    "report": "content/serving/reviews/2026-12-09-millet.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "Проверена реальная задержка 20 секунд: до/после x39 y379.3671875 width112 height168; после complete=true naturalWidth=1774, смещения нет.",
+      "failedImage": "Проверен HTTP 404: место фото сохранено 112x168, naturalWidth=0, показана подсказка; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "96bbaf85b9be7ed40409d85085bc7be2c2e32c1c4c9b18c42e0be6be965d40b7",
+    "imageNotes": "Просмотрены 3 панели: смесь с размятыми овощами, каша на ложке, приготовленная крупа с соусом и вилкой. После правки устранён сухой вид последнего кадра; есть следы лёгкого прижатия. Зёрна визуально около 1/7–1/12 ширины пальца, это приблизительное соотношение, не сантиметры. Естественный жёлтый цвет пшена. Мягкость физически не проверялась.",
+    "textHash": "ee842e19874c73de0b23a18eb944ef318ee6488603b8dbd10298b3b799acfafb"
+  },
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/millet/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+    "observed": "Просмотрены реальные кадры трёх видео. Светлое зерно и мягкая каша различимы; цвет тёмной каши не приписан без доказательств конкретному ингредиенту.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/millet/",
+        "caption": "Riley, 8 months, eats millet and vegetables.",
+        "observedFrames": [
+          "0:00 и 0:19 — светлое приготовленное зерно с овощами в миске, ребёнок берёт рукой"
+        ]
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/millet/",
+        "caption": "Malden, 9 months, eats millet porridge.",
+        "observedFrames": [
+          "около 0:16 и 0:27 — мягкая влажная каша с ложкой; сорт/добавки и причина тёмного цвета не установлены"
+        ]
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/millet/",
+        "caption": "Riley, 16 months, eats millet.",
+        "observedFrames": [
+          "0:00 и 0:33 — светло-жёлтое приготовленное пшено в миске, рядом приборы"
+        ]
+      }
+    ]
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p89-v1-millet.txt"
+  ],
+  "imageWidth": 1774,
+  "imageHeight": 887
 }

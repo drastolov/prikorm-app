@@ -1,8 +1,8 @@
 {
   "productId": "p94",
   "productName": "Хлеб",
-  "version": 2,
-  "status": "text-reviewed-image-pending",
+  "version": 4,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "khleb.png",
@@ -19,108 +19,217 @@
       819
     ],
     "url": "https://solidstarts.com/foods/bread/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Полоски слегка подсушенного хлеба",
+      "summary": "Слегка подсушите хлеб и нарежьте полосками размером примерно с два сложенных пальца взрослого. Избегайте жёсткой хрустящей корки.",
+      "details": [
+        "Мягкий хлеб для тостов сначала подсушите. Добавьте мягкую намазку: размятый авокадо, рикотту, хумус или йогурт."
+      ],
+      "warning": "До 12 месяцев — без мёда. Выбирайте хлеб без твёрдых включений; проверьте аллергены.",
+      "referenceServingForms": [
+        "полоски подсушенного хлеба",
+        "подсушенный хлеб с мягкой намазкой"
+      ],
+      "selectedImageForms": [
+        "полоски подсушенного хлеба"
+      ],
+      "omittedImageFormsWithReasons": [
+        "подсушенный хлеб с мягкой намазкой — текстовая альтернатива."
+      ],
+      "sizeBasis": "Прямой текстовый ориентир: два сложенных пальца взрослого.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Полоски тоста",
-      "summary": "Нарежьте слегка поджаренный хлеб полосками примерно с два сложенных пальца взрослого.",
-      "details": [
-        "Тост должен держать форму, без острых жёстких краёв. Очень мягкий хлеб от слюны становится липким и может слипаться во рту. Для мягких сортов — бриоши, халы, сэндвичного хлеба — в базе рекомендовано предварительное поджаривание.",
-        "Можно тонко намазать авокадо, рикотту, хумус или йогурт. Ореховую или семечковую пасту предварительно разжижайте и наносите очень тонко. Не используйте хлеб с сухофруктами, цукатами, кусками орехов и крупными семенами; до года — также с мёдом. Неподходящий отломившийся кусок заменяйте."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Two lightly toasted bread strips, adult index finger long and two finger widths wide, thin soft avocado spread, no seeds nuts dried fruit honey or burnt hard crust.",
-      "sourceParagraphs": [
-        811,
-        812,
-        813
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/bread/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие кусочки или полоски",
+      "summary": "При уверенном захвате двумя пальцами предложите небольшие кусочки тоста. Можно продолжать узкие полоски.",
+      "details": [
+        "Мягкая намазка облегчает проглатывание. Если ребёнок набирает много еды в рот, предлагайте по одному кусочку. Гладкую ореховую пасту разбавляйте и наносите очень тонко."
+      ],
+      "warning": "До 12 месяцев — без мёда; без ореховых кусочков и крупных семян.",
+      "referenceServingForms": [
+        "небольшие кусочки тоста",
+        "полоски тоста",
+        "тост с мягкой намазкой"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки тоста"
+      ],
+      "omittedImageFormsWithReasons": [
+        "полоски тоста — текстовая альтернатива.",
+        "тост с мягкой намазкой — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие кусочки для захвата двумя пальцами, без произвольных сантиметров.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Тост полосками или кусочками",
-      "summary": "Продолжайте давать полоски тоста; при захвате двумя пальцами можно предложить маленькие кусочки.",
-      "details": [
-        "Если ребёнок набивает рот, давайте по одному. Тонкий слой мягкой намазки помогает сделать хлеб менее сухим. Сохраняйте ограничения на мёд до года, твёрдые семена, орехи, сухофрукты и цукаты.",
-        "В базе также перечислены крупные части плотного хлеба — багета, заквасочного или деревенского хлеба, корка пиццы. Выбирайте форму, которая подходит навыкам ребёнка, и следите за отламывающимися кусками."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Three small soft lightly toasted bread pieces with thin smooth spread, fingertip size, no hard seeds or nuts.",
-      "sourceParagraphs": [
-        814,
-        815
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/bread/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Продолжайте узкие полоски",
+      "summary": "Продолжайте нарезать хлеб узкими полосками. Если опыта с хлебом пока мало, слегка подсушивайте его.",
+      "details": [
+        "Более мягкий хлеб вводите с учётом навыков жевания. Ореховую или семенную пасту наносите только тонким слоем."
+      ],
+      "warning": "Влажный мякиш может собираться в липкий комок.",
+      "referenceServingForms": [
+        "узкие полоски хлеба",
+        "хлеб с тонкой мягкой намазкой"
+      ],
+      "selectedImageForms": [
+        "узкие полоски хлеба"
+      ],
+      "omittedImageFormsWithReasons": [
+        "хлеб с тонкой мягкой намазкой — текстовая альтернатива."
+      ],
+      "sizeBasis": "Продолжение полосок с учётом рекомендации NHS, без новой численной нормы.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Разные формы хлеба",
-      "summary": "Предлагайте ломтик, половину или четверть ломтика по умению ребёнка откусывать.",
-      "details": [
-        "Если хлеб — новый продукт, начните с тоста. Мягкие сорта вводите после освоения жевания. Ореховую и семечковую пасту по-прежнему наносите очень тонко: влажный липкий хлеб и густая намазка труднее перемещаются во рту.",
-        "Если ребёнок набивает рот, уменьшайте число кусочков за один раз и выбирайте подходящую текстуру."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Two quarter slices of lightly toasted bread with very thin smooth spread, no thick nut butter dollops or hard inclusions.",
-      "sourceParagraphs": [
-        816,
-        817
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/bread/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Хлеб с мягкой намазкой",
+      "summary": "Предлагайте хлеб узкими полосками, например с тонким слоем размятого авокадо. Бутерброд ребёнок может разбирать и есть частями.",
+      "details": [
+        "Когда сочетание разных текстур ещё непривычно, внимательно наблюдайте, как ребёнок справляется с каждой порцией."
+      ],
+      "warning": "Не добавляйте твёрдые включения и крупные семена.",
+      "referenceServingForms": [
+        "узкие полоски хлеба",
+        "полоски хлеба с мягкой намазкой"
+      ],
+      "selectedImageForms": [
+        "полоски хлеба с мягкой намазкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "узкие полоски хлеба — текстовая альтернатива."
+      ],
+      "sizeBasis": "Продолжение полосок с мягкой намазкой; численная толщина не задана.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Мягкий бутерброд",
-      "summary": "Можно предложить небольшой бутерброд с начинкой, подходящей навыкам ребёнка.",
-      "details": [
-        "Разбирать его и есть компоненты отдельно нормально. Внимательно наблюдайте при сочетании разных текстур. Твёрдые включения не становятся безопасными только из-за возраста."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "One small soft sandwich cut into two flat rectangles with thin avocado filling, no whole seeds nuts dried fruit or thick hard chunks.",
-      "sourceParagraphs": [
-        818,
-        819
-      ],
-      "panel": 3
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/bread/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": null,
+  "image": "assets/serving/p94-serving-v1.png",
   "imagePanels": 4,
-  "imageColumns": 4,
-  "imageRows": 1,
-  "editorialIssues": [
-    "Параграф 813 содержит пропущенную ссылку; не восстановлена."
-  ],
-  "safetyOverrides": [
+  "imageColumns": 2,
+  "imageRows": 2,
+  "editorialIssues": [],
+  "review": {
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Все 4 исходных возраста 6/9/12/18. Сохранены условия текстуры, медовый запрет до 12 месяцев и постепенное усложнение.",
+    "report": "content/serving/reviews/2026-12-09-bread.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "Проверена реальная задержка 20 секунд: до/после x39 y450.1171875 width112 height104.9921875; после complete=true naturalWidth=1295, смещения нет.",
+      "failedImage": "Проверен HTTP 404: место фото сохранено 112x104.9921875, naturalWidth=0, показана подсказка; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "04197701c356de5a38e8799d7ad351aba55d14e6434068a4767213026ead3b50",
+    "imageNotes": "Просмотрены 4 панели 2x2: полоски, небольшие кусочки, полоски, полоски с тонкой намазкой. Ширина полосок визуально около двух пальцев, мелких кусочков около 1–1.5 ширины большого пальца. Крупная горбушка/целые ломтики не показаны из-за записанного расхождения. Светлая корочка и пористый мякиш не доказывают мягкость; её проверяют перед подачей.",
+    "textHash": "751cf1ac05bf4a29d45317ec688d868b95fb29bd6e9eaeb436cb08c1eaf0b751"
+  },
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/bread/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/7dae1165-64fd-4ee7-b795-3a6bdd591b3c/original.jpg?crop=1275%2C1275&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактическая схема: 6 полоски тоста или крупная горбушка, 9 небольшие кусочки, 12 ломтики/половинки. Отдельной панели 18 нет. Крупные формы выделены в расхождение с NHS; поздние фото продолжают подтверждённые полоски, в 18 с мягкой намазкой из текста. Исходный кадр бутерброда не заявляется."
+  },
+  "blockedVariants": [
     {
-      "original": "Возврат к хлебу с сухофруктами, цукатами и крупными семенами по мере навыков с 18 месяцев.",
-      "decision": "Не включены в изображение и автоматическую рекомендацию по возрасту.",
-      "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      "status": "blocked-source-conflict",
+      "age": 18,
+      "variant": "Хлеб с крупными цельными семенами, кусочками орехов, цукатами или сухофруктами",
+      "reason": "CDC перечисляет хлеб с семенами, орехами или цельными зёрнами и сухофрукты среди рисков; возраст 18 не делает твёрдые включения безусловно подходящими.",
+      "evidence": [
+        "https://solidstarts.com/foods/bread/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    },
+    {
+      "status": "blocked-source-conflict",
+      "age": 6,
+      "variant": "Крупная горбушка 6/9, целый ломтик или половинки/четвертинки 12+",
+      "reason": "Solid Starts описывает эти формы; NHS рекомендует нарезать хлеб узкими полосками без отдельного возрастного исключения. До профильного разрешения расхождения опубликовано продолжение полосок.",
+      "evidence": [
+        "https://solidstarts.com/foods/bread/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "review": {
-    "translation": "source facts checked",
-    "image": "pending",
-    "clinical": "not performed"
-  }
+  "promptFiles": [
+    "content/serving/prompts/p94-v1-bread.txt"
+  ],
+  "imageWidth": 1295,
+  "imageHeight": 1214
 }
