@@ -1,8 +1,8 @@
 {
   "productId": "p23",
   "productName": "Пастернак",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "pasternak.png",
@@ -14,70 +14,137 @@
       206
     ],
     "url": "https://solidstarts.com/foods/parsnip/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-12-months",
       "minMonths": 6,
+      "title": "Длинные мягкие части",
+      "summary": "Приготовьте пастернак до мягкости. Разрежьте вдоль на крупные длинные части, которые удобно удерживать рукой.",
+      "details": [
+        "Можно размять приготовленный пастернак и добавить немного несолёного сливочного или оливкового масла."
+      ],
+      "warning": "Не нарезайте пастернак круглыми монетками.",
+      "referenceServingForms": [
+        "крупные длинные приготовленные части с продольным разрезом",
+        "пюре с несолёным сливочным или оливковым маслом"
+      ],
+      "selectedImageForms": [
+        "крупные длинные приготовленные части с продольным разрезом"
+      ],
+      "omittedImageFormsWithReasons": [
+        "пюре с несолёным сливочным или оливковым маслом — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупные длинные части; точная длина не задана.",
       "maxMonths": 12,
       "label": "6–12 мес.",
-      "title": "Длинные приготовленные части",
-      "summary": "Пастернак приготовьте до мягкости и разрежьте вдоль на крупные длинные части.",
-      "details": [
-        "Крупные продольно разрезанные приготовленные части удобно удерживать рукой и откусывать. Источник предпочитает такую форму маленьким плотным кускам, которые могут целиком попасть в рот.",
-        "Альтернатива — пюре из приготовленного пастернака с небольшим количеством подходящего несолёного жира. Названия конкретных добавок в документе отсутствуют."
-      ],
+      "sourceAgeHeading": "6 to 12 months old:",
+      "id": "6-months",
       "points": [],
-      "warning": "Проверьте мягкость и уберите жёсткую сердцевину, если она осталась.",
-      "imageSpec": "Two long peeled soft cooked parsnip pieces cut lengthwise with flat faces; no tapered sharp tip or cylindrical coins.",
-      "sourceParagraphs": [
-        203,
-        204
-      ],
-      "panel": 0
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/parsnip/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-24-months",
       "minMonths": 12,
+      "title": "Мягкие палочки и кусочки",
+      "summary": "Предложите мягкие приготовленные тонкие палочки для еды руками или небольшие кусочки для вилки.",
+      "details": [
+        "Пюре тоже подходит. Пастернаком можно заменять другие корнеплоды в рецептах, добавлять его в салаты и блюда из круп."
+      ],
+      "warning": "Палочки должны быть приготовлены до мягкости; сырые плотные куски не подходят.",
+      "referenceServingForms": [
+        "приготовленные тонкие палочки и небольшие кусочки с вилкой",
+        "пюре",
+        "приготовленный пастернак в салатах и блюдах из круп"
+      ],
+      "selectedImageForms": [
+        "приготовленные тонкие палочки и небольшие кусочки с вилкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "пюре — текстовая альтернатива.",
+        "приготовленный пастернак в салатах и блюдах из круп — текстовая альтернатива."
+      ],
+      "sizeBasis": "Тонкие продольные палочки и небольшие части; без точных сантиметров.",
       "maxMonths": 24,
       "label": "12–24 мес.",
-      "title": "Мягкие палочки и кусочки",
-      "summary": "Используйте приготовленный пастернак как другой корнеплод: мягкие палочки, небольшие кусочки или пюре.",
-      "details": [
-        "Пастернаком можно заменять другие корнеплоды в рецептах. Подойдут тонкие приготовленные палочки для еды руками, небольшие мягкие кусочки для тренировки вилки или пюре.",
-        "Приготовленный пастернак также можно добавлять в салаты и блюда из круп."
-      ],
+      "sourceAgeHeading": "12 to 24 months old:",
+      "id": "12-months",
       "points": [],
-      "warning": "Тонкие палочки здесь приготовленные, а не сырые.",
-      "imageSpec": "Small soft cooked parsnip pieces and thin cooked matchstick-shaped strips, one small piece on sage child fork; not raw hard matchsticks.",
-      "sourceParagraphs": [
-        205,
-        206
-      ],
-      "panel": 1
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/parsnip/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p23-serving-v2.png",
+  "image": "assets/serving/p23-serving-v3.png",
   "imagePanels": 2,
   "imageColumns": 2,
   "imageRows": 1,
-  "editorialIssues": [
-    "В абзаце 204 потеряны названия добавок; не восстановлены."
-  ],
-  "safetyOverrides": [],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Две панели, как два исходных возрастных диапазона: длинные продольные приготовленные части и мягкие кусочки/приготовленные тонкие палочки.",
-      "Не добавлен отсутствующий этап 9 месяцев."
-    ],
-    "imageHash": "38123aa340740c61dd5c9f2b5cea78e8434ba49375b6c4d76950efb2c439176a",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Пастернак: два диапазона полного текста. Сохраняются продольные приготовленные формы, пюре и маленькие части с 12.",
+    "report": "content/serving/reviews/2026-12-09-parsnip.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1
+      ],
+      "slowImage": "20s delay: frame 112x168 at x39 y350.0859375 unchanged, naturalWidth 0→1448",
+      "failedImage": "404: visible fallback, same 112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "33492caa27714cad9e11a29e0335cabefde448c8a38778688aaf10d187740330",
+    "imageNotes": "Просмотрены обе панели: длинные продольные приготовленные части 6–12, небольшие приготовленные кусочки и тонкие палочки с вилкой 12–24. Цвет исправлен на естественный светло-кремовый, без картофельно-жёлтого оттенка. Размеры и форма сохранены; круглая нарезка отсутствует. Физическую мягкость по фотографии подтвердить нельзя.",
+    "textHash": "017e4733f16067ba4e69238de07a751ddcabaab2a0318f65a915d763c402397d"
   },
   "imageWidth": 1448,
-  "imageHeight": 1086
+  "imageHeight": 1086,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/parsnip/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/76d70e00-6bad-479d-bd36-d96adcde0b8a/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена схема 6+ длинные продольные части, 9+ небольшие приготовленные кусочки, 12+ кусочки и вилка. Полный текст даёт только диапазоны 6–12 и 12–24 и сохраняет крупные части до 12; расхождение 9+ выделено отдельно."
+  },
+  "blockedVariants": [
+    {
+      "stage": "9-months",
+      "form": "отдельный переход к небольшим кусочкам с 9 месяцев",
+      "status": "blocked-source-conflict",
+      "reason": "Фактическая схема показывает 9+, полный текст 6–12 описывает крупные продольные части. Отдельный этап по одному изображению не добавлен; общий подтверждённый вариант сохраняется.",
+      "evidence": [
+        "https://solidstarts.com/foods/parsnip/"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p23-v3-natural-color.txt"
+  ]
 }
