@@ -1,0 +1,8 @@
+Mode: built-in imagegen, style-transfer. Style/grid reference: assets/serving/p3-serving-v3.png. Four equal portrait cells in a 2x2 grid, no labels.
+Keep the four adult right hands and their framing, warm matte ivory background, overhead camera and soft upper-left daylight. Replace ALL cabbage food with cucumber serving examples, food always right of palm on same plane.
+Top left: one sage-handled stainless child spoon loaded with plain white yogurt visibly mixed with very finely grated pale-green cucumber. No bowl, no whole cucumber or large shreds. Yogurt explicitly named in the text.
+Top right: four very thin flat quarter-circle cucumber slices. Pale translucent moist flesh, tiny soft seeds, narrow dark-green outer curved edge. Each quarter has two straight cut edges and one curved skin edge, approximately neighboring fingertip width. Not cubes or spears.
+Bottom left: two long thin FLAT rectangular cucumber slices with two straight parallel long sides and squared ends. Tiny soft seeds and very thin dark-green skin edges. Length about adjacent index finger, width about one finger. Clearly sheets, not thick sticks.
+Bottom right: two very thin half-moon cucumber slices and two quarter-moon slices. Similar cucumber diameter and thickness to top right. No whole cucumber, whole round coin, cone or thick piece.
+No text, logos, decorations, measurements or other foods. Same five-finger hands at equal scale in every panel. Natural cucumber colors, no recoloring for palette.
+Basis: full text and actual diagram 39b797ce viewed 2026-12-09. Grated 6+ and rectangular 12+ are text-supported alternatives, not falsely attributed to the image.

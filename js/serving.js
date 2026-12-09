@@ -1795,8 +1795,8 @@ export const SERVING_GUIDES = {
   "p9": {
     "productId": "p9",
     "productName": "Помидор",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "pomidor.png",
@@ -1811,110 +1811,183 @@ export const SERVING_GUIDES = {
         92
       ],
       "url": "https://solidstarts.com/foods/tomato/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Долька большого спелого помидора",
+        "summary": "Разрежьте крупный спелый помидор на четыре части и предложите дольку для захвата ладонью.",
+        "details": [
+          "Если отделившаяся кожица мешает, уберите её и предложите новую дольку. Мякоть, сок, семена и кожица дают разные ощущения во рту.",
+          "Кислый сок может раздражать кожу. При чувствительности попробуйте приготовленный помидор или простое блюдо с томатным соусом."
+        ],
+        "warning": "Не подавайте целые черри и другие маленькие помидоры.",
+        "referenceServingForms": [
+          "четвертинка крупного спелого помидора",
+          "целый крупный спелый помидор",
+          "приготовленный помидор или томатный соус"
+        ],
+        "selectedImageForms": [
+          "четвертинка крупного спелого помидора"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Целый крупный плод не выбран: четвертинка нагляднее показывает подготовку. Приготовленная альтернатива сохранена текстом."
+        ],
+        "sizeBasis": "Четверть крупного плода; сантиметры не заданы.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Дольки крупного помидора",
-        "summary": "Спелый крупный помидор разрежьте на четыре части. Мешающий лоскут кожицы заменяйте новой долькой.",
-        "details": [
-          "Источник предлагает четвертинки большого спелого помидора для обсасывания и откусывания, а также целый большой спелый плод, как персик. Для фото выбран вариант с четвертинкой. Если кожица мешает, уберите отделившийся лоскут и предложите свежую дольку.",
-          "В помидоре сочетаются скользкая кожица, мягкая мякоть, семена и сок. Такая смесь текстур может вызывать кашель и рвотный рефлекс.",
-          "Кислый сок иногда раздражает кожу вокруг рта и может усиливать раздражение в области подгузника. Не предлагайте слишком много сразу. При чувствительности можно попробовать приготовленный помидор или другое блюдо с простым томатным соусом."
-        ],
         "points": [],
-        "warning": "Кожицу, с которой ребёнок не справляется, уберите. Не используйте целые мелкие помидоры.",
-        "imageSpec": "One large ripe tomato quarter wedge with soft red flesh, cut lengthwise from a large tomato; wedge about finger length, no cherry tomato.",
-        "sourceParagraphs": [
-          86,
-          87
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/tomato/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Продольные четвертинки черри",
+        "summary": "Разрежьте каждый черри вдоль на четыре части. Предложите брать пальцами или заранее наколите четвертинку на детскую вилку.",
+        "details": [
+          "Если кожица отделилась, покажите, как её выплюнуть. Подойдут также крупные спелые дольки обычного помидора, его тонкие круглые ломтики или блюдо с томатным соусом."
+        ],
+        "warning": "Черри должны быть разрезаны вдоль, не поперечными кружками.",
+        "referenceServingForms": [
+          "продольные четвертинки черри на вилке и отдельно",
+          "крупные спелые дольки",
+          "тонкие круглые ломтики крупного помидора",
+          "томатный соус"
+        ],
+        "selectedImageForms": [
+          "продольные четвертинки черри на вилке и отдельно"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Крупная долька показана в 6+; прочие варианты перечислены в тексте."
+        ],
+        "sizeBasis": "Четверть маленького продолговатого черри, две продольные плоскости среза; сантиметры не заданы.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Черри — на четвертинки",
-        "summary": "Помидоры черри разрезайте вдоль на четыре части. Можно подать пальцами или на заранее подготовленной вилке.",
-        "details": [
-          "Продольные четвертинки черри подходят для самостоятельного захвата либо еды с детской вилки, на которую взрослый заранее наколол кусочек.",
-          "Если кожица отделилась и остаётся во рту, покажите, как её выплюнуть, высунув язык. Другие варианты — крупные спелые дольки обычного помидора, его тонкие круглые ломтики или блюда с томатным соусом."
-        ],
         "points": [],
-        "warning": "Черри режьте вдоль на четвертинки; не подавайте целиком.",
-        "imageSpec": "Four lengthwise quarter wedges cut from a SMALL cherry tomato, elongated cut faces, no whole tomatoes or round cross-section coins; one quarter on sage child fork.",
-        "sourceParagraphs": [
-          88,
-          89
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/tomato/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "24-months",
         "minMonths": 24,
+        "title": "Черри по-прежнему разрезаем",
+        "summary": "Продолжайте разрезать черри вдоль на четыре части. Предлагайте небольшие порции и показывайте спокойное тщательное жевание.",
+        "details": [
+          "Ребёнок ест сидя под наблюдением взрослого. Если кожица мешает, помогите её выплюнуть. Целый маленький помидор остаётся опасной округлой формой."
+        ],
+        "warning": "Не заменяйте четвертинки целыми черри.",
+        "referenceServingForms": [
+          "продольные четвертинки черри"
+        ],
+        "selectedImageForms": [
+          "продольные четвертинки черри"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Целые плоды из последней схемы не показаны из-за отдельного конфликта рекомендаций."
+        ],
+        "sizeBasis": "Продольная четверть маленького черри; точного числа нет.",
+        "id": "24-months",
         "maxMonths": null,
         "label": "24 мес.+",
-        "title": "Продолжаем резать черри",
-        "summary": "Сохраняйте продольные четвертинки черри и подбирайте порцию по навыкам ребёнка.",
-        "details": [
-          "Исходный материал после двух лет описывает обучение еде целых черри при сочетании зрелых навыков: небольшие укусы зубами, перемещение еды к боковым зубам, тщательное пережёвывание, отсутствие набивания рта и умение выплёвывать плохо пережёванное. Он также требует устойчивого сидения и постоянного сопровождения взрослого.",
-          "Это расходится с более консервативной рекомендацией NHS разрезать маленькие круглые плоды на четвертинки. Поэтому инструкция по обучению на целых черри не перенесена в родительский сценарий: продолжайте продольную нарезку на четыре части. Полное исходное описание сохранено в локальной базе для редакционной проверки."
-        ],
         "points": [],
-        "warning": "Целые черри не показаны и не предлагаются: возраст два года сам по себе не устраняет риск.",
-        "imageSpec": "Four lengthwise cherry tomato quarters, clearly small elongated wedges, all cut and separated; no whole cherries or spheres.",
-        "sourceParagraphs": [
-          90,
-          91,
-          92
-        ],
-        "panel": 2
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/tomato/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p9-serving-v3.png",
+    "image": "assets/serving/p9-serving-v4.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [
-      {
-        "paragraphs": [
-          90,
-          91,
-          92
-        ],
-        "sourceMeaning": "whole cherry tomato teaching after 24 months with detailed skill conditions, modelling and supervision",
-        "appChoice": "keep lengthwise quarters; withhold whole-tomato exercise",
-        "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-      }
-    ],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три возраста 6/9/24; разрешённые нарезанные формы. Целые мелкие помидоры не одобрены.",
+      "report": "content/serving/reviews/2026-12-09-tomato.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y350.0859375 width112 height168",
+        "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "74943a80b75d6d9974138a3aaca35d754257fa369b561d013675b1dad89f2331",
       "imageNotes": [
-        "Крупная долька обычного помидора; в следующих панелях продольные узкие четвертинки черри.",
-        "Нет целых мелких плодов; этап 24+ сохраняет четвертинки по более осторожной рекомендации.",
-        "Три равные панели, одна и та же рука с пятью пальцами, без подписей; масштаб приблизительный."
+        "All panels viewed: large ripe quarter; smaller longitudinal cherry wedges with narrow curved skin and visible intersecting cut edges, one on fork; four longitudinal wedges. No whole small tomatoes or cross-cut discs. Middle/right width below neighboring thumb; natural red flesh and seed gel. Approximate scale only."
       ],
-      "imageHash": "4fc4d9b51e7d8e02a6eb9123ed919715a0d74ca1c3e148a0b8472d411cffb4df",
-      "checked": "2026-12-06"
+      "textHash": "8c836d3ba46c3bb82776e8720f1efc12eee7bc1a127d624a06b6cf4ebef0ee5d"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/tomato/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/08e126b0-d242-4d17-8456-16b05b58205a/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "6+: крупная долька; 9+: четвертинки черри; последний кадр Varies содержит целые черри. Текст задаёт 24+ с подробными навыками; этот целый вариант заблокирован, сохраняется прямо разрешённая продольная четвертинка."
+    },
+    "blockedVariants": [
+      {
+        "stage": "24-months",
+        "form": "целые черри и промежуточные продольные половины",
+        "status": "blocked-source-conflict",
+        "reason": "Полный источник описывает обучение при зрелом жевании, малых укусах, перемещении еды, отсутствии набивания рта, умении выплёвывать, лёгкой еде четвертинок и прямом наблюдении. NHS и CDC требуют нарезки мелких круглых плодов; обучение целым не включено.",
+        "evidence": [
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p9-v4-smaller-quarters.txt"
+    ]
   },
   "p10": {
     "productId": "p10",
     "productName": "Огурец",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "ogurec.png",
@@ -1929,101 +2002,228 @@ export const SERVING_GUIDES = {
         101
       ],
       "url": "https://solidstarts.com/foods/cucumber/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "9-months",
+        "minMonths": 6,
+        "title": "Натёртый огурец в мягкой смеси",
+        "summary": "Мелко натрите огурец и вмешайте в натуральный йогурт или другую мягкую пищу, которую удобно зачерпывать.",
+        "details": [
+          "Предложите смесь на заранее наполненной ложке. Выбирайте основу с подходящим ребёнку составом; йогурт содержит молоко. Мягкие семена удалять не нужно."
+        ],
+        "warning": "Не заменяйте натёртый огурец твёрдыми кубиками.",
+        "referenceServingForms": [
+          "натёртый огурец в мягкой смеси",
+          "длинные широкие тонкие прямоугольные ломтики"
+        ],
+        "selectedImageForms": [
+          "натёртый огурец в мягкой смеси"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Тонкие прямоугольники оставлены вне первого кадра, чтобы показать удобную мягкую смесь. Крупные плотные формы отдельно заблокированы."
+        ],
+        "sizeBasis": "Мелкая тёрка; числового размера нет.",
+        "id": "6-months",
+        "maxMonths": null,
+        "label": "6 мес.+",
+        "points": [],
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/cucumber/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
         "minMonths": 9,
+        "title": "Тонкие четвертинки ломтика",
+        "summary": "При захвате большим и указательным пальцами предложите тонкие полукружья или разрежьте их ещё пополам.",
+        "details": [
+          "Кожицу можно снять. Семена оставьте. Натёртый огурец по-прежнему подходит. Тонкие круглые ломтики требуют контроля переполнения рта; показывайте, как выплюнуть лишнее."
+        ],
+        "warning": "Нарезка должна быть плоской, без толстых объёмных частей.",
+        "referenceServingForms": [
+          "тонкие четверти кружка",
+          "тонкие полукружья",
+          "натёртый огурец",
+          "тонкие круглые ломтики"
+        ],
+        "selectedImageForms": [
+          "тонкие четверти кружка"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Полукружья показаны позже; натёртый вариант в 6+; круглые ломтики оставлены в тексте с ограничением."
+        ],
+        "sizeBasis": "Тонкие плоские ломтики; точная толщина и длина не заданы. Не кубики и не объёмные бруски.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Тонкие полукружья",
-        "summary": "При уверенном захвате пальцами предлагайте тонкие полукружья огурца или плоские четвертинки таких ломтиков.",
-        "details": [
-          "Когда ребёнок освоил захват кончиками большого и указательного пальцев, огурец можно нарезать тонкими полукружьями. Если разрезать их ещё пополам, получатся небольшие плоские части. Кожицу можно снять, если с ней трудно справляться; мягкие семена обычно убирать не требуется.",
-          "Можно продолжать подавать натёртый огурец. Источник также описывает крупный огурец, разрезанный вдоль пополам, с кожицей для упражнений в откусывании.",
-          "Тонкие круглые ломтики из общей еды в исходнике допускаются для знакомства со вкусом, даже если ребёнок почти ничего не съест. Автор предостерегает от слишком гибких ломтиков, которые легко целиком затолкнуть в рот. В этой карточке для наглядности выбраны плоские четвертинки; если рот переполнен, спокойно показывайте выплёвывание."
-        ],
         "points": [],
-        "warning": "Подача начинается с 9 месяцев в предоставленном разделе. Не заменяйте тонкие ломтики толстыми кусками.",
-        "imageSpec": "Four very thin flat cucumber quarter-moon slices, pale translucent centers and thin dark green edge; not cubes, spears, or round discs.",
-        "sourceParagraphs": [
-          95,
-          96,
-          97
-        ],
-        "panel": 0
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/cucumber/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Длинные плоские ломтики",
+        "summary": "Нарежьте огурец длинными тонкими прямоугольными ломтиками. Кожицу оставьте или снимите.",
+        "details": [
+          "Можно продолжать тонкие полукружья и круглые ломтики. Плотные кусочки и бруски, от которых отламываются объёмные части, пока не подходят."
+        ],
+        "warning": "Не подавайте толстые бруски и кубики.",
+        "referenceServingForms": [
+          "длинные тонкие прямоугольные ломтики",
+          "тонкие полукружья",
+          "тонкие круглые ломтики"
+        ],
+        "selectedImageForms": [
+          "длинные тонкие прямоугольные ломтики"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Другие плоские формы описаны в тексте; кадр показывает продольную нарезку."
+        ],
+        "sizeBasis": "Тонкие плоские ломтики; точная толщина и длина не заданы. Не кубики и не объёмные бруски.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Плоские тонкие ломтики",
-        "summary": "Подойдут тонкие полукружья и длинные тонкие прямоугольные ломтики, с кожицей или без.",
-        "details": [
-          "Источник допускает тонкие кружки, полукружья и длинные тонкие прямоугольные ломтики. Кожицу оставляйте или снимайте по тому, как ребёнок с ней справляется.",
-          "Кубики и толстые бруски огурца пока не подходят: от них можно отломить плотный объёмный кусок, с которым сложнее справиться. Для иллюстрации выбраны тонкие плоские прямоугольные ломтики."
-        ],
         "points": [],
-        "warning": "Не подавайте плотные кубики и бруски, от которых отламываются объёмные куски.",
-        "imageSpec": "Three long paper-thin flat rectangular cucumber slices, clearly flat with delicate translucent edges; not thick sticks or cubes.",
-        "sourceParagraphs": [
-          98,
-          99
-        ],
-        "panel": 1
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/cucumber/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Тонкие полукружья и четвертинки",
+        "summary": "Продолжайте плоскую нарезку: тонкие полукружья, их четвертинки или прямоугольные ломтики.",
+        "details": [
+          "Показывайте небольшие укусы и тщательное жевание. Еда — сидя; если ребёнок отвлёкся или встаёт, остановите кормление. Кожицу можно снять."
+        ],
+        "warning": "Плотные кубики и объёмные куски по-прежнему не подходят.",
+        "referenceServingForms": [
+          "тонкие полукружья",
+          "тонкие четверти кружка",
+          "тонкие прямоугольные ломтики",
+          "тонкие круглые ломтики"
+        ],
+        "selectedImageForms": [
+          "тонкие полукружья",
+          "тонкие четверти кружка"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Прямоугольники показаны в 12+; круглые ломтики не выбраны; плотные дольки отдельно заблокированы."
+        ],
+        "sizeBasis": "Тонкие плоские ломтики; точная толщина и длина не заданы. Не кубики и не объёмные бруски.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Разные плоские формы",
-        "summary": "Продолжайте тонкие прямоугольные ломтики, полукружья или их четвертинки. Показывайте небольшие укусы.",
-        "details": [
-          "С кожицей или без неё можно предлагать тонкие прямоугольные ломтики, кружки, полукружья и четвертинки полукружий. Плоская нарезка остаётся предпочтительной по риску.",
-          "Источник дополнительно рассматривает целые мини-огурцы с удалёнными округлыми концами или длинные дольки большого огурца без сужающихся концов — только при опыте откусывания и отрывания. Эти более сложные варианты не показаны на фото и требуют отдельной оценки навыков.",
-          "Медленно покажите небольшой укус и тщательное жевание. Еда — только сидя и без отвлечений; при потере внимания остановитесь. Плотные кубики и объёмные куски по-прежнему не подходят: для них нужно хорошо перетирать пищу зубами."
-        ],
         "points": [],
-        "warning": "Сохраняйте плоскую нарезку; не ориентируйтесь только на возраст.",
-        "imageSpec": "Four thin flat cucumber half-moon and quarter-moon slices, no whole cucumber or thick chunks.",
-        "sourceParagraphs": [
-          100,
-          101
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/cucumber/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p10-serving-v2.png",
-    "imagePanels": 3,
-    "imageColumns": 3,
-    "imageRows": 1,
-    "editorialIssues": [
-      "В исходнике нет этапа 6 месяцев; он не придуман. В абзаце 97 отсутствует ссылка на действие, добавлено отдельное пояснение о выплёвывании."
-    ],
-    "safetyOverrides": [],
+    "image": "assets/serving/p10-serving-v3.png",
+    "imagePanels": 4,
+    "imageColumns": 2,
+    "imageRows": 2,
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Добавлен отсутствовавший в документе 6+ из текущей полной страницы. Четыре возраста и плоские формы, крупные плотные формы заблокированы отдельно.",
+      "report": "content/serving/reviews/2026-12-09-cucumber.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1024; unchanged x39 y399.78125 width112 height168",
+        "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "1a57390991c26e1cb5ebd5cb24c723efdeb7498a3511949bf00b89f73e29ee49",
       "imageNotes": [
-        "Плоские четвертинки полукружий, тонкие прямоугольные ломтики и тонкие полукружья; объёмных кубиков нет.",
-        "Три этапа 9/12/18, одинаковая рука; длина ломтиков не объявляется точным сантиметровым размером."
+        "Four panels viewed in reading order: finely grated cucumber in yogurt on spoon; four thin quarters; two thin flat rectangular sheets; half-moons and quarters. Very thin cut edges, no cubes, thick spears or whole cucumber. Natural pale flesh/green skin, soft seeds visible. Rectangle length approximately adjacent index finger, width around one finger; scale is approximate, not a physical measurement. All hands remain at matching scale with five fingers."
       ],
-      "imageHash": "98dc94b0743eb6fb05fe43d3b2c610bb602e1bdffaeff80cb7d1c27a71235d5d",
-      "checked": "2026-12-06"
+      "textHash": "0e073697d2ddc37238dd80ddd4bf6de075ee03538085403ee24c7d62e57f2cbb"
     },
-    "imageWidth": 1774,
-    "imageHeight": 887
+    "imageWidth": 1024,
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/cucumber/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/39b797ce-5f3e-4bbd-98cd-ac411348ff73/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Схема: 6+ крупные продольные половины с кожицей; 9+ тонкие половины/четверти кружка; 12+ тонкие кружки; Varies продольная долька без концов. Полный текст дополнительно подтверждает натёртый вариант в 6+, прямоугольные тонкие ломтики в 12+ и плоскую нарезку в 18+."
+    },
+    "blockedVariants": [
+      {
+        "stage": "6-months",
+        "form": "крупная сырая лодочка, целый мини-огурец",
+        "status": "blocked-source-conflict",
+        "reason": "Плотная сырая форма сопоставлена с общими ограничениями CDC. Для начала прикорма выбран прямо описанный натёртый вариант.",
+        "evidence": [
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "stage": "18-months",
+        "form": "целый мини-огурец и плотные продольные дольки без сужающихся концов",
+        "status": "blocked-source-conflict",
+        "reason": "Текст допускает при опыте откусывания/отрывания и с удалёнными концами; из-за плотной формы до профильной проверки сохраняется плоская нарезка.",
+        "evidence": [
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p10-v3-four-ages.txt"
+    ]
   },
   "p11": {
     "productId": "p11",
     "productName": "Цукини",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "cukini.png",
@@ -2039,116 +2239,220 @@ export const SERVING_GUIDES = {
         112
       ],
       "url": "https://solidstarts.com/foods/zucchini/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мягкий брусок в два пальца",
+        "summary": "Приготовьте цукини до мягкости. Подайте длинными брусками примерно размером с два соседних пальца взрослого.",
+        "details": [
+          "Кожицу можно оставить для удержания формы или снять. Ребёнок может соскребать мягкую мякоть.",
+          "Другой вариант — сырой натёртый овощ отдельно или с кашей, размятыми бобовыми, корнеплодами, яйцом либо йогуртом. Овощная лапша тоже подходит, если приготовлена до мягкости."
+        ],
+        "warning": "Проверьте мягкость мякоти, не оставляйте плотную середину.",
+        "referenceServingForms": [
+          "длинные приготовленные мягкие бруски размером с два пальца",
+          "сырой натёртый овощ",
+          "натёртый овощ в мягком блюде",
+          "приготовленная мягкая овощная лапша"
+        ],
+        "selectedImageForms": [
+          "длинные приготовленные мягкие бруски размером с два пальца"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Тёрка и лапша сохранены текстом; крупный брусок соответствует фактической схеме."
+        ],
+        "sizeBasis": "Длина приблизительно как палец, ширина как два соседних пальца; ориентир прямо указан в тексте, не переводится в сантиметры.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Крупные мягкие бруски",
-        "summary": "Приготовьте цукини до мягкости. Подавайте брусками примерно размером с два соседних пальца взрослого.",
-        "details": [
-          "Приготовленный до мягкости цукини можно предложить крупными брусками или продольными дольками размером примерно с два сложенных рядом пальца взрослого. Кожицу оставляют либо снимают: она помогает кусочку держать форму, а ребёнок может соскребать мягкую мякоть.",
-          "Альтернатива — натереть сырой цукини и подать для зачерпывания или смешать с крупами, размятыми бобовыми, корнеплодами, яйцом либо йогуртом. Подойдёт и овощная лапша, приготовленная до мягкости, хотя захватывать её может быть трудно."
-        ],
         "points": [],
-        "warning": "Мякоть должна легко разминаться; кожицу при необходимости уберите.",
-        "imageSpec": "Two soft cooked dark-green zucchini rectangular sticks, about length of adult finger and width of two adjacent fingers, flat lengthwise cut faces, skin on one outer face.",
-        "sourceParagraphs": [
-          105,
-          106
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/zucchini/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Маленькие мягкие кусочки",
+        "summary": "При захвате большим и указательным пальцами предложите небольшие кусочки приготовленного овоща.",
+        "details": [
+          "Можно продолжать крупные мягкие бруски для тренировки откусывания. Овощную лапшу приготовьте до мягкости."
+        ],
+        "warning": "Уменьшайте нарезку по навыкам захвата; мякоть остаётся мягкой.",
+        "referenceServingForms": [
+          "небольшие приготовленные мягкие кусочки",
+          "крупные приготовленные мягкие бруски",
+          "приготовленная мягкая овощная лапша"
+        ],
+        "selectedImageForms": [
+          "небольшие приготовленные мягкие кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Брусок показан в 6+; лапша описана текстом."
+        ],
+        "sizeBasis": "Небольшие кусочки для пинцетного захвата; точных чисел нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Кусочки для пальцев",
-        "summary": "При появлении пинцетного захвата уменьшайте размер приготовленных кусочков.",
-        "details": [
-          "Когда ребёнок умеет подхватить еду большим и указательным пальцами, предложите цукини небольшими мягкими кусочками. Крупные приготовленные бруски остаются вариантом для тренировки откусывания.",
-          "Овощную лапшу тоже можно подавать, обязательно приготовив до мягкости."
-        ],
         "points": [],
-        "warning": "Мелкие кусочки подбирайте по навыкам захвата, а не только по возрасту.",
-        "imageSpec": "Three small soft cooked dark-green zucchini bite-size flat pieces around fingertip size; no thick raw rounds.",
-        "sourceParagraphs": [
-          107,
-          108
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/zucchini/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Мягкие кусочки и семейные блюда",
+        "summary": "Продолжайте небольшие приготовленные кусочки. Предложите вилку для самостоятельной еды.",
+        "details": [
+          "Мягкие кусочки и ломтики добавляйте в запеканки, блюда из яиц, круп и чечевицы. Подойдут мягкие овощные оладьи, блины или лапша."
+        ],
+        "warning": "Проверьте мягкость и подходящий состав всего блюда.",
+        "referenceServingForms": [
+          "небольшие приготовленные кусочки на приборе",
+          "кусочки и ломтики в блюдах",
+          "мягкие овощные оладьи или блины",
+          "приготовленная мягкая овощная лапша"
+        ],
+        "selectedImageForms": [
+          "небольшие приготовленные кусочки на приборе"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Рецептурные варианты оставлены текстом: состав не придумывается ради изображения. Прибор — способ самостоятельной еды, не новая форма нарезки."
+        ],
+        "sizeBasis": "Небольшие мягкие части; сантиметры не заданы.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Кусочки в общих блюдах",
-        "summary": "Добавляйте мягкие кусочки или ломтики в блюда семьи. Подойдут также овощные оладьи и лапша.",
-        "details": [
-          "Продолжайте подавать небольшие приготовленные кусочки цукини. Их можно добавлять в запеканки, блюда из яиц, круп и чечевицы.",
-          "Другие варианты — овощные оладьи, блины или лапша из этого овоща с подходящей ребёнку текстурой."
-        ],
         "points": [],
-        "warning": "Оценивайте мягкость и состав всего блюда.",
-        "imageSpec": "Small soft cooked dark-green zucchini bite-size pieces, one on sage child fork, two alongside.",
-        "sourceParagraphs": [
-          109,
-          110
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/zucchini/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Тонкие плоские ломтики",
+        "summary": "При уверенном жевании предложите тонкие плоские сырые ломтики. Приготовленные мягкие варианты тоже подходят.",
+        "details": [
+          "Можно предложить подходящий ребёнку соус для обмакивания. Подбирайте текстуру по тому, как ребёнок откусывает и пережёвывает еду."
+        ],
+        "warning": "Не заменяйте тонкие ломтики плотными сырыми брусками.",
+        "referenceServingForms": [
+          "тонкие плоские сырые ломтики",
+          "приготовленные мягкие формы",
+          "тонкие ломтики с подходящим соусом"
+        ],
+        "selectedImageForms": [
+          "тонкие плоские сырые ломтики"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Приготовленные формы показаны на предыдущих этапах; соус необязателен. Плотные сырые палочки заблокированы отдельно."
+        ],
+        "sizeBasis": "Тонкие плоские ломтики; точная толщина не задана.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Тонкие ломтики",
-        "summary": "Приготовленные варианты остаются основными; по навыкам можно знакомиться с тонко нарезанным сырым овощем.",
-        "details": [
-          "Приготовленный цукини можно подавать в привычной форме. Многие дети на этом этапе готовы пробовать его сырым: выбирайте тонкие ломтики или тонкие палочки.",
-          "По желанию предложите подходящий дип — он может помочь заинтересоваться едой."
-        ],
         "points": [],
-        "warning": "Сырую плотную текстуру вводите постепенно и под наблюдением.",
-        "imageSpec": "A few genuinely thin raw dark-green zucchini flat slices with thin skin edges; no chunky cubes or thick cylindrical sticks.",
-        "sourceParagraphs": [
-          111,
-          112
-        ],
-        "panel": 3
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/zucchini/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p11-serving-v2.png",
+    "image": "assets/serving/p11-serving-v3.png",
     "imagePanels": 4,
     "imageColumns": 2,
     "imageRows": 2,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Молодой тёмнокожий цукини; четыре возраста.",
+      "report": "content/serving/reviews/2026-12-09-zucchini.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1024; unchanged x39 y407.3671875 width112 height168",
+        "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "174b4e90d036db3db1145a75e3893acb5123d59489381521e97146adf36dfc14",
       "imageNotes": [
-        "Четыре панели: крупные мягкие бруски примерно в два пальца, мелкие приготовленные части, вилка, тонкие сырые ломтики.",
-        "Сырая подача только на последней панели 18+, без толстых круглых шайб."
+        "All four panels viewed. Large cooked sticks about one finger long and two neighboring fingers wide. Smaller flat cooked pieces for9+ and12+, with fork in12+. Thin raw sheets only18+. Natural dark-green skin and pale cooked flesh. Same hands/light/background, no thick raw chunks. Approximate relative scale only; physical softness not inferred."
       ],
-      "imageHash": "f128b7e3ca6c2dc40126d15fbd4431494dd1cecc9c2752fc3d2ed05a18a22cd2",
-      "checked": "2026-12-06"
+      "textHash": "ae866944740f15015b2f30fe574495171dab33387490002b1c2383cf67d17fc6"
     },
     "imageWidth": 1024,
-    "imageHeight": 1536
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/zucchini/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/f0db5cf9-40c4-43db-9739-ea2b2a78910a/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактическая схема: 6+ приготовленные дольки, 9+ приготовленные небольшие части, 18+ тонкие сырые/приготовленные ломтики. Alt-текст ошибочно называет последний возраст 12+: использована видимая подпись 18+ и полный текст. 12+ — отдельный текстовый этап."
+    },
+    "blockedVariants": [
+      {
+        "stage": "18-months",
+        "form": "плотные сырые палочки",
+        "status": "blocked-source-conflict",
+        "reason": "Из альтернативы thin slices or sticks выбраны тонкие плоские ломтики; плотные сырые палочки не одобрены при сопоставлении с CDC.",
+        "evidence": [
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p11-v3-small-pieces.txt"
+    ]
   },
   "p12": {
     "productId": "p12",
     "productName": "Кабачок",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "kabachok.png",
@@ -2164,110 +2468,214 @@ export const SERVING_GUIDES = {
         124
       ],
       "url": "https://solidstarts.com/foods/zucchini/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мягкий брусок в два пальца",
+        "summary": "Приготовьте кабачок до мягкости. Подайте длинными брусками примерно размером с два соседних пальца взрослого.",
+        "details": [
+          "Кожицу можно оставить для удержания формы или снять. Ребёнок может соскребать мягкую мякоть.",
+          "Другой вариант — сырой натёртый овощ отдельно или с кашей, размятыми бобовыми, корнеплодами, яйцом либо йогуртом. Овощная лапша тоже подходит, если приготовлена до мягкости."
+        ],
+        "warning": "Проверьте мягкость мякоти, не оставляйте плотную середину.",
+        "referenceServingForms": [
+          "длинные приготовленные мягкие бруски размером с два пальца",
+          "сырой натёртый овощ",
+          "натёртый овощ в мягком блюде",
+          "приготовленная мягкая овощная лапша"
+        ],
+        "selectedImageForms": [
+          "длинные приготовленные мягкие бруски размером с два пальца"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Тёрка и лапша сохранены текстом; крупный брусок соответствует фактической схеме."
+        ],
+        "sizeBasis": "Длина приблизительно как палец, ширина как два соседних пальца; ориентир прямо указан в тексте, не переводится в сантиметры.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Крупные мягкие бруски",
-        "summary": "Приготовьте кабачок до мягкости. Подавайте брусками примерно размером с два соседних пальца взрослого.",
-        "details": [
-          "Приготовленный до мягкости кабачок можно предложить крупными брусками или продольными дольками размером примерно с два сложенных рядом пальца взрослого. Кожицу оставляют либо снимают: она помогает кусочку держать форму, а ребёнок может соскребать мягкую мякоть.",
-          "Альтернатива — натереть сырой кабачок и подать для зачерпывания или смешать с крупами, размятыми бобовыми, корнеплодами, яйцом либо йогуртом. Подойдёт и овощная лапша, приготовленная до мягкости, хотя захватывать её может быть трудно."
-        ],
         "points": [],
-        "warning": "Мякоть должна легко разминаться; кожицу при необходимости уберите.",
-        "imageSpec": "Two soft cooked pale-green marrow zucchini rectangular sticks, about length of adult finger and width of two adjacent fingers, flat lengthwise cut faces, skin on one outer face.",
-        "sourceParagraphs": [
-          117,
-          118
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/zucchini/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Маленькие мягкие кусочки",
+        "summary": "При захвате большим и указательным пальцами предложите небольшие кусочки приготовленного овоща.",
+        "details": [
+          "Можно продолжать крупные мягкие бруски для тренировки откусывания. Овощную лапшу приготовьте до мягкости."
+        ],
+        "warning": "Уменьшайте нарезку по навыкам захвата; мякоть остаётся мягкой.",
+        "referenceServingForms": [
+          "небольшие приготовленные мягкие кусочки",
+          "крупные приготовленные мягкие бруски",
+          "приготовленная мягкая овощная лапша"
+        ],
+        "selectedImageForms": [
+          "небольшие приготовленные мягкие кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Брусок показан в 6+; лапша описана текстом."
+        ],
+        "sizeBasis": "Небольшие кусочки для пинцетного захвата; точных чисел нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Кусочки для пальцев",
-        "summary": "При появлении пинцетного захвата уменьшайте размер приготовленных кусочков.",
-        "details": [
-          "Когда ребёнок умеет подхватить еду большим и указательным пальцами, предложите кабачок небольшими мягкими кусочками. Крупные приготовленные бруски остаются вариантом для тренировки откусывания.",
-          "Овощную лапшу тоже можно подавать, обязательно приготовив до мягкости."
-        ],
         "points": [],
-        "warning": "Мелкие кусочки подбирайте по навыкам захвата, а не только по возрасту.",
-        "imageSpec": "Three small soft cooked pale-green marrow zucchini bite-size flat pieces around fingertip size; no thick raw rounds.",
-        "sourceParagraphs": [
-          119,
-          120
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/zucchini/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Мягкие кусочки и семейные блюда",
+        "summary": "Продолжайте небольшие приготовленные кусочки. Предложите вилку для самостоятельной еды.",
+        "details": [
+          "Мягкие кусочки и ломтики добавляйте в запеканки, блюда из яиц, круп и чечевицы. Подойдут мягкие овощные оладьи, блины или лапша."
+        ],
+        "warning": "Проверьте мягкость и подходящий состав всего блюда.",
+        "referenceServingForms": [
+          "небольшие приготовленные кусочки на приборе",
+          "кусочки и ломтики в блюдах",
+          "мягкие овощные оладьи или блины",
+          "приготовленная мягкая овощная лапша"
+        ],
+        "selectedImageForms": [
+          "небольшие приготовленные кусочки на приборе"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Рецептурные варианты оставлены текстом: состав не придумывается ради изображения. Прибор — способ самостоятельной еды, не новая форма нарезки."
+        ],
+        "sizeBasis": "Небольшие мягкие части; сантиметры не заданы.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Кусочки в общих блюдах",
-        "summary": "Добавляйте мягкие кусочки или ломтики в блюда семьи. Подойдут также овощные оладьи и лапша.",
-        "details": [
-          "Продолжайте подавать небольшие приготовленные кусочки кабачок. Их можно добавлять в запеканки, блюда из яиц, круп и чечевицы.",
-          "Другие варианты — овощные оладьи, блины или лапша из этого овоща с подходящей ребёнку текстурой."
-        ],
         "points": [],
-        "warning": "Оценивайте мягкость и состав всего блюда.",
-        "imageSpec": "Small soft cooked pale-green marrow zucchini bite-size pieces, one on sage child fork, two alongside.",
-        "sourceParagraphs": [
-          121,
-          122
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/zucchini/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Тонкие плоские ломтики",
+        "summary": "При уверенном жевании предложите тонкие плоские сырые ломтики. Приготовленные мягкие варианты тоже подходят.",
+        "details": [
+          "Можно предложить подходящий ребёнку соус для обмакивания. Подбирайте текстуру по тому, как ребёнок откусывает и пережёвывает еду."
+        ],
+        "warning": "Не заменяйте тонкие ломтики плотными сырыми брусками.",
+        "referenceServingForms": [
+          "тонкие плоские сырые ломтики",
+          "приготовленные мягкие формы",
+          "тонкие ломтики с подходящим соусом"
+        ],
+        "selectedImageForms": [
+          "тонкие плоские сырые ломтики"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Приготовленные формы показаны на предыдущих этапах; соус необязателен. Плотные сырые палочки заблокированы отдельно."
+        ],
+        "sizeBasis": "Тонкие плоские ломтики; точная толщина не задана.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Тонкие ломтики",
-        "summary": "Приготовленные варианты остаются основными; по навыкам можно знакомиться с тонко нарезанным сырым овощем.",
-        "details": [
-          "Приготовленный кабачок можно подавать в привычной форме. Многие дети на этом этапе готовы пробовать его сырым: выбирайте тонкие ломтики или тонкие палочки.",
-          "По желанию предложите подходящий дип — он может помочь заинтересоваться едой."
-        ],
         "points": [],
-        "warning": "Сырую плотную текстуру вводите постепенно и под наблюдением.",
-        "imageSpec": "A few genuinely thin raw pale-green marrow zucchini flat slices with thin skin edges; no chunky cubes or thick cylindrical sticks.",
-        "sourceParagraphs": [
-          123,
-          124
-        ],
-        "panel": 3
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/zucchini/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p12-serving-v2.png",
+    "image": "assets/serving/p12-serving-v3.png",
     "imagePanels": 4,
     "imageColumns": 2,
     "imageRows": 2,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Молодой светлокожий кабачок, соответствующий zucchini/courgette; не зрелый плод с жёсткими семенами. Четыре возраста.",
+      "report": "content/serving/reviews/2026-12-09-courgette.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1024; unchanged x39 y407.3671875 width112 height168",
+        "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "f080018d67dc59e80e0470bfe1fa5d62104c2663aef6ceec559cf450bbfb938e",
       "imageNotes": [
-        "Четыре панели кабачка; крупные мягкие бруски, маленькие приготовленные кусочки и тонкие сырые ломтики различимы.",
-        "Светлая кожица соответствует кабачку; рука и кадр одинаковы между панелями."
+        "All four panels viewed. Large cooked sticks about one finger long and two adjacent fingers wide. Five smaller cooked pieces for9+, cooked pieces and fork12+, thin raw sheets18+. Pale-green skin retained, no dark variety substitution. Small pieces below adjacent finger width, thin raw sheets have visibly narrow edges. Same five-finger hands/light/background. Approximate scale only, no physical softness assessment."
       ],
-      "imageHash": "665000c3af72e89f013864f944c3fbc17d5a5d10c259a01ca083b7120244027e",
-      "checked": "2026-12-06"
+      "textHash": "c53b3a5263c3165fedfb7d3f6ca8efe383e66462a083bbf4d4d9efdbb35614db"
     },
     "imageWidth": 1024,
-    "imageHeight": 1536
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/zucchini/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/f0db5cf9-40c4-43db-9739-ea2b2a78910a/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактическая схема: 6+ приготовленные дольки, 9+ приготовленные небольшие части, 18+ тонкие сырые/приготовленные ломтики. Alt-текст ошибочно называет последний возраст 12+: использована видимая подпись 18+ и полный текст. 12+ — отдельный текстовый этап."
+    },
+    "blockedVariants": [
+      {
+        "stage": "18-months",
+        "form": "плотные сырые палочки",
+        "status": "blocked-source-conflict",
+        "reason": "Из альтернативы thin slices or sticks выбраны тонкие плоские ломтики; плотные сырые палочки не одобрены при сопоставлении с CDC.",
+        "evidence": [
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p12-v3-small-pieces.txt"
+    ]
   },
   "p13": {
     "productId": "p13",

@@ -1,0 +1,4 @@
+Mode: built-in imagegen, precise-object-edit. Target: assets/serving/p9-serving-v3.png.
+Keep the first panel large ripe tomato quarter entirely unchanged. Keep all three adult hands, five fingers, scale, background, overhead camera, lighting and fork unchanged.
+In the middle and right panels reduce each cherry-tomato quarter to about 60 percent of its current length and width. They must be small lengthwise QUARTERS from an oval cherry tomato: two intersecting flat cut surfaces with visible juicy seed channels, narrow curved red skin on the outside, elongated pointed wedge shape. Not halves, whole tomatoes, round slices or bulky chunks. In middle keep three quarters on table and one small quarter on the existing fork; right four separate small quarters. Natural ripe red tomato, no garnishes or labels.
+Reason: original small-tomato pieces were too large relative to the adult hand. 24+ retains quartering following NHS/CDC; the whole cherry form is blocked separately.

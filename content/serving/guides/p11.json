@@ -1,8 +1,8 @@
 {
   "productId": "p11",
   "productName": "Цукини",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "cukini.png",
@@ -18,108 +18,212 @@
       112
     ],
     "url": "https://solidstarts.com/foods/zucchini/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Мягкий брусок в два пальца",
+      "summary": "Приготовьте цукини до мягкости. Подайте длинными брусками примерно размером с два соседних пальца взрослого.",
+      "details": [
+        "Кожицу можно оставить для удержания формы или снять. Ребёнок может соскребать мягкую мякоть.",
+        "Другой вариант — сырой натёртый овощ отдельно или с кашей, размятыми бобовыми, корнеплодами, яйцом либо йогуртом. Овощная лапша тоже подходит, если приготовлена до мягкости."
+      ],
+      "warning": "Проверьте мягкость мякоти, не оставляйте плотную середину.",
+      "referenceServingForms": [
+        "длинные приготовленные мягкие бруски размером с два пальца",
+        "сырой натёртый овощ",
+        "натёртый овощ в мягком блюде",
+        "приготовленная мягкая овощная лапша"
+      ],
+      "selectedImageForms": [
+        "длинные приготовленные мягкие бруски размером с два пальца"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Тёрка и лапша сохранены текстом; крупный брусок соответствует фактической схеме."
+      ],
+      "sizeBasis": "Длина приблизительно как палец, ширина как два соседних пальца; ориентир прямо указан в тексте, не переводится в сантиметры.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Крупные мягкие бруски",
-      "summary": "Приготовьте цукини до мягкости. Подавайте брусками примерно размером с два соседних пальца взрослого.",
-      "details": [
-        "Приготовленный до мягкости цукини можно предложить крупными брусками или продольными дольками размером примерно с два сложенных рядом пальца взрослого. Кожицу оставляют либо снимают: она помогает кусочку держать форму, а ребёнок может соскребать мягкую мякоть.",
-        "Альтернатива — натереть сырой цукини и подать для зачерпывания или смешать с крупами, размятыми бобовыми, корнеплодами, яйцом либо йогуртом. Подойдёт и овощная лапша, приготовленная до мягкости, хотя захватывать её может быть трудно."
-      ],
       "points": [],
-      "warning": "Мякоть должна легко разминаться; кожицу при необходимости уберите.",
-      "imageSpec": "Two soft cooked dark-green zucchini rectangular sticks, about length of adult finger and width of two adjacent fingers, flat lengthwise cut faces, skin on one outer face.",
-      "sourceParagraphs": [
-        105,
-        106
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/zucchini/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Маленькие мягкие кусочки",
+      "summary": "При захвате большим и указательным пальцами предложите небольшие кусочки приготовленного овоща.",
+      "details": [
+        "Можно продолжать крупные мягкие бруски для тренировки откусывания. Овощную лапшу приготовьте до мягкости."
+      ],
+      "warning": "Уменьшайте нарезку по навыкам захвата; мякоть остаётся мягкой.",
+      "referenceServingForms": [
+        "небольшие приготовленные мягкие кусочки",
+        "крупные приготовленные мягкие бруски",
+        "приготовленная мягкая овощная лапша"
+      ],
+      "selectedImageForms": [
+        "небольшие приготовленные мягкие кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Брусок показан в 6+; лапша описана текстом."
+      ],
+      "sizeBasis": "Небольшие кусочки для пинцетного захвата; точных чисел нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Кусочки для пальцев",
-      "summary": "При появлении пинцетного захвата уменьшайте размер приготовленных кусочков.",
-      "details": [
-        "Когда ребёнок умеет подхватить еду большим и указательным пальцами, предложите цукини небольшими мягкими кусочками. Крупные приготовленные бруски остаются вариантом для тренировки откусывания.",
-        "Овощную лапшу тоже можно подавать, обязательно приготовив до мягкости."
-      ],
       "points": [],
-      "warning": "Мелкие кусочки подбирайте по навыкам захвата, а не только по возрасту.",
-      "imageSpec": "Three small soft cooked dark-green zucchini bite-size flat pieces around fingertip size; no thick raw rounds.",
-      "sourceParagraphs": [
-        107,
-        108
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/zucchini/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Мягкие кусочки и семейные блюда",
+      "summary": "Продолжайте небольшие приготовленные кусочки. Предложите вилку для самостоятельной еды.",
+      "details": [
+        "Мягкие кусочки и ломтики добавляйте в запеканки, блюда из яиц, круп и чечевицы. Подойдут мягкие овощные оладьи, блины или лапша."
+      ],
+      "warning": "Проверьте мягкость и подходящий состав всего блюда.",
+      "referenceServingForms": [
+        "небольшие приготовленные кусочки на приборе",
+        "кусочки и ломтики в блюдах",
+        "мягкие овощные оладьи или блины",
+        "приготовленная мягкая овощная лапша"
+      ],
+      "selectedImageForms": [
+        "небольшие приготовленные кусочки на приборе"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Рецептурные варианты оставлены текстом: состав не придумывается ради изображения. Прибор — способ самостоятельной еды, не новая форма нарезки."
+      ],
+      "sizeBasis": "Небольшие мягкие части; сантиметры не заданы.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Кусочки в общих блюдах",
-      "summary": "Добавляйте мягкие кусочки или ломтики в блюда семьи. Подойдут также овощные оладьи и лапша.",
-      "details": [
-        "Продолжайте подавать небольшие приготовленные кусочки цукини. Их можно добавлять в запеканки, блюда из яиц, круп и чечевицы.",
-        "Другие варианты — овощные оладьи, блины или лапша из этого овоща с подходящей ребёнку текстурой."
-      ],
       "points": [],
-      "warning": "Оценивайте мягкость и состав всего блюда.",
-      "imageSpec": "Small soft cooked dark-green zucchini bite-size pieces, one on sage child fork, two alongside.",
-      "sourceParagraphs": [
-        109,
-        110
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/zucchini/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Тонкие плоские ломтики",
+      "summary": "При уверенном жевании предложите тонкие плоские сырые ломтики. Приготовленные мягкие варианты тоже подходят.",
+      "details": [
+        "Можно предложить подходящий ребёнку соус для обмакивания. Подбирайте текстуру по тому, как ребёнок откусывает и пережёвывает еду."
+      ],
+      "warning": "Не заменяйте тонкие ломтики плотными сырыми брусками.",
+      "referenceServingForms": [
+        "тонкие плоские сырые ломтики",
+        "приготовленные мягкие формы",
+        "тонкие ломтики с подходящим соусом"
+      ],
+      "selectedImageForms": [
+        "тонкие плоские сырые ломтики"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Приготовленные формы показаны на предыдущих этапах; соус необязателен. Плотные сырые палочки заблокированы отдельно."
+      ],
+      "sizeBasis": "Тонкие плоские ломтики; точная толщина не задана.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Тонкие ломтики",
-      "summary": "Приготовленные варианты остаются основными; по навыкам можно знакомиться с тонко нарезанным сырым овощем.",
-      "details": [
-        "Приготовленный цукини можно подавать в привычной форме. Многие дети на этом этапе готовы пробовать его сырым: выбирайте тонкие ломтики или тонкие палочки.",
-        "По желанию предложите подходящий дип — он может помочь заинтересоваться едой."
-      ],
       "points": [],
-      "warning": "Сырую плотную текстуру вводите постепенно и под наблюдением.",
-      "imageSpec": "A few genuinely thin raw dark-green zucchini flat slices with thin skin edges; no chunky cubes or thick cylindrical sticks.",
-      "sourceParagraphs": [
-        111,
-        112
-      ],
-      "panel": 3
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/zucchini/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p11-serving-v2.png",
+  "image": "assets/serving/p11-serving-v3.png",
   "imagePanels": 4,
   "imageColumns": 2,
   "imageRows": 2,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Молодой тёмнокожий цукини; четыре возраста.",
+    "report": "content/serving/reviews/2026-12-09-zucchini.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1024; unchanged x39 y407.3671875 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "174b4e90d036db3db1145a75e3893acb5123d59489381521e97146adf36dfc14",
     "imageNotes": [
-      "Четыре панели: крупные мягкие бруски примерно в два пальца, мелкие приготовленные части, вилка, тонкие сырые ломтики.",
-      "Сырая подача только на последней панели 18+, без толстых круглых шайб."
+      "All four panels viewed. Large cooked sticks about one finger long and two neighboring fingers wide. Smaller flat cooked pieces for9+ and12+, with fork in12+. Thin raw sheets only18+. Natural dark-green skin and pale cooked flesh. Same hands/light/background, no thick raw chunks. Approximate relative scale only; physical softness not inferred."
     ],
-    "imageHash": "f128b7e3ca6c2dc40126d15fbd4431494dd1cecc9c2752fc3d2ed05a18a22cd2",
-    "checked": "2026-12-06"
+    "textHash": "ae866944740f15015b2f30fe574495171dab33387490002b1c2383cf67d17fc6"
   },
   "imageWidth": 1024,
-  "imageHeight": 1536
+  "imageHeight": 1536,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/zucchini/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/f0db5cf9-40c4-43db-9739-ea2b2a78910a/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактическая схема: 6+ приготовленные дольки, 9+ приготовленные небольшие части, 18+ тонкие сырые/приготовленные ломтики. Alt-текст ошибочно называет последний возраст 12+: использована видимая подпись 18+ и полный текст. 12+ — отдельный текстовый этап."
+  },
+  "blockedVariants": [
+    {
+      "stage": "18-months",
+      "form": "плотные сырые палочки",
+      "status": "blocked-source-conflict",
+      "reason": "Из альтернативы thin slices or sticks выбраны тонкие плоские ломтики; плотные сырые палочки не одобрены при сопоставлении с CDC.",
+      "evidence": [
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p11-v3-small-pieces.txt"
+  ]
 }
