@@ -1,8 +1,8 @@
 {
   "productId": "p18",
   "productName": "Репа",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "repa.png",
@@ -16,90 +16,169 @@
       182
     ],
     "url": "https://solidstarts.com/foods/turnip/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-8-months",
       "minMonths": 6,
+      "title": "Крупные мягкие дольки",
+      "summary": "Приготовьте репу до мягкости. Предложите крупные дольки для захвата ладонью или разомните.",
+      "details": [
+        "Пюре удобно брать руками; оно помогает соединить рассыпчатые продукты, например амарант, чечевицу и киноа.",
+        "Листья тоже съедобны: приготовьте их, мелко порубите и смешайте с размятым корнеплодом или йогуртом."
+      ],
+      "warning": "Плотную сырую или недоготовленную репу кусками не подавайте.",
+      "referenceServingForms": [
+        "крупные мягкие приготовленные дольки",
+        "пюре отдельно или с крупами и бобовыми",
+        "мелко порубленные приготовленные листья в мягкой пище"
+      ],
+      "selectedImageForms": [
+        "крупные мягкие приготовленные дольки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "пюре отдельно или с крупами и бобовыми — текстовая альтернатива.",
+        "мелко порубленные приготовленные листья в мягкой пище — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупные дольки для ладонного захвата; сантиметры не заданы.",
       "maxMonths": 8,
       "label": "6–8 мес.",
-      "title": "Крупные мягкие дольки",
-      "summary": "Приготовьте репу до мягкости и подайте крупными дольками либо разомните.",
-      "details": [
-        "Крупную мягкую приготовленную дольку удобно удерживать рукой. Размятая репа подходит для зачерпывания и как основа для рассыпчатых круп, бобовых и семян с железом: смесь легче собирать рукой.",
-        "Листья репы тоже съедобны. Приготовьте их, мелко порубите и смешайте с пюре из корнеплода или другой мягкой пищей, например йогуртом."
-      ],
+      "sourceAgeHeading": "6 to 8 months:",
+      "id": "6-months",
       "points": [],
-      "warning": "Листья готовьте и мелко нарезайте.",
-      "imageSpec": "Two large peeled soft cooked turnip wedges, cream flesh, long graspable shape.",
-      "sourceParagraphs": [
-        177,
-        178
-      ],
-      "panel": 0
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/turnip/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-11-months",
       "minMonths": 9,
+      "title": "Мягкие кусочки",
+      "summary": "Нарежьте мягкую приготовленную репу кусочками примерно с крупную костяшку пальца взрослого.",
+      "details": [
+        "Крупные мягкие дольки можно оставить для тренировки откусывания. Учитывайте, как ребёнок удерживает и пережёвывает еду."
+      ],
+      "warning": "Каждый кусочек должен легко разминаться.",
+      "referenceServingForms": [
+        "мягкие приготовленные кусочки размером с крупную костяшку",
+        "крупные мягкие приготовленные дольки"
+      ],
+      "selectedImageForms": [
+        "мягкие приготовленные кусочки размером с крупную костяшку"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные мягкие приготовленные дольки — текстовая альтернатива."
+      ],
+      "sizeBasis": "Прямой ориентир полного текста: large adult knuckle. Не заменяется выдуманным числом сантиметров.",
       "maxMonths": 11,
       "label": "9–11 мес.",
-      "title": "Небольшие кусочки",
-      "summary": "Мягкую приготовленную репу нарежьте примерно с крупную костяшку пальца взрослого.",
-      "details": [
-        "Источник предлагает мягкие приготовленные кусочки приблизительно размером с крупную костяшку пальца взрослого. Размер уточняйте по тому, как ребёнок захватывает и пережёвывает еду.",
-        "Можно продолжать предлагать крупные мягкие дольки: они позволяют упражняться в откусывании подходящей порции."
-      ],
+      "sourceAgeHeading": "9 to 11 months old:",
+      "id": "9-months",
       "points": [],
-      "warning": "Все кусочки должны быть мягкими.",
-      "imageSpec": "Three small soft cooked turnip pieces about an adult large knuckle size, visibly cut and not round spheres.",
-      "sourceParagraphs": [
-        179,
-        180
-      ],
-      "panel": 1
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/turnip/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-24-months",
       "minMonths": 12,
+      "title": "Кусочки и семейные блюда",
+      "summary": "Продолжайте мягкие приготовленные кусочки или крупные дольки отдельно и в блюдах.",
+      "details": [
+        "Размятую репу можно добавлять в бобовые котлетки, клёцки, оладьи, тефтели и блины.",
+        "Когда ребёнок уверенно откусывает и отрывает еду зубами или дёснами, предложите сырую репу мелко натёртой или бумажно-тонкими ломтиками."
+      ],
+      "warning": "Не заменяйте тонкую сырую нарезку плотными кусками.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки",
+        "крупные мягкие приготовленные дольки",
+        "размятая репа в блюдах",
+        "сырая мелкая стружка или бумажно-тонкие ломтики по навыкам"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие приготовленные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные мягкие приготовленные дольки — текстовая альтернатива.",
+        "размятая репа в блюдах — текстовая альтернатива.",
+        "сырая мелкая стружка или бумажно-тонкие ломтики по навыкам — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие приготовленные части без точных чисел. Сырая альтернатива требует навыка откусывания.",
       "maxMonths": 24,
       "label": "12–24 мес.",
-      "title": "Кусочки и тонкая нарезка",
-      "summary": "Приготовленные кусочки подходят отдельно и в блюдах. Сырую репу — только натёртой или очень тонкими ломтиками по навыкам.",
-      "details": [
-        "Продолжайте небольшие приготовленные кусочки и крупные мягкие дольки. Размятую репу можно добавлять в бобовые котлетки, клёцки, оладьи, тефтели и блины.",
-        "Когда ребёнок уверенно откусывает и отрывает еду зубами или дёснами, источник допускает сырую репу мелко натёртой либо ломтиками толщиной с бумагу."
-      ],
+      "sourceAgeHeading": "12 to 24 months old:",
+      "id": "12-months",
       "points": [],
-      "warning": "Плотные сырые куски не заменяют бумажно-тонкие ломтики.",
-      "imageSpec": "Several paper-thin peeled raw turnip shavings with translucent curled edges, no thick raw chunks.",
-      "sourceParagraphs": [
-        181,
-        182
-      ],
-      "panel": 2
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/turnip/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p18-serving-v2.png",
+  "image": "assets/serving/p18-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
-  "editorialIssues": [
-    "В абзаце 178 потеряны конкретные примеры круп/бобовых/семян."
-  ],
-  "safetyOverrides": [],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Репа 6–8/9–11/12–24. Восстановлены пропущенные примеры добавок по текущему тексту.",
+    "report": "content/serving/reviews/2026-12-09-turnip.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y350.0859375 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "b77c639401693bdc72f91536c4e67de69ac88956ae8891c74f875f7e510fa474",
     "imageNotes": [
-      "Крупные мягкие дольки; небольшие приготовленные части около крупной костяшки пальца; тонкие сырые стружки.",
-      "Возрастные диапазоны не заменены общими 6/9/12."
+      "Просмотрены 3 панели. 6–8 крупные приготовленные дольки; 9–11 части примерно с крупную костяшку; 12–24 небольшие неровные приготовленные плоские части вместо длинных сырых лент. Мякоть светлая кремовая. Сырая бумажно-тонкая нарезка остаётся текстовой альтернативой по навыкам. Масштаб приблизительный, мягкость не доказана фотографией."
     ],
-    "imageHash": "1a001051aa3b0294f175257a76a29d8338558fa24f4ace6501012b60711e4bba",
-    "checked": "2026-12-06"
+    "textHash": "12bbed6d331150828f45012ec1137f06f9a4b0b9a449d2d376070f65e6fb0e5d"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/turnip/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/c520da86-fee1-43f3-819a-8a06e7ddaf17/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактически просмотрены: 6+ крупные приготовленные дольки/пюре, 9+ небольшие приготовленные кусочки и крупная долька, 12+ приготовленные кусочки. Видимые подписи используют плюс, полный текст диапазоны 6–8/9–11/12–24; в карточке сохранены точные текстовые диапазоны."
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p18-v3-cooked-bites.txt"
+  ]
 }

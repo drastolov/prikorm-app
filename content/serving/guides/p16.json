@@ -1,8 +1,8 @@
 {
   "productId": "p16",
   "productName": "Морковь",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "morkov.png",
@@ -20,126 +20,228 @@
       165,
       166
     ],
-    "url": "https://solidstarts.com/foods/carrot/",
-    "checked": "2026-12-06"
+    "url": "https://solidstarts.com/foods/carrots/",
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Крупные мягкие половинки",
+      "summary": "Приготовьте крупный кусок моркови размером примерно с два соседних пальца взрослого. Разрежьте вдоль и готовьте до полной мягкости.",
+      "details": [
+        "Продольный разрез убирает круглую форму. Другой вариант — размятая приготовленная морковь для еды руками или с наполненной ложки."
+      ],
+      "warning": "Плотную сырую морковь для грызения не предлагайте.",
+      "referenceServingForms": [
+        "крупная мягкая приготовленная морковь с продольным разрезом",
+        "размятая приготовленная морковь"
+      ],
+      "selectedImageForms": [
+        "крупная мягкая приготовленная морковь с продольным разрезом"
+      ],
+      "omittedImageFormsWithReasons": [
+        "размятая приготовленная морковь — текстовая альтернатива."
+      ],
+      "sizeBasis": "Кусок до продольного разреза примерно как два соседних пальца взрослого; не переводится в сантиметры.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Только мягкая морковь",
-      "summary": "Хорошо приготовьте крупный кусок моркови размером примерно с два соседних пальца взрослого и разрежьте вдоль.",
-      "details": [
-        "Предложите крупную мягкую приготовленную морковь размером примерно с два пальца взрослого, сложенных рядом. Продольный разрез убирает круглую форму и дополнительно уменьшает риск. Альтернатива — размятая морковь для зачерпывания либо заранее наполненной ложки.",
-        "В базе также описан сырой очищенный стержень моркови около 2 см в диаметре как предмет для грызения, с оговоркой об ответственности взрослого и риске откусывания. Этот способ не включён в рекомендации и изображение: твёрдая сырая морковь относится к опасным текстурам. Для этой карточки выбирайте приготовленный до мягкости овощ."
-      ],
       "points": [],
-      "warning": "Сырую морковь в виде прорезывателя не предлагайте. Уберите круглую форму продольным разрезом.",
-      "imageSpec": "One large peeled very soft cooked carrot cut LENGTHWISE into two flat-faced rectangular halves, about adult finger length and combined width of two adult fingers. No raw hard carrot, no round coins or pointed tip.",
-      "sourceParagraphs": [
-        156,
-        157,
-        158
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/carrots/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Маленькие мягкие кусочки",
+      "summary": "При захвате большим и указательным пальцами предложите небольшие кусочки приготовленной моркови, которые легко разминаются.",
+      "details": [
+        "Крупные мягкие части можно оставить для откусывания. Сырую морковь мелко натрите и предложите отдельно или с крупами и другими продуктами."
+      ],
+      "warning": "Сырые плотные кусочки заменяйте мелкой тёркой.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки",
+        "крупные мягкие приготовленные части",
+        "мелко натёртая сырая морковь"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие приготовленные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные мягкие приготовленные части — текстовая альтернатива.",
+        "мелко натёртая сырая морковь — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части на один укус, точных чисел нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мелкие мягкие кусочки",
-      "summary": "При захвате двумя пальцами переходите к небольшим кусочкам, которые легко разминаются.",
-      "details": [
-        "Нарежьте хорошо приготовленную морковь небольшими кусочками на один укус. Она должна легко разминаться. Длинные мягкие части можно оставить для практики откусывания.",
-        "Источник также допускает мелко натёртую сырую морковь отдельно или в салатах и блюдах с крупами."
-      ],
       "points": [],
-      "warning": "Сырая морковь на этом этапе — мелко натёртая, без твёрдых объёмных кусочков.",
-      "imageSpec": "Four small soft cooked carrot pieces with flat irregular cut faces, fingertip size, not round coin slices.",
-      "sourceParagraphs": [
-        159,
-        160
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/carrots/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Мягкие кусочки и мелкая тёрка",
+      "summary": "Продолжайте мягкую приготовленную морковь небольшими или крупными частями. Сырую морковь предлагайте мелко натёртой.",
+      "details": [
+        "Выбирайте нарезку по тому, как ребёнок захватывает и пережёвывает еду. Во время еды он должен устойчиво сидеть, без отвлекающих игр."
+      ],
+      "warning": "Возраст не заменяет проверку мягкости и навыков жевания.",
+      "referenceServingForms": [
+        "мягкие приготовленные кусочки",
+        "крупные мягкие приготовленные части",
+        "мелко натёртая сырая морковь"
+      ],
+      "selectedImageForms": [
+        "мелко натёртая сырая морковь"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мягкие приготовленные кусочки — текстовая альтернатива.",
+        "крупные мягкие приготовленные части — текстовая альтернатива."
+      ],
+      "sizeBasis": "Мелкая стружка, не палочки. Подтверждена разделом 9+ и сохранена как вариант более позднего этапа.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Мягкие кусочки и тонкая стружка",
-      "summary": "Приготовленная морковь остаётся подходящим вариантом; плотную сырую текстуру не вводите только по возрасту.",
-      "details": [
-        "Предлагайте приготовленную морковь небольшими кусочками либо более крупными мягкими частями для рук.",
-        "Источник ближе к двум годам рассматривает сырые палочки, полученные продольным делением моркови на четыре части, только при уверенных навыках. Поскольку сырая морковь остаётся риском удушья, в этой карточке показана мелкая стружка; крупные сырые палочки не являются обязательным переходом.",
-        "Ребёнок должен сидеть устойчиво, без отвлечений, а взрослый — находиться рядом всё время еды."
-      ],
       "points": [],
-      "warning": "Для сырой подачи выбирайте мелкую тёрку; плотные куски не заменяют мягкую морковь.",
-      "imageSpec": "Small loose pile of finely grated raw orange carrot, thin delicate shreds; no chunky sticks or whole carrot.",
-      "sourceParagraphs": [
-        161,
-        162
-      ],
-      "panel": 2
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/carrots/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "24-months",
       "minMonths": 24,
+      "title": "Мягкие кусочки и приборы",
+      "summary": "Продолжайте мягкие приготовленные кусочки или мелко натёртую сырую морковь. Для мягких кусочков можно предложить вилку.",
+      "details": [
+        "Дайте ребёнку самому брать еду. Целая сырая мини-морковь и плотные палочки не подходят как обычная замена приготовленной моркови."
+      ],
+      "warning": "Не вкладывайте твёрдый кусок между зубами ребёнка.",
+      "referenceServingForms": [
+        "мягкие приготовленные кусочки с вилкой",
+        "мелко натёртая сырая морковь"
+      ],
+      "selectedImageForms": [
+        "мягкие приготовленные кусочки с вилкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мелко натёртая сырая морковь — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие приготовленные части; вилка — способ самостоятельной еды, не новая нарезка.",
+      "id": "24-months",
       "maxMonths": null,
       "label": "24 мес.+",
-      "title": "Без целой сырой мини-моркови",
-      "summary": "Продолжайте приготовленные кусочки или мелко натёртую сырую морковь.",
-      "details": [
-        "Исходный материал описывает обучение на целой сырой мини-моркови после развития зрелого жевания, начиная с тонких палочек и с показом работы коренных зубов. В нём прямо отмечен высокий риск из-за формы и плотности.",
-        "Этот учебный сценарий не перенесён в рекомендации для родителей. Возраст два года и наблюдение взрослого не устраняют риск твёрдой круглой еды. Сохраняйте хорошо приготовленные мягкие кусочки либо мелкую стружку; не вкладывайте твёрдый кусок между зубами ребёнка."
-      ],
       "points": [],
-      "warning": "Целая сырая мини-морковь не подходит как универсальная подача после двух лет.",
-      "imageSpec": "Three soft cooked carrot pieces with flat cut faces and sage child fork; no whole baby carrots or raw cylindrical pieces.",
-      "sourceParagraphs": [
-        163,
-        164,
-        165,
-        166
-      ],
-      "panel": 3
+      "sourceAgeHeading": "24 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/carrots/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p16-serving-v2.png",
+  "image": "assets/serving/p16-serving-v3.png",
   "imagePanels": 4,
   "imageColumns": 2,
   "imageRows": 2,
   "editorialIssues": [],
-  "safetyOverrides": [
-    {
-      "paragraphs": [
-        158,
-        162,
-        164,
-        165,
-        166
-      ],
-      "sourceMeaning": "raw teether at 6 months and teaching raw sticks or whole baby carrots at later stages",
-      "appChoice": "withhold raw teether and whole-carrot teaching; show soft cooked or finely grated",
-      "basis": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
-    }
-  ],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Морковь 6/9/18/24. Сырые плотные варианты отделены от разрешённых мягких и натёртых.",
+    "report": "content/serving/reviews/2026-12-09-carrot.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "18-months",
+        "24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1024; unchanged x39 y418.2109375 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "146bb2ebe919a98e499cd0feb145f5129fe21738a8ac27605a83303c74a71254",
     "imageNotes": [
-      "Четыре панели: крупные приготовленные продольные части с плоскими гранями, небольшие мягкие части, мелкая сырая стружка, приготовленные кусочки с вилкой.",
-      "Сырые цилиндрические прорезыватели, целая мини-морковь и круглые шайбы не показаны."
+      "Просмотрены 4 панели. Крупные приготовленные продольные половинки 6+, уменьшенные плоские неровные приготовленные кусочки 9+, мелкая тёрка 18+, уменьшенные приготовленные кусочки и вилка 24+. Нет целой сырой мини-моркови, сырых стержней и круглых монеток. Мягкость физически не проверяется."
     ],
-    "imageHash": "2bcf535362d5d3af785f88bc0879ea2c79bb3733ef29b946d4efa80d0fa204ef",
-    "checked": "2026-12-06"
+    "textHash": "85d8194f7e4d5169e3e5b19ae5cf78b75ab3b5d5b09d5eedfe6d1fbe2419fc73"
   },
   "imageWidth": 1024,
-  "imageHeight": 1536
+  "imageHeight": 1536,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/carrots/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/861a95e6-ac6f-47ef-9389-d67f51288f34/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактически просмотрены: 6+ приготовленная морковь с продольным разрезом, 9+ кусочки и тёрка, 18+ сырые продольные четвертинки, Varies целая мини-морковь. Последние две формы отдельно заблокированы; 18/24 используют подтверждённые более ранние формы."
+  },
+  "blockedVariants": [
+    {
+      "stage": "6-months",
+      "form": "сырой стержень моркови для грызения",
+      "status": "blocked-source-conflict",
+      "reason": "Полный текст допускает at your own risk и признаёт риск откусывания. В общедоступную рекомендацию не включено после сопоставления с CDC.",
+      "evidence": [
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    },
+    {
+      "stage": "18-months",
+      "form": "сырые продольные палочки",
+      "status": "blocked-source-conflict",
+      "reason": "Плотная сырая морковь указана CDC как риск. Сохраняются приготовленная и мелко натёртая формы.",
+      "evidence": [
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    },
+    {
+      "stage": "24-months",
+      "form": "целая сырая мини-морковь и более толстые сырые палочки",
+      "status": "blocked-source-conflict",
+      "reason": "Обучение откусыванию с удержанием взрослым и зрелым жеванием не перенесено в универсальный совет. Форма и твёрдость остаются факторами риска.",
+      "evidence": [
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p16-v3-small-pieces.txt"
+  ]
 }
