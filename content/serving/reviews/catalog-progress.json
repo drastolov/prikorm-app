@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-09T19:16:40.062Z",
+  "checkedAt": "2026-12-09T20:08:40.194Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
-    "guides": 171,
-    "images": 84,
-    "runtimeGuides": 154,
-    "runtimeImages": 78,
+    "guides": 172,
+    "images": 85,
+    "runtimeGuides": 155,
+    "runtimeImages": 79,
     "reviewedForPreview": 0,
-    "readyForApp": 70,
-    "missingGuides": 18,
+    "readyForApp": 75,
+    "missingGuides": 17,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 26,
-    "readerCopyFindings": 34
+    "readerCopyProducts": 25,
+    "readerCopyFindings": 33
   },
   "products": [
     {
@@ -1009,13 +1009,13 @@
     {
       "id": "p69",
       "name": "Крыжовник",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p69-serving-v2.png",
+      "image": "assets/serving/p69-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -1024,13 +1024,13 @@
     {
       "id": "p70",
       "name": "Чёрная смородина",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p70-serving-v2.png",
+      "image": "assets/serving/p70-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -1039,31 +1039,37 @@
     {
       "id": "p71",
       "name": "Красная смородина",
-      "status": "missing-guide",
-      "runtime": false,
+      "status": "ready-for-app",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p71-serving-v1.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p72",
       "name": "Клюква",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "24 мес.+"
       ],
-      "image": "assets/serving/p72-serving-v2.png",
+      "image": "assets/serving/p72-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "9-months.details.1"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p73",
       "name": "Киви",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
