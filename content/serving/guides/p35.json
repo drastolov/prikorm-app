@@ -1,8 +1,8 @@
 {
   "productId": "p35",
   "productName": "Кукуруза",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "kukuruza.png",
@@ -16,69 +16,105 @@
       295
     ],
     "url": "https://solidstarts.com/foods/corn/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Приготовленный початок",
+      "summary": "Приготовьте початок и разрежьте поперёк на части, которые больше рта ребёнка и достаточно лёгкие для удерживания.",
+      "details": [
+        "Можно срезать большую часть зёрен и предложить оставшийся початок для обкусывания."
+      ],
+      "warning": "Не подавайте отдельные цельные зёрна.",
+      "referenceServingForms": [
+        "поперечная часть приготовленного початка",
+        "приготовленный початок с большей частью срезанных зёрен"
+      ],
+      "selectedImageForms": [
+        "поперечная часть приготовленного початка"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленный початок с большей частью срезанных зёрен — текстовая альтернатива."
+      ],
+      "sizeBasis": "Больше рта, но не слишком тяжёлая часть; точных сантиметров нет.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Приготовленный початок",
-      "summary": "Приготовьте початок и разрежьте поперёк на удобные части: они должны быть больше рта ребёнка и не слишком тяжёлыми.",
-      "details": [
-        "Источник предлагает поперечную половину приготовленного початка. Она должна быть достаточно крупной, чтобы не помещаться во рту целиком, но посильной для удерживания.",
-        "Отдельные целые зёрна на этом этапе не подходят. Чтобы дополнительно уменьшить риск, можно срезать большую часть зёрен и оставить початок для исследования ртом. Ребёнок может съесть совсем немного; удерживание и жевание помогают тренировать движения челюсти."
-      ],
       "points": [],
-      "warning": "Не выкладывайте отдельные целые зёрна для младенца.",
-      "imageSpec": "One cooked corn-on-cob section cut crosswise, clearly a broad cob at least wider than baby mouth, about three adult finger widths across and adult finger length, held nowhere, no loose kernels.",
-      "sourceParagraphs": [
-        290,
-        291
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/corn/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Початок для обкусывания",
+      "summary": "Продолжайте приготовленный початок, разрезанный поперёк: так ребёнку удобнее добираться до зёрен.",
+      "details": [
+        "Можно предложить и целый крупный початок. Держа его вертикально, ребёнок может обкусывать только верхушку."
+      ],
+      "warning": "Не заменяйте початок россыпью цельных зёрен.",
+      "referenceServingForms": [
+        "поперечная часть приготовленного початка",
+        "целый приготовленный початок"
+      ],
+      "selectedImageForms": [
+        "поперечная часть приготовленного початка"
+      ],
+      "omittedImageFormsWithReasons": [
+        "целый приготовленный початок — текстовая альтернатива."
+      ],
+      "sizeBasis": "Поперечная часть или целый початок; числового размера нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Удобная часть початка",
-      "summary": "Продолжайте приготовленный початок, разрезанный поперёк, чтобы до зёрен было удобнее добираться.",
-      "details": [
-        "Можно оставить поперечную половину либо предложить большой початок целиком. Во втором случае ребёнок может держать его вертикально и съедать только зёрна с верхушки.",
-        "Подбирайте вес и размер по тому, как ребёнок удерживает початок."
-      ],
       "points": [],
-      "warning": "Следите, чтобы початок был удобен по весу и еда проходила сидя.",
-      "imageSpec": "One cooked corn-on-cob half cut crosswise, broad complete cob, no separated whole kernels on tabletop.",
-      "sourceParagraphs": [
-        292,
-        293
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/corn/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Мини-кукуруза вдоль",
+      "summary": "Консервированную мини-кукурузу разрежьте вдоль, чтобы части перестали быть круглыми.",
+      "details": [
+        "Приготовленная кукуруза на початке тоже остаётся вариантом для самостоятельной еды."
+      ],
+      "warning": "Мини-початки не оставляйте целыми круглыми цилиндрами.",
+      "referenceServingForms": [
+        "консервированная мини-кукуруза разрезанная вдоль",
+        "приготовленная кукуруза на початке"
+      ],
+      "selectedImageForms": [
+        "консервированная мини-кукуруза разрезанная вдоль"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленная кукуруза на початке — текстовая альтернатива."
+      ],
+      "sizeBasis": "Продольный разрез убирает круглое сечение; точная длина не задана.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Початок или разрезанная мини-кукуруза",
-      "summary": "Можно продолжать початок. Консервированную мини-кукурузу разрезайте вдоль, убирая круглую форму.",
-      "details": [
-        "Источник после года допускает отдельные целые зёрна сначала по несколько штук, затем в блюдах, при уверенности в навыках. CDC относит целые кукурузные зёрна к рискам удушья у маленьких детей, поэтому этот вариант не выбран для карточки.",
-        "Сохраняйте початок подходящего ребёнку размера либо разминайте снятые зёрна. Консервированную мини-кукурузу источник разрешает только после продольного разреза, чтобы части не оставались круглыми."
-      ],
       "points": [],
-      "warning": "Отдельные зёрна разминайте; мини-кукурузу разрезайте вдоль.",
-      "imageSpec": "Two cooked baby corn pieces split LENGTHWISE into four flat-faced long halves, clearly small pale miniature cobs, no whole round baby corn or loose whole kernels.",
-      "sourceParagraphs": [
-        294,
-        295
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/corn/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
   "image": "assets/serving/p35-serving-v2.png",
@@ -86,24 +122,62 @@
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [
-    {
-      "paragraph": 295,
-      "sourceMeaning": "introduce whole loose kernels from 12 months cautiously",
-      "appChoice": "withhold whole kernels; use mash or cob and lengthwise-cut baby corn",
-      "basis": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
-    }
-  ],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Исправлен средний початок: обе первые панели показывают полный цилиндрический поперечный отрезок, не продольную половину. Справа мини-початки разрезаны вдоль."
-    ],
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Кукуруза 6/9/12: початок, вариант с уменьшенным количеством зёрен, продольно разрезанная консервированная мини-кукуруза.",
+    "report": "content/serving/reviews/2026-12-09-corn.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "20s delay: frame 112x168 at x39 y350.0859375 unchanged, naturalWidth 0→1774",
+      "failedImage": "404: visible fallback, same 112x168 frame",
+      "checked": "2026-12-09"
+    },
     "imageHash": "8a70b4109dc45fb235bcd10ed8f1734a9ba61929e97ef62e596e376a20e8b0b4",
-    "checked": "2026-12-06"
+    "imageNotes": "Повторно просмотрены все три панели v2: приготовленные поперечные части обычного початка 6/9 больше рта по приблизительному сравнению с рукой, справа продольные половины мини-кукурузы со светлым плоским срезом. Цельных отдельных зёрен нет. Новый файл не нужен: форма и цвет соответствуют выбранным подтверждённым вариантам. Размер рта конкретного ребёнка и физическая мягкость по изображению не устанавливаются.",
+    "textHash": "5a040d0429f0cd871390a4399773f7d6720b8627e65eb62878979b7e8e5ea3e7"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/corn/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/2af2db2a-3675-40a8-8a5c-5722758a0f95/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена схема 6+ поперечная часть приготовленного початка, 9+ более длинная часть, 12+ отдельные зёрна. Мини-кукуруза, разрезанная вдоль, подтверждена полным текстом 12+, не показана в схеме."
+  },
+  "blockedVariants": [
+    {
+      "stage": "12-months",
+      "form": "отдельные цельные зёрна кукурузы",
+      "status": "blocked-source-conflict",
+      "reason": "Solid Starts допускает отдельные зёрна с 12 по навыкам, CDC прямо относит приготовленные и сырые цельные зёрна кукурузы к формам, которых следует избегать. В карточке сохранены початок и продольно разрезанная мини-кукуруза.",
+      "evidence": [
+        "https://solidstarts.com/foods/corn/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": []
 }

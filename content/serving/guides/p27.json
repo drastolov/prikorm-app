@@ -1,8 +1,8 @@
 {
   "productId": "p27",
   "productName": "Репчатый лук",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "repch_luk.png",
@@ -18,109 +18,215 @@
       240
     ],
     "url": "https://solidstarts.com/foods/onion/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Крупные мягкие дольки",
+      "summary": "Хорошо приготовьте лук и подайте крупными мягкими дольками или ломтиками для еды руками.",
+      "details": [
+        "Мелко нарезанный приготовленный лук можно смешать с крупами, бобовыми, яйцом, овощными или мясными блюдами. Маленькие круглые луковички сначала приготовьте и измельчите."
+      ],
+      "warning": "Не подавайте маленькие луковички целиком.",
+      "referenceServingForms": [
+        "крупные приготовленные мягкие дольки",
+        "крупные приготовленные ломтики",
+        "приготовленный измельчённый лук в мягких блюдах"
+      ],
+      "selectedImageForms": [
+        "крупные приготовленные мягкие дольки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные приготовленные ломтики — текстовая альтернатива.",
+        "приготовленный измельчённый лук в мягких блюдах — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупные части для руки; сантиметры не заданы.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Лук в мягких блюдах",
-      "summary": "Хорошо приготовленный лук мелко нарежьте и добавьте в мягкую еду. Возможны крупные мягкие дольки.",
-      "details": [
-        "Приготовленный рубленый лук, небольшие кусочки или тонкие ломтики можно вмешивать в блюда из круп, бобовых и риса, омлеты, фриттаты, салаты с подходящей текстурой, бобовые котлетки, рыбные котлеты и тефтели.",
-        "Для еды рукой подойдут крупные мягкие приготовленные дольки или ломтики. Мелкий круглый лук, например жемчужный, готовьте и измельчайте, а не подавайте целиком.",
-        "Источник также предлагает крупную часть наружного слоя сырой луковицы ради знакомства с сильным вкусом, с ожиданием, что ребёнок почти ничего не съест. Этот вариант не выбран для фото; предпочтение отдано мягкой приготовленной еде."
-      ],
       "points": [],
-      "warning": "Мелкие круглые луковички целиком не подавайте.",
-      "imageSpec": "Two large soft cooked onion wedges with visible translucent layers, not a whole small round onion.",
-      "sourceParagraphs": [
-        233,
-        234
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/onion/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Мягкая мелкая нарезка",
+      "summary": "Предложите небольшие приготовленные кусочки или тонкие мягкие полоски лука — отдельно либо в блюде.",
+      "details": [
+        "Маленькие круглые луковички приготовьте, затем измельчите или расплющите."
+      ],
+      "warning": "Лук должен быть мягким, без плотных круглых частей.",
+      "referenceServingForms": [
+        "небольшие приготовленные кусочки и тонкие мягкие полоски",
+        "приготовленные измельчённые или расплющенные маленькие луковички"
+      ],
+      "selectedImageForms": [
+        "небольшие приготовленные кусочки и тонкие мягкие полоски"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленные измельчённые или расплющенные маленькие луковички — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части, тонкие полоски; точного размера нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие кусочки и полоски",
-      "summary": "Приготовленный лук подавайте мелко нарезанным или тонкими мягкими полосками.",
-      "details": [
-        "Можно предложить приготовленный лук отдельно или вместе с семейным блюдом. Маленькие круглые луковички после приготовления порубите либо расплющите.",
-        "Если продолжаете знакомить с крупным слоем сырого лука, учитывайте, что ребёнок уже может откусить от него; вероятно частое выплёвывание. Мягкий приготовленный вариант проще."
-      ],
       "points": [],
-      "warning": "Круглую форму маленьких луковичек убирайте измельчением или расплющиванием.",
-      "imageSpec": "Small short soft translucent cooked onion strips and chopped pieces, no complete rings or pearl onion spheres.",
-      "sourceParagraphs": [
-        235,
-        236
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/onion/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Тонкая сырая нарезка",
+      "summary": "Сырой лук мелко порубите или нарежьте очень тонкими ломтиками.",
+      "details": [
+        "Крупные хорошо приготовленные мягкие части тоже подходят для практики жевания."
+      ],
+      "warning": "Сырой лук не подавайте толстыми плотными кусками.",
+      "referenceServingForms": [
+        "очень тонкие сырые ломтики",
+        "мелко порубленный сырой лук",
+        "крупные хорошо приготовленные мягкие части"
+      ],
+      "selectedImageForms": [
+        "очень тонкие сырые ломтики"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мелко порубленный сырой лук — текстовая альтернатива.",
+        "крупные хорошо приготовленные мягкие части — текстовая альтернатива."
+      ],
+      "sizeBasis": "Тонкие плоские ломтики, не кольца и не толстые дольки.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Лук в семейной еде",
-      "summary": "Крупные мягкие приготовленные части помогают тренировать жевание; сырой лук — только мелко или тонко нарезанный.",
-      "details": [
-        "Можно подавать более крупные хорошо приготовленные мягкие части. Сырой лук источник предлагает мелко рубленым либо тонкими ломтиками.",
-        "В базе также допускается приготовленный мелкий лук и, при уверенном жевании без набивания рта, маринованный жемчужный лук. Последний может оставаться плотным; круглую подачу не используйте, выбирайте нарезку или измельчение."
-      ],
       "points": [],
-      "warning": "Маринованный лук может оставаться плотным; не подавайте его круглыми целыми луковичками.",
-      "imageSpec": "Small soft cooked onion pieces on and beside sage child fork, no whole pearl onions.",
-      "sourceParagraphs": [
-        237,
-        238
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/onion/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "24-months",
       "minMonths": 24,
+      "title": "Немного жареного лука",
+      "summary": "Жареный лук предложите, когда есть коренные зубы и ребёнок уверенно пережёвывает еду, не набивая рот.",
+      "details": [
+        "Начните с нескольких кусочков отдельно или поверх блюда, чтобы освоить новую текстуру."
+      ],
+      "warning": "Жареный лук не должен быть жёстким или иметь острые края.",
+      "referenceServingForms": [
+        "немного жареного лука без жёстких и острых частей"
+      ],
+      "selectedImageForms": [
+        "немного жареного лука без жёстких и острых частей"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Небольшое количество без числовой нормы; требования к навыкам обязательны.",
+      "id": "24-months",
       "maxMonths": null,
       "label": "24 мес.+",
-      "title": "Мягкий жареный лук",
-      "summary": "При уверенном жевании можно пробовать немного жареного лука, если он не жёсткий и не с острыми краями.",
-      "details": [
-        "Источник связывает этот вариант с наличием коренных зубов, тщательным жеванием и отсутствием набивания рта. Начните с небольшого количества — отдельно или как добавки к блюду.",
-        "Жареные части не должны быть острыми, твёрдыми или сухими. Мягкий приготовленный лук остаётся подходящей альтернативой."
-      ],
       "points": [],
-      "warning": "Сухие жёсткие хрустящие куски не подходят под этот вариант.",
-      "imageSpec": "A few short soft gently sauteed onion strips, golden and pliable, NOT crispy fried onions or hard rings.",
-      "sourceParagraphs": [
-        239,
-        240
-      ],
-      "panel": 3
+      "sourceAgeHeading": "24 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/onion/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p27-serving-v2.png",
+  "image": "assets/serving/p27-serving-v3.png",
   "imagePanels": 4,
   "imageColumns": 2,
   "imageRows": 2,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Четыре панели: мягкие дольки, короткие полоски, небольшие части на вилке, мягкие слегка обжаренные полоски.",
-      "Нет целых жемчужных луковиц и сухого жёсткого жареного лука."
-    ],
-    "imageHash": "3568155d1ec9662bef5eeb9cb17d583a05b553a940da26b1ded17756103e9393",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Репчатый лук 6/9/12/24. Жареная подача сохраняет условия наличия коренных зубов и уверенного жевания.",
+    "report": "content/serving/reviews/2026-12-09-onion.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "20s delay: frame 112x168 at x39 y399.78125 unchanged, naturalWidth 0→1024",
+      "failedImage": "404: visible fallback, same 112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "a8ff0803bb7625cb6c1d34c9a4f3079c3f14b6cf4f362f3894cf8820e4557ad7",
+    "imageNotes": "Все 4 панели просмотрены: крупные мягкие дольки 6, уменьшенная приготовленная нарезка 9, тонкие открытые сырые ломтики белого лука 12, мягкие золотистые жареные полоски 24. Устранена прежняя подмена кадра 12 маленькими приготовленными кубиками. Жёсткость и острые края проверяются на реальной еде; по фото не удостоверяются.",
+    "textHash": "4d5b61fd8e6e3430494f7c4950471b9c4af9a068f0406a5824fb33223cd63ac6"
   },
   "imageWidth": 1024,
-  "imageHeight": 1536
+  "imageHeight": 1536,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/onion/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/a9c3f478-68e7-401a-8c2a-11bc4c5972ae/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена схема 6+ крупные приготовленные части, 9+ приготовленные нарезанные части, 12+ тонкие сырые ломтики. Этап 24+ есть в полном тексте, отдельного кадра для него на схеме нет."
+  },
+  "blockedVariants": [
+    {
+      "stage": "6-months,9-months",
+      "form": "крупный сырой наружный слой для обсасывания",
+      "status": "blocked-source-conflict",
+      "reason": "Полный текст допускает сырой слой; CDC относит плотные сырые овощи к факторам риска. Для этих возрастов оставлены приготовленные формы.",
+      "evidence": [
+        "https://solidstarts.com/foods/onion/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    },
+    {
+      "stage": "12-months",
+      "form": "цельные и маринованные жемчужные луковички",
+      "status": "blocked-source-conflict",
+      "reason": "Круглая плотная форма не переносится в базовую карточку без отдельного согласования; сохраняется приготовленная нарезка.",
+      "evidence": [
+        "https://solidstarts.com/foods/onion/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p27-v3-age-forms.txt"
+  ]
 }

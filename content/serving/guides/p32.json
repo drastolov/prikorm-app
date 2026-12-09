@@ -1,8 +1,8 @@
 {
   "productId": "p32",
   "productName": "Стручковая фасоль",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "struchk_fasol.png",
@@ -15,87 +15,173 @@
       275,
       276
     ],
-    "url": "https://solidstarts.com/foods/green-bean/",
-    "checked": "2026-12-06"
+    "url": "https://solidstarts.com/foods/green-beans/",
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Целый мягкий стручок",
+      "summary": "Приготовьте длинные стручки фасоли и предложите целиком. Можно расплющить каждый стручок обратной стороной вилки.",
+      "details": [
+        "Целый стручок удобно удерживать рукой. Его можно предложить с соусом или мягкой пищей, например хумусом."
+      ],
+      "warning": "Не заменяйте длинный стручок маленькими круглыми кусочками.",
+      "referenceServingForms": [
+        "целые приготовленные расплющенные стручки",
+        "целые приготовленные стручки",
+        "целый приготовленный стручок с соусом или мягкой пищей"
+      ],
+      "selectedImageForms": [
+        "целые приготовленные расплющенные стручки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "целые приготовленные стручки — текстовая альтернатива.",
+        "целый приготовленный стручок с соусом или мягкой пищей — текстовая альтернатива."
+      ],
+      "sizeBasis": "Целый длинный стручок, числовой длины нет.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Целый мягкий стручок",
-      "summary": "Приготовьте стручковую фасоль и предложите длинный целый мягкий стручок; его можно слегка расплющить вилкой.",
-      "details": [
-        "Источник предпочитает целый приготовленный стручок маленьким поперечным частям: длинную форму легче удерживать, а при жевании она сплющивается вместе с небольшими фасолинами внутри.",
-        "При необходимости заранее расплющите приготовленный стручок обратной стороной вилки. Можно предложить его с подходящим соусом или мягкой смесью, например хумусом."
-      ],
       "points": [],
-      "warning": "Стручок должен быть мягким; мелкие круглые поперечные части не используйте для первой подачи.",
-      "imageSpec": "Two whole cooked green bean pods flattened lengthwise with back of fork, long soft slightly wrinkled pods, no round cross-cut segments.",
-      "sourceParagraphs": [
-        271,
-        272
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/green-beans/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Мягкие кусочки для вилки",
+      "summary": "Нарежьте приготовленную стручковую фасоль небольшими мягкими кусочками и предложите вилку.",
+      "details": [
+        "Кусочки можно есть руками или учиться накалывать на вилку."
+      ],
+      "warning": "Фасоль должна легко разжёвываться, без жёстких волокон.",
+      "referenceServingForms": [
+        "небольшие приготовленные мягкие кусочки с вилкой",
+        "небольшие приготовленные кусочки для рук"
+      ],
+      "selectedImageForms": [
+        "небольшие приготовленные мягкие кусочки с вилкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "небольшие приготовленные кусочки для рук — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части на один укус, без числовой нормы.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Мягкие кусочки и вилка",
-      "summary": "Небольшие приготовленные кусочки фасоли можно предложить для тренировки вилки.",
-      "details": [
-        "Приготовленную фасоль нарежьте небольшими кусочками. Она удобно накалывается на вилку и подходит для освоения прибора."
-      ],
       "points": [],
-      "warning": "Проверьте мягкость и форму кусочков.",
-      "imageSpec": "Small soft cooked flattened green bean pieces with flat profiles, one on sage child fork; not raw hard round chunks.",
-      "sourceParagraphs": [
-        273,
-        274
-      ],
-      "panel": 1
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/green-beans/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Стручки с соусом",
+      "summary": "Предлагайте целые приготовленные стручки с соусом для обмакивания или небольшие приготовленные кусочки.",
+      "details": [
+        "Можно чередовать еду руками и вилкой. Подбирайте текстуру по тому, как ребёнок пережёвывает фасоль."
+      ],
+      "warning": "Не предлагайте жёсткие стручки, с которыми ребёнок не справляется.",
+      "referenceServingForms": [
+        "целые приготовленные стручки с соусом",
+        "небольшие приготовленные кусочки для рук или вилки"
+      ],
+      "selectedImageForms": [
+        "целые приготовленные стручки с соусом"
+      ],
+      "omittedImageFormsWithReasons": [
+        "небольшие приготовленные кусочки для рук или вилки — текстовая альтернатива."
+      ],
+      "sizeBasis": "Целые стручки; для кусочков точного размера нет.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Кусочки или целый стручок",
-      "summary": "Продолжайте небольшие приготовленные кусочки или мягкие целые стручки с дипом.",
-      "details": [
-        "Можно есть фасоль руками или вилкой. По мере развития жевания источник предлагает немного уменьшать время приготовления, чтобы постепенно знакомить с более плотной текстурой.",
-        "Целый приготовленный стручок с подходящим дипом остаётся ещё одним вариантом."
-      ],
       "points": [],
-      "warning": "Уменьшайте приготовление постепенно, сохраняя подходящую ребёнку текстуру.",
-      "imageSpec": "Two whole cooked green bean pods, still soft and pliable, slightly flattened, small ivory bowl of smooth dip if shown.",
-      "sourceParagraphs": [
-        275,
-        276
-      ],
-      "panel": 2
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/green-beans/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p32-serving-v2.png",
+  "image": "assets/serving/p32-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Слева и справа стручки выглядят сплющенными; середина — короткие плоские части, круглых поперечных шайб нет."
-    ],
-    "imageHash": "0c28aed07b36c9c81b06264ae1c9f31e8fa2377ca9fd1e2a34ae6323c00eadf4",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Стручковая фасоль, молодые съедобные стручки, не зрелые бобы. Этапы 6/12/18.",
+    "report": "content/serving/reviews/2026-12-09-green-beans.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "12-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "20s delay: frame 112x168 at x39 y357.671875 unchanged, naturalWidth 0→1774",
+      "failedImage": "404: visible fallback, same 112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "6caca0844ee5a10779aab4e9b8b08cf8820f7fcc81df5559d8f8d822e730067f",
+    "imageNotes": "Просмотрены 3 панели: целые длинные приготовленные расплющенные стручки 6+, небольшие мягкие части с вилкой 12+, целые приготовленные стручки и дип 18+. Средняя нарезка уменьшена относительно руки, круглая форма не изображена. Стручок с съедобной оболочкой не подменён зрелой фасолью. Мягкость проверяется на реальной еде.",
+    "textHash": "4fca21682fbc598fe284d114845036e1d91dccd28ec488743f36634db34ba94e"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/green-beans/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/ff59455e-cbfa-4030-9c27-051a101ac308/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактическая схема содержит только 6+ целые приготовленные стручки и 12+ приготовленные небольшие части. Отдельная стадия 18+ и дип подтверждены полным текстом, а не alt схемы."
+  },
+  "blockedVariants": [
+    {
+      "stage": "18-months",
+      "form": "уменьшение времени приготовления без проверки мягкости",
+      "status": "blocked-source-conflict",
+      "reason": "Полный текст предлагает более плотную текстуру, общие рекомендации требуют учитывать способность прожевать. Не создаётся безусловное разрешение недоготовленных стручков.",
+      "evidence": [
+        "https://solidstarts.com/foods/green-beans/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p32-v3-small-pieces.txt"
+  ]
 }

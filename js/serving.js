@@ -4977,8 +4977,8 @@ export const SERVING_GUIDES = {
   "p27": {
     "productId": "p27",
     "productName": "Репчатый лук",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "repch_luk.png",
@@ -4994,111 +4994,217 @@ export const SERVING_GUIDES = {
         240
       ],
       "url": "https://solidstarts.com/foods/onion/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупные мягкие дольки",
+        "summary": "Хорошо приготовьте лук и подайте крупными мягкими дольками или ломтиками для еды руками.",
+        "details": [
+          "Мелко нарезанный приготовленный лук можно смешать с крупами, бобовыми, яйцом, овощными или мясными блюдами. Маленькие круглые луковички сначала приготовьте и измельчите."
+        ],
+        "warning": "Не подавайте маленькие луковички целиком.",
+        "referenceServingForms": [
+          "крупные приготовленные мягкие дольки",
+          "крупные приготовленные ломтики",
+          "приготовленный измельчённый лук в мягких блюдах"
+        ],
+        "selectedImageForms": [
+          "крупные приготовленные мягкие дольки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные приготовленные ломтики — текстовая альтернатива.",
+          "приготовленный измельчённый лук в мягких блюдах — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупные части для руки; сантиметры не заданы.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Лук в мягких блюдах",
-        "summary": "Хорошо приготовленный лук мелко нарежьте и добавьте в мягкую еду. Возможны крупные мягкие дольки.",
-        "details": [
-          "Приготовленный рубленый лук, небольшие кусочки или тонкие ломтики можно вмешивать в блюда из круп, бобовых и риса, омлеты, фриттаты, салаты с подходящей текстурой, бобовые котлетки, рыбные котлеты и тефтели.",
-          "Для еды рукой подойдут крупные мягкие приготовленные дольки или ломтики. Мелкий круглый лук, например жемчужный, готовьте и измельчайте, а не подавайте целиком.",
-          "Источник также предлагает крупную часть наружного слоя сырой луковицы ради знакомства с сильным вкусом, с ожиданием, что ребёнок почти ничего не съест. Этот вариант не выбран для фото; предпочтение отдано мягкой приготовленной еде."
-        ],
         "points": [],
-        "warning": "Мелкие круглые луковички целиком не подавайте.",
-        "imageSpec": "Two large soft cooked onion wedges with visible translucent layers, not a whole small round onion.",
-        "sourceParagraphs": [
-          233,
-          234
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/onion/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Мягкая мелкая нарезка",
+        "summary": "Предложите небольшие приготовленные кусочки или тонкие мягкие полоски лука — отдельно либо в блюде.",
+        "details": [
+          "Маленькие круглые луковички приготовьте, затем измельчите или расплющите."
+        ],
+        "warning": "Лук должен быть мягким, без плотных круглых частей.",
+        "referenceServingForms": [
+          "небольшие приготовленные кусочки и тонкие мягкие полоски",
+          "приготовленные измельчённые или расплющенные маленькие луковички"
+        ],
+        "selectedImageForms": [
+          "небольшие приготовленные кусочки и тонкие мягкие полоски"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные измельчённые или расплющенные маленькие луковички — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части, тонкие полоски; точного размера нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие кусочки и полоски",
-        "summary": "Приготовленный лук подавайте мелко нарезанным или тонкими мягкими полосками.",
-        "details": [
-          "Можно предложить приготовленный лук отдельно или вместе с семейным блюдом. Маленькие круглые луковички после приготовления порубите либо расплющите.",
-          "Если продолжаете знакомить с крупным слоем сырого лука, учитывайте, что ребёнок уже может откусить от него; вероятно частое выплёвывание. Мягкий приготовленный вариант проще."
-        ],
         "points": [],
-        "warning": "Круглую форму маленьких луковичек убирайте измельчением или расплющиванием.",
-        "imageSpec": "Small short soft translucent cooked onion strips and chopped pieces, no complete rings or pearl onion spheres.",
-        "sourceParagraphs": [
-          235,
-          236
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/onion/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Тонкая сырая нарезка",
+        "summary": "Сырой лук мелко порубите или нарежьте очень тонкими ломтиками.",
+        "details": [
+          "Крупные хорошо приготовленные мягкие части тоже подходят для практики жевания."
+        ],
+        "warning": "Сырой лук не подавайте толстыми плотными кусками.",
+        "referenceServingForms": [
+          "очень тонкие сырые ломтики",
+          "мелко порубленный сырой лук",
+          "крупные хорошо приготовленные мягкие части"
+        ],
+        "selectedImageForms": [
+          "очень тонкие сырые ломтики"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко порубленный сырой лук — текстовая альтернатива.",
+          "крупные хорошо приготовленные мягкие части — текстовая альтернатива."
+        ],
+        "sizeBasis": "Тонкие плоские ломтики, не кольца и не толстые дольки.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Лук в семейной еде",
-        "summary": "Крупные мягкие приготовленные части помогают тренировать жевание; сырой лук — только мелко или тонко нарезанный.",
-        "details": [
-          "Можно подавать более крупные хорошо приготовленные мягкие части. Сырой лук источник предлагает мелко рубленым либо тонкими ломтиками.",
-          "В базе также допускается приготовленный мелкий лук и, при уверенном жевании без набивания рта, маринованный жемчужный лук. Последний может оставаться плотным; круглую подачу не используйте, выбирайте нарезку или измельчение."
-        ],
         "points": [],
-        "warning": "Маринованный лук может оставаться плотным; не подавайте его круглыми целыми луковичками.",
-        "imageSpec": "Small soft cooked onion pieces on and beside sage child fork, no whole pearl onions.",
-        "sourceParagraphs": [
-          237,
-          238
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/onion/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "24-months",
         "minMonths": 24,
+        "title": "Немного жареного лука",
+        "summary": "Жареный лук предложите, когда есть коренные зубы и ребёнок уверенно пережёвывает еду, не набивая рот.",
+        "details": [
+          "Начните с нескольких кусочков отдельно или поверх блюда, чтобы освоить новую текстуру."
+        ],
+        "warning": "Жареный лук не должен быть жёстким или иметь острые края.",
+        "referenceServingForms": [
+          "немного жареного лука без жёстких и острых частей"
+        ],
+        "selectedImageForms": [
+          "немного жареного лука без жёстких и острых частей"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Небольшое количество без числовой нормы; требования к навыкам обязательны.",
+        "id": "24-months",
         "maxMonths": null,
         "label": "24 мес.+",
-        "title": "Мягкий жареный лук",
-        "summary": "При уверенном жевании можно пробовать немного жареного лука, если он не жёсткий и не с острыми краями.",
-        "details": [
-          "Источник связывает этот вариант с наличием коренных зубов, тщательным жеванием и отсутствием набивания рта. Начните с небольшого количества — отдельно или как добавки к блюду.",
-          "Жареные части не должны быть острыми, твёрдыми или сухими. Мягкий приготовленный лук остаётся подходящей альтернативой."
-        ],
         "points": [],
-        "warning": "Сухие жёсткие хрустящие куски не подходят под этот вариант.",
-        "imageSpec": "A few short soft gently sauteed onion strips, golden and pliable, NOT crispy fried onions or hard rings.",
-        "sourceParagraphs": [
-          239,
-          240
-        ],
-        "panel": 3
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/onion/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p27-serving-v2.png",
+    "image": "assets/serving/p27-serving-v3.png",
     "imagePanels": 4,
     "imageColumns": 2,
     "imageRows": 2,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Четыре панели: мягкие дольки, короткие полоски, небольшие части на вилке, мягкие слегка обжаренные полоски.",
-        "Нет целых жемчужных луковиц и сухого жёсткого жареного лука."
-      ],
-      "imageHash": "3568155d1ec9662bef5eeb9cb17d583a05b553a940da26b1ded17756103e9393",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Репчатый лук 6/9/12/24. Жареная подача сохраняет условия наличия коренных зубов и уверенного жевания.",
+      "report": "content/serving/reviews/2026-12-09-onion.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "20s delay: frame 112x168 at x39 y399.78125 unchanged, naturalWidth 0→1024",
+        "failedImage": "404: visible fallback, same 112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "a8ff0803bb7625cb6c1d34c9a4f3079c3f14b6cf4f362f3894cf8820e4557ad7",
+      "imageNotes": "Все 4 панели просмотрены: крупные мягкие дольки 6, уменьшенная приготовленная нарезка 9, тонкие открытые сырые ломтики белого лука 12, мягкие золотистые жареные полоски 24. Устранена прежняя подмена кадра 12 маленькими приготовленными кубиками. Жёсткость и острые края проверяются на реальной еде; по фото не удостоверяются.",
+      "textHash": "4d5b61fd8e6e3430494f7c4950471b9c4af9a068f0406a5824fb33223cd63ac6"
     },
     "imageWidth": 1024,
-    "imageHeight": 1536
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/onion/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/a9c3f478-68e7-401a-8c2a-11bc4c5972ae/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема 6+ крупные приготовленные части, 9+ приготовленные нарезанные части, 12+ тонкие сырые ломтики. Этап 24+ есть в полном тексте, отдельного кадра для него на схеме нет."
+    },
+    "blockedVariants": [
+      {
+        "stage": "6-months,9-months",
+        "form": "крупный сырой наружный слой для обсасывания",
+        "status": "blocked-source-conflict",
+        "reason": "Полный текст допускает сырой слой; CDC относит плотные сырые овощи к факторам риска. Для этих возрастов оставлены приготовленные формы.",
+        "evidence": [
+          "https://solidstarts.com/foods/onion/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "stage": "12-months",
+        "form": "цельные и маринованные жемчужные луковички",
+        "status": "blocked-source-conflict",
+        "reason": "Круглая плотная форма не переносится в базовую карточку без отдельного согласования; сохраняется приготовленная нарезка.",
+        "evidence": [
+          "https://solidstarts.com/foods/onion/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p27-v3-age-forms.txt"
+    ]
   },
   "p28": {
     "productId": "p28",
@@ -5307,8 +5413,8 @@ export const SERVING_GUIDES = {
   "p31": {
     "productId": "p31",
     "productName": "Спаржа",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "sparza.png",
@@ -5322,96 +5428,181 @@ export const SERVING_GUIDES = {
         267
       ],
       "url": "https://solidstarts.com/foods/asparagus/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Целый мягкий побег",
+        "summary": "Приготовьте спаржу до мягкости: вилка должна легко входить в побег. Предложите его целиком для еды руками.",
+        "details": [
+          "Если после варки побег трудно удержать, попробуйте запечь или потушить его до мягкости. Верхушку можно оставить вместе с побегом.",
+          "Для смешивания с яйцом, крупой или овощным пюре сначала разрежьте приготовленный побег вдоль, затем измельчите."
+        ],
+        "warning": "Не нарезайте побег маленькими круглыми шайбами.",
+        "referenceServingForms": [
+          "целый мягкий приготовленный побег",
+          "приготовленный побег разрезанный вдоль и измельчённый в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "целый мягкий приготовленный побег"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленный побег разрезанный вдоль и измельчённый в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Целый побег; точная длина не задана.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Мягкий длинный побег",
-        "summary": "Приготовьте спаржу до мягкости: вилка должна легко входить в побег.",
-        "details": [
-          "Источник предлагает целые приготовленные побеги. После варки или пара они могут стать слишком гибкими для захвата, поэтому можно запечь, потушить на сковороде или приготовить другим способом до мягкости.",
-          "Ребёнок может съесть немного: удерживание и жевание длинного побега помогают практиковать движения языка и челюсти. Это не гарантия отсутствия риска.",
-          "Чтобы больше еды было удобно проглотить, разрежьте приготовленный побег вдоль, затем измельчите и смешайте с яйцом, блюдом из круп или овощным пюре."
-        ],
         "points": [],
-        "warning": "Удалите жёсткое основание и проверьте мягкость вилкой.",
-        "imageSpec": "One whole long cooked asparagus spear, tender soft stem with trimmed woody base, adult-finger-length or a little longer, no raw woody stalk.",
-        "sourceParagraphs": [
-          262,
-          263
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/asparagus/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Вдоль, затем на кусочки",
+        "summary": "При захвате двумя пальцами разрежьте мягкий приготовленный побег вдоль, затем на небольшие кусочки.",
+        "details": [
+          "Можно измельчить спаржу ещё мельче или продолжать целые мягкие побеги для откусывания."
+        ],
+        "warning": "Сначала продольный разрез: маленькие части не должны оставаться круглыми.",
+        "referenceServingForms": [
+          "небольшие приготовленные части после продольного разреза",
+          "мелко измельчённая приготовленная спаржа",
+          "целый мягкий приготовленный побег"
+        ],
+        "selectedImageForms": [
+          "небольшие приготовленные части после продольного разреза"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко измельчённая приготовленная спаржа — текстовая альтернатива.",
+          "целый мягкий приготовленный побег — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части для пинцетного захвата; без заданных сантиметров.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Сначала вдоль, затем мелко",
-        "summary": "Приготовленный побег разрежьте вдоль и только потом на небольшие кусочки.",
-        "details": [
-          "С развитием пинцетного захвата можно предложить мелкие части или рубленую спаржу, приготовленную до мягкости.",
-          "Сначала сделайте продольный разрез, чтобы части не оставались круглыми в сечении, затем измельчите. Крупные мягкие побеги можно продолжать предлагать для откусывания."
-        ],
         "points": [],
-        "warning": "Не нарезайте плотный побег просто круглыми шайбами.",
-        "imageSpec": "Small cooked asparagus pieces split LENGTHWISE before cross-cutting, visibly flat cut faces, no round green coin segments.",
-        "sourceParagraphs": [
-          264,
-          265
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/asparagus/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Побег и мягкие кусочки",
+        "summary": "Предлагайте целый приготовленный побег для откусывания или небольшие приготовленные кусочки отдельно и в мягких блюдах.",
+        "details": [
+          "Перед мелкой нарезкой сохраняйте продольный разрез. Волокнистые части могут быть сложны для жевания."
+        ],
+        "warning": "Не предлагайте жёсткие древесные части.",
+        "referenceServingForms": [
+          "целый приготовленный побег и небольшие приготовленные части после продольного разреза",
+          "измельчённая приготовленная спаржа в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "целый приготовленный побег и небольшие приготовленные части после продольного разреза"
+        ],
+        "omittedImageFormsWithReasons": [
+          "измельчённая приготовленная спаржа в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Целый побег и небольшие части; без точного числового размера.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Мягкий побег или кусочки",
-        "summary": "Подавайте приготовленную спаржу целым мягким побегом для откусывания или измельчённой в блюде.",
-        "details": [
-          "Можно тренировать небольшие укусы от длинного приготовленного побега либо предлагать нарезанную спаржу отдельно, с простой приправой или в мягком блюде.",
-          "Источник также рассматривает сырую спаржу на этом этапе, отмечая её древесную волокнистость и вероятное выплёвывание почти до двух лет. В карточке показан приготовленный вариант; сырая плотная спаржа не является обязательным переходом."
-        ],
         "points": [],
-        "warning": "Волокнистую сырую текстуру не вводите автоматически по возрасту.",
-        "imageSpec": "Two soft cooked asparagus spears with woody bases removed, one split lengthwise, no raw hard woody stalk.",
-        "sourceParagraphs": [
-          266,
-          267
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/asparagus/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p31-serving-v2.png",
+    "image": "assets/serving/p31-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Длинный побег; затем короткие кусочки с продольными срезами; справа мягкие длинные побеги. Деревянистых оснований не показано."
-      ],
-      "imageHash": "45b539b66ace9f194f9d8b8d7f56fde307a454c9a92e7a311909b8e80184b610",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Спаржа 6/9/18: целый мягкий побег и продольно разрезанные приготовленные части. Сырой жёсткий вариант выделен отдельно.",
+      "report": "content/serving/reviews/2026-12-09-asparagus.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20s delay: frame 112x168 at x39 y350.0859375 unchanged, naturalWidth 0→1774",
+        "failedImage": "404: visible fallback, same 112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "4aee35212ea4e0fe8f46e6f2d0cf56acc503794ead72326956d5e198c8ca2c01",
+      "imageNotes": "Просмотрены 6/9/18: целый приготовленный побег с верхушкой, небольшие продольно разрезанные приготовленные части, целый побег и такие же части. В средней панели уменьшен масштаб, светлые плоские срезы видны; круглых шайб нет. Сырая древесная спаржа не изображена. Точную мягкость и длину фото не доказывает.",
+      "textHash": "09a47a5fcdc1838cb35364a734447993918ff97a905ffcde7dfc21a4e1b488a7"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/asparagus/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/505f1da8-86d3-4ef4-8a85-bee4ea0a5479/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Схема фактически показывает 6+ целые приготовленные побеги, 9+ небольшие приготовленные части с продольным разрезом и 18+ приготовленные части побега. Alt с сырой спаржей не соответствует подписи фактической схемы."
+    },
+    "blockedVariants": [
+      {
+        "stage": "18-months",
+        "form": "сырой побег спаржи",
+        "status": "blocked-source-conflict",
+        "reason": "Полный текст допускает сырой побег при готовности, но описывает древесную волокнистую текстуру; CDC предупреждает о плотных сырых овощах. В карточке сохранены приготовленные формы.",
+        "evidence": [
+          "https://solidstarts.com/foods/asparagus/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p31-v3-cut-and-scale.txt"
+    ]
   },
   "p32": {
     "productId": "p32",
     "productName": "Стручковая фасоль",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "struchk_fasol.png",
@@ -5424,95 +5615,181 @@ export const SERVING_GUIDES = {
         275,
         276
       ],
-      "url": "https://solidstarts.com/foods/green-bean/",
-      "checked": "2026-12-06"
+      "url": "https://solidstarts.com/foods/green-beans/",
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Целый мягкий стручок",
+        "summary": "Приготовьте длинные стручки фасоли и предложите целиком. Можно расплющить каждый стручок обратной стороной вилки.",
+        "details": [
+          "Целый стручок удобно удерживать рукой. Его можно предложить с соусом или мягкой пищей, например хумусом."
+        ],
+        "warning": "Не заменяйте длинный стручок маленькими круглыми кусочками.",
+        "referenceServingForms": [
+          "целые приготовленные расплющенные стручки",
+          "целые приготовленные стручки",
+          "целый приготовленный стручок с соусом или мягкой пищей"
+        ],
+        "selectedImageForms": [
+          "целые приготовленные расплющенные стручки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "целые приготовленные стручки — текстовая альтернатива.",
+          "целый приготовленный стручок с соусом или мягкой пищей — текстовая альтернатива."
+        ],
+        "sizeBasis": "Целый длинный стручок, числовой длины нет.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Целый мягкий стручок",
-        "summary": "Приготовьте стручковую фасоль и предложите длинный целый мягкий стручок; его можно слегка расплющить вилкой.",
-        "details": [
-          "Источник предпочитает целый приготовленный стручок маленьким поперечным частям: длинную форму легче удерживать, а при жевании она сплющивается вместе с небольшими фасолинами внутри.",
-          "При необходимости заранее расплющите приготовленный стручок обратной стороной вилки. Можно предложить его с подходящим соусом или мягкой смесью, например хумусом."
-        ],
         "points": [],
-        "warning": "Стручок должен быть мягким; мелкие круглые поперечные части не используйте для первой подачи.",
-        "imageSpec": "Two whole cooked green bean pods flattened lengthwise with back of fork, long soft slightly wrinkled pods, no round cross-cut segments.",
-        "sourceParagraphs": [
-          271,
-          272
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/green-beans/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Мягкие кусочки для вилки",
+        "summary": "Нарежьте приготовленную стручковую фасоль небольшими мягкими кусочками и предложите вилку.",
+        "details": [
+          "Кусочки можно есть руками или учиться накалывать на вилку."
+        ],
+        "warning": "Фасоль должна легко разжёвываться, без жёстких волокон.",
+        "referenceServingForms": [
+          "небольшие приготовленные мягкие кусочки с вилкой",
+          "небольшие приготовленные кусочки для рук"
+        ],
+        "selectedImageForms": [
+          "небольшие приготовленные мягкие кусочки с вилкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "небольшие приготовленные кусочки для рук — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части на один укус, без числовой нормы.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Мягкие кусочки и вилка",
-        "summary": "Небольшие приготовленные кусочки фасоли можно предложить для тренировки вилки.",
-        "details": [
-          "Приготовленную фасоль нарежьте небольшими кусочками. Она удобно накалывается на вилку и подходит для освоения прибора."
-        ],
         "points": [],
-        "warning": "Проверьте мягкость и форму кусочков.",
-        "imageSpec": "Small soft cooked flattened green bean pieces with flat profiles, one on sage child fork; not raw hard round chunks.",
-        "sourceParagraphs": [
-          273,
-          274
-        ],
-        "panel": 1
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/green-beans/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Стручки с соусом",
+        "summary": "Предлагайте целые приготовленные стручки с соусом для обмакивания или небольшие приготовленные кусочки.",
+        "details": [
+          "Можно чередовать еду руками и вилкой. Подбирайте текстуру по тому, как ребёнок пережёвывает фасоль."
+        ],
+        "warning": "Не предлагайте жёсткие стручки, с которыми ребёнок не справляется.",
+        "referenceServingForms": [
+          "целые приготовленные стручки с соусом",
+          "небольшие приготовленные кусочки для рук или вилки"
+        ],
+        "selectedImageForms": [
+          "целые приготовленные стручки с соусом"
+        ],
+        "omittedImageFormsWithReasons": [
+          "небольшие приготовленные кусочки для рук или вилки — текстовая альтернатива."
+        ],
+        "sizeBasis": "Целые стручки; для кусочков точного размера нет.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Кусочки или целый стручок",
-        "summary": "Продолжайте небольшие приготовленные кусочки или мягкие целые стручки с дипом.",
-        "details": [
-          "Можно есть фасоль руками или вилкой. По мере развития жевания источник предлагает немного уменьшать время приготовления, чтобы постепенно знакомить с более плотной текстурой.",
-          "Целый приготовленный стручок с подходящим дипом остаётся ещё одним вариантом."
-        ],
         "points": [],
-        "warning": "Уменьшайте приготовление постепенно, сохраняя подходящую ребёнку текстуру.",
-        "imageSpec": "Two whole cooked green bean pods, still soft and pliable, slightly flattened, small ivory bowl of smooth dip if shown.",
-        "sourceParagraphs": [
-          275,
-          276
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/green-beans/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p32-serving-v2.png",
+    "image": "assets/serving/p32-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Слева и справа стручки выглядят сплющенными; середина — короткие плоские части, круглых поперечных шайб нет."
-      ],
-      "imageHash": "0c28aed07b36c9c81b06264ae1c9f31e8fa2377ca9fd1e2a34ae6323c00eadf4",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Стручковая фасоль, молодые съедобные стручки, не зрелые бобы. Этапы 6/12/18.",
+      "report": "content/serving/reviews/2026-12-09-green-beans.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "12-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20s delay: frame 112x168 at x39 y357.671875 unchanged, naturalWidth 0→1774",
+        "failedImage": "404: visible fallback, same 112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "6caca0844ee5a10779aab4e9b8b08cf8820f7fcc81df5559d8f8d822e730067f",
+      "imageNotes": "Просмотрены 3 панели: целые длинные приготовленные расплющенные стручки 6+, небольшие мягкие части с вилкой 12+, целые приготовленные стручки и дип 18+. Средняя нарезка уменьшена относительно руки, круглая форма не изображена. Стручок с съедобной оболочкой не подменён зрелой фасолью. Мягкость проверяется на реальной еде.",
+      "textHash": "4fca21682fbc598fe284d114845036e1d91dccd28ec488743f36634db34ba94e"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/green-beans/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/ff59455e-cbfa-4030-9c27-051a101ac308/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактическая схема содержит только 6+ целые приготовленные стручки и 12+ приготовленные небольшие части. Отдельная стадия 18+ и дип подтверждены полным текстом, а не alt схемы."
+    },
+    "blockedVariants": [
+      {
+        "stage": "18-months",
+        "form": "уменьшение времени приготовления без проверки мягкости",
+        "status": "blocked-source-conflict",
+        "reason": "Полный текст предлагает более плотную текстуру, общие рекомендации требуют учитывать способность прожевать. Не создаётся безусловное разрешение недоготовленных стручков.",
+        "evidence": [
+          "https://solidstarts.com/foods/green-beans/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p32-v3-small-pieces.txt"
+    ]
   },
   "p33": {
     "productId": "p33",
     "productName": "Зелёный горошек",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "goroh.png",
@@ -5525,97 +5802,178 @@ export const SERVING_GUIDES = {
         339,
         340
       ],
-      "url": "https://solidstarts.com/foods/peas/",
-      "checked": "2026-12-06"
+      "url": "https://solidstarts.com/foods/peas-garden/",
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Размятый горошек",
+        "summary": "Приготовьте зелёный горошек и разомните или измельчите в мягкую пасту для зачерпывания руками.",
+        "details": [
+          "Пасту можно намазать на полоску слегка подсушенного хлеба. Горошины в других блюдах перед подачей расплющите обратной стороной вилки."
+        ],
+        "warning": "Замороженный горошек сначала приготовьте; твёрдые замороженные горошины не подавайте.",
+        "referenceServingForms": [
+          "размятый приготовленный зелёный горошек в миске",
+          "паста из приготовленного горошка на полоске слегка подсушенного хлеба",
+          "расплющенный приготовленный горошек в блюде"
+        ],
+        "selectedImageForms": [
+          "размятый приготовленный зелёный горошек в миске"
+        ],
+        "omittedImageFormsWithReasons": [
+          "паста из приготовленного горошка на полоске слегка подсушенного хлеба — текстовая альтернатива.",
+          "расплющенный приготовленный горошек в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Мягкая паста; точный объём не задан.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Размятый горошек",
-        "summary": "Приготовленный зелёный горошек разомните или измельчите в пюре.",
-        "details": [
-          "Пюре можно предложить для зачерпывания рукой или тонко намазать на полоску тоста. Источник также упоминает специальные продукты для прорезывания зубов; твёрдые обычные сушки не считаются их автоматической заменой.",
-          "Горошек из семейного блюда перед подачей раздавите обратной стороной вилки."
-        ],
         "points": [],
-        "warning": "Целые круглые горошины перед первой подачей раздавите.",
-        "imageSpec": "Small shallow ivory bowl of mashed cooked green peas, textured green puree, sage child spoon; no whole round peas.",
-        "sourceParagraphs": [
-          335,
-          336
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/peas-garden/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Расплющенные горошины",
+        "summary": "Мягкие приготовленные горошины расплющите обратной стороной вилки и разложите отдельно для захвата двумя пальцами.",
+        "details": [
+          "Предлагайте прямо на подносе или столе: так сложнее зачерпнуть сразу много горошин, чем из миски."
+        ],
+        "warning": "Каждая горошина должна потерять круглую форму.",
+        "referenceServingForms": [
+          "отдельно разложенные расплющенные приготовленные горошины"
+        ],
+        "selectedImageForms": [
+          "отдельно разложенные расплющенные приготовленные горошины"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Естественный размер зелёной горошины после расплющивания; сантиметры не заданы.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Расплющенные горошины",
-        "summary": "Мягкие приготовленные горошины раздавите вилкой и разложите отдельно для захвата пальцами.",
-        "details": [
-          "Расплющенный горошек помогает тренировать пинцетный захват. Его можно предложить прямо на чистом подносе или столике, без глубокой посуды: так сложнее зачерпнуть сразу много горошин."
-        ],
         "points": [],
-        "warning": "Каждая горошина расплющена; не выкладывайте большую кучку.",
-        "imageSpec": "Six individually FLATTENED cooked green peas, visibly split flat discs with crushed edges, scattered beside hand, no bowl and no intact round spheres.",
-        "sourceParagraphs": [
-          337,
-          338
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/peas-garden/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Горошек и практика вилки",
+        "summary": "Продолжайте мягкий приготовленный горошек, расплющивая горошины. Предложите вилку для самостоятельной еды.",
+        "details": [
+          "Можно чередовать еду руками и вилкой по навыкам ребёнка."
+        ],
+        "warning": "Сохраняйте плоскую форму горошин.",
+        "referenceServingForms": [
+          "расплющенные приготовленные горошины с вилкой",
+          "расплющенные приготовленные горошины для рук"
+        ],
+        "selectedImageForms": [
+          "расплющенные приготовленные горошины с вилкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "расплющенные приготовленные горошины для рук — текстовая альтернатива."
+        ],
+        "sizeBasis": "Естественный размер расплющенной горошины; вилка поддержана этапом 12+ полного текста.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Пробуем вилку",
-        "summary": "Предлагайте приготовленный горошек небольшими порциями и помогайте пользоваться вилкой; расплющивание можно сохранять.",
-        "details": [
-          "В источнике цельный приготовленный горошек допускается при уверенности, что ребёнок умеет с ним безопасно справляться. Это условие навыка, а не автоматическое разрешение после дня рождения.",
-          "Для более осторожной подачи продолжайте расплющивать горошины. Можно есть руками, затем пробовать накалывать вилкой с помощью взрослого."
-        ],
         "points": [],
-        "warning": "При сомнениях сохраняйте расплющенную форму.",
-        "imageSpec": "A few soft cooked flattened green peas, two crushed peas on sage child fork, no whole round green balls.",
-        "sourceParagraphs": [
-          339,
-          340
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/peas-garden/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p33-serving-v2.png",
+    "image": "assets/serving/p33-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "Раздел goroh.png подтверждён пользователем как зелёный горошек; имя zelenyy_goroshek.png ошибочно содержит текст о маше."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "После коррекции отдельные размятые горошины примерно половина ширины подушечки взрослого пальца. Круглых целых горошин нет."
-      ],
-      "imageHash": "fb947f2d6667d0b459978b677fba4c00da3b263c3400c4324a8ce5f27b174714",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Зелёный горошек 6/9/12. Для 12+ сохраняется расплющивание с практикой вилки, цельная круглая форма выделена как спорная.",
+      "report": "content/serving/reviews/2026-12-09-green-peas.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20s delay: frame 112x168 at x39 y350.0859375 unchanged, naturalWidth 0→1774",
+        "failedImage": "404: visible fallback, same 112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "63ff69728488517f893a1250a67b0a64a98762d459a360f4a7675c26f63f9988",
+      "imageNotes": "Просмотрены 3 панели: размятый зелёный горошек для рук, отдельно разложенные расплющенные горошины, расплющенные горошины с вилкой. Симметричные цветочки заменены неровной разорванной кожицей и размятой мякотью, пустая ложка убрана. На вилке несколько расплющенных частей, не цельные круглые горошины. Масштаб приблизительный, фотография не измеряет толщину или мягкость.",
+      "textHash": "dce18e964a79f268ab828b27fbf05f2f688eeea050051003e07c88b00102b23b"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/peas-garden/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/b25fea09-0bcb-44a1-8b7c-d13ee257cd9d/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема: 6+ размятый горошек в миске и на хлебе, 9+ расплющенный, 12+ целый. Это зелёный горошек, подтверждённый пользователем, не сушёный горох p128."
+    },
+    "blockedVariants": [
+      {
+        "stage": "12-months",
+        "form": "цельные приготовленные горошины",
+        "status": "blocked-source-conflict",
+        "reason": "Solid Starts допускает целые горошины по навыкам в 12+, NHS рекомендует избегать мелких круглых форм. До профильного разрешения расхождения сохраняется расплющивание; это не выдаётся за изображённую в источнике стадию 12+.",
+        "evidence": [
+          "https://solidstarts.com/foods/peas-garden/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p33-v3-natural-flattening.txt"
+    ]
   },
   "p35": {
     "productId": "p35",
     "productName": "Кукуруза",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "kukuruza.png",
@@ -5629,69 +5987,105 @@ export const SERVING_GUIDES = {
         295
       ],
       "url": "https://solidstarts.com/foods/corn/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Приготовленный початок",
+        "summary": "Приготовьте початок и разрежьте поперёк на части, которые больше рта ребёнка и достаточно лёгкие для удерживания.",
+        "details": [
+          "Можно срезать большую часть зёрен и предложить оставшийся початок для обкусывания."
+        ],
+        "warning": "Не подавайте отдельные цельные зёрна.",
+        "referenceServingForms": [
+          "поперечная часть приготовленного початка",
+          "приготовленный початок с большей частью срезанных зёрен"
+        ],
+        "selectedImageForms": [
+          "поперечная часть приготовленного початка"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленный початок с большей частью срезанных зёрен — текстовая альтернатива."
+        ],
+        "sizeBasis": "Больше рта, но не слишком тяжёлая часть; точных сантиметров нет.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Приготовленный початок",
-        "summary": "Приготовьте початок и разрежьте поперёк на удобные части: они должны быть больше рта ребёнка и не слишком тяжёлыми.",
-        "details": [
-          "Источник предлагает поперечную половину приготовленного початка. Она должна быть достаточно крупной, чтобы не помещаться во рту целиком, но посильной для удерживания.",
-          "Отдельные целые зёрна на этом этапе не подходят. Чтобы дополнительно уменьшить риск, можно срезать большую часть зёрен и оставить початок для исследования ртом. Ребёнок может съесть совсем немного; удерживание и жевание помогают тренировать движения челюсти."
-        ],
         "points": [],
-        "warning": "Не выкладывайте отдельные целые зёрна для младенца.",
-        "imageSpec": "One cooked corn-on-cob section cut crosswise, clearly a broad cob at least wider than baby mouth, about three adult finger widths across and adult finger length, held nowhere, no loose kernels.",
-        "sourceParagraphs": [
-          290,
-          291
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/corn/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Початок для обкусывания",
+        "summary": "Продолжайте приготовленный початок, разрезанный поперёк: так ребёнку удобнее добираться до зёрен.",
+        "details": [
+          "Можно предложить и целый крупный початок. Держа его вертикально, ребёнок может обкусывать только верхушку."
+        ],
+        "warning": "Не заменяйте початок россыпью цельных зёрен.",
+        "referenceServingForms": [
+          "поперечная часть приготовленного початка",
+          "целый приготовленный початок"
+        ],
+        "selectedImageForms": [
+          "поперечная часть приготовленного початка"
+        ],
+        "omittedImageFormsWithReasons": [
+          "целый приготовленный початок — текстовая альтернатива."
+        ],
+        "sizeBasis": "Поперечная часть или целый початок; числового размера нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Удобная часть початка",
-        "summary": "Продолжайте приготовленный початок, разрезанный поперёк, чтобы до зёрен было удобнее добираться.",
-        "details": [
-          "Можно оставить поперечную половину либо предложить большой початок целиком. Во втором случае ребёнок может держать его вертикально и съедать только зёрна с верхушки.",
-          "Подбирайте вес и размер по тому, как ребёнок удерживает початок."
-        ],
         "points": [],
-        "warning": "Следите, чтобы початок был удобен по весу и еда проходила сидя.",
-        "imageSpec": "One cooked corn-on-cob half cut crosswise, broad complete cob, no separated whole kernels on tabletop.",
-        "sourceParagraphs": [
-          292,
-          293
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/corn/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Мини-кукуруза вдоль",
+        "summary": "Консервированную мини-кукурузу разрежьте вдоль, чтобы части перестали быть круглыми.",
+        "details": [
+          "Приготовленная кукуруза на початке тоже остаётся вариантом для самостоятельной еды."
+        ],
+        "warning": "Мини-початки не оставляйте целыми круглыми цилиндрами.",
+        "referenceServingForms": [
+          "консервированная мини-кукуруза разрезанная вдоль",
+          "приготовленная кукуруза на початке"
+        ],
+        "selectedImageForms": [
+          "консервированная мини-кукуруза разрезанная вдоль"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленная кукуруза на початке — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продольный разрез убирает круглое сечение; точная длина не задана.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Початок или разрезанная мини-кукуруза",
-        "summary": "Можно продолжать початок. Консервированную мини-кукурузу разрезайте вдоль, убирая круглую форму.",
-        "details": [
-          "Источник после года допускает отдельные целые зёрна сначала по несколько штук, затем в блюдах, при уверенности в навыках. CDC относит целые кукурузные зёрна к рискам удушья у маленьких детей, поэтому этот вариант не выбран для карточки.",
-          "Сохраняйте початок подходящего ребёнку размера либо разминайте снятые зёрна. Консервированную мини-кукурузу источник разрешает только после продольного разреза, чтобы части не оставались круглыми."
-        ],
         "points": [],
-        "warning": "Отдельные зёрна разминайте; мини-кукурузу разрезайте вдоль.",
-        "imageSpec": "Two cooked baby corn pieces split LENGTHWISE into four flat-faced long halves, clearly small pale miniature cobs, no whole round baby corn or loose whole kernels.",
-        "sourceParagraphs": [
-          294,
-          295
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/corn/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
     "image": "assets/serving/p35-serving-v2.png",
@@ -5699,26 +6093,64 @@ export const SERVING_GUIDES = {
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [
-      {
-        "paragraph": 295,
-        "sourceMeaning": "introduce whole loose kernels from 12 months cautiously",
-        "appChoice": "withhold whole kernels; use mash or cob and lengthwise-cut baby corn",
-        "basis": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
-      }
-    ],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Исправлен средний початок: обе первые панели показывают полный цилиндрический поперечный отрезок, не продольную половину. Справа мини-початки разрезаны вдоль."
-      ],
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Кукуруза 6/9/12: початок, вариант с уменьшенным количеством зёрен, продольно разрезанная консервированная мини-кукуруза.",
+      "report": "content/serving/reviews/2026-12-09-corn.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20s delay: frame 112x168 at x39 y350.0859375 unchanged, naturalWidth 0→1774",
+        "failedImage": "404: visible fallback, same 112x168 frame",
+        "checked": "2026-12-09"
+      },
       "imageHash": "8a70b4109dc45fb235bcd10ed8f1734a9ba61929e97ef62e596e376a20e8b0b4",
-      "checked": "2026-12-06"
+      "imageNotes": "Повторно просмотрены все три панели v2: приготовленные поперечные части обычного початка 6/9 больше рта по приблизительному сравнению с рукой, справа продольные половины мини-кукурузы со светлым плоским срезом. Цельных отдельных зёрен нет. Новый файл не нужен: форма и цвет соответствуют выбранным подтверждённым вариантам. Размер рта конкретного ребёнка и физическая мягкость по изображению не устанавливаются.",
+      "textHash": "5a040d0429f0cd871390a4399773f7d6720b8627e65eb62878979b7e8e5ea3e7"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/corn/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/2af2db2a-3675-40a8-8a5c-5722758a0f95/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема 6+ поперечная часть приготовленного початка, 9+ более длинная часть, 12+ отдельные зёрна. Мини-кукуруза, разрезанная вдоль, подтверждена полным текстом 12+, не показана в схеме."
+    },
+    "blockedVariants": [
+      {
+        "stage": "12-months",
+        "form": "отдельные цельные зёрна кукурузы",
+        "status": "blocked-source-conflict",
+        "reason": "Solid Starts допускает отдельные зёрна с 12 по навыкам, CDC прямо относит приготовленные и сырые цельные зёрна кукурузы к формам, которых следует избегать. В карточке сохранены початок и продольно разрезанная мини-кукуруза.",
+        "evidence": [
+          "https://solidstarts.com/foods/corn/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": []
   },
   "p36": {
     "productId": "p36",
