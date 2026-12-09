@@ -1,8 +1,8 @@
 {
   "productId": "p20",
   "productName": "Редис",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "redis.png",
@@ -16,88 +16,166 @@
       190
     ],
     "url": "https://solidstarts.com/foods/radish/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Приготовленный и размятый",
+      "summary": "Приготовьте редис до очень мягкого состояния: вилка должна легко проходить через мякоть. Разомните и предложите зачерпывать руками.",
+      "details": [
+        "Можно положить размятый редис на ложку и дать ребёнку взять её самому.",
+        "У очень крупных сортов подойдут приготовленные до мягкости крупные дольки или ломтики, больше рта ребёнка, чтобы их было удобно держать и откусывать."
+      ],
+      "warning": "Маленький круглый редис целиком не подавайте.",
+      "referenceServingForms": [
+        "приготовленный размятый редис руками или с ложки",
+        "крупная мягкая долька или ломтик очень крупного сорта"
+      ],
+      "selectedImageForms": [
+        "приготовленный размятый редис руками или с ложки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупная мягкая долька или ломтик очень крупного сорта — текстовая альтернатива."
+      ],
+      "sizeBasis": "Масштаб относится к миске и ложке; размер порции не задаётся изображением.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Приготовленный и размятый",
-      "summary": "Приготовьте редис до очень мягкого состояния и разомните для зачерпывания.",
-      "details": [
-        "Редис должен легко прокалываться вилкой. Разомните его и подайте в миске для еды руками.",
-        "У очень крупных сортов можно приготовить до мягкости крупную дольку или ломтик. Такой кусок должен быть больше рта ребёнка, чтобы его было удобно держать и откусывать."
-      ],
       "points": [],
-      "warning": "Маленький круглый редис целиком не подавайте.",
-      "imageSpec": "Small shallow ivory bowl of mashed very soft cooked radish, pale pink-white mash, sage spoon; no whole radishes.",
-      "sourceParagraphs": [
-        185,
-        186
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/radish/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Мягкие четвертинки",
+      "summary": "При захвате большим и указательным пальцами предложите четвертинки или тонкие ломтики приготовленного до мягкости редиса.",
+      "details": [
+        "Для знакомства с более выраженным вкусом можно предложить немного мелко натёртого сырого редиса."
+      ],
+      "warning": "Проверьте мягкость приготовленных кусочков.",
+      "referenceServingForms": [
+        "мягкие приготовленные четвертинки",
+        "тонкие приготовленные ломтики",
+        "небольшое количество мелко натёртого сырого редиса"
+      ],
+      "selectedImageForms": [
+        "мягкие приготовленные четвертинки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "тонкие приготовленные ломтики — текстовая альтернатива.",
+        "небольшое количество мелко натёртого сырого редиса — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие продольные четвертинки, точный размер не задан.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие четвертинки",
-      "summary": "При пинцетном захвате подойдут четвертинки или тонкие ломтики приготовленного редиса.",
-      "details": [
-        "После приготовления до мягкости нарежьте редис четвертинками либо тонкими ломтиками, чтобы ребёнок мог поднимать их большим и указательным пальцами.",
-        "Для знакомства с более выраженным вкусом источник допускает небольшое количество мелко натёртого сырого редиса."
-      ],
       "points": [],
-      "warning": "Сырой редис на этом этапе — мелко натёртый и понемногу.",
-      "imageSpec": "Four soft cooked radish lengthwise quarters, small white flesh with pale pink skin, clear cut faces, no whole spheres.",
-      "sourceParagraphs": [
-        187,
-        188
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/radish/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Тонкие ломтики и мягкие кусочки",
+      "summary": "Сырой редис предложите очень тонкими ломтиками или мелко натёртым. Приготовленный — небольшими мягкими кусочками.",
+      "details": [
+        "Для мягких кусочков можно предложить вилку или ложку. Позвольте чередовать приборы и пальцы: уверенное владение приборами нередко складывается после двух лет."
+      ],
+      "warning": "Тонкие сырые ломтики не должны превращаться в плотные толстые кружочки.",
+      "referenceServingForms": [
+        "очень тонкие сырые ломтики",
+        "мелко натёртый сырой редис",
+        "небольшие мягкие приготовленные кусочки с прибором"
+      ],
+      "selectedImageForms": [
+        "очень тонкие сырые ломтики"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мелко натёртый сырой редис — текстовая альтернатива.",
+        "небольшие мягкие приготовленные кусочки с прибором — текстовая альтернатива."
+      ],
+      "sizeBasis": "Очень тонкие плоские ломтики, не толстые монетки. Точных миллиметров нет.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Тонкие ломтики или мягкие кусочки",
-      "summary": "Сырой редис предлагайте тонко нарезанным или натёртым; приготовленный — небольшими мягкими кусочками.",
-      "details": [
-        "Тонкие ломтики и мелкая тёрка подходят для сырого редиса. Приготовленные небольшие кусочки можно предложить рядом с вилкой или ложкой.",
-        "Не настаивайте на приборе: ребёнок может уставать и возвращаться к еде руками. Устойчивый навык часто появляется после второго дня рождения."
-      ],
       "points": [],
-      "warning": "Сырые ломтики должны быть очень тонкими, не плотными кружочками.",
-      "imageSpec": "A few genuinely paper-thin radish slices with fine red rim and translucent white centers, no thick round coins.",
-      "sourceParagraphs": [
-        189,
-        190
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/radish/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p20-serving-v2.png",
+  "image": "assets/serving/p20-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Красный редис 6/9/12. Крупные сорта обозначены только как отдельная текстовая альтернатива.",
+    "report": "content/serving/reviews/2026-12-09-radish.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y357.671875 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "c5a8e0fe35f789cb4f9d2f635bd8831d5c590c84e7480c4c54ee1c01a59c836a",
     "imageNotes": [
-      "Приготовленное пюре; мелкие приготовленные разрезанные части; очень тонкие почти прозрачные сырые ломтики.",
-      "Нет целых круглых редисок; поздние кружки тонкие, не объёмные."
+      "Финальные 3 панели просмотрены после трёх уточнений. 6+ размятый приготовленный редис в миске и на наполненной ложке: связная светлая масса со следами вилки и розовыми вкраплениями вместо рисоподобных гранул. 9+ четыре небольшие объёмные продольные четвертинки: видны пересекающиеся плоскости среза и тонкая розовая кожица. 12+ тонкие плоские просвечивающие сырые ломтики. Руки, фон, цвет и масштаб согласуются со стилем. Мягкость физически не проверяется."
     ],
-    "imageHash": "dadccbb2ff0f90e5cbe52ccff3c38d671599e4224b28e5b5519524acb5d816aa",
-    "checked": "2026-12-06"
+    "textHash": "d45cc1a85871ba51c9bdb763f2caf9b231247c164560fd2573355cd4867d94c7"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/radish/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/116dda05-39f8-482f-8ac7-3af4be1939a6/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена схема: 6+ приготовленный размятый редис, 9+ приготовленные четвертинки и мелкая тёрка, 12+ тонкие плоские сырые ломтики. Пюре для 6+ подтверждено и схемой, и полным текстом; не подставлено по шаблону."
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p20-v3-mash-and-quarters.txt"
+  ]
 }

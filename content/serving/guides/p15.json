@@ -1,8 +1,8 @@
 {
   "productId": "p15",
   "productName": "Картофель",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "kartofel.png",
@@ -16,91 +16,166 @@
       152
     ],
     "url": "https://solidstarts.com/foods/potato/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Крупные мягкие дольки",
+      "summary": "Полностью приготовьте картофель. Предложите крупные дольки, которые легко разминаются большим и указательным пальцами.",
+      "details": [
+        "Кожицу можно снять или оставить. Целая приготовленная картофелина должна быть заметно больше рта ребёнка и помещаться в его руке.",
+        "Пюре удобно брать руками или с наполненной ложки. Можно добавить грудное молоко, смесь, рикотту, цельномолочный йогурт, масло или мелко молотые орехи, учитывая переносимость. Пюре помогает собрать амарант, чечевицу, киноа или рис."
+      ],
+      "warning": "Проверьте мягкость в середине.",
+      "referenceServingForms": [
+        "крупные мягкие приготовленные дольки",
+        "целая мягкая картофелина больше рта ребёнка",
+        "пюре руками или с наполненной ложки"
+      ],
+      "selectedImageForms": [
+        "крупные мягкие приготовленные дольки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "целая мягкая картофелина больше рта ребёнка — текстовая альтернатива.",
+        "пюре руками или с наполненной ложки — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупные дольки для ладонного захвата; точные сантиметры не заданы.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Крупные мягкие дольки",
-      "summary": "Картофель должен полностью приготовиться и легко разминаться между большим и указательным пальцами.",
-      "details": [
-        "Предложите крупные приготовленные дольки. Источник допускает и целую картофелину, но она должна быть заметно больше рта ребёнка и при этом помещаться в его руке. На фото выбран вариант с дольками.",
-        "Проверьте середину: картофель должен легко разминаться при сжатии двумя пальцами. Кожицу можно оставить или снять.",
-        "Альтернатива — пюре для рук или заранее наполненной ложки. Его можно обогатить подходящим молоком, грудным молоком или смесью, небольшим количеством масла либо тонко молотых орехов с учётом знакомства с аллергенами. Пюре помогает соединить рассыпчатые ингредиенты, которые по отдельности трудно зачерпывать."
-      ],
       "points": [],
-      "warning": "Картофель внутри должен легко разминаться; не оставляйте плотную середину.",
-      "imageSpec": "Two large cooked peeled potato wedges, soft cream crumbly interior, long enough for baby fist, not whole tiny round potatoes.",
-      "sourceParagraphs": [
-        147,
-        148
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/potato/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие мягкие кусочки",
+      "summary": "При захвате большим и указательным пальцами предложите небольшие кусочки мягкого приготовленного картофеля.",
+      "details": [
+        "Кожица необязательна: ребёнок может пожевать и выплюнуть её. Крупные мягкие дольки и пюре тоже подходят."
+      ],
+      "warning": "Если кожица мешает, снимите её.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки",
+        "крупные мягкие дольки",
+        "пюре"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие приготовленные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные мягкие дольки — текстовая альтернатива.",
+        "пюре — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части на один укус, без точных чисел.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Кусочки для захвата",
-      "summary": "Приготовленную картошку можно нарезать на один укус, оставив крупные дольки и пюре как альтернативу.",
-      "details": [
-        "Когда развивается пинцетный захват, предложите небольшие приготовленные кусочки. Кожицу можно оставить или удалить.",
-        "Ребёнок иногда жует кожицу и выплёвывает — так он знакомится с её текстурой. Крупные мягкие дольки позволяют тренировать откусывание; пюре тоже остаётся подходящим вариантом."
-      ],
       "points": [],
-      "warning": "Если кожица мешает, снимите её.",
-      "imageSpec": "Three small soft cooked potato pieces around fingertip size, not raw or round whole potatoes.",
-      "sourceParagraphs": [
-        149,
-        150
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/potato/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Пробуем вилку",
+      "summary": "Предлагайте небольшие мягкие приготовленные кусочки для еды руками или вилкой.",
+      "details": [
+        "Покажите накалывание или подготовьте вилку заранее. Можно чередовать прибор и пальцы: устойчивый навык нередко складывается после двух лет."
+      ],
+      "warning": "Не настаивайте на приборе.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки на вилке",
+        "небольшие мягкие кусочки для еды руками"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие приготовленные кусочки на вилке"
+      ],
+      "omittedImageFormsWithReasons": [
+        "небольшие мягкие кусочки для еды руками — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части на один укус, без точных чисел.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Кусочки на вилке",
-      "summary": "Небольшие мягкие кусочки можно брать рукой или накалывать вилкой с помощью взрослого.",
-      "details": [
-        "Покажите, как наколоть приготовленный кусочек картофеля. При необходимости подготовьте вилку заранее.",
-        "Чередование прибора и рук соответствует этому этапу. Не давите, если ребёнок предпочитает пальцы: устойчивое использование приборов часто приходит после двух лет."
-      ],
       "points": [],
-      "warning": "Пользование прибором — навык, который развивается постепенно.",
-      "imageSpec": "Small soft cooked potato pieces, one on sage child fork and two beside hand.",
-      "sourceParagraphs": [
-        151,
-        152
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/potato/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p15-serving-v2.png",
+  "image": "assets/serving/p15-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
-  "editorialIssues": [
-    "В абзаце 148 утрачены несколько названий ингредиентов и примеров из ссылок; они не восстановлены."
-  ],
-  "safetyOverrides": [],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Картофель 6/9/12. Восстановлены пропущенные в документе примеры добавок по полному тексту.",
+    "report": "content/serving/reviews/2026-12-09-potato.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y357.671875 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "d8b6b1668ac194ecd6988b1144ec327cf2ced17aaa8be685efdb14c35512f707",
     "imageNotes": [
-      "Видна рассыпчатая приготовленная мякоть; крупные дольки сменяются небольшими частями и вилкой.",
-      "Нет целых маленьких круглых картофелин и плотной сырой середины на фото."
+      "Три панели просмотрены после уменьшения малых частей. 6+ две крупные приготовленные дольки, 9+ три маленькие неровные части примерно с подушечку пальца, 12+ такие же части с вилкой. Кремово-жёлтая рассыпчатая мякоть, нет сфер и сырой плотной середины. Рука и свет сохранены; мягкость физически не проверяется."
     ],
-    "imageHash": "d2e61941aedf9414016342feb7ba1980d8c9201b9650f357656151975d5f425a",
-    "checked": "2026-12-06"
+    "textHash": "852900d5c26d5aa002dda05bb7b698100a65ead1eb5afcbf9dffddb0695201c5"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/potato/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/c85ded7e-52e1-4a05-b289-793ee8ab9f36/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрены 6+ крупная долька и пюре, 9+ небольшие приготовленные кусочки, 12+ кусочки и вилка."
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p15-v3-small-pieces.txt"
+  ]
 }

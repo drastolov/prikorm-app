@@ -3037,8 +3037,8 @@ export const SERVING_GUIDES = {
   "p15": {
     "productId": "p15",
     "productName": "Картофель",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "kartofel.png",
@@ -3052,99 +3052,174 @@ export const SERVING_GUIDES = {
         152
       ],
       "url": "https://solidstarts.com/foods/potato/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупные мягкие дольки",
+        "summary": "Полностью приготовьте картофель. Предложите крупные дольки, которые легко разминаются большим и указательным пальцами.",
+        "details": [
+          "Кожицу можно снять или оставить. Целая приготовленная картофелина должна быть заметно больше рта ребёнка и помещаться в его руке.",
+          "Пюре удобно брать руками или с наполненной ложки. Можно добавить грудное молоко, смесь, рикотту, цельномолочный йогурт, масло или мелко молотые орехи, учитывая переносимость. Пюре помогает собрать амарант, чечевицу, киноа или рис."
+        ],
+        "warning": "Проверьте мягкость в середине.",
+        "referenceServingForms": [
+          "крупные мягкие приготовленные дольки",
+          "целая мягкая картофелина больше рта ребёнка",
+          "пюре руками или с наполненной ложки"
+        ],
+        "selectedImageForms": [
+          "крупные мягкие приготовленные дольки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "целая мягкая картофелина больше рта ребёнка — текстовая альтернатива.",
+          "пюре руками или с наполненной ложки — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупные дольки для ладонного захвата; точные сантиметры не заданы.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Крупные мягкие дольки",
-        "summary": "Картофель должен полностью приготовиться и легко разминаться между большим и указательным пальцами.",
-        "details": [
-          "Предложите крупные приготовленные дольки. Источник допускает и целую картофелину, но она должна быть заметно больше рта ребёнка и при этом помещаться в его руке. На фото выбран вариант с дольками.",
-          "Проверьте середину: картофель должен легко разминаться при сжатии двумя пальцами. Кожицу можно оставить или снять.",
-          "Альтернатива — пюре для рук или заранее наполненной ложки. Его можно обогатить подходящим молоком, грудным молоком или смесью, небольшим количеством масла либо тонко молотых орехов с учётом знакомства с аллергенами. Пюре помогает соединить рассыпчатые ингредиенты, которые по отдельности трудно зачерпывать."
-        ],
         "points": [],
-        "warning": "Картофель внутри должен легко разминаться; не оставляйте плотную середину.",
-        "imageSpec": "Two large cooked peeled potato wedges, soft cream crumbly interior, long enough for baby fist, not whole tiny round potatoes.",
-        "sourceParagraphs": [
-          147,
-          148
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/potato/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие мягкие кусочки",
+        "summary": "При захвате большим и указательным пальцами предложите небольшие кусочки мягкого приготовленного картофеля.",
+        "details": [
+          "Кожица необязательна: ребёнок может пожевать и выплюнуть её. Крупные мягкие дольки и пюре тоже подходят."
+        ],
+        "warning": "Если кожица мешает, снимите её.",
+        "referenceServingForms": [
+          "небольшие мягкие приготовленные кусочки",
+          "крупные мягкие дольки",
+          "пюре"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие приготовленные кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные мягкие дольки — текстовая альтернатива.",
+          "пюре — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части на один укус, без точных чисел.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Кусочки для захвата",
-        "summary": "Приготовленную картошку можно нарезать на один укус, оставив крупные дольки и пюре как альтернативу.",
-        "details": [
-          "Когда развивается пинцетный захват, предложите небольшие приготовленные кусочки. Кожицу можно оставить или удалить.",
-          "Ребёнок иногда жует кожицу и выплёвывает — так он знакомится с её текстурой. Крупные мягкие дольки позволяют тренировать откусывание; пюре тоже остаётся подходящим вариантом."
-        ],
         "points": [],
-        "warning": "Если кожица мешает, снимите её.",
-        "imageSpec": "Three small soft cooked potato pieces around fingertip size, not raw or round whole potatoes.",
-        "sourceParagraphs": [
-          149,
-          150
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/potato/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Пробуем вилку",
+        "summary": "Предлагайте небольшие мягкие приготовленные кусочки для еды руками или вилкой.",
+        "details": [
+          "Покажите накалывание или подготовьте вилку заранее. Можно чередовать прибор и пальцы: устойчивый навык нередко складывается после двух лет."
+        ],
+        "warning": "Не настаивайте на приборе.",
+        "referenceServingForms": [
+          "небольшие мягкие приготовленные кусочки на вилке",
+          "небольшие мягкие кусочки для еды руками"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие приготовленные кусочки на вилке"
+        ],
+        "omittedImageFormsWithReasons": [
+          "небольшие мягкие кусочки для еды руками — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части на один укус, без точных чисел.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Кусочки на вилке",
-        "summary": "Небольшие мягкие кусочки можно брать рукой или накалывать вилкой с помощью взрослого.",
-        "details": [
-          "Покажите, как наколоть приготовленный кусочек картофеля. При необходимости подготовьте вилку заранее.",
-          "Чередование прибора и рук соответствует этому этапу. Не давите, если ребёнок предпочитает пальцы: устойчивое использование приборов часто приходит после двух лет."
-        ],
         "points": [],
-        "warning": "Пользование прибором — навык, который развивается постепенно.",
-        "imageSpec": "Small soft cooked potato pieces, one on sage child fork and two beside hand.",
-        "sourceParagraphs": [
-          151,
-          152
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/potato/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p15-serving-v2.png",
+    "image": "assets/serving/p15-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "В абзаце 148 утрачены несколько названий ингредиентов и примеров из ссылок; они не восстановлены."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Картофель 6/9/12. Восстановлены пропущенные в документе примеры добавок по полному тексту.",
+      "report": "content/serving/reviews/2026-12-09-potato.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y357.671875 width112 height168",
+        "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "d8b6b1668ac194ecd6988b1144ec327cf2ced17aaa8be685efdb14c35512f707",
       "imageNotes": [
-        "Видна рассыпчатая приготовленная мякоть; крупные дольки сменяются небольшими частями и вилкой.",
-        "Нет целых маленьких круглых картофелин и плотной сырой середины на фото."
+        "Три панели просмотрены после уменьшения малых частей. 6+ две крупные приготовленные дольки, 9+ три маленькие неровные части примерно с подушечку пальца, 12+ такие же части с вилкой. Кремово-жёлтая рассыпчатая мякоть, нет сфер и сырой плотной середины. Рука и свет сохранены; мягкость физически не проверяется."
       ],
-      "imageHash": "d2e61941aedf9414016342feb7ba1980d8c9201b9650f357656151975d5f425a",
-      "checked": "2026-12-06"
+      "textHash": "852900d5c26d5aa002dda05bb7b698100a65ead1eb5afcbf9dffddb0695201c5"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/potato/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/c85ded7e-52e1-4a05-b289-793ee8ab9f36/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрены 6+ крупная долька и пюре, 9+ небольшие приготовленные кусочки, 12+ кусочки и вилка."
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p15-v3-small-pieces.txt"
+    ]
   },
   "p16": {
     "productId": "p16",
     "productName": "Морковь",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "morkov.png",
@@ -3162,134 +3237,236 @@ export const SERVING_GUIDES = {
         165,
         166
       ],
-      "url": "https://solidstarts.com/foods/carrot/",
-      "checked": "2026-12-06"
+      "url": "https://solidstarts.com/foods/carrots/",
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупные мягкие половинки",
+        "summary": "Приготовьте крупный кусок моркови размером примерно с два соседних пальца взрослого. Разрежьте вдоль и готовьте до полной мягкости.",
+        "details": [
+          "Продольный разрез убирает круглую форму. Другой вариант — размятая приготовленная морковь для еды руками или с наполненной ложки."
+        ],
+        "warning": "Плотную сырую морковь для грызения не предлагайте.",
+        "referenceServingForms": [
+          "крупная мягкая приготовленная морковь с продольным разрезом",
+          "размятая приготовленная морковь"
+        ],
+        "selectedImageForms": [
+          "крупная мягкая приготовленная морковь с продольным разрезом"
+        ],
+        "omittedImageFormsWithReasons": [
+          "размятая приготовленная морковь — текстовая альтернатива."
+        ],
+        "sizeBasis": "Кусок до продольного разреза примерно как два соседних пальца взрослого; не переводится в сантиметры.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Только мягкая морковь",
-        "summary": "Хорошо приготовьте крупный кусок моркови размером примерно с два соседних пальца взрослого и разрежьте вдоль.",
-        "details": [
-          "Предложите крупную мягкую приготовленную морковь размером примерно с два пальца взрослого, сложенных рядом. Продольный разрез убирает круглую форму и дополнительно уменьшает риск. Альтернатива — размятая морковь для зачерпывания либо заранее наполненной ложки.",
-          "В базе также описан сырой очищенный стержень моркови около 2 см в диаметре как предмет для грызения, с оговоркой об ответственности взрослого и риске откусывания. Этот способ не включён в рекомендации и изображение: твёрдая сырая морковь относится к опасным текстурам. Для этой карточки выбирайте приготовленный до мягкости овощ."
-        ],
         "points": [],
-        "warning": "Сырую морковь в виде прорезывателя не предлагайте. Уберите круглую форму продольным разрезом.",
-        "imageSpec": "One large peeled very soft cooked carrot cut LENGTHWISE into two flat-faced rectangular halves, about adult finger length and combined width of two adult fingers. No raw hard carrot, no round coins or pointed tip.",
-        "sourceParagraphs": [
-          156,
-          157,
-          158
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/carrots/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Маленькие мягкие кусочки",
+        "summary": "При захвате большим и указательным пальцами предложите небольшие кусочки приготовленной моркови, которые легко разминаются.",
+        "details": [
+          "Крупные мягкие части можно оставить для откусывания. Сырую морковь мелко натрите и предложите отдельно или с крупами и другими продуктами."
+        ],
+        "warning": "Сырые плотные кусочки заменяйте мелкой тёркой.",
+        "referenceServingForms": [
+          "небольшие мягкие приготовленные кусочки",
+          "крупные мягкие приготовленные части",
+          "мелко натёртая сырая морковь"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие приготовленные кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные мягкие приготовленные части — текстовая альтернатива.",
+          "мелко натёртая сырая морковь — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части на один укус, точных чисел нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мелкие мягкие кусочки",
-        "summary": "При захвате двумя пальцами переходите к небольшим кусочкам, которые легко разминаются.",
-        "details": [
-          "Нарежьте хорошо приготовленную морковь небольшими кусочками на один укус. Она должна легко разминаться. Длинные мягкие части можно оставить для практики откусывания.",
-          "Источник также допускает мелко натёртую сырую морковь отдельно или в салатах и блюдах с крупами."
-        ],
         "points": [],
-        "warning": "Сырая морковь на этом этапе — мелко натёртая, без твёрдых объёмных кусочков.",
-        "imageSpec": "Four small soft cooked carrot pieces with flat irregular cut faces, fingertip size, not round coin slices.",
-        "sourceParagraphs": [
-          159,
-          160
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/carrots/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Мягкие кусочки и мелкая тёрка",
+        "summary": "Продолжайте мягкую приготовленную морковь небольшими или крупными частями. Сырую морковь предлагайте мелко натёртой.",
+        "details": [
+          "Выбирайте нарезку по тому, как ребёнок захватывает и пережёвывает еду. Во время еды он должен устойчиво сидеть, без отвлекающих игр."
+        ],
+        "warning": "Возраст не заменяет проверку мягкости и навыков жевания.",
+        "referenceServingForms": [
+          "мягкие приготовленные кусочки",
+          "крупные мягкие приготовленные части",
+          "мелко натёртая сырая морковь"
+        ],
+        "selectedImageForms": [
+          "мелко натёртая сырая морковь"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мягкие приготовленные кусочки — текстовая альтернатива.",
+          "крупные мягкие приготовленные части — текстовая альтернатива."
+        ],
+        "sizeBasis": "Мелкая стружка, не палочки. Подтверждена разделом 9+ и сохранена как вариант более позднего этапа.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Мягкие кусочки и тонкая стружка",
-        "summary": "Приготовленная морковь остаётся подходящим вариантом; плотную сырую текстуру не вводите только по возрасту.",
-        "details": [
-          "Предлагайте приготовленную морковь небольшими кусочками либо более крупными мягкими частями для рук.",
-          "Источник ближе к двум годам рассматривает сырые палочки, полученные продольным делением моркови на четыре части, только при уверенных навыках. Поскольку сырая морковь остаётся риском удушья, в этой карточке показана мелкая стружка; крупные сырые палочки не являются обязательным переходом.",
-          "Ребёнок должен сидеть устойчиво, без отвлечений, а взрослый — находиться рядом всё время еды."
-        ],
         "points": [],
-        "warning": "Для сырой подачи выбирайте мелкую тёрку; плотные куски не заменяют мягкую морковь.",
-        "imageSpec": "Small loose pile of finely grated raw orange carrot, thin delicate shreds; no chunky sticks or whole carrot.",
-        "sourceParagraphs": [
-          161,
-          162
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/carrots/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "24-months",
         "minMonths": 24,
+        "title": "Мягкие кусочки и приборы",
+        "summary": "Продолжайте мягкие приготовленные кусочки или мелко натёртую сырую морковь. Для мягких кусочков можно предложить вилку.",
+        "details": [
+          "Дайте ребёнку самому брать еду. Целая сырая мини-морковь и плотные палочки не подходят как обычная замена приготовленной моркови."
+        ],
+        "warning": "Не вкладывайте твёрдый кусок между зубами ребёнка.",
+        "referenceServingForms": [
+          "мягкие приготовленные кусочки с вилкой",
+          "мелко натёртая сырая морковь"
+        ],
+        "selectedImageForms": [
+          "мягкие приготовленные кусочки с вилкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко натёртая сырая морковь — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие приготовленные части; вилка — способ самостоятельной еды, не новая нарезка.",
+        "id": "24-months",
         "maxMonths": null,
         "label": "24 мес.+",
-        "title": "Без целой сырой мини-моркови",
-        "summary": "Продолжайте приготовленные кусочки или мелко натёртую сырую морковь.",
-        "details": [
-          "Исходный материал описывает обучение на целой сырой мини-моркови после развития зрелого жевания, начиная с тонких палочек и с показом работы коренных зубов. В нём прямо отмечен высокий риск из-за формы и плотности.",
-          "Этот учебный сценарий не перенесён в рекомендации для родителей. Возраст два года и наблюдение взрослого не устраняют риск твёрдой круглой еды. Сохраняйте хорошо приготовленные мягкие кусочки либо мелкую стружку; не вкладывайте твёрдый кусок между зубами ребёнка."
-        ],
         "points": [],
-        "warning": "Целая сырая мини-морковь не подходит как универсальная подача после двух лет.",
-        "imageSpec": "Three soft cooked carrot pieces with flat cut faces and sage child fork; no whole baby carrots or raw cylindrical pieces.",
-        "sourceParagraphs": [
-          163,
-          164,
-          165,
-          166
-        ],
-        "panel": 3
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/carrots/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p16-serving-v2.png",
+    "image": "assets/serving/p16-serving-v3.png",
     "imagePanels": 4,
     "imageColumns": 2,
     "imageRows": 2,
     "editorialIssues": [],
-    "safetyOverrides": [
-      {
-        "paragraphs": [
-          158,
-          162,
-          164,
-          165,
-          166
-        ],
-        "sourceMeaning": "raw teether at 6 months and teaching raw sticks or whole baby carrots at later stages",
-        "appChoice": "withhold raw teether and whole-carrot teaching; show soft cooked or finely grated",
-        "basis": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
-      }
-    ],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Морковь 6/9/18/24. Сырые плотные варианты отделены от разрешённых мягких и натёртых.",
+      "report": "content/serving/reviews/2026-12-09-carrot.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months",
+          "24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1024; unchanged x39 y418.2109375 width112 height168",
+        "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "146bb2ebe919a98e499cd0feb145f5129fe21738a8ac27605a83303c74a71254",
       "imageNotes": [
-        "Четыре панели: крупные приготовленные продольные части с плоскими гранями, небольшие мягкие части, мелкая сырая стружка, приготовленные кусочки с вилкой.",
-        "Сырые цилиндрические прорезыватели, целая мини-морковь и круглые шайбы не показаны."
+        "Просмотрены 4 панели. Крупные приготовленные продольные половинки 6+, уменьшенные плоские неровные приготовленные кусочки 9+, мелкая тёрка 18+, уменьшенные приготовленные кусочки и вилка 24+. Нет целой сырой мини-моркови, сырых стержней и круглых монеток. Мягкость физически не проверяется."
       ],
-      "imageHash": "2bcf535362d5d3af785f88bc0879ea2c79bb3733ef29b946d4efa80d0fa204ef",
-      "checked": "2026-12-06"
+      "textHash": "85d8194f7e4d5169e3e5b19ae5cf78b75ab3b5d5b09d5eedfe6d1fbe2419fc73"
     },
     "imageWidth": 1024,
-    "imageHeight": 1536
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/carrots/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/861a95e6-ac6f-47ef-9389-d67f51288f34/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактически просмотрены: 6+ приготовленная морковь с продольным разрезом, 9+ кусочки и тёрка, 18+ сырые продольные четвертинки, Varies целая мини-морковь. Последние две формы отдельно заблокированы; 18/24 используют подтверждённые более ранние формы."
+    },
+    "blockedVariants": [
+      {
+        "stage": "6-months",
+        "form": "сырой стержень моркови для грызения",
+        "status": "blocked-source-conflict",
+        "reason": "Полный текст допускает at your own risk и признаёт риск откусывания. В общедоступную рекомендацию не включено после сопоставления с CDC.",
+        "evidence": [
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "stage": "18-months",
+        "form": "сырые продольные палочки",
+        "status": "blocked-source-conflict",
+        "reason": "Плотная сырая морковь указана CDC как риск. Сохраняются приготовленная и мелко натёртая формы.",
+        "evidence": [
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "stage": "24-months",
+        "form": "целая сырая мини-морковь и более толстые сырые палочки",
+        "status": "blocked-source-conflict",
+        "reason": "Обучение откусыванию с удержанием взрослым и зрелым жеванием не перенесено в универсальный совет. Форма и твёрдость остаются факторами риска.",
+        "evidence": [
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p16-v3-small-pieces.txt"
+    ]
   },
   "p17": {
     "productId": "p17",
     "productName": "Свёкла",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "svekla.png",
@@ -3302,98 +3479,179 @@ export const SERVING_GUIDES = {
         173,
         174
       ],
-      "url": "https://solidstarts.com/foods/beet/",
-      "checked": "2026-12-06"
+      "url": "https://solidstarts.com/foods/beet-beetroot/",
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мягкая крупная половинка",
+        "summary": "Приготовьте свёклу целиком до полной мягкости и снимите кожицу. Крупный корнеплод можно разделить пополам, маленький — размять.",
+        "details": [
+          "Целая свёкла для подачи должна быть больше рта ребёнка. Мякоть должна легко разминаться лёгким нажатием большого и указательного пальцев.",
+          "После красной свёклы моча и стул могут окрашиваться в красный цвет."
+        ],
+        "warning": "Проверьте мягкость середины, удалите кожицу.",
+        "referenceServingForms": [
+          "крупная мягкая приготовленная половинка без кожицы",
+          "крупная целая мягкая свёкла больше рта ребёнка",
+          "размятая приготовленная свёкла"
+        ],
+        "selectedImageForms": [
+          "крупная мягкая приготовленная половинка без кожицы"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупная целая мягкая свёкла больше рта ребёнка — текстовая альтернатива.",
+          "размятая приготовленная свёкла — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупный корнеплод больше рта ребёнка; выбран его половинный разрез, без выдуманных сантиметров.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Очень мягкая половинка",
-        "summary": "Приготовьте свёклу до полной мягкости, очистите. Крупную можно разрезать пополам, небольшую лучше размять.",
-        "details": [
-          "Готовьте свёклу целиком до состояния, когда она легко разминается лёгким нажатием большого и указательного пальцев. После этого удалите кожицу.",
-          "Если свёкла больше рта ребёнка, источник допускает целую или половинку; на фото показана половинка. Небольшие корнеплоды, в том числе готовые упакованные, удобнее размять.",
-          "Красная свёкла может окрашивать мочу и стул в ярко-красный цвет: само по себе такое окрашивание после еды обычно ожидаемо."
-        ],
         "points": [],
-        "warning": "Очистите кожицу и убедитесь, что середина легко разминается.",
-        "imageSpec": "One large peeled half of fully cooked soft red beet with broad flat cut face, larger than baby mouth; no small whole spherical beet.",
-        "sourceParagraphs": [
-          169,
-          170
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/beet-beetroot/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Плоские мягкие ломтики",
+        "summary": "Предлагайте приготовленную до мягкости свёклу без кожицы плоскими ломтиками.",
+        "details": [
+          "При захвате двумя пальцами подойдут небольшие тонкие кусочки или мелко натёртая сырая свёкла. Крупные мягкие половинки и крупный целый приготовленный корнеплод больше рта ребёнка можно оставить для откусывания."
+        ],
+        "warning": "Мякоть должна легко разминаться пальцами.",
+        "referenceServingForms": [
+          "плоские мягкие приготовленные ломтики без кожицы",
+          "небольшие тонкие приготовленные кусочки",
+          "мелко натёртая сырая свёкла",
+          "крупная мягкая половинка или крупный целый корнеплод"
+        ],
+        "selectedImageForms": [
+          "плоские мягкие приготовленные ломтики без кожицы"
+        ],
+        "omittedImageFormsWithReasons": [
+          "небольшие тонкие приготовленные кусочки — текстовая альтернатива.",
+          "мелко натёртая сырая свёкла — текстовая альтернатива.",
+          "крупная мягкая половинка или крупный целый корнеплод — текстовая альтернатива."
+        ],
+        "sizeBasis": "Плоская тонкая нарезка, не плотные объёмные куски; точные размеры не заданы.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Тонкие мягкие ломтики",
-        "summary": "Предлагайте очищенную приготовленную свёклу плоскими ломтиками или небольшими тонкими кусочками.",
-        "details": [
-          "После приготовления свёкла должна легко разминаться пальцами. Уберите кожицу и нарежьте плоскими ломтиками.",
-          "При пинцетном захвате можно предложить небольшие тонкие кусочки приготовленной свёклы или мелко натёртую сырую. Крупные мягкие половинки остаются вариантом для тренировки откусывания; источник также допускает очень крупный целый корнеплод."
-        ],
         "points": [],
-        "warning": "Сырая свёкла — только мелко натёртая.",
-        "imageSpec": "Three thin flat small cooked beet slices, peeled, dark red soft cut flesh, no spherical chunks.",
-        "sourceParagraphs": [
-          171,
-          172
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/beet-beetroot/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Мягкие кусочки на вилке",
+        "summary": "Предлагайте мягкие приготовленные кусочки или половинки свёклы. Небольшой кусочек можно заранее наколоть на вилку.",
+        "details": [
+          "Приготовленные части или мелкую сырую стружку можно добавлять в кашу, салат и рагу. Дайте время освоить прибор: уверенное самостоятельное использование нередко приходит после двух лет."
+        ],
+        "warning": "Подбирайте мягкую текстуру и удобную нарезку.",
+        "referenceServingForms": [
+          "небольшие мягкие приготовленные кусочки на вилке",
+          "крупные мягкие половинки",
+          "приготовленные кусочки или сырая стружка в блюде"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие приготовленные кусочки на вилке"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные мягкие половинки — текстовая альтернатива.",
+          "приготовленные кусочки или сырая стружка в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие мягкие части на один укус, без чисел.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Кусочки для вилки",
-        "summary": "Добавляйте мягкую свёклу в семейные блюда и предлагайте небольшие кусочки на вилке.",
-        "details": [
-          "Приготовленную до мягкости свёклу подавайте половинками или небольшими кусочками. Приготовленные части и сырую мелкую стружку можно добавлять в каши, салаты и рагу.",
-          "Мягкая свёкла удобна для тренировки вилки. При необходимости заранее наколите кусочек. Самостоятельное устойчивое использование приборов может сложиться после двух лет."
-        ],
         "points": [],
-        "warning": "Прибор предлагайте без давления; подача руками тоже допустима.",
-        "imageSpec": "Small cooked peeled beet pieces, one on sage child fork and two alongside.",
-        "sourceParagraphs": [
-          173,
-          174
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/beet-beetroot/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p17-serving-v2.png",
+    "image": "assets/serving/p17-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Свёкла 6/9/12. Исправлен неработающий URL beet на beet-beetroot.",
+      "report": "content/serving/reviews/2026-12-09-beet.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y368.515625 width112 height168",
+        "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "5b29926f75a233500a83fed7049f26774ffedc1d7abb1687c23d15fb61b7d458",
       "imageNotes": [
-        "Крупная очищенная приготовленная половинка с плоским срезом; тонкие мягкие ломтики; маленькие части на вилке.",
-        "Размер первой части больше ожидаемого рта младенца относительно руки; точный физический размер не измеряется."
+        "Просмотрены 3 панели. 6+ объёмная половинка с округлым основанием и широкой плоскостью среза, а не тонкий диск. 9+ три тонких плоских приготовленных ломтика. 12+ уменьшенные части и вилка. Бордовая мякоть без грубой кожицы; пятерни и общий стиль сохранены. Физическая мягкость не устанавливается изображением."
       ],
-      "imageHash": "b034a82d008e59231cb8be7ee741a12b11e0b188cde85759df0d51048f620338",
-      "checked": "2026-12-06"
+      "textHash": "668abd0d9f53d6b7dc8120b2a93aefd5489ef410b9bd9c01480d3f388a2bed75"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/beet-beetroot/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/4676e248-4bb3-4486-b84d-bb73babb0dbc/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактическая схема: 6+ крупная половинка или целый приготовленный корнеплод, 9+ небольшие приготовленные части, 12+ кусочки и вилка. Текст 9+ также разрешает плоские мягкие ломтики. Alt-текст про четверти не совпадает с видимой схемой."
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p17-v3-half-beet.txt"
+    ]
   },
   "p18": {
     "productId": "p18",
     "productName": "Репа",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "repa.png",
@@ -3407,92 +3665,171 @@ export const SERVING_GUIDES = {
         182
       ],
       "url": "https://solidstarts.com/foods/turnip/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-8-months",
         "minMonths": 6,
+        "title": "Крупные мягкие дольки",
+        "summary": "Приготовьте репу до мягкости. Предложите крупные дольки для захвата ладонью или разомните.",
+        "details": [
+          "Пюре удобно брать руками; оно помогает соединить рассыпчатые продукты, например амарант, чечевицу и киноа.",
+          "Листья тоже съедобны: приготовьте их, мелко порубите и смешайте с размятым корнеплодом или йогуртом."
+        ],
+        "warning": "Плотную сырую или недоготовленную репу кусками не подавайте.",
+        "referenceServingForms": [
+          "крупные мягкие приготовленные дольки",
+          "пюре отдельно или с крупами и бобовыми",
+          "мелко порубленные приготовленные листья в мягкой пище"
+        ],
+        "selectedImageForms": [
+          "крупные мягкие приготовленные дольки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "пюре отдельно или с крупами и бобовыми — текстовая альтернатива.",
+          "мелко порубленные приготовленные листья в мягкой пище — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупные дольки для ладонного захвата; сантиметры не заданы.",
         "maxMonths": 8,
         "label": "6–8 мес.",
-        "title": "Крупные мягкие дольки",
-        "summary": "Приготовьте репу до мягкости и подайте крупными дольками либо разомните.",
-        "details": [
-          "Крупную мягкую приготовленную дольку удобно удерживать рукой. Размятая репа подходит для зачерпывания и как основа для рассыпчатых круп, бобовых и семян с железом: смесь легче собирать рукой.",
-          "Листья репы тоже съедобны. Приготовьте их, мелко порубите и смешайте с пюре из корнеплода или другой мягкой пищей, например йогуртом."
-        ],
+        "sourceAgeHeading": "6 to 8 months:",
+        "id": "6-months",
         "points": [],
-        "warning": "Листья готовьте и мелко нарезайте.",
-        "imageSpec": "Two large peeled soft cooked turnip wedges, cream flesh, long graspable shape.",
-        "sourceParagraphs": [
-          177,
-          178
-        ],
-        "panel": 0
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/turnip/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-11-months",
         "minMonths": 9,
+        "title": "Мягкие кусочки",
+        "summary": "Нарежьте мягкую приготовленную репу кусочками примерно с крупную костяшку пальца взрослого.",
+        "details": [
+          "Крупные мягкие дольки можно оставить для тренировки откусывания. Учитывайте, как ребёнок удерживает и пережёвывает еду."
+        ],
+        "warning": "Каждый кусочек должен легко разминаться.",
+        "referenceServingForms": [
+          "мягкие приготовленные кусочки размером с крупную костяшку",
+          "крупные мягкие приготовленные дольки"
+        ],
+        "selectedImageForms": [
+          "мягкие приготовленные кусочки размером с крупную костяшку"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные мягкие приготовленные дольки — текстовая альтернатива."
+        ],
+        "sizeBasis": "Прямой ориентир полного текста: large adult knuckle. Не заменяется выдуманным числом сантиметров.",
         "maxMonths": 11,
         "label": "9–11 мес.",
-        "title": "Небольшие кусочки",
-        "summary": "Мягкую приготовленную репу нарежьте примерно с крупную костяшку пальца взрослого.",
-        "details": [
-          "Источник предлагает мягкие приготовленные кусочки приблизительно размером с крупную костяшку пальца взрослого. Размер уточняйте по тому, как ребёнок захватывает и пережёвывает еду.",
-          "Можно продолжать предлагать крупные мягкие дольки: они позволяют упражняться в откусывании подходящей порции."
-        ],
+        "sourceAgeHeading": "9 to 11 months old:",
+        "id": "9-months",
         "points": [],
-        "warning": "Все кусочки должны быть мягкими.",
-        "imageSpec": "Three small soft cooked turnip pieces about an adult large knuckle size, visibly cut and not round spheres.",
-        "sourceParagraphs": [
-          179,
-          180
-        ],
-        "panel": 1
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/turnip/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-24-months",
         "minMonths": 12,
+        "title": "Кусочки и семейные блюда",
+        "summary": "Продолжайте мягкие приготовленные кусочки или крупные дольки отдельно и в блюдах.",
+        "details": [
+          "Размятую репу можно добавлять в бобовые котлетки, клёцки, оладьи, тефтели и блины.",
+          "Когда ребёнок уверенно откусывает и отрывает еду зубами или дёснами, предложите сырую репу мелко натёртой или бумажно-тонкими ломтиками."
+        ],
+        "warning": "Не заменяйте тонкую сырую нарезку плотными кусками.",
+        "referenceServingForms": [
+          "небольшие мягкие приготовленные кусочки",
+          "крупные мягкие приготовленные дольки",
+          "размятая репа в блюдах",
+          "сырая мелкая стружка или бумажно-тонкие ломтики по навыкам"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие приготовленные кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные мягкие приготовленные дольки — текстовая альтернатива.",
+          "размятая репа в блюдах — текстовая альтернатива.",
+          "сырая мелкая стружка или бумажно-тонкие ломтики по навыкам — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие приготовленные части без точных чисел. Сырая альтернатива требует навыка откусывания.",
         "maxMonths": 24,
         "label": "12–24 мес.",
-        "title": "Кусочки и тонкая нарезка",
-        "summary": "Приготовленные кусочки подходят отдельно и в блюдах. Сырую репу — только натёртой или очень тонкими ломтиками по навыкам.",
-        "details": [
-          "Продолжайте небольшие приготовленные кусочки и крупные мягкие дольки. Размятую репу можно добавлять в бобовые котлетки, клёцки, оладьи, тефтели и блины.",
-          "Когда ребёнок уверенно откусывает и отрывает еду зубами или дёснами, источник допускает сырую репу мелко натёртой либо ломтиками толщиной с бумагу."
-        ],
+        "sourceAgeHeading": "12 to 24 months old:",
+        "id": "12-months",
         "points": [],
-        "warning": "Плотные сырые куски не заменяют бумажно-тонкие ломтики.",
-        "imageSpec": "Several paper-thin peeled raw turnip shavings with translucent curled edges, no thick raw chunks.",
-        "sourceParagraphs": [
-          181,
-          182
-        ],
-        "panel": 2
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/turnip/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p18-serving-v2.png",
+    "image": "assets/serving/p18-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "В абзаце 178 потеряны конкретные примеры круп/бобовых/семян."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Репа 6–8/9–11/12–24. Восстановлены пропущенные примеры добавок по текущему тексту.",
+      "report": "content/serving/reviews/2026-12-09-turnip.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y350.0859375 width112 height168",
+        "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "b77c639401693bdc72f91536c4e67de69ac88956ae8891c74f875f7e510fa474",
       "imageNotes": [
-        "Крупные мягкие дольки; небольшие приготовленные части около крупной костяшки пальца; тонкие сырые стружки.",
-        "Возрастные диапазоны не заменены общими 6/9/12."
+        "Просмотрены 3 панели. 6–8 крупные приготовленные дольки; 9–11 части примерно с крупную костяшку; 12–24 небольшие неровные приготовленные плоские части вместо длинных сырых лент. Мякоть светлая кремовая. Сырая бумажно-тонкая нарезка остаётся текстовой альтернативой по навыкам. Масштаб приблизительный, мягкость не доказана фотографией."
       ],
-      "imageHash": "1a001051aa3b0294f175257a76a29d8338558fa24f4ace6501012b60711e4bba",
-      "checked": "2026-12-06"
+      "textHash": "12bbed6d331150828f45012ec1137f06f9a4b0b9a449d2d376070f65e6fb0e5d"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/turnip/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/c520da86-fee1-43f3-819a-8a06e7ddaf17/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактически просмотрены: 6+ крупные приготовленные дольки/пюре, 9+ небольшие приготовленные кусочки и крупная долька, 12+ приготовленные кусочки. Видимые подписи используют плюс, полный текст диапазоны 6–8/9–11/12–24; в карточке сохранены точные текстовые диапазоны."
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p18-v3-cooked-bites.txt"
+    ]
   },
   "p19": {
     "productId": "p19",
@@ -3697,8 +4034,8 @@ export const SERVING_GUIDES = {
   "p20": {
     "productId": "p20",
     "productName": "Редис",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "redis.png",
@@ -3712,90 +4049,168 @@ export const SERVING_GUIDES = {
         190
       ],
       "url": "https://solidstarts.com/foods/radish/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Приготовленный и размятый",
+        "summary": "Приготовьте редис до очень мягкого состояния: вилка должна легко проходить через мякоть. Разомните и предложите зачерпывать руками.",
+        "details": [
+          "Можно положить размятый редис на ложку и дать ребёнку взять её самому.",
+          "У очень крупных сортов подойдут приготовленные до мягкости крупные дольки или ломтики, больше рта ребёнка, чтобы их было удобно держать и откусывать."
+        ],
+        "warning": "Маленький круглый редис целиком не подавайте.",
+        "referenceServingForms": [
+          "приготовленный размятый редис руками или с ложки",
+          "крупная мягкая долька или ломтик очень крупного сорта"
+        ],
+        "selectedImageForms": [
+          "приготовленный размятый редис руками или с ложки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупная мягкая долька или ломтик очень крупного сорта — текстовая альтернатива."
+        ],
+        "sizeBasis": "Масштаб относится к миске и ложке; размер порции не задаётся изображением.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Приготовленный и размятый",
-        "summary": "Приготовьте редис до очень мягкого состояния и разомните для зачерпывания.",
-        "details": [
-          "Редис должен легко прокалываться вилкой. Разомните его и подайте в миске для еды руками.",
-          "У очень крупных сортов можно приготовить до мягкости крупную дольку или ломтик. Такой кусок должен быть больше рта ребёнка, чтобы его было удобно держать и откусывать."
-        ],
         "points": [],
-        "warning": "Маленький круглый редис целиком не подавайте.",
-        "imageSpec": "Small shallow ivory bowl of mashed very soft cooked radish, pale pink-white mash, sage spoon; no whole radishes.",
-        "sourceParagraphs": [
-          185,
-          186
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/radish/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Мягкие четвертинки",
+        "summary": "При захвате большим и указательным пальцами предложите четвертинки или тонкие ломтики приготовленного до мягкости редиса.",
+        "details": [
+          "Для знакомства с более выраженным вкусом можно предложить немного мелко натёртого сырого редиса."
+        ],
+        "warning": "Проверьте мягкость приготовленных кусочков.",
+        "referenceServingForms": [
+          "мягкие приготовленные четвертинки",
+          "тонкие приготовленные ломтики",
+          "небольшое количество мелко натёртого сырого редиса"
+        ],
+        "selectedImageForms": [
+          "мягкие приготовленные четвертинки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тонкие приготовленные ломтики — текстовая альтернатива.",
+          "небольшое количество мелко натёртого сырого редиса — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие продольные четвертинки, точный размер не задан.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие четвертинки",
-        "summary": "При пинцетном захвате подойдут четвертинки или тонкие ломтики приготовленного редиса.",
-        "details": [
-          "После приготовления до мягкости нарежьте редис четвертинками либо тонкими ломтиками, чтобы ребёнок мог поднимать их большим и указательным пальцами.",
-          "Для знакомства с более выраженным вкусом источник допускает небольшое количество мелко натёртого сырого редиса."
-        ],
         "points": [],
-        "warning": "Сырой редис на этом этапе — мелко натёртый и понемногу.",
-        "imageSpec": "Four soft cooked radish lengthwise quarters, small white flesh with pale pink skin, clear cut faces, no whole spheres.",
-        "sourceParagraphs": [
-          187,
-          188
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/radish/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Тонкие ломтики и мягкие кусочки",
+        "summary": "Сырой редис предложите очень тонкими ломтиками или мелко натёртым. Приготовленный — небольшими мягкими кусочками.",
+        "details": [
+          "Для мягких кусочков можно предложить вилку или ложку. Позвольте чередовать приборы и пальцы: уверенное владение приборами нередко складывается после двух лет."
+        ],
+        "warning": "Тонкие сырые ломтики не должны превращаться в плотные толстые кружочки.",
+        "referenceServingForms": [
+          "очень тонкие сырые ломтики",
+          "мелко натёртый сырой редис",
+          "небольшие мягкие приготовленные кусочки с прибором"
+        ],
+        "selectedImageForms": [
+          "очень тонкие сырые ломтики"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко натёртый сырой редис — текстовая альтернатива.",
+          "небольшие мягкие приготовленные кусочки с прибором — текстовая альтернатива."
+        ],
+        "sizeBasis": "Очень тонкие плоские ломтики, не толстые монетки. Точных миллиметров нет.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Тонкие ломтики или мягкие кусочки",
-        "summary": "Сырой редис предлагайте тонко нарезанным или натёртым; приготовленный — небольшими мягкими кусочками.",
-        "details": [
-          "Тонкие ломтики и мелкая тёрка подходят для сырого редиса. Приготовленные небольшие кусочки можно предложить рядом с вилкой или ложкой.",
-          "Не настаивайте на приборе: ребёнок может уставать и возвращаться к еде руками. Устойчивый навык часто появляется после второго дня рождения."
-        ],
         "points": [],
-        "warning": "Сырые ломтики должны быть очень тонкими, не плотными кружочками.",
-        "imageSpec": "A few genuinely paper-thin radish slices with fine red rim and translucent white centers, no thick round coins.",
-        "sourceParagraphs": [
-          189,
-          190
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/radish/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p20-serving-v2.png",
+    "image": "assets/serving/p20-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Красный редис 6/9/12. Крупные сорта обозначены только как отдельная текстовая альтернатива.",
+      "report": "content/serving/reviews/2026-12-09-radish.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y357.671875 width112 height168",
+        "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "c5a8e0fe35f789cb4f9d2f635bd8831d5c590c84e7480c4c54ee1c01a59c836a",
       "imageNotes": [
-        "Приготовленное пюре; мелкие приготовленные разрезанные части; очень тонкие почти прозрачные сырые ломтики.",
-        "Нет целых круглых редисок; поздние кружки тонкие, не объёмные."
+        "Финальные 3 панели просмотрены после трёх уточнений. 6+ размятый приготовленный редис в миске и на наполненной ложке: связная светлая масса со следами вилки и розовыми вкраплениями вместо рисоподобных гранул. 9+ четыре небольшие объёмные продольные четвертинки: видны пересекающиеся плоскости среза и тонкая розовая кожица. 12+ тонкие плоские просвечивающие сырые ломтики. Руки, фон, цвет и масштаб согласуются со стилем. Мягкость физически не проверяется."
       ],
-      "imageHash": "dadccbb2ff0f90e5cbe52ccff3c38d671599e4224b28e5b5519524acb5d816aa",
-      "checked": "2026-12-06"
+      "textHash": "d45cc1a85871ba51c9bdb763f2caf9b231247c164560fd2573355cd4867d94c7"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/radish/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/116dda05-39f8-482f-8ac7-3af4be1939a6/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема: 6+ приготовленный размятый редис, 9+ приготовленные четвертинки и мелкая тёрка, 12+ тонкие плоские сырые ломтики. Пюре для 6+ подтверждено и схемой, и полным текстом; не подставлено по шаблону."
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p20-v3-mash-and-quarters.txt"
+    ]
   },
   "p22": {
     "productId": "p22",
