@@ -1139,9 +1139,9 @@ dialog::backdrop {
 }
 .serving-tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
   margin: 12px 0 20px;
-  overflow-x: auto;
   padding-bottom: 4px;
 }
 .serving-tabs .chip {

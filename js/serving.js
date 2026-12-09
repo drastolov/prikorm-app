@@ -7723,8 +7723,8 @@ export const SERVING_GUIDES = {
   "p84": {
     "productId": "p84",
     "productName": "Рис",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "image-reviewed",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "ris.png",
@@ -7740,7 +7740,7 @@ export const SERVING_GUIDES = {
         718
       ],
       "url": "https://solidstarts.com/foods/rice/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
     "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
     "stages": [
@@ -7749,96 +7749,208 @@ export const SERVING_GUIDES = {
         "minMonths": 6,
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Влажная каша",
-        "summary": "Смешайте мягкий варёный рис с соусом или жидкостью либо приготовьте густую рисовую кашу.",
+        "title": "Каша и крупный мягкий шарик",
+        "summary": "Разварите рис до мягкости. Предложите влажную кашу на наполненной ложке либо крупный мягкий шарик из приготовленного риса, который удобно удерживать рукой.",
         "details": [
-          "Подойдут бульон, кокосовое молоко и другие подходящие жидкости. Ребёнок может есть руками или взять заранее наполненную ложку. В базе также предложены крупные мягкие рисовые комочки, рисовая лапша и тонкий воздушный хлебец с тонким слоем бобового пюре или авокадо.",
-          "Чередуйте рисовые детские каши с овсяными или многозлаковыми, чтобы рацион был разнообразнее и не зависел от риса как возможного источника мышьяка. Плотные упругие рисовые изделия — моти, нянь гао, тток — для этой подачи не подходят."
+          "Для каши можно использовать бульон, кокосовое молоко или другую подходящую жидкость; готовый рис можно увлажнить соусом. Ребёнок может брать кашу руками или сам взять наполненную ложку. Шарик должен сохранять мягкость и влажность, а не превращаться в плотную упругую массу.",
+          "Другие варианты из базы: нарезанная рисовая лапша; тонкий воздушный рисовый хлебец с тонким слоем бобового пюре или размятого авокадо. Они не показаны на этом фото. Если рисовые детские каши используются часто, чередуйте их с овсяными или многозлаковыми: это уменьшает зависимость рациона от риса как возможного источника мышьяка."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft rice porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Мягкий шарик из варёных зёрен — не моти, тток или нянь гао. Плотные упругие рисовые изделия для этого этапа не подходят.",
+        "imageSpec": "One large loosely formed soft ball of COOKED WHITE RICE with clearly visible separate rice grains, above a small shallow ivory bowl of thick moist congee. A child-sized sage-handled spoon is loaded with congee beside the bowl. Ball is clearly large enough to hold, not a tiny bead, not mochi, no smooth dough surface or crust. No measured centimetres implied.",
         "sourceParagraphs": [
           711,
           712
         ],
-        "panel": 0
+        "panel": 0,
+        "referenceServingForms": [
+          "влажный варёный рис с соусом",
+          "густая рисовая каша",
+          "крупный мягкий рисовый шарик",
+          "нарезанная рисовая лапша",
+          "тонкий воздушный хлебец с тонким слоем подходящего пюре"
+        ],
+        "selectedImageForms": [
+          "густая рисовая каша",
+          "крупный мягкий рисовый шарик"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Лапша и хлебец — отдельные продукты/форматы, сохранены в тексте, не заменяют два основных вида на изображении."
+        ],
+        "sourceAgeHeading": "6 months old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры источником не заданы; крупный шарик для удерживания, визуальный масштаб приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/rice/#how-do-you-serve-rice-to-babies"
+        ]
       },
       {
         "id": "9-months",
         "minMonths": 9,
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкий рис в блюде",
-        "summary": "Предлагайте влажный варёный рис отдельно или в составе блюда; при необходимости прижмите зёрна вилкой.",
+        "title": "Влажный рис, шарик и котлетка",
+        "summary": "Предлагайте мягкий влажный рис россыпью или в мягком шарике либо котлетке для удерживания и откусывания.",
         "details": [
-          "Так они легче удерживаются вместе. В базе также перечислены мягкие рисовые комочки и формованные блюда: аранчини, онигири или мягкие рисовые котлетки. Плотная упругая масса не должна заменять мягкую консистенцию."
+          "Если отдельные зёрна трудно подхватить, слегка прижмите их обратной стороной вилки: они будут лучше держаться вместе. Рис можно включать в общее блюдо.",
+          "В базе названы аранчини, онигири, клейкий рис и другие формуемые рисовые блюда. Название рецепта само по себе не подтверждает подходящую текстуру: для изображённых вариантов нужны мягкие влажные зёрна, без твёрдой корочки и плотной упругой массы."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft rice gently flattened with a fork, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Не заменяйте мягкую порцию плотным липким рисовым тестом.",
+        "imageSpec": "Three clearly distinct portions on the tabletop to the right of the hand: a small loose mound of moist cooked white rice; one large soft rice ball with visible grain texture; one softly flattened rice patty. All moist, gently held together, no browned crust, no smooth rice-dough cakes. Do not put everything in a bowl.",
         "sourceParagraphs": [
           713,
           714
         ],
-        "panel": 1
+        "panel": 1,
+        "referenceServingForms": [
+          "влажный варёный рис",
+          "мягкие рисовые шарики",
+          "мягкие рисовые котлетки"
+        ],
+        "selectedImageForms": [
+          "влажный варёный рис",
+          "мягкие рисовые шарики",
+          "мягкие рисовые котлетки"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sourceAgeHeading": "9 months old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры источником не заданы; крупный шарик для удерживания, визуальный масштаб приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/rice/#how-do-you-serve-rice-to-babies"
+        ]
       },
       {
         "id": "18-months",
         "minMonths": 18,
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Рис и приборы",
-        "summary": "Подавайте мягкий влажный рис отдельно или в общем блюде с подходящими ребёнку приборами.",
+        "title": "Влажный рис и прибор",
+        "summary": "Подайте мягкий рис отдельно или в составе блюда с подходящей детской вилкой; при необходимости заранее наберите порцию.",
         "details": [
-          "В исходнике предложены вилка или учебные палочки; при необходимости помогайте заранее набрать порцию. Рис трудно удерживать прибором, поэтому можно добавить влажность и связность. Есть руками по-прежнему нормально."
+          "Можно предложить и учебные палочки, если они подходят ребёнку. Чтобы рис было легче удержать прибором, добавьте подходящую жидкость или соус. Если ребёнок продолжает есть руками, это не означает, что он не справляется."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft moist rice with soft vegetable sauce, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Рис должен оставаться мягким; плотные упругие изделия не заменяют эту подачу.",
+        "imageSpec": "Small shallow ivory bowl of moist cooked white rice, with a sage-handled child fork holding a small cohesive soft portion beside it. Rice remains visibly individual cooked grains, no vegetables, no orange sauce, no chopsticks, no dry grains.",
         "sourceParagraphs": [
           715,
           716
         ],
-        "panel": 2
+        "panel": 2,
+        "referenceServingForms": [
+          "влажный рис с подходящим прибором"
+        ],
+        "selectedImageForms": [
+          "влажный рис с подходящим прибором"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Учебные палочки остаются альтернативой в тексте; на фото выбран один прибор — вилка."
+        ],
+        "sourceAgeHeading": "18 months old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры источником не заданы; крупный шарик для удерживания, визуальный масштаб приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/rice/#how-do-you-serve-rice-to-babies"
+        ]
       },
       {
         "id": "36-months",
         "minMonths": 36,
         "maxMonths": null,
         "label": "36 мес.+",
-        "title": "Мягкий рис остаётся основой",
-        "summary": "Предлагайте рис в привычных блюдах и продолжайте учитывать консистенцию.",
+        "title": "Обычный рис в семейном блюде",
+        "summary": "Продолжайте предлагать приготовленный мягкий рис отдельно или в составе подходящего семейного блюда.",
         "details": [
-          "В три года упругие липкие рисовые изделия по-прежнему требуют особой осторожности. Для карточки выбран обычный мягкий рис; возраст сам по себе не подтверждает готовность к моти и похожим продуктам."
+          "В исходной базе для этого возраста отдельно упомянуты моти, нянь гао и тток, разрезанные вдоль на четыре части, с обязательным наблюдением за сидящим ребёнком. Их плотная упругая консистенция остаётся фактором риска: этот вариант не включён в разрешённую подачу нашей карточки и не изображён. Возраст сам по себе не устраняет риск."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft soft rice, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Рекомендация на фото относится к обычному мягкому рису. Подача плотных липких рисовых изделий требует отдельной профильной проверки.",
+        "imageSpec": "Small shallow ivory bowl of ordinary soft cooked white rice with a child-sized sage-handled fork beside it. No change of rice variety or invented colorful ingredients. Absolutely no mochi, tteok, rice-dough cylinders or steamed rice cakes.",
         "sourceParagraphs": [
           717,
           718
         ],
-        "panel": 3
+        "panel": 3,
+        "referenceServingForms": [
+          "обычный приготовленный рис"
+        ],
+        "selectedImageForms": [
+          "обычный приготовленный рис"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Моти, нянь гао и тток: отдельный вариант источника оставлен без рекомендации до профильного разрешения противоречия."
+        ],
+        "sourceAgeHeading": "3 years old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры источником не заданы; крупный шарик для удерживания, визуальный масштаб приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/rice/#how-do-you-serve-rice-to-babies"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p84-serving-v3.png",
     "imagePanels": 4,
-    "imageColumns": 4,
-    "imageRows": 1,
+    "imageColumns": 2,
+    "imageRows": 2,
     "editorialIssues": [],
     "safetyOverrides": [
       {
-        "original": "Моти, нянь гао и тток с трёх лет, разрезанные вдоль на четыре части.",
-        "decision": "Не включены в основную рекомендацию и изображение из-за плотной липкой консистенции.",
-        "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        "scope": "steamed-rice-cakes-at-36-months",
+        "status": "blocked-source-conflict",
+        "decision": "Вариант перечислен как исключённый, не изображается и не предлагается как принятый. Обычный мягкий рис рассматривается отдельно.",
+        "sources": [
+          "https://solidstarts.com/foods/rice/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
       }
     ],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "excludedVariant": "Плотные упругие рисовые изделия в 36+ не приняты; общая карточка касается мягкого риса.",
+      "imageHash": "bbc949c9f27674882b4b147657abc173074438a4c128d6e44e83751ef4ede54a",
+      "visualScope": "Observed shape, relative scale, grain appearance, colors, age mapping and style only; physical texture and calibrated size cannot be established from a generated image.",
+      "imageNotes": [
+        "Four equal cells with same left adult hand and warm ivory background.",
+        "Cell 1 includes visible-grain rice ball, moist congee and loaded spoon; cell 2 has loose moist grains, ball and flat patty.",
+        "Cells 3 and 4 show ordinary cooked rice and forks; no invented vegetables or sauces and no rice-dough cakes.",
+        "First ball is about three adjacent finger widths in the image; source specifies large, not an exact measurement."
+      ],
+      "ui": {
+        "status": "mobile-stages-checked",
+        "date": "2026-12-09",
+        "width": 390,
+        "method": "Browser iframe at 390 CSS pixels; every age selected, image load and panel offsets inspected; screenshots viewed. Desktop rice also inspected.",
+        "slowNetwork": "not simulated",
+        "imageFailure": "not simulated"
+      },
+      "textHash": "1b330c5f682a8de5160b2d6a8c209575485b24919ef4c0581b43b829b3c58ad1"
+    },
+    "imageWidth": 1024,
+    "imageHeight": 1536,
+    "visualReferenceReview": {
+      "pageUrl": "https://solidstarts.com/foods/rice/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/6ab774e9-56ad-42a4-b065-4062056858aa/original.jpg?width=1296&quality=85&format=webp&upscaling=off&crop=2550%2C2550"
+      ],
+      "observed": "Открыто увеличенное изображение: 6+ каша с ложкой и крупный шарик из зёрен; 9+ влажные зёрна россыпью. Подписей 18/36 на картинке нет; эти этапы сверены по тексту.",
+      "finding": "План новой фотографии сохраняет каша/шарик/зёрна; поздние варианты с прибором основаны на тексте, не выдаются за отдельные исходные фото.",
+      "status": "approved-for-generation",
+      "viewedAt": "2026-12-09",
+      "method": "Browser enlarged image inspected; full age text and provided DOCX paragraphs 711–718 compared."
+    },
+    "rulesVersion": "1.0",
+    "releaseStatus": "ready-for-preview"
   },
   "p85": {
     "productId": "p85",
@@ -7939,8 +8051,8 @@ export const SERVING_GUIDES = {
   "p86": {
     "productId": "p86",
     "productName": "Овсянка",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "image-reviewed",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "ovsyanka.png",
@@ -7953,8 +8065,8 @@ export const SERVING_GUIDES = {
         737,
         738
       ],
-      "url": "https://solidstarts.com/foods/oat/",
-      "checked": "2026-12-06"
+      "url": "https://solidstarts.com/foods/oatmeal/",
+      "checked": "2026-12-09"
     },
     "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
     "stages": [
@@ -7963,61 +8075,118 @@ export const SERVING_GUIDES = {
         "minMonths": 6,
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Густая мягкая овсянка",
-        "summary": "Приготовьте кашу на воде, грудном молоке, смеси или коровьем молоке как ингредиенте блюда и остудите.",
+        "title": "Овсянка на ложке и мягкий шарик",
+        "summary": "Сварите овсянку до мягкости. Наполните ложку и предложите ребёнку взять её; из более густой каши можно сформовать мягкий шарик.",
         "details": [
-          "Наполните ложку и дайте ребёнку самому её взять. Более длительное приготовление без крышки делает кашу гуще: она лучше держится на ложке и может собираться в мягкие комочки.",
-          "До 12 месяцев не используйте мёд и продукты с ним из-за риска младенческого ботулизма. Гранолу без мёда в этом возрасте измельчают в порошок и вмешивают в йогурт или яблочное пюре."
+          "Для приготовления подойдут вода, грудное молоко, смесь или коровье молоко как ингредиент блюда. При варке без крышки каша становится гуще и лучше удерживается на ложке; мягкую густую порцию можно скатать в шарик. Не нужно поднимать ложку над головой ребёнка.",
+          "Гранолу без мёда в исходной базе предлагают только после измельчения до полностью мелкого порошка, вмешанного в яблочное пюре или йогурт. Цельные твёрдые кусочки гранолы не заменяют кашу."
         ],
         "points": [],
-        "warning": "До года — без мёда, в том числе в готовых овсяных продуктах.",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft thick soft oatmeal, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "До 12 месяцев не добавляйте мёд и продукты с ним: это связано с риском младенческого ботулизма.",
+        "imageSpec": "Soft cooked rolled-oat porridge, beige with recognizable flattened oat flakes, not white rice grains. Small shallow ivory bowl and a loaded sage-handled child spoon. Above bowl, one LARGE rounded softly formed oatmeal ball, irregular moist surface, no crust. Clearly three-dimensional ball, not a tiny flattened blob. No honey or garnish.",
         "sourceParagraphs": [
           733,
           734
         ],
-        "panel": 0
+        "panel": 0,
+        "referenceServingForms": [
+          "мягкая овсяная каша на наполненной ложке",
+          "мягкий шарик из густой овсянки",
+          "гранола без мёда, измельчённая в порошок и вмешанная в мягкую пищу"
+        ],
+        "selectedImageForms": [
+          "мягкая овсяная каша на наполненной ложке",
+          "мягкий шарик из густой овсянки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Подготовка гранолы — отдельный вариант, описан в тексте; твёрдые хлопья и батончики не изображаются."
+        ],
+        "sourceAgeHeading": "6 months old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точных сантиметров источник не задаёт; масштаб руки ориентировочный.",
+        "evidence": [
+          "https://solidstarts.com/foods/oatmeal/"
+        ]
       },
       {
         "id": "9-months",
         "minMonths": 9,
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Каша и мягкие комочки",
-        "summary": "Предлагайте овсянку в миске для зачерпывания или мягкими комочками, которые удобно взять рукой.",
+        "title": "Два вида: шарик и каша",
+        "summary": "Предложите овсянку в двух видах: мягким шариком для удерживания и кашей, которую можно зачерпывать руками.",
         "details": [
-          "Овёс и овсяную муку можно использовать в зерновых котлетках, фрикадельках и маффинах, подходящих навыкам ребёнка."
+          "Шарик делайте из густой приготовленной каши, сохраняя её мягкость. Каша рядом позволяет пробовать другой способ самостоятельной еды.",
+          "Овёс или овсяную муку также используют в подходящих ребёнку оладьях, зерновых шариках, фрикадельках и маффинах. Это варианты других блюд; их состав и текстуру нужно оценивать отдельно."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft thick oatmeal with a small soft flattened spoonful beside bowl, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "До года — без мёда. Твёрдая гранола и плотные овсяные батончики не подходят вместо изображённых мягких вариантов.",
+        "imageSpec": "One LARGE rounded soft oatmeal ball above a small shallow ivory bowl of scoopable soft oatmeal. Both clearly shown together, not alternatives hidden in one bowl. Beige cooked oat flakes, moist irregular rounded ball substantial enough to grasp, no crust, no tiny flat oatmeal dollop. No spoon in this cell, no honey, no other ingredients.",
         "sourceParagraphs": [
           735,
           736
         ],
-        "panel": 1
+        "panel": 1,
+        "referenceServingForms": [
+          "мягкий овсяный шарик для удерживания",
+          "каша для зачерпывания руками",
+          "подходящие оладьи, зерновые шарики, фрикадельки или маффины с овсом"
+        ],
+        "selectedImageForms": [
+          "мягкий овсяный шарик для удерживания",
+          "каша для зачерпывания руками"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Составные блюда перечислены в тексте; основная фотография показывает именно два варианта овсянки."
+        ],
+        "sourceAgeHeading": "9 months old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точных сантиметров источник не задаёт; масштаб руки ориентировочный.",
+        "evidence": [
+          "https://solidstarts.com/foods/oatmeal/"
+        ]
       },
       {
         "id": "12-months",
         "minMonths": 12,
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Учимся зачерпывать",
-        "summary": "Подавайте овсяную кашу с детской ложкой; можно предлагать подходящую мягкую выпечку из овсяной муки.",
+        "title": "Каша и практика с ложкой",
+        "summary": "Подавайте мягкую овсянку с детской ложкой, чтобы ребёнок пробовал зачерпывать сам.",
         "details": [
-          "Предлагайте ложку без давления. Чередовать руки и приборы нормально; уверенное использование приборов часто приходит после двух лет."
+          "Можно продолжать есть руками, одновременно предлагая прибор без давления. Уверенный навык обычно формируется постепенно и может появиться после двух лет.",
+          "Другие варианты из базы — подходящие по возрасту ломтики хлеба, маффины и другая выпечка из овса или овсяной муки. Не подменяйте ими требуемую мягкую текстуру каши без отдельной оценки блюда."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft oatmeal with spoon carrying a small soft portion, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Твёрдые овсяные батончики и гранола не равнозначны мягкой каше.",
+        "imageSpec": "Small shallow ivory bowl of soft moist beige oatmeal with recognizable cooked oat flakes; loaded sage-handled child spoon alongside. No extra ball in this cell, no honey, no garnish, no rice grains.",
         "sourceParagraphs": [
           737,
           738
         ],
-        "panel": 2
+        "panel": 2,
+        "referenceServingForms": [
+          "мягкая овсяная каша с ложкой",
+          "подходящие ломтики хлеба, маффины или другая овсяная выпечка"
+        ],
+        "selectedImageForms": [
+          "мягкая овсяная каша с ложкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Выпечка остаётся отдельной альтернативой в тексте, фотография посвящена освоению ложки."
+        ],
+        "sourceAgeHeading": "12 months old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точных сантиметров источник не задаёт; масштаб руки ориентировочный.",
+        "evidence": [
+          "https://solidstarts.com/foods/oatmeal/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p86-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
@@ -8026,16 +8195,51 @@ export const SERVING_GUIDES = {
     ],
     "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "ui": {
+        "status": "mobile-stages-checked",
+        "date": "2026-12-09",
+        "width": 390,
+        "method": "Browser iframe at 390 CSS pixels; every age selected, image load and panel offsets inspected; screenshots viewed. Desktop rice also inspected.",
+        "slowNetwork": "not simulated",
+        "imageFailure": "not simulated"
+      },
+      "imageHash": "15be73f9c42a1c9cbd6d9c0c51321ee3ddc97831838790f28c80c4cd56f71ed2",
+      "visualScope": "Shape, approximate relative scale, oat appearance, color and style; no physical softness or calibrated dimensions verified.",
+      "imageNotes": [
+        "Cells 1 and 2 have rounded oatmeal balls and porridge; the first also has a loaded spoon.",
+        "Second cell preserves BOTH source-text forms, unlike the former small flat blob.",
+        "Third cell shows porridge and loaded spoon. Recognizable beige oat flakes, no honey or unlisted ingredients.",
+        "Hands match the style reference; balls are about three adjacent finger widths, not a medical size requirement."
+      ],
+      "textHash": "69fdd67d03a292c78dfb426f69269d0f13a29c5a106b5c04ce8648615f3ac0b2"
+    },
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "visualReferenceReview": {
+      "pageUrl": "https://solidstarts.com/foods/oatmeal/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/ed795b27-3bbf-4b11-87d3-a6100361824d/original.jpg?width=1296&quality=85&format=webp&upscaling=off&crop=2550%2C2550"
+      ],
+      "observed": "На увеличенном исходном изображении текстурная овсянка и наполненная ложка без возрастных колонок. Шарик и два способа для 9+ подтверждены возрастным текстом, а не отдельной панелью изображения.",
+      "finding": "План новой фотографии сохраняет сформованные порции наряду с кашей; способы не сведены к мискам.",
+      "status": "approved-for-generation",
+      "viewedAt": "2026-12-09",
+      "method": "Enlarged source image visually inspected in browser; every age section compared with provided DOCX and live page."
+    },
+    "rulesVersion": "1.0",
+    "releaseStatus": "ready-for-preview"
   },
   "p87": {
     "productId": "p87",
     "productName": "Киноа",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "image-reviewed",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "kinoa.png",
@@ -8047,7 +8251,7 @@ export const SERVING_GUIDES = {
         746
       ],
       "url": "https://solidstarts.com/foods/quinoa/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
     "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
     "stages": [
@@ -8056,41 +8260,86 @@ export const SERVING_GUIDES = {
         "minMonths": 6,
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Киноа в мягком блюде",
-        "summary": "Разваренную киноа предложите кашей или смешайте с мягкой пищей для ложки.",
+        "title": "Каша, мягкий шарик или котлетка",
+        "summary": "Сваренную киноа предложите кашей либо сформуйте крупный мягкий шарик или котлетку. Семена должны удерживаться вместе, а порция — оставаться мягкой.",
         "details": [
-          "Также подходят крупные мягкие котлетки, которые удерживают мелкие семена вместе, и подходящая выпечка или каша из хлопьев киноа. Отдельные семена могут рассыпаться во рту и провоцировать рвотный рефлекс; наблюдайте за ребёнком."
+          "Киноа можно вмешать в другое мягкое блюдо, которое удобно зачерпывать. Варианты с кашей и сформованной порцией помогают удержать мелкие семена вместе.",
+          "В базе также названы подходящие по возрасту каши и выпечка из хлопьев или вспученной киноа. Отдельные семена могут рассыпаться во рту и вызвать рвотный рефлекс; это не основание считать любой кашель или затруднение дыхания безвредным."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft quinoa porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Не делайте плотную сухую массу или твёрдую корочку. Мягкость реальной порции нужно проверить перед подачей.",
+        "imageSpec": "To right of the hand: one large soft rounded QUINOA ball, one softly flattened quinoa patty, and a small shallow ivory bowl of quinoa porridge with a loaded sage child spoon. Natural cooked tricolor quinoa seeds with tiny curled germ rings, many much smaller seeds than rice; NO elongated rice grains. Ball and patty moist and loosely held, no frying or brown crust, no vegetables or orange sauce.",
         "sourceParagraphs": [
           743,
           744
         ],
-        "panel": 0
+        "panel": 0,
+        "referenceServingForms": [
+          "каша из киноа",
+          "крупные мягкие шарики из киноа",
+          "крупные мягкие котлетки из киноа",
+          "киноа в другом мягком блюде",
+          "подходящая каша или выпечка из хлопьев либо вспученной киноа"
+        ],
+        "selectedImageForms": [
+          "каша из киноа",
+          "крупные мягкие шарики из киноа",
+          "крупные мягкие котлетки из киноа"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Смешанные блюда и выпечка — дополнительные рецептурные варианты, остаются в тексте."
+        ],
+        "sourceAgeHeading": "6 months old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точных сантиметров источник не задаёт; масштаб руки ориентировочный.",
+        "evidence": [
+          "https://solidstarts.com/foods/quinoa/"
+        ]
       },
       {
         "id": "12-months",
         "minMonths": 12,
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Влажная киноа и ложка",
-        "summary": "Предлагайте киноа с ложкой; чтобы семена удерживались вместе, добавьте соус, немного расплавленного сыра, йогурта или масла.",
+        "title": "Киноа с ложкой и мягкие формы",
+        "summary": "Предлагайте приготовленную киноа с ложкой; мягкие шарики и котлетки также остаются вариантами для откусывания.",
         "details": [
-          "Ложка с более глубокой чашей может быть удобнее. Есть рассыпчатую киноа прибором сложно, поэтому не ожидайте устойчивого навыка раньше двух–трёх лет. Мягкие котлетки и выпечка из хлопьев остаются вариантами."
+          "Зачерпывать мелкие семена трудно, поэтому уверенное использование ложки может появиться ближе к двум–трём годам. Может помочь прибор с более глубокой чашей; при необходимости предложите уже наполненную ложку.",
+          "Чтобы семена лучше держались вместе, в базе предложены соус, небольшое количество расплавленного сыра, йогурта или оливкового масла. Учитывайте состав добавки; на фотографии показана влажная киноа без неоговорённых добавок. Подходящая выпечка из хлопьев или вспученной киноа остаётся отдельной альтернативой."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft quinoa bound with creamy vegetable sauce, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Не заменяйте мягкую порцию твёрдым запечённым или жареным комком.",
+        "imageSpec": "To right of hand: a small shallow ivory bowl of moist cooked quinoa with a loaded DEEP-bowled sage child spoon beside it, plus one soft quinoa ball and one soft quinoa patty as continuing alternatives. Clearly individual tiny tricolor quinoa seeds and germ rings, no rice grains, no vegetables, no orange sauce, no crust. Keep size and hand scale consistent with first cell.",
         "sourceParagraphs": [
           745,
           746
         ],
-        "panel": 1
+        "panel": 1,
+        "referenceServingForms": [
+          "приготовленная киноа с прибором",
+          "мягкие шарики из киноа",
+          "мягкие котлетки из киноа",
+          "подходящая выпечка из хлопьев или вспученной киноа"
+        ],
+        "selectedImageForms": [
+          "приготовленная киноа с прибором",
+          "мягкие шарики из киноа",
+          "мягкие котлетки из киноа"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Выпечка и варианты с добавками описаны в тексте; на фото нет скрытых ингредиентов."
+        ],
+        "sourceAgeHeading": "12 months old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точных сантиметров источник не задаёт; масштаб руки ориентировочный.",
+        "evidence": [
+          "https://solidstarts.com/foods/quinoa/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p87-serving-v6.png",
     "imagePanels": 2,
     "imageColumns": 2,
     "imageRows": 1,
@@ -8099,10 +8348,61 @@ export const SERVING_GUIDES = {
     ],
     "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "ui": {
+        "status": "mobile-stages-checked",
+        "date": "2026-12-09",
+        "width": 390,
+        "method": "Browser iframe at 390 CSS pixels; every age selected, image load and panel offsets inspected; screenshots viewed. Desktop rice also inspected.",
+        "slowNetwork": "not simulated",
+        "imageFailure": "not simulated"
+      },
+      "imageHash": "6edcd0be2144527e25068a3949c6721be2951d36809f2aab5d427120eee9a258",
+      "visualScope": "Shape, approximate relative scale, recognizable quinoa texture, natural mixed quinoa colors and style only; physical softness and calibrated size are not verified.",
+      "imageNotes": [
+        "Each cell includes a softly formed ball, a patty and a moist bowl with loaded spoon.",
+        "Tricolor quinoa reference used to correct oversized uniform pearl-like seed appearance in rejected versions.",
+        "Spoon heads corrected to steel while preserving sage handles; no added garnish or rice grains.",
+        "Balls about three adjacent finger widths; source gives large soft shapes, not a calibrated dimension."
+      ],
+      "rejectedVersions": [
+        {
+          "version": "v3/v4",
+          "reason": "Seed texture too uniformly pearl-like relative to the hand."
+        },
+        {
+          "version": "v5",
+          "reason": "All-sage spoon heads departed from fixed steel utensil style."
+        }
+      ],
+      "textHash": "c634003febab5599b92b4c59fb9de351aa3ddbce36a52edfc19f7cdab8a466ee"
+    },
+    "imageWidth": 1448,
+    "imageHeight": 1086,
+    "visualReferenceReview": {
+      "pageUrl": "https://solidstarts.com/foods/quinoa/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/7b5fb9ea-b141-437b-8b7f-765d217558c6/original.jpg?width=1296&quality=85&format=webp&upscaling=off&crop=1275%2C1275"
+      ],
+      "observed": "На увеличенной схеме 6+ видны сформованная круглая порция и каша с ложкой; 12+ — приготовленные семена и наполненная ложка. Вариант котлетки дополнительно подтверждён текстом.",
+      "finding": "План новой фотографии сохраняет сформованные порции наряду с кашей; способы не сведены к мискам.",
+      "status": "approved-for-generation",
+      "viewedAt": "2026-12-09",
+      "method": "Enlarged source image visually inspected in browser; every age section compared with provided DOCX and live page."
+    },
+    "rulesVersion": "1.0",
+    "releaseStatus": "ready-for-preview",
+    "promptFiles": [
+      "content/serving/prompts/p87.txt",
+      "content/serving/prompts/p87-v4-texture-correction.txt",
+      "content/serving/prompts/p87-v5-source-texture.txt",
+      "content/serving/prompts/p87-v6-utensils.txt"
+    ]
   },
   "p88": {
     "productId": "p88",

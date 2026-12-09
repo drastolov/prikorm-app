@@ -1,8 +1,8 @@
 {
   "productId": "p87",
   "productName": "Киноа",
-  "version": 2,
-  "status": "revision-required",
+  "version": 3,
+  "status": "image-reviewed",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "kinoa.png",
@@ -14,7 +14,7 @@
       746
     ],
     "url": "https://solidstarts.com/foods/quinoa/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
   "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
   "stages": [
@@ -23,14 +23,15 @@
       "minMonths": 6,
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Киноа в мягком блюде",
-      "summary": "Разваренную киноа предложите кашей или смешайте с мягкой пищей для ложки.",
+      "title": "Каша, мягкий шарик или котлетка",
+      "summary": "Сваренную киноа предложите кашей либо сформуйте крупный мягкий шарик или котлетку. Семена должны удерживаться вместе, а порция — оставаться мягкой.",
       "details": [
-        "Также подходят крупные мягкие котлетки, которые удерживают мелкие семена вместе, и подходящая выпечка или каша из хлопьев киноа. Отдельные семена могут рассыпаться во рту и провоцировать рвотный рефлекс; наблюдайте за ребёнком."
+        "Киноа можно вмешать в другое мягкое блюдо, которое удобно зачерпывать. Варианты с кашей и сформованной порцией помогают удержать мелкие семена вместе.",
+        "В базе также названы подходящие по возрасту каши и выпечка из хлопьев или вспученной киноа. Отдельные семена могут рассыпаться во рту и вызвать рвотный рефлекс; это не основание считать любой кашель или затруднение дыхания безвредным."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft quinoa porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "warning": "Не делайте плотную сухую массу или твёрдую корочку. Мягкость реальной порции нужно проверить перед подачей.",
+      "imageSpec": "To right of the hand: one large soft rounded QUINOA ball, one softly flattened quinoa patty, and a small shallow ivory bowl of quinoa porridge with a loaded sage child spoon. Natural cooked tricolor quinoa seeds with tiny curled germ rings, many much smaller seeds than rice; NO elongated rice grains. Ball and patty moist and loosely held, no frying or brown crust, no vegetables or orange sauce.",
       "sourceParagraphs": [
         743,
         744
@@ -39,23 +40,40 @@
       "referenceServingForms": [
         "каша из киноа",
         "крупные мягкие шарики из киноа",
+        "крупные мягкие котлетки из киноа",
+        "киноа в другом мягком блюде",
+        "подходящая каша или выпечка из хлопьев либо вспученной киноа"
+      ],
+      "selectedImageForms": [
+        "каша из киноа",
+        "крупные мягкие шарики из киноа",
         "крупные мягкие котлетки из киноа"
       ],
-      "selectedImageForms": []
+      "omittedImageFormsWithReasons": [
+        "Смешанные блюда и выпечка — дополнительные рецептурные варианты, остаются в тексте."
+      ],
+      "sourceAgeHeading": "6 months old +:",
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точных сантиметров источник не задаёт; масштаб руки ориентировочный.",
+      "evidence": [
+        "https://solidstarts.com/foods/quinoa/"
+      ]
     },
     {
       "id": "12-months",
       "minMonths": 12,
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Влажная киноа и ложка",
-      "summary": "Предлагайте киноа с ложкой; чтобы семена удерживались вместе, добавьте соус, немного расплавленного сыра, йогурта или масла.",
+      "title": "Киноа с ложкой и мягкие формы",
+      "summary": "Предлагайте приготовленную киноа с ложкой; мягкие шарики и котлетки также остаются вариантами для откусывания.",
       "details": [
-        "Ложка с более глубокой чашей может быть удобнее. Есть рассыпчатую киноа прибором сложно, поэтому не ожидайте устойчивого навыка раньше двух–трёх лет. Мягкие котлетки и выпечка из хлопьев остаются вариантами."
+        "Зачерпывать мелкие семена трудно, поэтому уверенное использование ложки может появиться ближе к двум–трём годам. Может помочь прибор с более глубокой чашей; при необходимости предложите уже наполненную ложку.",
+        "Чтобы семена лучше держались вместе, в базе предложены соус, небольшое количество расплавленного сыра, йогурта или оливкового масла. Учитывайте состав добавки; на фотографии показана влажная киноа без неоговорённых добавок. Подходящая выпечка из хлопьев или вспученной киноа остаётся отдельной альтернативой."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft quinoa bound with creamy vegetable sauce, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "warning": "Не заменяйте мягкую порцию твёрдым запечённым или жареным комком.",
+      "imageSpec": "To right of hand: a small shallow ivory bowl of moist cooked quinoa with a loaded DEEP-bowled sage child spoon beside it, plus one soft quinoa ball and one soft quinoa patty as continuing alternatives. Clearly individual tiny tricolor quinoa seeds and germ rings, no rice grains, no vegetables, no orange sauce, no crust. Keep size and hand scale consistent with first cell.",
       "sourceParagraphs": [
         745,
         746
@@ -63,12 +81,28 @@
       "panel": 1,
       "referenceServingForms": [
         "приготовленная киноа с прибором",
-        "мягкие шарики или котлетки из киноа"
+        "мягкие шарики из киноа",
+        "мягкие котлетки из киноа",
+        "подходящая выпечка из хлопьев или вспученной киноа"
       ],
-      "selectedImageForms": []
+      "selectedImageForms": [
+        "приготовленная киноа с прибором",
+        "мягкие шарики из киноа",
+        "мягкие котлетки из киноа"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Выпечка и варианты с добавками описаны в тексте; на фото нет скрытых ингредиентов."
+      ],
+      "sourceAgeHeading": "12 months old +:",
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точных сантиметров источник не задаёт; масштаб руки ориентировочный.",
+      "evidence": [
+        "https://solidstarts.com/foods/quinoa/"
+      ]
     }
   ],
-  "image": "assets/serving/p87-serving-v2.png",
+  "image": "assets/serving/p87-serving-v6.png",
   "imagePanels": 2,
   "imageColumns": 2,
   "imageRows": 1,
@@ -77,13 +111,39 @@
   ],
   "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "revision-required-after-source-comparison",
-    "clinical": "not performed",
-    "imageNotes": "Две панели киноа: полностью приготовленная влажная каша, затем мягкая смесь с овощами. Масштаб посуды соответствует руке.",
-    "imageHash": "541907c6bca6fb62b9371d825d9b6d10c41739285fce241285a251fe907588af",
-    "checked": "2026-12-06",
-    "previousVisualReviewScope": "Appearance and approximate scale only; did not establish completeness against the actual source illustration."
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "ui": {
+      "status": "mobile-stages-checked",
+      "date": "2026-12-09",
+      "width": 390,
+      "method": "Browser iframe at 390 CSS pixels; every age selected, image load and panel offsets inspected; screenshots viewed. Desktop rice also inspected.",
+      "slowNetwork": "not simulated",
+      "imageFailure": "not simulated"
+    },
+    "imageHash": "6edcd0be2144527e25068a3949c6721be2951d36809f2aab5d427120eee9a258",
+    "visualScope": "Shape, approximate relative scale, recognizable quinoa texture, natural mixed quinoa colors and style only; physical softness and calibrated size are not verified.",
+    "imageNotes": [
+      "Each cell includes a softly formed ball, a patty and a moist bowl with loaded spoon.",
+      "Tricolor quinoa reference used to correct oversized uniform pearl-like seed appearance in rejected versions.",
+      "Spoon heads corrected to steel while preserving sage handles; no added garnish or rice grains.",
+      "Balls about three adjacent finger widths; source gives large soft shapes, not a calibrated dimension."
+    ],
+    "rejectedVersions": [
+      {
+        "version": "v3/v4",
+        "reason": "Seed texture too uniformly pearl-like relative to the hand."
+      },
+      {
+        "version": "v5",
+        "reason": "All-sage spoon heads departed from fixed steel utensil style."
+      }
+    ],
+    "textHash": "c634003febab5599b92b4c59fb9de351aa3ddbce36a52edfc19f7cdab8a466ee"
   },
   "imageWidth": 1448,
   "imageHeight": 1086,
@@ -92,10 +152,18 @@
     "imageUrls": [
       "https://cdn.solidstarts.com/images/production/7b5fb9ea-b141-437b-8b7f-765d217558c6/original.jpg?width=1296&quality=85&format=webp&upscaling=off&crop=1275%2C1275"
     ],
-    "observed": "На схеме 6+ крупная мягкая сформованная порция и каша с ложкой; 12+ приготовленная киноа и наполненная ложка. В тексте названы мягкие шарики и котлетки.",
-    "finding": "Две миски не передают исходную схему. В перефразировании пропущены шарики, оставлены только котлетки. Нужна коррекция текста и кадра.",
-    "status": "reviewed-revision-required",
-    "viewedAt": "2026-12-06",
-    "method": "Original serving infographic opened and visually inspected in browser; age-specific page text compared with supplied DOCX. Size is not calibrated."
-  }
+    "observed": "На увеличенной схеме 6+ видны сформованная круглая порция и каша с ложкой; 12+ — приготовленные семена и наполненная ложка. Вариант котлетки дополнительно подтверждён текстом.",
+    "finding": "План новой фотографии сохраняет сформованные порции наряду с кашей; способы не сведены к мискам.",
+    "status": "approved-for-generation",
+    "viewedAt": "2026-12-09",
+    "method": "Enlarged source image visually inspected in browser; every age section compared with provided DOCX and live page."
+  },
+  "rulesVersion": "1.0",
+  "releaseStatus": "ready-for-preview",
+  "promptFiles": [
+    "content/serving/prompts/p87.txt",
+    "content/serving/prompts/p87-v4-texture-correction.txt",
+    "content/serving/prompts/p87-v5-source-texture.txt",
+    "content/serving/prompts/p87-v6-utensils.txt"
+  ]
 }
