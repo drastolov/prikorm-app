@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-09T20:45:59.910Z",
+  "checkedAt": "2026-12-09T21:11:51.549Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
     "guides": 172,
-    "images": 85,
+    "images": 90,
     "runtimeGuides": 155,
-    "runtimeImages": 83,
+    "runtimeImages": 88,
     "reviewedForPreview": 0,
-    "readyForApp": 83,
+    "readyForApp": 88,
     "missingGuides": 17,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 22,
-    "readerCopyFindings": 29
+    "readerCopyProducts": 21,
+    "readerCopyFindings": 28
   },
   "products": [
     {
@@ -1314,13 +1314,13 @@
     {
       "id": "p89",
       "name": "Пшено",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": null,
+      "image": "assets/serving/p89-serving-v1.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -1329,18 +1329,16 @@
     {
       "id": "p90",
       "name": "Амарант",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6–12 мес.",
         "12–18 мес.",
         "18–24 мес."
       ],
-      "image": null,
+      "image": "assets/serving/p90-serving-v1.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "18-24-months.details.1"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -1383,14 +1381,14 @@
     {
       "id": "p94",
       "name": "Хлеб",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+",
         "18 мес.+"
       ],
-      "image": null,
+      "image": "assets/serving/p94-serving-v1.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -1399,13 +1397,13 @@
     {
       "id": "p95",
       "name": "Паста",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": null,
+      "image": "assets/serving/p95-serving-v1.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -1445,12 +1443,12 @@
     {
       "id": "p98",
       "name": "Кускус",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6–12 мес.",
         "12–24 мес."
       ],
-      "image": null,
+      "image": "assets/serving/p98-serving-v1.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],

@@ -1,8 +1,8 @@
 {
   "productId": "p98",
   "productName": "Кускус",
-  "version": 2,
-  "status": "text-reviewed-image-pending",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "kuskus.png",
@@ -16,59 +16,143 @@
       866
     ],
     "url": "https://solidstarts.com/foods/couscous/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-12-months",
       "minMonths": 6,
+      "title": "Мелкий кускус с мягкой едой",
+      "summary": "Приготовьте мелкий кускус и смешайте с размятыми фруктами, мягкими приготовленными овощами, бобовыми или натуральным йогуртом. Смесь удобнее зачерпывать руками.",
+      "details": [
+        "Крупинки должны удерживаться вместе в мягкой еде. Во время приёма пищи можно предложить немного воды из открытой чашки или через трубочку."
+      ],
+      "warning": "Кускус обычно содержит пшеницу — распространённый аллерген. Крупные круглые разновидности, например мограбие, не подходят для этой подачи.",
+      "referenceServingForms": [
+        "мелкий приготовленный кускус с размятыми фруктами",
+        "мелкий приготовленный кускус с мягкими овощами или бобовыми",
+        "мелкий приготовленный кускус с натуральным йогуртом"
+      ],
+      "selectedImageForms": [
+        "мелкий приготовленный кускус с мягкими овощами или бобовыми"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мелкий приготовленный кускус с размятыми фруктами — текстовая альтернатива.",
+        "мелкий приготовленный кускус с натуральным йогуртом — текстовая альтернатива."
+      ],
+      "sizeBasis": "Мелкий обычный кускус, без крупного круглого pearl/moghrabieh; точного численного размера в источнике нет.",
       "maxMonths": 12,
       "label": "6–12 мес.",
-      "title": "Свяжите мелкие крупинки",
-      "summary": "Смешайте приготовленный кускус с фруктовым пюре, мягкими овощами, бобовыми, несладким йогуртом или подходящим тажином.",
-      "details": [
-        "Так крупинки лучше удерживаются на руках и ложке. Предлагайте немного воды из чашки или через трубочку во время еды; после еды проверьте, не остались ли крупинки во рту. Не пытайтесь вымыть водой застрявшую пищу или преодолеть затруднение дыхания.",
-        "Кускус легко рассыпается — это обычная часть самостоятельной еды."
-      ],
+      "sourceAgeHeading": "6 to 12 months old:",
+      "id": "6-months",
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of moist fully cooked soft couscous bound with soft vegetable puree, sage child spoon, no dry raw grains or hard chunks.",
-      "sourceParagraphs": [
-        863,
-        864
-      ],
-      "panel": 0
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/couscous/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-24-months",
       "minMonths": 12,
+      "title": "Мягкая смесь и ложка",
+      "summary": "Продолжайте смешивать приготовленный кускус с мягкой едой. Предлагайте ложку или другой подходящий прибор для самостоятельных попыток.",
+      "details": [
+        "Можно чередовать прибор и руки. Сохраняйте связную консистенцию смеси, чтобы мелкие крупинки было легче собрать."
+      ],
+      "warning": "Учитывайте пшеницу и другие аллергены в составе блюда.",
+      "referenceServingForms": [
+        "мелкий кускус с мягким блюдом для рук или ложки",
+        "мелкий кускус с мягким блюдом для вилки"
+      ],
+      "selectedImageForms": [
+        "мелкий кускус с мягким блюдом для рук или ложки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мелкий кускус с мягким блюдом для вилки — текстовая альтернатива."
+      ],
+      "sizeBasis": "Продолжение той же мелкозернистой формы, а не увеличение крупинок.",
       "maxMonths": 24,
       "label": "12–24 мес.",
-      "title": "Кускус и приборы",
-      "summary": "Продолжайте соединять кускус с мягкой пищей и предложите ложку или вилку.",
-      "details": [
-        "Есть руками тоже нормально. Освоение приборов утомляет, поэтому ребёнок может менять способ еды; не давите на него. У многих более уверенный навык появляется в 18–24 месяца."
-      ],
+      "sourceAgeHeading": "12 to 24 months old:",
+      "id": "12-months",
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of moist fully cooked soft moist couscous with yogurt sauce, sage child spoon, no dry raw grains or hard chunks.",
-      "sourceParagraphs": [
-        865,
-        866
-      ],
-      "panel": 1
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/couscous/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": null,
+  "image": "assets/serving/p98-serving-v1.png",
   "imagePanels": 2,
   "imageColumns": 2,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "pending",
-    "clinical": "not performed"
-  }
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Два исходных диапазона 6–12 и 12–24; мелкий кускус с мягкой связывающей пищей, прибор постепенно.",
+    "report": "content/serving/reviews/2026-12-09-couscous.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1
+      ],
+      "slowImage": "Проверена реальная задержка 20 секунд: до/после x39 y390.2109375 width112 height168; после complete=true naturalWidth=1448, смещения нет.",
+      "failedImage": "Проверен HTTP 404: место фото сохранено 112x168, naturalWidth=0, показана подсказка; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "01237d2a58b7d3c2b9fd195aa7dea813e448574383f40aa3748cbac90d69b939",
+    "imageNotes": "Обе панели просмотрены: одинаковая мягкая мелкозернистая смесь с размятыми овощами, во второй ложка с небольшой порцией. Крупинки значительно уже соседнего пальца, примерно 1/15–1/20 его ширины, без крупных pearl-шариков; это приблизительный масштаб. Первая миска для зачерпывания рукой, вторая для практики прибора. Цвет светло-жёлтый с оттенком овощей. Мягкость физически не проверялась.",
+    "textHash": "95df0d5937cf8f61ca70d1d54d627d2b7712aa277ab7ea9eab22b2f26aca541b"
+  },
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/couscous/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+    "observed": "Просмотрены реальные кадры двух видеопримеров; мягкая мелкозернистая еда, не большие круглые шарики и не жидкая однородная каша.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/couscous/",
+        "caption": "Cooper, 8 months, eats couscous for the first time",
+        "observedFrames": [
+          "0:00 — светлый мелкий кускус в мягкой связной смеси, наполненная ложка рядом с ребёнком",
+          "0:32 — та же смесь в миске, ложка лежит внутри"
+        ]
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/couscous/",
+        "caption": "Callie, 14 months, eats couscous with a spoon",
+        "observedFrames": [
+          "0:00 — ребёнок держит ложку с кускусом над миской",
+          "0:38 — видна мягкая светлая мелкозернистая смесь в миске"
+        ]
+      }
+    ]
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p98-v1-couscous.txt"
+  ],
+  "imageWidth": 1448,
+  "imageHeight": 1086
 }

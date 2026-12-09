@@ -16173,8 +16173,8 @@ export const SERVING_GUIDES = {
   "p89": {
     "productId": "p89",
     "productName": "Пшено",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "psheno.png",
@@ -16190,87 +16190,194 @@ export const SERVING_GUIDES = {
         770
       ],
       "url": "https://solidstarts.com/foods/millet/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мягкая связная смесь",
+        "summary": "Хорошо приготовьте пшено. Смешайте с размятыми овощами, мягкой тушёной зеленью или натуральным йогуртом, чтобы мелкие крупинки удерживались вместе.",
+        "details": [
+          "Подходит также мягкая пшённая каша. Приготовленное пшено можно использовать в оладьях, блинах и мягких котлетках."
+        ],
+        "warning": "Не подавайте сухую недоваренную крупу.",
+        "referenceServingForms": [
+          "приготовленное пшено с мягкой связывающей пищей",
+          "пшённая каша",
+          "пшено в мягких оладьях, блинах или котлетках"
+        ],
+        "selectedImageForms": [
+          "приготовленное пшено с мягкой связывающей пищей"
+        ],
+        "omittedImageFormsWithReasons": [
+          "пшённая каша — текстовая альтернатива.",
+          "пшено в мягких оладьях, блинах или котлетках — текстовая альтернатива."
+        ],
+        "sizeBasis": "Мелкие разваренные крупинки, без заданного численного размера.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Влажная пшённая каша",
-        "summary": "Смешайте хорошо приготовленное пшено с овощным пюре, тушёной зеленью, райтой или йогуртом.",
-        "details": [
-          "Так мелкие зёрна удерживаются вместе. Подойдут и обычная пшённая каша, и пшено как связующий ингредиент мягких блинов, доса, оладий, фрикаделек или котлет."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft millet porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
-        "sourceParagraphs": [
-          765,
-          766
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/millet/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Каша или мягкие кусочки",
+        "summary": "Продолжайте мягкую кашу либо предложите приготовленное пшено, слегка прижав его обратной стороной вилки: так крупинки легче собрать.",
+        "details": [
+          "Оладьи, блины, идли и мягкие котлетки с пшеном разделяйте на небольшие кусочки для захвата двумя пальцами. Можно продолжать смешивать крупу с мягкими блюдами."
+        ],
+        "warning": "Если крупинки рассыпаются во рту и вызывают трудности, разомните их или добавьте соус либо бульон.",
+        "referenceServingForms": [
+          "пшённая каша",
+          "приготовленное пшено, прижатое вилкой",
+          "небольшие кусочки мягких изделий с пшеном",
+          "пшено с мягким блюдом"
+        ],
+        "selectedImageForms": [
+          "пшённая каша"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленное пшено, прижатое вилкой — текстовая альтернатива.",
+          "небольшие кусочки мягких изделий с пшеном — текстовая альтернатива.",
+          "пшено с мягким блюдом — текстовая альтернатива."
+        ],
+        "sizeBasis": "Каша без условных шариков; для кусочков точного размера в источнике нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие зёрна и блюда для пальцев",
-        "summary": "Предлагайте мягкое варёное пшено или небольшие кусочки подходящих блюд с ним: доса, идли, блинов, оладий, фрикаделек.",
-        "details": [
-          "Отдельные зёрна прижмите вилкой, чтобы они лучше держались вместе. Каша и пшено в мягком блюде остаются подходящими."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft soft millet lightly mashed with fork, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
-        "sourceParagraphs": [
-          767,
-          768
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/millet/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Пшено с соусом",
+        "summary": "Подавайте приготовленное пшено с соусом или мягким рагу. Слегка прижмите крупинки вилкой, чтобы они лучше удерживались вместе, и предложите ложку или вилку.",
+        "details": [
+          "Ребёнок может чередовать прибор и руки. При необходимости добавьте немного бульона, кокосового молока или соуса для более связной консистенции."
+        ],
+        "warning": "Крупа должна быть полностью приготовлена.",
+        "referenceServingForms": [
+          "приготовленное пшено с соусом или рагу",
+          "приготовленное пшено, прижатое вилкой, с прибором"
+        ],
+        "selectedImageForms": [
+          "приготовленное пшено с соусом или рагу"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленное пшено, прижатое вилкой, с прибором — текстовая альтернатива."
+        ],
+        "sizeBasis": "Та же приготовленная крупа, без увеличения зерна по возрасту.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "С соусом и ложкой",
-        "summary": "Подавайте пшено с соусами, рагу или другими подходящими семейными блюдами.",
-        "details": [
-          "При необходимости слегка разомните вилкой для связности и предложите ложку. Предлагайте ложку без давления. Чередовать руки и приборы нормально; уверенное использование приборов часто приходит после двух лет."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft millet with soft vegetable sauce, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
-        "sourceParagraphs": [
-          769,
-          770
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/millet/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p89-serving-v1.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "В параграфе 768 пшено ошибочно названо рисом."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/12, сохранены приготовленная крупа и блюда с ней. Для русского пшена выбран естественный светло-жёлтый цвет, а не неподтверждённая окраска среднего видео.",
+      "report": "content/serving/reviews/2026-12-09-millet.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Проверена реальная задержка 20 секунд: до/после x39 y379.3671875 width112 height168; после complete=true naturalWidth=1774, смещения нет.",
+        "failedImage": "Проверен HTTP 404: место фото сохранено 112x168, naturalWidth=0, показана подсказка; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "96bbaf85b9be7ed40409d85085bc7be2c2e32c1c4c9b18c42e0be6be965d40b7",
+      "imageNotes": "Просмотрены 3 панели: смесь с размятыми овощами, каша на ложке, приготовленная крупа с соусом и вилкой. После правки устранён сухой вид последнего кадра; есть следы лёгкого прижатия. Зёрна визуально около 1/7–1/12 ширины пальца, это приблизительное соотношение, не сантиметры. Естественный жёлтый цвет пшена. Мягкость физически не проверялась.",
+      "textHash": "ee842e19874c73de0b23a18eb944ef318ee6488603b8dbd10298b3b799acfafb"
+    },
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/millet/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "Просмотрены реальные кадры трёх видео. Светлое зерно и мягкая каша различимы; цвет тёмной каши не приписан без доказательств конкретному ингредиенту.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/millet/",
+          "caption": "Riley, 8 months, eats millet and vegetables.",
+          "observedFrames": [
+            "0:00 и 0:19 — светлое приготовленное зерно с овощами в миске, ребёнок берёт рукой"
+          ]
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/millet/",
+          "caption": "Malden, 9 months, eats millet porridge.",
+          "observedFrames": [
+            "около 0:16 и 0:27 — мягкая влажная каша с ложкой; сорт/добавки и причина тёмного цвета не установлены"
+          ]
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/millet/",
+          "caption": "Riley, 16 months, eats millet.",
+          "observedFrames": [
+            "0:00 и 0:33 — светло-жёлтое приготовленное пшено в миске, рядом приборы"
+          ]
+        }
+      ]
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p89-v1-millet.txt"
+    ],
+    "imageWidth": 1774,
+    "imageHeight": 887
   },
   "p90": {
     "productId": "p90",
     "productName": "Амарант",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "amarant.png",
@@ -16287,83 +16394,183 @@ export const SERVING_GUIDES = {
         782
       ],
       "url": "https://solidstarts.com/foods/amaranth/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-12-months",
         "minMonths": 6,
+        "title": "Каша на наполненной ложке",
+        "summary": "Приготовьте мягкую амарантовую кашу и остудите до тёплой. Наполните ложку и предложите ребёнку взять её самостоятельно.",
+        "details": [
+          "Можно положить ложку на край устойчивой миски."
+        ],
+        "warning": "Проверьте температуру перед подачей.",
+        "referenceServingForms": [
+          "тёплая амарантовая каша на наполненной ложке",
+          "ложка с кашей у края миски"
+        ],
+        "selectedImageForms": [
+          "ложка с кашей у края миски"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тёплая амарантовая каша на наполненной ложке — текстовая альтернатива."
+        ],
+        "sizeBasis": "Мелкие разваренные крупинки в связной каше; численный размер не задан.",
         "maxMonths": 12,
         "label": "6–12 мес.",
-        "title": "Мягкая каша",
-        "summary": "Предложите амарант в виде мягкой тёплой каши, остуженной до комфортной температуры.",
-        "details": [
-          "Для самостоятельной еды наполните ложку и подайте ребёнку либо положите на край миски, чтобы он взял её сам."
-        ],
+        "sourceAgeHeading": "6 to 12 months old:",
+        "id": "6-months",
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft amaranth porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
-        "sourceParagraphs": [
-          776,
-          777
-        ],
-        "panel": 0
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/amaranth/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-18-months",
         "minMonths": 12,
+        "title": "Практика с ложками",
+        "summary": "Продолжайте мягкую кашу. Предложите две или три ложки: пока ребёнок пользуется одной, наполните следующую.",
+        "details": [
+          "Пусть ребёнок пробует брать ложку и подносить её ко рту самостоятельно."
+        ],
+        "warning": "Подавайте кашу тёплой, не горячей.",
+        "referenceServingForms": [
+          "амарантовая каша с двумя или тремя наполненными ложками"
+        ],
+        "selectedImageForms": [
+          "амарантовая каша с двумя или тремя наполненными ложками"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Та же приготовленная крупа; увеличение зерна не требуется.",
         "maxMonths": 18,
         "label": "12–18 мес.",
-        "title": "Знакомство с приборами",
-        "summary": "Продолжайте подавать мягкий амарант с подходящим ребёнку прибором.",
-        "details": [
-          "Если зачерпывать пока трудно, заранее наполняйте ложку."
-        ],
+        "sourceAgeHeading": "12 to 18 months old:",
+        "id": "12-months",
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft amaranth porridge with preloaded spoon, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
-        "sourceParagraphs": [
-          778,
-          779
-        ],
-        "panel": 1
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/amaranth/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-24-months",
         "minMonths": 18,
+        "title": "Амарант в разных блюдах",
+        "summary": "Добавляйте приготовленный амарант в каши, мягкие котлетки и блюда с натуральным йогуртом.",
+        "details": [
+          "Для сладкого вкуса используйте фрукты. Кашу можно готовить с несладким миндальным или кокосовым напитком, учитывая аллергию на ингредиенты."
+        ],
+        "warning": "Выбирайте рецепты без добавленного сахара и подсластителей.",
+        "referenceServingForms": [
+          "амарантовая каша",
+          "приготовленный амарант в мягких котлетках",
+          "приготовленный амарант с натуральным йогуртом",
+          "другие блюда с приготовленным амарантом"
+        ],
+        "selectedImageForms": [
+          "приготовленный амарант с натуральным йогуртом"
+        ],
+        "omittedImageFormsWithReasons": [
+          "амарантовая каша — текстовая альтернатива.",
+          "приготовленный амарант в мягких котлетках — текстовая альтернатива.",
+          "другие блюда с приготовленным амарантом — текстовая альтернатива."
+        ],
+        "sizeBasis": "Мягкая приготовленная крупа с йогуртом, без придуманных шариков.",
         "maxMonths": 24,
         "label": "18–24 мес.",
-        "title": "Каша и другие блюда",
-        "summary": "Используйте приготовленный амарант в кашах, мягких котлетках, зерновых блюдах и йогуртовых сочетаниях.",
-        "details": [
-          "Вместо добавленного сахара и подсластителей можно добавить фрукты. В базе также предложен несладкий миндальный напиток как жидкость для приготовления с учётом переносимости миндаля.",
-          "В исходнике описаны слегка вспученные на сковороде семена для текстуры; для фотографии выбран мягкий приготовленный вариант."
-        ],
+        "sourceAgeHeading": "18 to 24 months old:",
+        "id": "18-months",
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft cooked amaranth with a little mashed fruit, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
-        "sourceParagraphs": [
-          780,
-          781,
-          782
-        ],
-        "panel": 2
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/amaranth/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p90-serving-v1.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "В параграфе 779 утрачено название прибора, в 781 — один вид жидкости. Не восстановлены догадкой."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три исходных диапазона 6–12/12–18/18–24. Сохранены каша, практика с несколькими ложками и разнообразные блюда.",
+      "report": "content/serving/reviews/2026-12-09-amaranth.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "12-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Проверена реальная задержка 20 секунд: до/после x39 y407.3671875 width112 height168; после complete=true naturalWidth=1774, смещения нет.",
+        "failedImage": "Проверен HTTP 404: место фото сохранено 112x168, naturalWidth=0, показана подсказка; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "a50047379b65c06cd9e7d44a7e7e6a7c79e11796f2a9fe55adf387a9ab4d39ad",
+      "imageNotes": "Просмотрены 3 панели: тёплая мелкозернистая каша с наполненной ложкой, та же каша с двумя ложками, приготовленный амарант с белым йогуртом. Зёрна примерно 1/15–1/20 ширины пальца; не калиброванный размер. Текстура и цвет сопоставлены с просмотренными кадрами видео.",
+      "textHash": "3937783c02e28623ebc13c676fccc0e28620bd5b49109e1495a68a91873cf93c"
+    },
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/amaranth/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "Просмотрены реальные начальные и конечные кадры трёх видео. Йогурт с амарантом показан в 9 месяцев; текст 18–24 также называет йогуртовые блюда. Это подтверждает форму, но не является отдельным видео ребёнка 18 месяцев.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/amaranth/",
+          "caption": "Cooper, 8 months, eats amaranth porridge",
+          "observedFrames": [
+            "0:00 и 0:30 — влажная мелкозернистая коричневатая каша в миске"
+          ]
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/amaranth/",
+          "caption": "Mahalia, 14 months, eats amaranth porridge",
+          "observedFrames": [
+            "0:00 и 0:36 — светло-коричневая каша и ложка у края миски"
+          ]
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/amaranth/",
+          "caption": "Wei Wei, 9 months, eats cooked amaranth on yogurt.",
+          "observedFrames": [
+            "0:00 и 0:27 — приготовленный амарант поверх белого йогурта"
+          ]
+        }
+      ]
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p90-v1-amaranth.txt"
+    ],
+    "imageWidth": 1774,
+    "imageHeight": 887
   },
   "p91": {
     "productId": "p91",
@@ -16836,8 +17043,8 @@ export const SERVING_GUIDES = {
   "p94": {
     "productId": "p94",
     "productName": "Хлеб",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 4,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "khleb.png",
@@ -16854,116 +17061,225 @@ export const SERVING_GUIDES = {
         819
       ],
       "url": "https://solidstarts.com/foods/bread/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Полоски слегка подсушенного хлеба",
+        "summary": "Слегка подсушите хлеб и нарежьте полосками размером примерно с два сложенных пальца взрослого. Избегайте жёсткой хрустящей корки.",
+        "details": [
+          "Мягкий хлеб для тостов сначала подсушите. Добавьте мягкую намазку: размятый авокадо, рикотту, хумус или йогурт."
+        ],
+        "warning": "До 12 месяцев — без мёда. Выбирайте хлеб без твёрдых включений; проверьте аллергены.",
+        "referenceServingForms": [
+          "полоски подсушенного хлеба",
+          "подсушенный хлеб с мягкой намазкой"
+        ],
+        "selectedImageForms": [
+          "полоски подсушенного хлеба"
+        ],
+        "omittedImageFormsWithReasons": [
+          "подсушенный хлеб с мягкой намазкой — текстовая альтернатива."
+        ],
+        "sizeBasis": "Прямой текстовый ориентир: два сложенных пальца взрослого.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Полоски тоста",
-        "summary": "Нарежьте слегка поджаренный хлеб полосками примерно с два сложенных пальца взрослого.",
-        "details": [
-          "Тост должен держать форму, без острых жёстких краёв. Очень мягкий хлеб от слюны становится липким и может слипаться во рту. Для мягких сортов — бриоши, халы, сэндвичного хлеба — в базе рекомендовано предварительное поджаривание.",
-          "Можно тонко намазать авокадо, рикотту, хумус или йогурт. Ореховую или семечковую пасту предварительно разжижайте и наносите очень тонко. Не используйте хлеб с сухофруктами, цукатами, кусками орехов и крупными семенами; до года — также с мёдом. Неподходящий отломившийся кусок заменяйте."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Two lightly toasted bread strips, adult index finger long and two finger widths wide, thin soft avocado spread, no seeds nuts dried fruit honey or burnt hard crust.",
-        "sourceParagraphs": [
-          811,
-          812,
-          813
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/bread/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие кусочки или полоски",
+        "summary": "При уверенном захвате двумя пальцами предложите небольшие кусочки тоста. Можно продолжать узкие полоски.",
+        "details": [
+          "Мягкая намазка облегчает проглатывание. Если ребёнок набирает много еды в рот, предлагайте по одному кусочку. Гладкую ореховую пасту разбавляйте и наносите очень тонко."
+        ],
+        "warning": "До 12 месяцев — без мёда; без ореховых кусочков и крупных семян.",
+        "referenceServingForms": [
+          "небольшие кусочки тоста",
+          "полоски тоста",
+          "тост с мягкой намазкой"
+        ],
+        "selectedImageForms": [
+          "небольшие кусочки тоста"
+        ],
+        "omittedImageFormsWithReasons": [
+          "полоски тоста — текстовая альтернатива.",
+          "тост с мягкой намазкой — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие кусочки для захвата двумя пальцами, без произвольных сантиметров.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Тост полосками или кусочками",
-        "summary": "Продолжайте давать полоски тоста; при захвате двумя пальцами можно предложить маленькие кусочки.",
-        "details": [
-          "Если ребёнок набивает рот, давайте по одному. Тонкий слой мягкой намазки помогает сделать хлеб менее сухим. Сохраняйте ограничения на мёд до года, твёрдые семена, орехи, сухофрукты и цукаты.",
-          "В базе также перечислены крупные части плотного хлеба — багета, заквасочного или деревенского хлеба, корка пиццы. Выбирайте форму, которая подходит навыкам ребёнка, и следите за отламывающимися кусками."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Three small soft lightly toasted bread pieces with thin smooth spread, fingertip size, no hard seeds or nuts.",
-        "sourceParagraphs": [
-          814,
-          815
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/bread/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Продолжайте узкие полоски",
+        "summary": "Продолжайте нарезать хлеб узкими полосками. Если опыта с хлебом пока мало, слегка подсушивайте его.",
+        "details": [
+          "Более мягкий хлеб вводите с учётом навыков жевания. Ореховую или семенную пасту наносите только тонким слоем."
+        ],
+        "warning": "Влажный мякиш может собираться в липкий комок.",
+        "referenceServingForms": [
+          "узкие полоски хлеба",
+          "хлеб с тонкой мягкой намазкой"
+        ],
+        "selectedImageForms": [
+          "узкие полоски хлеба"
+        ],
+        "omittedImageFormsWithReasons": [
+          "хлеб с тонкой мягкой намазкой — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжение полосок с учётом рекомендации NHS, без новой численной нормы.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Разные формы хлеба",
-        "summary": "Предлагайте ломтик, половину или четверть ломтика по умению ребёнка откусывать.",
-        "details": [
-          "Если хлеб — новый продукт, начните с тоста. Мягкие сорта вводите после освоения жевания. Ореховую и семечковую пасту по-прежнему наносите очень тонко: влажный липкий хлеб и густая намазка труднее перемещаются во рту.",
-          "Если ребёнок набивает рот, уменьшайте число кусочков за один раз и выбирайте подходящую текстуру."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Two quarter slices of lightly toasted bread with very thin smooth spread, no thick nut butter dollops or hard inclusions.",
-        "sourceParagraphs": [
-          816,
-          817
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/bread/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Хлеб с мягкой намазкой",
+        "summary": "Предлагайте хлеб узкими полосками, например с тонким слоем размятого авокадо. Бутерброд ребёнок может разбирать и есть частями.",
+        "details": [
+          "Когда сочетание разных текстур ещё непривычно, внимательно наблюдайте, как ребёнок справляется с каждой порцией."
+        ],
+        "warning": "Не добавляйте твёрдые включения и крупные семена.",
+        "referenceServingForms": [
+          "узкие полоски хлеба",
+          "полоски хлеба с мягкой намазкой"
+        ],
+        "selectedImageForms": [
+          "полоски хлеба с мягкой намазкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "узкие полоски хлеба — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжение полосок с мягкой намазкой; численная толщина не задана.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Мягкий бутерброд",
-        "summary": "Можно предложить небольшой бутерброд с начинкой, подходящей навыкам ребёнка.",
-        "details": [
-          "Разбирать его и есть компоненты отдельно нормально. Внимательно наблюдайте при сочетании разных текстур. Твёрдые включения не становятся безопасными только из-за возраста."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "One small soft sandwich cut into two flat rectangles with thin avocado filling, no whole seeds nuts dried fruit or thick hard chunks.",
-        "sourceParagraphs": [
-          818,
-          819
-        ],
-        "panel": 3
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/bread/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p94-serving-v1.png",
     "imagePanels": 4,
-    "imageColumns": 4,
-    "imageRows": 1,
-    "editorialIssues": [
-      "Параграф 813 содержит пропущенную ссылку; не восстановлена."
-    ],
-    "safetyOverrides": [
+    "imageColumns": 2,
+    "imageRows": 2,
+    "editorialIssues": [],
+    "review": {
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Все 4 исходных возраста 6/9/12/18. Сохранены условия текстуры, медовый запрет до 12 месяцев и постепенное усложнение.",
+      "report": "content/serving/reviews/2026-12-09-bread.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "Проверена реальная задержка 20 секунд: до/после x39 y450.1171875 width112 height104.9921875; после complete=true naturalWidth=1295, смещения нет.",
+        "failedImage": "Проверен HTTP 404: место фото сохранено 112x104.9921875, naturalWidth=0, показана подсказка; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "04197701c356de5a38e8799d7ad351aba55d14e6434068a4767213026ead3b50",
+      "imageNotes": "Просмотрены 4 панели 2x2: полоски, небольшие кусочки, полоски, полоски с тонкой намазкой. Ширина полосок визуально около двух пальцев, мелких кусочков около 1–1.5 ширины большого пальца. Крупная горбушка/целые ломтики не показаны из-за записанного расхождения. Светлая корочка и пористый мякиш не доказывают мягкость; её проверяют перед подачей.",
+      "textHash": "751cf1ac05bf4a29d45317ec688d868b95fb29bd6e9eaeb436cb08c1eaf0b751"
+    },
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/bread/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/7dae1165-64fd-4ee7-b795-3a6bdd591b3c/original.jpg?crop=1275%2C1275&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактическая схема: 6 полоски тоста или крупная горбушка, 9 небольшие кусочки, 12 ломтики/половинки. Отдельной панели 18 нет. Крупные формы выделены в расхождение с NHS; поздние фото продолжают подтверждённые полоски, в 18 с мягкой намазкой из текста. Исходный кадр бутерброда не заявляется."
+    },
+    "blockedVariants": [
       {
-        "original": "Возврат к хлебу с сухофруктами, цукатами и крупными семенами по мере навыков с 18 месяцев.",
-        "decision": "Не включены в изображение и автоматическую рекомендацию по возрасту.",
-        "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        "status": "blocked-source-conflict",
+        "age": 18,
+        "variant": "Хлеб с крупными цельными семенами, кусочками орехов, цукатами или сухофруктами",
+        "reason": "CDC перечисляет хлеб с семенами, орехами или цельными зёрнами и сухофрукты среди рисков; возраст 18 не делает твёрдые включения безусловно подходящими.",
+        "evidence": [
+          "https://solidstarts.com/foods/bread/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "status": "blocked-source-conflict",
+        "age": 6,
+        "variant": "Крупная горбушка 6/9, целый ломтик или половинки/четвертинки 12+",
+        "reason": "Solid Starts описывает эти формы; NHS рекомендует нарезать хлеб узкими полосками без отдельного возрастного исключения. До профильного разрешения расхождения опубликовано продолжение полосок.",
+        "evidence": [
+          "https://solidstarts.com/foods/bread/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+    "promptFiles": [
+      "content/serving/prompts/p94-v1-bread.txt"
+    ],
+    "imageWidth": 1295,
+    "imageHeight": 1214
   },
   "p95": {
     "productId": "p95",
     "productName": "Паста",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "pasta.png",
@@ -16977,79 +17293,168 @@ export const SERVING_GUIDES = {
         828
       ],
       "url": "https://solidstarts.com/foods/pasta/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупные трубочки или нарезанная лапша",
+        "summary": "Сварите пасту до мягкости. Предложите целые крупные трубочки, например ригатони или пенне, либо крупные куски широкой плоской лапши.",
+        "details": [
+          "Тонкую лапшу и спагетти можно коротко нарезать в миске для зачерпывания рукой. Добавьте соус или немного масла, чтобы еду было легче проглатывать."
+        ],
+        "warning": "Проверьте состав: паста часто содержит пшеницу и яйцо.",
+        "referenceServingForms": [
+          "целые крупные трубочки",
+          "крупная широкая плоская лапша",
+          "коротко нарезанная тонкая лапша в миске"
+        ],
+        "selectedImageForms": [
+          "целые крупные трубочки",
+          "коротко нарезанная тонкая лапша в миске"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупная широкая плоская лапша — текстовая альтернатива; в кадре показаны два существенно разных подтверждённых способа."
+        ],
+        "sizeBasis": "Крупные формы для захвата ладонью; точного числа в источнике нет.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Крупная мягкая паста",
-        "summary": "Хорошо приготовьте широкую плоскую лапшу или крупные трубочки — пенне, ригатони, зити.",
-        "details": [
-          "Скользкую пасту может быть трудно удерживать. Тонкую лапшу и спагетти можно укоротить и предложить в миске для еды руками. Удобно разрезать их кухонными ножницами уже в тарелке; ножницы затем убирают."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Three large fully cooked soft rigatoni pasta tubes, moist not raw, adult finger-width scale, no scissors.",
-        "sourceParagraphs": [
-          823,
-          824
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pasta/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие кусочки пасты",
+        "summary": "Когда ребёнок берёт еду двумя пальцами, разрежьте крупные трубочки пополам. Подойдут также небольшие макароны, равиоли на четвертинки или нарезанная лапша.",
+        "details": [
+          "Если небольшие кусочки пока трудно брать, продолжайте подавать целые крупные трубочки. Пасту подавайте приготовленной, с соусом или небольшим количеством масла."
+        ],
+        "warning": "Учитывайте аллергены в тесте, начинке и соусе.",
+        "referenceServingForms": [
+          "крупные трубочки, разрезанные пополам",
+          "небольшие макароны",
+          "равиоли на четвертинки",
+          "нарезанная лапша",
+          "целые крупные трубочки при трудностях захвата"
+        ],
+        "selectedImageForms": [
+          "крупные трубочки, разрезанные пополам"
+        ],
+        "omittedImageFormsWithReasons": [
+          "небольшие макароны — текстовая альтернатива.",
+          "равиоли на четвертинки — текстовая альтернатива.",
+          "нарезанная лапша — текстовая альтернатива.",
+          "целые крупные трубочки при трудностях захвата — текстовая альтернатива."
+        ],
+        "sizeBasis": "Половина длины той же крупной трубочки, без произвольного диаметра.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Небольшие части",
-        "summary": "Разделите крупные трубочки пополам, равиоли — на четыре части, либо предложите короткую лапшу.",
-        "details": [
-          "Если мелкую пасту пока трудно брать, можно сохранить крупные мягкие трубочки для откусывания и жевания."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four small halves of fully cooked soft rigatoni, clear open tubes, no raw dry pasta.",
-        "sourceParagraphs": [
-          825,
-          826
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pasta/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Разные формы и длинная лапша",
+        "summary": "Предлагайте разные формы приготовленной пасты, в том числе длинную тонкую лапшу. Укорачивайте её, если ребёнку так удобнее справляться.",
+        "details": [
+          "Предложите подходящий прибор для практики. Есть пасту руками тоже можно. Соус или немного масла помогают избежать сухой подачи."
+        ],
+        "warning": "Проверьте состав пасты и соуса.",
+        "referenceServingForms": [
+          "длинная тонкая лапша с укорачиванием по необходимости",
+          "разные формы приготовленной пасты"
+        ],
+        "selectedImageForms": [
+          "длинная тонкая лапша с укорачиванием по необходимости",
+          "разные формы приготовленной пасты"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Длина зависит от навыков, точного норматива нет.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Паста и приборы",
-        "summary": "Пробуйте разные формы мягкой пасты; длинную тонкую лапшу укорачивайте по необходимости.",
-        "details": [
-          "Некоторые дети уже справляются со спагетти, раменом и рисовой лапшой. Предлагайте подходящие приборы, но разрешайте чередовать их с едой руками."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of soft cooked short spaghetti with sage child fork, no long hanging strands or dry pasta.",
-        "sourceParagraphs": [
-          827,
-          828
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pasta/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p95-serving-v1.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три возраста 6/9/12, восстановлены разные формы пасты и условия при трудностях захвата.",
+      "report": "content/serving/reviews/2026-12-09-pasta.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Проверена реальная задержка 20 секунд: до/после x39 y379.765625 width112 height168; после complete=true naturalWidth=1774, смещения нет.",
+        "failedImage": "Проверен HTTP 404: место фото сохранено 112x168, naturalWidth=0, показана подсказка; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "e79fec83ec26da7eb18c2a0d0222548c261ef41a860b152b2a14c34b18a51f96",
+      "imageNotes": "Просмотрены 3 панели: крупные трубочки и короткая тонкая лапша; половинки трубочек; длинная тонкая лапша и трубочки. Первая генерация отклонена за чрезмерную толщину/размер. Финальные трубочки диаметром примерно с палец, половинки около половины длины исходных; спагетти значительно тоньше. Нет сухих сырых макарон, твёрдость по изображению не установлена.",
+      "textHash": "add6834d631ee2968c339ceb5e661decd30a2a1bb60a979082fd4e2750a4205b"
+    },
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/pasta/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/4ba59c48-8ffc-49d3-a134-b162abcdf293/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактическая схема: 6 целые крупные трубочки и коротко нарезанные спагетти; 9 укороченные трубочки/лапша; 12 целые трубочки и длинные спагетти."
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p95-v1-pasta.txt"
+    ],
+    "imageWidth": 1774,
+    "imageHeight": 887
   },
   "p96": {
     "productId": "p96",
@@ -17571,8 +17976,8 @@ export const SERVING_GUIDES = {
   "p98": {
     "productId": "p98",
     "productName": "Кускус",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "kuskus.png",
@@ -17586,61 +17991,145 @@ export const SERVING_GUIDES = {
         866
       ],
       "url": "https://solidstarts.com/foods/couscous/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-12-months",
         "minMonths": 6,
+        "title": "Мелкий кускус с мягкой едой",
+        "summary": "Приготовьте мелкий кускус и смешайте с размятыми фруктами, мягкими приготовленными овощами, бобовыми или натуральным йогуртом. Смесь удобнее зачерпывать руками.",
+        "details": [
+          "Крупинки должны удерживаться вместе в мягкой еде. Во время приёма пищи можно предложить немного воды из открытой чашки или через трубочку."
+        ],
+        "warning": "Кускус обычно содержит пшеницу — распространённый аллерген. Крупные круглые разновидности, например мограбие, не подходят для этой подачи.",
+        "referenceServingForms": [
+          "мелкий приготовленный кускус с размятыми фруктами",
+          "мелкий приготовленный кускус с мягкими овощами или бобовыми",
+          "мелкий приготовленный кускус с натуральным йогуртом"
+        ],
+        "selectedImageForms": [
+          "мелкий приготовленный кускус с мягкими овощами или бобовыми"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелкий приготовленный кускус с размятыми фруктами — текстовая альтернатива.",
+          "мелкий приготовленный кускус с натуральным йогуртом — текстовая альтернатива."
+        ],
+        "sizeBasis": "Мелкий обычный кускус, без крупного круглого pearl/moghrabieh; точного численного размера в источнике нет.",
         "maxMonths": 12,
         "label": "6–12 мес.",
-        "title": "Свяжите мелкие крупинки",
-        "summary": "Смешайте приготовленный кускус с фруктовым пюре, мягкими овощами, бобовыми, несладким йогуртом или подходящим тажином.",
-        "details": [
-          "Так крупинки лучше удерживаются на руках и ложке. Предлагайте немного воды из чашки или через трубочку во время еды; после еды проверьте, не остались ли крупинки во рту. Не пытайтесь вымыть водой застрявшую пищу или преодолеть затруднение дыхания.",
-          "Кускус легко рассыпается — это обычная часть самостоятельной еды."
-        ],
+        "sourceAgeHeading": "6 to 12 months old:",
+        "id": "6-months",
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of moist fully cooked soft couscous bound with soft vegetable puree, sage child spoon, no dry raw grains or hard chunks.",
-        "sourceParagraphs": [
-          863,
-          864
-        ],
-        "panel": 0
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/couscous/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-24-months",
         "minMonths": 12,
+        "title": "Мягкая смесь и ложка",
+        "summary": "Продолжайте смешивать приготовленный кускус с мягкой едой. Предлагайте ложку или другой подходящий прибор для самостоятельных попыток.",
+        "details": [
+          "Можно чередовать прибор и руки. Сохраняйте связную консистенцию смеси, чтобы мелкие крупинки было легче собрать."
+        ],
+        "warning": "Учитывайте пшеницу и другие аллергены в составе блюда.",
+        "referenceServingForms": [
+          "мелкий кускус с мягким блюдом для рук или ложки",
+          "мелкий кускус с мягким блюдом для вилки"
+        ],
+        "selectedImageForms": [
+          "мелкий кускус с мягким блюдом для рук или ложки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелкий кускус с мягким блюдом для вилки — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжение той же мелкозернистой формы, а не увеличение крупинок.",
         "maxMonths": 24,
         "label": "12–24 мес.",
-        "title": "Кускус и приборы",
-        "summary": "Продолжайте соединять кускус с мягкой пищей и предложите ложку или вилку.",
-        "details": [
-          "Есть руками тоже нормально. Освоение приборов утомляет, поэтому ребёнок может менять способ еды; не давите на него. У многих более уверенный навык появляется в 18–24 месяца."
-        ],
+        "sourceAgeHeading": "12 to 24 months old:",
+        "id": "12-months",
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of moist fully cooked soft moist couscous with yogurt sauce, sage child spoon, no dry raw grains or hard chunks.",
-        "sourceParagraphs": [
-          865,
-          866
-        ],
-        "panel": 1
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/couscous/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p98-serving-v1.png",
     "imagePanels": 2,
     "imageColumns": 2,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Два исходных диапазона 6–12 и 12–24; мелкий кускус с мягкой связывающей пищей, прибор постепенно.",
+      "report": "content/serving/reviews/2026-12-09-couscous.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1
+        ],
+        "slowImage": "Проверена реальная задержка 20 секунд: до/после x39 y390.2109375 width112 height168; после complete=true naturalWidth=1448, смещения нет.",
+        "failedImage": "Проверен HTTP 404: место фото сохранено 112x168, naturalWidth=0, показана подсказка; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "01237d2a58b7d3c2b9fd195aa7dea813e448574383f40aa3748cbac90d69b939",
+      "imageNotes": "Обе панели просмотрены: одинаковая мягкая мелкозернистая смесь с размятыми овощами, во второй ложка с небольшой порцией. Крупинки значительно уже соседнего пальца, примерно 1/15–1/20 его ширины, без крупных pearl-шариков; это приблизительный масштаб. Первая миска для зачерпывания рукой, вторая для практики прибора. Цвет светло-жёлтый с оттенком овощей. Мягкость физически не проверялась.",
+      "textHash": "95df0d5937cf8f61ca70d1d54d627d2b7712aa277ab7ea9eab22b2f26aca541b"
+    },
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/couscous/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "Просмотрены реальные кадры двух видеопримеров; мягкая мелкозернистая еда, не большие круглые шарики и не жидкая однородная каша.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/couscous/",
+          "caption": "Cooper, 8 months, eats couscous for the first time",
+          "observedFrames": [
+            "0:00 — светлый мелкий кускус в мягкой связной смеси, наполненная ложка рядом с ребёнком",
+            "0:32 — та же смесь в миске, ложка лежит внутри"
+          ]
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/couscous/",
+          "caption": "Callie, 14 months, eats couscous with a spoon",
+          "observedFrames": [
+            "0:00 — ребёнок держит ложку с кускусом над миской",
+            "0:38 — видна мягкая светлая мелкозернистая смесь в миске"
+          ]
+        }
+      ]
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p98-v1-couscous.txt"
+    ],
+    "imageWidth": 1448,
+    "imageHeight": 1086
   },
   "p103": {
     "productId": "p103",
