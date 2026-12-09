@@ -4362,6 +4362,186 @@ export const SERVING_GUIDES = {
     "imageWidth": 1774,
     "imageHeight": 887
   },
+  "p43": {
+    "productId": "p43",
+    "productName": "Фенхель",
+    "version": 1,
+    "status": "ready-for-app",
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "source": {
+      "url": "https://solidstarts.com/foods/fennel/",
+      "checked": "2026-12-09",
+      "kind": "current-age-text-and-viewed-serving-image"
+    },
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Размер нарезки подбирайте по навыкам.",
+    "stages": [
+      {
+        "id": "6-months",
+        "minMonths": 6,
+        "maxMonths": null,
+        "label": "6 мес.+",
+        "title": "Крупные мягкие дольки",
+        "summary": "Нарежьте наружные слои крупного кочана дольками, которые удобно удерживать в кулаке. Приготовьте до мягкости.",
+        "details": [
+          "Мелко рубленую зелень фенхеля можно вмешать в пюре или йогурт. Небольшое количество измельчённых семян используйте как приправу в мягкой еде.",
+          "Домашнее пюре из фенхеля подавайте сразу после приготовления. Остатки не сохраняйте."
+        ],
+        "warning": "Недоготовленный плотный кочан трудно разжевать.",
+        "points": [],
+        "panel": 0,
+        "referenceServingForms": [
+          "крупные приготовленные мягкие дольки",
+          "измельчённая зелень в мягкой смеси",
+          "семена как приправа в мягкой еде",
+          "свежеприготовленное пюре"
+        ],
+        "selectedImageForms": [
+          "крупные приготовленные мягкие дольки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Текстовые альтернативы не заменяют выбранную форму кочана на фотографии."
+        ],
+        "sizeBasis": "Крупная удобная для захвата форма, небольшие кусочки либо тонкие ломтики. Числовых размеров источник не задаёт.",
+        "sourceAgeHeading": "6 months old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/fennel/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "id": "9-months",
+        "minMonths": 9,
+        "maxMonths": null,
+        "label": "9 мес.+",
+        "title": "Маленькие мягкие кусочки",
+        "summary": "Когда ребёнок освоит захват большим и указательным пальцами, предлагайте небольшие приготовленные кусочки.",
+        "details": [
+          "Каждый кусочек должен легко разминаться. Сырой фенхель можно подать мелко натёртым. Семена продолжайте использовать как приправу в блюдах."
+        ],
+        "warning": "Не предлагайте твёрдые сырые куски.",
+        "points": [],
+        "panel": 1,
+        "referenceServingForms": [
+          "маленькие приготовленные кусочки",
+          "мелко натёртый сырой кочан",
+          "семена как приправа"
+        ],
+        "selectedImageForms": [
+          "маленькие приготовленные кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Текстовые альтернативы не заменяют выбранную форму кочана на фотографии."
+        ],
+        "sizeBasis": "Крупная удобная для захвата форма, небольшие кусочки либо тонкие ломтики. Числовых размеров источник не задаёт.",
+        "sourceAgeHeading": "9 months old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/fennel/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "id": "12-months",
+        "minMonths": 12,
+        "maxMonths": null,
+        "label": "12 мес.+",
+        "title": "Тонкие мягкие ломтики",
+        "summary": "Нарежьте приготовленный до мягкости кочан тонкими ломтиками для откусывания.",
+        "details": [
+          "Можно продолжать подавать крупные мягкие дольки. Следите, чтобы ребёнок справлялся с откусыванием и пережёвыванием."
+        ],
+        "warning": "Приготовьте плотные ломтики до мягкости.",
+        "points": [],
+        "panel": 2,
+        "referenceServingForms": [
+          "тонкие приготовленные мягкие ломтики",
+          "крупные приготовленные мягкие дольки"
+        ],
+        "selectedImageForms": [
+          "тонкие приготовленные мягкие ломтики"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Текстовые альтернативы не заменяют выбранную форму кочана на фотографии."
+        ],
+        "sizeBasis": "Крупная удобная для захвата форма, небольшие кусочки либо тонкие ломтики. Числовых размеров источник не задаёт.",
+        "sourceAgeHeading": "12 months old +:",
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/fennel/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      }
+    ],
+    "image": "assets/serving/p43-serving-v1.png",
+    "imagePanels": 3,
+    "imageColumns": 3,
+    "imageRows": 1,
+    "editorialIssues": [],
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/fennel/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/e902041f-e571-44e2-bdb1-55c1cb32e514/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "6+ крупные приготовленные ломтики, 9+ маленькие приготовленные кусочки, 12+ тонкие сырые ломтики. Для последнего этапа выбран отдельно разрешённый текстом приготовленный вариант."
+    },
+    "blockedVariants": [
+      {
+        "stageId": "12-months",
+        "status": "blocked-source-conflict",
+        "variant": "Длинные плоские сырые ломтики; ближе к двум годам сырые палочки при выполнении инструкций и уверенных навыках.",
+        "reason": "Твёрдые сырые формы требуют профильной проверки с общим ограничением NHS/CDC; для карточки выбраны мягкие приготовленные формы из того же возрастного текста."
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p43-v1-fennel.txt",
+      "content/serving/prompts/p43-v2-small-pieces.txt"
+    ],
+    "review": {
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Приготовленный кочан, мелко натёртый сырой вариант 9+, зелень/семена как добавки; не чай, экстракты или лечение.",
+      "report": "content/serving/reviews/2026-12-09-fennel.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "HTTP20s; complete false->true; naturalWidth0->1774; unchanged x39 y350.0859375 width112 height168",
+        "failedImage": "HTTP404 with readable fallback in unchanged112x168 frame",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "8e1208303e54058d19991d297b449a3a63ec264424ee5facba6f2a7f5d30fd1f",
+      "imageNotes": [
+        "Все три кадра просмотрены. Первая версия отклонена: кусочки 9+ слишком крупные и многослойные. В финале пять маленьких плоских фрагментов, приблизительно 1–1,5 ширины соседнего указательного пальца; это описание картинки, не назначенный размер.",
+        "6+ две крупные дольки; 12+ три заметно более тонких изогнутых ломтика. Кремово-белый натуральный цвет, одинаковая рука с пятью пальцами, фон и свет сохранены.",
+        "Фото не доказывает мягкость или фактический размер; они проверяются при подготовке еды."
+      ],
+      "textHash": "d0f8b45364a353f27fc75e441cec4b40f2a3c79f4e4f66f82f61e3e637772c2b"
+    }
+  },
   "p47": {
     "productId": "p47",
     "productName": "Оливки",
