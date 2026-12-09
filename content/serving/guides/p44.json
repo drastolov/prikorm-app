@@ -1,0 +1,212 @@
+{
+  "productId": "p44",
+  "productName": "Артишок",
+  "version": 1,
+  "source": {
+    "url": "https://solidstarts.com/foods/artichoke/",
+    "checked": "2026-12-09"
+  },
+  "status": "ready-for-app",
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
+  "image": "assets/serving/p44-serving-v1.png",
+  "stages": [
+    {
+      "minMonths": 6,
+      "title": "Мягкая сердцевина со стеблем",
+      "summary": "Сварите крупную сердцевину до полной мягкости. Удалите пушок и все лепестки; стебель оставьте ручкой. Предложите целиком или половинкой.",
+      "details": [
+        "Другой вариант — размятая или мелко нарезанная приготовленная либо консервированная сердцевина с авокадо или йогуртом."
+      ],
+      "warning": "Пушок и жёсткие части должны быть удалены.",
+      "referenceServingForms": [
+        "крупная мягкая сердцевина со стеблем целиком или половинкой без всех лепестков и пушка",
+        "размятая или мелко нарезанная сердцевина в мягкой еде"
+      ],
+      "selectedImageForms": [
+        "крупная мягкая сердцевина со стеблем целиком или половинкой без всех лепестков и пушка"
+      ],
+      "omittedImageFormsWithReasons": [
+        "размятая или мелко нарезанная сердцевина в мягкой еде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупная сердцевина и стебель-ручка; числового размера нет.",
+      "id": "6-months",
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "points": [],
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/artichoke/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "minMonths": 9,
+      "title": "Небольшие кусочки",
+      "summary": "При захвате двумя пальцами предложите небольшие кусочки или тонкие ломтики приготовленной мягкой сердцевины без пушка и всех лепестков.",
+      "details": [
+        "Можно продолжать крупную сердцевину со стеблем или размятый артишок."
+      ],
+      "warning": "Уберите и наружные, и мягкие внутренние лепестки.",
+      "referenceServingForms": [
+        "небольшие кусочки или тонкие ломтики мягкой сердцевины без всех лепестков и пушка",
+        "крупная сердцевина со стеблем",
+        "размятая сердцевина"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки или тонкие ломтики мягкой сердцевины без всех лепестков и пушка"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупная сердцевина со стеблем — текстовая альтернатива.",
+        "размятая сердцевина — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшая нарезка по навыку пинцетного захвата, без выдуманных сантиметров.",
+      "id": "9-months",
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "points": [],
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/artichoke/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "minMonths": 12,
+      "title": "Четвертинки с мягкими лепестками",
+      "summary": "Полностью приготовленную мягкую сердцевину разделите на четвертинки или небольшие кусочки. Пушок и жёсткие наружные лепестки удалите; мягкие внутренние можно оставить.",
+      "details": [
+        "Предложите руками или вилкой; при необходимости заранее наколите кусочек. Добавляйте нарезанный артишок в семейные блюда."
+      ],
+      "warning": "Оставляйте только мягкие внутренние лепестки.",
+      "referenceServingForms": [
+        "четвертинки или небольшие кусочки сердцевины с мягкими внутренними лепестками",
+        "нарезанный артишок в семейных блюдах"
+      ],
+      "selectedImageForms": [
+        "четвертинки или небольшие кусочки сердцевины с мягкими внутренними лепестками"
+      ],
+      "omittedImageFormsWithReasons": [
+        "нарезанный артишок в семейных блюдах — текстовая альтернатива."
+      ],
+      "sizeBasis": "Четвертинки или небольшая нарезка, точные размеры не заданы.",
+      "id": "12-months",
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "points": [],
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/artichoke/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "minMonths": 24,
+      "title": "Сердцевина для откусывания",
+      "summary": "Предлагайте приготовленную мягкую сердцевину целиком, ломтиками или небольшими кусочками. Удалите пушок и жёсткие наружные части.",
+      "details": [
+        "Если ребёнок выполняет инструкции, покажите, как соскоблить нижними зубами мягкую мякоть у основания лепестка, а сам лист выбросить на отдельную тарелку."
+      ],
+      "warning": "Лепесток целиком не едят.",
+      "referenceServingForms": [
+        "целая приготовленная сердцевина без пушка и жёстких наружных частей",
+        "ломтики или небольшие кусочки сердцевины",
+        "мякоть основания лепестка с выбрасыванием листа при выполнении инструкций"
+      ],
+      "selectedImageForms": [
+        "целая приготовленная сердцевина без пушка и жёстких наружных частей"
+      ],
+      "omittedImageFormsWithReasons": [
+        "ломтики или небольшие кусочки сердцевины — текстовая альтернатива.",
+        "мякоть основания лепестка с выбрасыванием листа при выполнении инструкций — текстовая альтернатива."
+      ],
+      "sizeBasis": "Целая сердцевина для откусывания; работа с лепестком зависит от навыка следовать инструкции.",
+      "id": "24-months",
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "points": [],
+      "sourceAgeHeading": "24 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/artichoke/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    }
+  ],
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/artichoke/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/7bd4965c-a2e5-478f-af15-6494777a3524/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена схема: большая сердцевина со стеблем 6+, кусочки 9+, кусочки с внутренними лепестками 12+, целый артишок Varies. Последняя подпись не является возрастом; этап 24+ взят из полного текста. Все лепестки в первых двух панелях удаляются по тексту."
+  },
+  "blockedVariants": [
+    {
+      "stage": "24-months",
+      "form": "целый жареный артишок",
+      "status": "blocked-pending-clinical-review",
+      "reason": "Требует отдельной оценки навыков жевания твёрдой хрустящей еды; не переносится на всех двухлетних детей.",
+      "evidence": [
+        "https://solidstarts.com/foods/artichoke/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "editorialIssues": [],
+  "promptFiles": [
+    "content/serving/prompts/p44-v1-four-stages.txt"
+  ],
+  "review": {
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Сердцевины с удалённым пушком, различие всех и только наружных лепестков, условия знакомства с лепестками в 24+.",
+    "report": "content/serving/reviews/2026-12-09-artichoke.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "Frame x39 y418.2109375 w112 h168; width0 before loading and1024 after, unchanged frame.",
+      "failedImage": "404 fallback visible, same geometry.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "802b6bedec6381a89b5bf4749a793c1015688b1fe15e21f4ba1868dd1e57202c",
+    "imageNotes": "Four panels inspected: cleaned large stemmed heart without petals/fuzz; small cooked heart pieces; quarters with tender inner petals and preloaded fork; whole cleaned cooked heart. Natural olive-cream, no spiky outer flower. 6+ base approx 2-3 adjacent finger widths and total length near adult finger length, qualitative comparison only, not a medical size threshold. Softness not verifiable from photo.",
+    "textHash": "4c7d398136a30250cec402e8d2f08bc467fb2aa9bb39016975c8ecab884d42bf"
+  },
+  "imageWidth": 1024,
+  "imageHeight": 1536,
+  "imagePanels": 4,
+  "imageColumns": 2,
+  "imageRows": 2
+}

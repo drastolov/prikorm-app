@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-09T17:29:13.812Z",
+  "checkedAt": "2026-12-09T17:48:59.014Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
-    "guides": 168,
-    "images": 81,
-    "runtimeGuides": 151,
-    "runtimeImages": 75,
+    "guides": 170,
+    "images": 83,
+    "runtimeGuides": 153,
+    "runtimeImages": 77,
     "reviewedForPreview": 8,
-    "readyForApp": 32,
-    "missingGuides": 21,
+    "readyForApp": 37,
+    "missingGuides": 19,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 49,
-    "readerCopyFindings": 71
+    "readerCopyProducts": 48,
+    "readerCopyFindings": 69
   },
   "products": [
     {
@@ -429,13 +429,13 @@
     {
       "id": "p28",
       "name": "Лук-порей",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "18 мес.+"
       ],
-      "image": "assets/serving/p28-serving-v2.png",
+      "image": "assets/serving/p28-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -444,13 +444,13 @@
     {
       "id": "p29",
       "name": "Чеснок",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p29-serving-v2.png",
+      "image": "assets/serving/p29-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -533,19 +533,16 @@
     {
       "id": "p36",
       "name": "Грибы (шампиньоны)",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "18 мес.+"
       ],
-      "image": "assets/serving/p36-serving-v2.png",
+      "image": "assets/serving/p36-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "6-months.details.0",
-        "18-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -641,8 +638,17 @@
     {
       "id": "p44",
       "name": "Артишок",
-      "status": "missing-guide",
-      "runtime": false,
+      "status": "ready-for-app",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+",
+        "24 мес.+"
+      ],
+      "image": "assets/serving/p44-serving-v1.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -2062,8 +2068,16 @@
     {
       "id": "p137",
       "name": "Темпе",
-      "status": "missing-guide",
-      "runtime": false,
+      "status": "ready-for-app",
+      "ages": [
+        "6–9 мес.",
+        "9–12 мес.",
+        "12–24 мес."
+      ],
+      "image": "assets/serving/p137-serving-v1.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
