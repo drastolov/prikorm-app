@@ -1,0 +1,6 @@
+Mode: built-in imagegen, precise-object-edit. Target: assets/serving/p7-serving-v3.png.
+Keep the three equal panels, all hands, ivory background, soft light, camera and the entire rightmost panel unchanged.
+Panel 1: a cooked peeled red bell pepper HALF, two broad lobes still connected, flattened gently with soft fleshy wrinkles, completely empty inside: no seeds, white pith, stem or skin. The half remains about the length of the adjacent adult index finger, broad enough to be visibly half a pepper, not one narrow strip.
+Panel 2: replace three oversized pieces with five small flat irregular cooked peeled red pepper pieces, each about half the width of the adjacent adult thumb, clearly smaller than the original. Natural red-orange flesh, soft wrinkled surfaces, not cubes, no seeds or skin.
+No text, labels, measurements or decorations. Hands stay identical in size and position with five relaxed fingers.
+Reason: show an identifiable half in 6+ and smaller flat pieces in 9+. Serving reference diagram dbc0f05c was actually viewed; 18+ uses a cooked text-supported alternative to the blocked raw half.

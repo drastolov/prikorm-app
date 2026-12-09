@@ -1,8 +1,8 @@
 {
   "productId": "p8",
   "productName": "Баклажан",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "baklazan.png",
@@ -16,89 +16,167 @@
       81
     ],
     "url": "https://solidstarts.com/foods/eggplant/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Длинные мягкие дольки",
+      "summary": "Приготовьте баклажан до мягкости. Предложите длинные дольки или крупные плоские круглые ломтики для захвата ладонью.",
+      "details": [
+        "Кожица удерживает мякоть вместе. Снимите её, если ребёнку трудно с ней справиться. Мелкие семена удалять не нужно.",
+        "Размятый баклажан можно зачерпывать руками или предложить на заранее наполненной ложке."
+      ],
+      "warning": "Сырой и недоготовленный плотный баклажан не подходит.",
+      "referenceServingForms": [
+        "длинные приготовленные мягкие дольки",
+        "крупные приготовленные плоские круглые ломтики",
+        "размятый приготовленный баклажан"
+      ],
+      "selectedImageForms": [
+        "длинные приготовленные мягкие дольки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Ломтики и размятая мякоть описаны в тексте; кадр соответствует длинной дольке из схемы."
+      ],
+      "sizeBasis": "Длинная долька для ладони; точных сантиметров нет.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Мягкие дольки",
-      "summary": "Приготовьте баклажан до мягкости и предложите длинными дольками или крупными плоскими ломтиками.",
-      "details": [
-        "Длинные мягкие дольки или большие плоские круглые ломтики приготовленного баклажана подходят для удерживания рукой. Кожица помогает сохранить форму, но её можно снять, если ребёнку трудно с ней справиться.",
-        "Мелкие семена обычно не нужно убирать. Альтернатива — размятый баклажан, например баба-гануш, который можно зачерпывать руками или есть с заранее наполненной ложки."
-      ],
       "points": [],
-      "warning": "Мякоть должна быть мягкой; кожицу при необходимости снимите.",
-      "imageSpec": "Two long soft cooked eggplant wedges, dark purple skin on one outer edge, cream cooked flesh, long enough for baby fist.",
-      "sourceParagraphs": [
-        76,
-        77
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/eggplant/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Мелкие кусочки для пальцев",
+      "summary": "Когда ребёнок берёт еду большим и указательным пальцами, нарежьте мягкий приготовленный баклажан небольшими кусочками.",
+      "details": [
+        "Подавайте отдельно, с пастой, в омлете, запеканке или другом мягком блюде. Крупные приготовленные дольки и ломтики остаются вариантом для откусывания.",
+        "Кожицу ребёнок может выплёвывать: без коренных зубов её трудно измельчать. При необходимости уберите её."
+      ],
+      "warning": "Каждый кусочек должен быть мягким, без плотной середины.",
+      "referenceServingForms": [
+        "маленькие приготовленные мягкие кусочки",
+        "длинные приготовленные дольки",
+        "крупные приготовленные ломтики",
+        "кусочки в мягких блюдах"
+      ],
+      "selectedImageForms": [
+        "маленькие приготовленные мягкие кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Крупная форма показана в 6+; смешанные блюда сохранены в инструкции."
+      ],
+      "sizeBasis": "Мелкие части для пинцетного захвата; числового размера нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Небольшие мягкие кусочки",
-      "summary": "Нарежьте приготовленный баклажан на кусочки для захвата пальцами. Крупные мягкие дольки можно оставить.",
-      "details": [
-        "Мелкие кусочки мягкого приготовленного баклажана удобно поднимать большим и указательным пальцами. Их можно подавать отдельно, с пастой, в омлете, запеканке или других блюдах.",
-        "Крупные приготовленные дольки и ломтики остаются вариантом для тренировки откусывания. Кожицу ребёнок может выплёвывать: без коренных зубов её трудно измельчить, а выплёвывание тоже часть освоения еды."
-      ],
       "points": [],
-      "warning": "Не требуйте проглатывать кожицу; уберите её, если она мешает.",
-      "imageSpec": "Three soft cooked eggplant bite-size pieces about fingertip size, a little thin purple skin, no raw hard chunks.",
-      "sourceParagraphs": [
-        79,
-        78
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/eggplant/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Мягкие кусочки на вилке",
+      "summary": "Предлагайте приготовленный баклажан небольшими мягкими кусочками или длинными дольками. Дайте вилку для самостоятельной еды.",
+      "details": [
+        "Можно подать приготовленную фаршированную половинку: начинку и мягкую мякоть ребёнок вычерпывает прибором или руками. Состав начинки и её текстура должны подходить ребёнку."
+      ],
+      "warning": "Проверьте мягкость мякоти; мешающую кожицу снимите.",
+      "referenceServingForms": [
+        "маленькие приготовленные кусочки на вилке",
+        "длинные приготовленные дольки",
+        "приготовленная фаршированная половинка"
+      ],
+      "selectedImageForms": [
+        "маленькие приготовленные кусочки на вилке"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Половинка-лодочка описана текстом: вместо произвольной начинки показаны кусочки и вилка из фактической схемы."
+      ],
+      "sizeBasis": "Небольшие мягкие части на приборе; точный размер не задан.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Кусочки и лодочка",
-      "summary": "Подойдут мягкие кусочки, длинные дольки или приготовленная половинка, из которой можно вычерпывать мякоть.",
-      "details": [
-        "Подавайте мягкий приготовленный баклажан небольшими кусочками, длинными дольками или в подходящем семейном блюде.",
-        "Можно предложить приготовленную фаршированную половинку-лодочку. Ребёнок сможет доставать начинку и мягкую мякоть из кожицы ложкой либо руками."
-      ],
       "points": [],
-      "warning": "Проверьте мягкость мякоти и подходящий состав начинки.",
-      "imageSpec": "One small cooked eggplant half boat, very soft scooped flesh visible, child spoon with sage handle beside it; no invented filling or ingredients.",
-      "sourceParagraphs": [
-        80,
-        81
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/eggplant/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p8-serving-v3.png",
+  "image": "assets/serving/p8-serving-v4.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Все три возраста; готовность мякоти, кожица, семена, мелкая нарезка и альтернативные формы.",
+    "report": "content/serving/reviews/2026-12-09-eggplant.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y357.671875 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "0bfad7d82e57162fa3c79413c13feada25f03cb04806dfea7856484249a6fa58",
     "imageNotes": [
-      "Видна приготовленная мякоть, кожица оставлена согласно допустимому варианту.",
-      "Показаны длинные дольки, небольшие кусочки и мягкая лодочка с ложкой; начинка не выдумана.",
-      "Три равные панели, одна и та же рука с пятью пальцами, без подписей; масштаб приблизительный."
+      "All three panels viewed. Long cooked wedges preserved; small moist cooked pieces with thin purple skin edges in middle and right, fork with one piece. Middle pieces narrower than neighboring adult thumb; no raw white firm cubes or filling. Hand scale, five fingers, ivory background unchanged. Physical softness not inferred."
     ],
-    "imageHash": "b542fb9ff367b7b1ca066a2d3c1fbea8cb91259a921b340868cba48fd599ad26",
-    "checked": "2026-12-06"
+    "textHash": "d967afea724247a4c6959e7f5ba938cafef94ac1e095e9a0079ab245e5a33163"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/eggplant/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/323fd589-1d2b-44dd-8fee-343c0f1068fc/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "6+: длинные приготовленные дольки с кожицей; 9+: небольшие кусочки; 12+: небольшие кусочки рядом с вилкой. Все три возраста и формы сопоставлены с текстом."
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p8-v4-small-pieces-fork.txt"
+  ]
 }

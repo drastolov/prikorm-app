@@ -1,8 +1,8 @@
 {
   "productId": "p6",
   "productName": "Кале",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "kale.png",
@@ -17,98 +17,181 @@
       63
     ],
     "url": "https://solidstarts.com/foods/kale/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Мелкая зелень в мягкой еде",
+      "summary": "Приготовьте листья до мягкости, мелко порубите и смешайте с овощным пюре или кашей. Предложите руками или на ложке.",
+      "details": [
+        "Можно вмешать кале в полоски омлета или мягкие мясные котлетки. Отдельные листочки могут прилипать к языку и нёбу; в мягкой смеси их легче перемещать во рту."
+      ],
+      "warning": "Жёсткие стебли удалите.",
+      "referenceServingForms": [
+        "приготовленная мелко рубленая зелень в мягкой смеси",
+        "омлет с кале",
+        "мягкие мясные котлетки с кале"
+      ],
+      "selectedImageForms": [
+        "приготовленная мелко рубленая зелень в мягкой смеси"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Омлет и котлетки оставлены текстовыми альтернативами: состав основы требует отдельного рецепта."
+      ],
+      "sizeBasis": "Мелкая рубка; числового размера нет.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Мелко нарезанная зелень",
-      "summary": "Приготовленную кейл мелко порубите и вмешайте в пюре, кашу или другую мягкую пищу.",
-      "details": [
-        "Хорошо приготовленные листья нарежьте мелко или тонкой шинковкой. Смешайте с овощным пюре, кашей или другой едой, которую удобно зачерпывать. Отдельные части могут прилипать к языку и слизистой рта.",
-        "Добавление зелени в мягкую смесь, полоски омлета или мясную котлетку помогает уменьшить кашель и рвотный рефлекс от отдельных листочков.",
-        "Источник также рассматривает толстый сырой стебель как пищевой прорезыватель только для ребёнка без зубов. Этот вариант вынесен на редакционную проверку и не показан как рекомендация: сырая твёрдая еда требует отдельной оценки риска."
-      ],
       "points": [],
-      "warning": "Не подавайте жёсткий сырой стебель как универсальный способ для этого возраста.",
-      "imageSpec": "Small shallow ivory bowl with smooth vegetable mash containing very finely chopped cooked kale, sage child spoon; no raw stalk.",
-      "sourceParagraphs": [
-        57,
-        58,
-        59
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/kale/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Тонкие полоски листьев",
+      "summary": "Тонко нашинкуйте приготовленные листья и предложите брать пальцами. Мелко рубленую зелень можно продолжать добавлять в мягкие блюда.",
+      "details": [
+        "Тонкие сырые полоски требуют более уверенного жевания и перемещения еды во рту. Подбирайте текстуру по навыкам ребёнка."
+      ],
+      "warning": "Уберите плотные стебли; длинные жёсткие части не подходят.",
+      "referenceServingForms": [
+        "тонкие приготовленные полоски листьев",
+        "тонкая сырая шинковка",
+        "приготовленная зелень в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "тонкие приготовленные полоски листьев"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Сырая шинковка и смесь описаны как альтернативы; выбран приготовленный вариант с видимой формой полосок."
+      ],
+      "sizeBasis": "Тонкая шинковка; точная длина не задана.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Тонкая шинковка",
-      "summary": "Предложите тонкие полоски приготовленной кейл или продолжайте добавлять мелко порубленные листья в блюда.",
-      "details": [
-        "Источник допускает тонко нашинкованные приготовленные и сырые листья для захвата пальцами. Сырые листья сложнее пережёвывать и перемещать во рту, поэтому вводите такую текстуру по навыкам ребёнка.",
-        "Можно продолжать смешивать мелко нарезанную приготовленную зелень с другой пищей. В исходнике также упомянуты чипсы из кейл, но без описания мягкости и приготовления; этот вариант не включён в фото и оставлен для уточнения."
-      ],
       "points": [],
-      "warning": "Жёсткие стебли уберите; сухие ломкие чипсы не равны мягким листьям.",
-      "imageSpec": "Small loose pile of thin short ribbons of tender cooked kale, no crisp chips or thick raw stalk.",
-      "sourceParagraphs": [
-        60,
-        61
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/kale/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Рубленые листья и вилка",
+      "summary": "Предлагайте приготовленную кале рубленой или нашинкованной. Дайте вилку; при необходимости заранее наберите на неё немного еды.",
+      "details": [
+        "По навыкам подходят и более крупные листовые части либо сырая зелень. Коренные зубы помогают справляться с волокнистой текстурой; ребёнок ещё может выплёвывать часть листьев."
+      ],
+      "warning": "Жёсткие стебли удалите.",
+      "referenceServingForms": [
+        "приготовленная рубленая зелень на приборе",
+        "приготовленная шинковка",
+        "крупные приготовленные листовые части",
+        "сырая рубленая зелень"
+      ],
+      "selectedImageForms": [
+        "приготовленная рубленая зелень на приборе"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Другие формы перечислены в тексте; кадр показывает самостоятельную еду прибором."
+      ],
+      "sizeBasis": "Рубленые листья; числового размера нет.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Зелень в удобной форме",
-      "summary": "Предлагайте приготовленные листья нарезанными и помогайте пользоваться прибором.",
-      "details": [
-        "Источник допускает приготовленную или сырую кейл — рубленую, нашинкованную или более крупными листовыми частями. Выбирайте форму по навыкам жевания; выплёвывание по-прежнему возможно.",
-        "С появлением коренных зубов ребёнку легче справляться со сложной текстурой. Для самостоятельной еды заранее наберите зелень на подходящий прибор и положите его рядом."
-      ],
       "points": [],
-      "warning": "Откусывание и жевание важнее возрастной отметки.",
-      "imageSpec": "Small mound of cooked chopped kale with a sage-handled child fork carrying a little cooked kale.",
-      "sourceParagraphs": [
-        62,
-        63
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/kale/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p6-serving-v3.png",
+  "image": "assets/serving/p6-serving-v4.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [
-    {
-      "paragraph": 59,
-      "sourceMeaning": "thick raw kale stem as teether for toothless baby",
-      "appChoice": "withhold teether recommendation and image pending review",
-      "basis": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
-    }
-  ],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Все три возраста; приготовленная зелень, мягкие смеси и нарезка. Сырой стебель исключён из разрешающих рекомендаций.",
+    "report": "content/serving/reviews/2026-12-09-kale.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y357.671875 width112 height168",
+      "failedImage": "HTTP404; readable fallback in112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "2d21fb03913f25c8a70d5c87535dfea53de503213cff61541a5a5f0217c67490",
     "imageNotes": [
-      "Показаны мягкая смесь, приготовленная шинковка и зелень на приборе.",
-      "Сырой жёсткий стебель и сухие чипсы не изображены.",
-      "Три равные панели, одна и та же рука с пятью пальцами, без подписей; масштаб приблизительный."
+      "All three panels viewed: pale mash with fine kale flecks and loaded spoon; cooked narrow leaf ribbons; cooked minced kale and fork. No stems or chips. Adult hand framing matches reference. Leaf ribbons narrower than adjacent fingers. Approximate scale only; physical softness not inferred."
     ],
-    "imageHash": "3c4cc4c6740a9c0812d43d4422b097522f15007f24e69f557efd63ffe99a1832",
-    "checked": "2026-12-06"
+    "textHash": "b8b14fbda41e3d849188c1e31253ee737d53bb4f1e3166dff23d0bc7ec93e4be"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/kale/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/77f5c0b8-8872-4495-bd9f-4808fa65ed4e/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "6+: рубленая приготовленная зелень и сырой листовой стебель; 9+: тонкая сырая/приготовленная шинковка; 12+: сырые рубленые листья. Для собственных кадров выбраны приготовленные варианты, разрешённые полным текстом."
+  },
+  "blockedVariants": [
+    {
+      "stage": "6-months",
+      "form": "сырой толстый стебель для ребёнка без зубов",
+      "status": "blocked-source-conflict",
+      "reason": "Твёрдый сырой стебель сопоставлен с общими ограничениями CDC; до профильного разрешения не предлагается.",
+      "evidence": [
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    },
+    {
+      "stage": "9-months",
+      "form": "чипсы из кале",
+      "status": "pending-texture-review",
+      "reason": "Страница уточняет: легко рассыпаются от минимального давления, крупные части удобнее для самостоятельной еды. Не подтверждена конкретная рецептура; жёсткие сухие снеки исключены."
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p6-v4-visible-mash.txt"
+  ]
 }
