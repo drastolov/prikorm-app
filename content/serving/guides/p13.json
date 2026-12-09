@@ -1,8 +1,8 @@
 {
   "productId": "p13",
   "productName": "Тыква",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "tykva.png",
@@ -16,70 +16,110 @@
       133
     ],
     "url": "https://solidstarts.com/foods/pumpkin/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Мягкая долька или пюре",
+      "summary": "Удалите все семена. Хорошо приготовьте тыкву и предложите крупной мягкой долькой-полумесяцем или разомните.",
+      "details": [
+        "Кожуру можно снять. Мякоть должна легко разминаться пальцами. Пюре удобно брать руками или с заранее наполненной ложки.",
+        "Если отломился большой кусок и ребёнок свободно дышит, сохраняйте спокойствие. Покажите, как выплюнуть еду, высунув язык."
+      ],
+      "warning": "Проверьте мягкость мякоти и отсутствие семян.",
+      "referenceServingForms": [
+        "крупная мягкая приготовленная долька-полумесяц",
+        "пюре руками или с наполненной ложки"
+      ],
+      "selectedImageForms": [
+        "крупная мягкая приготовленная долька-полумесяц"
+      ],
+      "omittedImageFormsWithReasons": [
+        "пюре руками или с наполненной ложки — описано текстом."
+      ],
+      "sizeBasis": "Крупная долька для захвата ладонью; точные сантиметры не заданы.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Мягкая долька или пюре",
-      "summary": "Хорошо приготовленную тыкву можно размять или подать крупной долькой-полумесяцем.",
-      "details": [
-        "Разомните полностью приготовленную тыкву и предложите зачерпывать её руками либо с заранее наполненной ложки. Ещё один вариант — крупная долька в форме полумесяца, хорошо размягчённая приготовлением.",
-        "Источник допускает кожуру или её удаление, отмечая, что обычно ребёнок ещё не может прокусить её. На фото показана очищенная долька.",
-        "Если отломился слишком большой кусок и ребёнок свободно дышит, сохраняйте спокойствие и дайте возможность переместить его вперёд. Можно показать выплёвывание, высунув язык. Рвотный рефлекс помогает перемещать пищу, но не гарантирует защиту от удушья."
-      ],
       "points": [],
-      "warning": "Проверьте мягкость мякоти; кожуру при необходимости удалите.",
-      "imageSpec": "One large crescent-shaped soft cooked orange pumpkin wedge, rind removed, broad enough to grasp, about adult finger length.",
-      "sourceParagraphs": [
-        128,
-        129
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pumpkin/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие мягкие кусочки",
+      "summary": "При захвате большим и указательным пальцами предложите небольшие кусочки мягкой приготовленной тыквы без кожуры.",
+      "details": [
+        "Крупные мягкие дольки без кожуры тоже подходят. Пюре можно предложить отдельно или добавить в кашу, пасту, рагу либо йогурт."
+      ],
+      "warning": "Удалите кожуру и все семена.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки без кожуры",
+        "крупные мягкие дольки без кожуры",
+        "пюре отдельно или в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие приготовленные кусочки без кожуры"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные мягкие дольки без кожуры — описано текстом.",
+        "пюре отдельно или в мягком блюде — описано текстом."
+      ],
+      "sizeBasis": "Небольшие кусочки на один укус для пинцетного захвата; точных чисел нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие кусочки",
-      "summary": "При пинцетном захвате подойдут небольшие мягкие кусочки тыквы без кожуры.",
-      "details": [
-        "Если ребёнок умеет поднимать еду большим и указательным пальцами, предложите тыкву небольшими кусочками на один укус. Крупные мягкие части без кожуры тоже можно оставить.",
-        "Пюре остаётся вариантом само по себе или в составе пасты, рагу, йогурта и тёплой каши."
-      ],
       "points": [],
-      "warning": "Кожуру удалите; маленькие кусочки должны легко разминаться.",
-      "imageSpec": "Three small soft cooked orange pumpkin pieces, no rind or seeds, fingertip size.",
-      "sourceParagraphs": [
-        130,
-        131
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pumpkin/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Пробуем вилку",
+      "summary": "Продолжайте мягкие приготовленные кусочки и крупные дольки. Небольшой кусочек можно заранее наколоть на вилку.",
+      "details": [
+        "Подавайте тыкву отдельно или в семейных блюдах. Дайте ребёнку самому взять подготовленную вилку."
+      ],
+      "warning": "Проверьте мягкость и удалите все семена.",
+      "referenceServingForms": [
+        "небольшие мягкие приготовленные кусочки на вилке",
+        "крупные мягкие приготовленные дольки",
+        "тыква в семейных блюдах"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие приготовленные кусочки на вилке"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные мягкие приготовленные дольки — описано текстом.",
+        "тыква в семейных блюдах — описано текстом."
+      ],
+      "sizeBasis": "Небольшие мягкие части; сантиметры не заданы.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Пробуем вилку",
-      "summary": "Предлагайте приготовленную тыкву небольшими кусочками или крупными мягкими дольками.",
-      "details": [
-        "Мягкая хорошо приготовленная тыква подходит отдельно и в семейных блюдах: небольшими кусочками либо более крупными частями для откусывания.",
-        "Для освоения вилки заранее наколите маленький мягкий кусочек и дайте ребёнку взять прибор самому."
-      ],
       "points": [],
-      "warning": "Для вилки выбирайте мягкие кусочки, которые не приходится проталкивать силой.",
-      "imageSpec": "Small cooked pumpkin pieces, one on sage child fork and two alongside; no rind.",
-      "sourceParagraphs": [
-        132,
-        133
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pumpkin/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
   "image": "assets/serving/p13-serving-v2.png",
@@ -87,18 +127,53 @@
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Крупная приготовленная долька-полумесяц без кожуры, небольшие мягкие кусочки, вилка.",
-      "Нет семян и жёсткой корки."
-    ],
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Тыква, 6/9/12+. Сохранено ранее созданное изображение после повторной проверки формы и масштаба.",
+    "report": "content/serving/reviews/2026-12-09-pumpkin.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "HTTP20s complete false->true width0->1774; unchanged x39 y357.671875 width112 height168",
+      "failedImage": "HTTP404; readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
     "imageHash": "503d48e7d9a97e5e1fbe708289922b1d0ca6b303e1acfaedaaab27a541486682",
-    "checked": "2026-12-06"
+    "imageNotes": [
+      "Повторно просмотрены три панели существующего v2: крупный очищенный полумесяц, три небольшие приготовленные части, кусочки и вилка. Оранжевый цвет мякоти, нет семян и корки. Относительный масштаб согласуется с выбранными формами; физическая мягкость фотографией не проверяется."
+    ],
+    "textHash": "8850f7b8954ea484fa37d1ccdfb0c5a7de99219c4a32f0c62ac95e46b6fdeb1e"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/pumpkin/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/656b9e53-e645-4395-baff-6802486c425f/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактическая схема: 6+ крупный полумесяц и пюре, 9+ небольшие приготовленные кусочки, 12+ кусочки и вилка. Все три панели просмотрены."
+  },
+  "blockedVariants": [],
+  "promptFiles": []
 }
