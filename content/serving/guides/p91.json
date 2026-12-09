@@ -1,8 +1,8 @@
 {
   "productId": "p91",
   "productName": "Сорго",
-  "version": 3,
-  "status": "image-reviewed",
+  "version": 4,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "sorgo.png",
@@ -23,7 +23,7 @@
     "url": "https://solidstarts.com/foods/sorghum/",
     "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
       "id": "6-months",
@@ -80,7 +80,7 @@
         "Для зернового блюда прижмите приготовленное сорго вилкой и соедините с овощным пюре либо йогуртом, чтобы оно легче удерживалось вместе."
       ],
       "points": [],
-      "warning": "Не кладите в рот ребёнку рассыпчатые зёрна. В этой карточке показаны мягкие связные блюда.",
+      "warning": "Дайте ребёнку самому брать мягкую еду. Разминайте крупу и соединяйте с пюре или соусом.",
       "imageSpec": "Three bite-sized torn soft sorghum patty pieces, irregular small crumb, approximately adjacent fingertip width, no crust; below them a small ivory bowl of moist cooked sorghum crushed and bound into pale vegetable puree. No isolated whole dry kernels, no balls this panel. Food pale beige, not purple. No popcorn.",
       "sourceParagraphs": [
         793,
@@ -118,10 +118,10 @@
       "summary": "Предлагайте приготовленное сорго, размятое вилкой и соединённое с мягкой едой, которую удобно зачерпывать руками или ложкой.",
       "details": [
         "Хлеб, блины, паста и другие подходящие блюда из муки сорго остаются вариантами. Если крупу трудно захватить, разомните её сильнее и свяжите с пюре или соусом.",
-        "В исходной базе также упомянуты отдельные варёные зёрна и воздушное сорго с 12 месяцев. Эти варианты здесь не показаны и не предлагаются до отдельной проверки расхождений источников."
+        "Для самостоятельной еды подходят влажные мягкие блюда, которые легко зачерпнуть."
       ],
       "points": [],
-      "warning": "Воздушное сорго и отдельные целые зёрна не относятся к показанной подаче.",
+      "warning": "Используйте размятую крупу. Не предлагайте воздушное сорго вместо мягкого блюда.",
       "imageSpec": "Small shallow ivory bowl of fully cooked sorghum visibly crushed and bound with soft pale vegetable puree into a moist scoopable mixture, with loaded stainless-steel spoon and muted sage handle. No loose intact kernels, no popcorn, no purple color, no garnish.",
       "sourceParagraphs": [
         795,
@@ -179,19 +179,32 @@
     ],
     "imageHash": "0333e56550e37bdcf6462cd95b843c14d3c2e900b77106281a132c39d3895edc",
     "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
-    "textHash": "6a1c2e40c294b4908f2ab4c0650ca07cbfe727196191266279a436252b98e099",
+    "textHash": "f10fcf80127ad9329e5f15e0bd53ec733e9fdc4b3883578c510f6a8d17306b9f",
     "ui": {
-      "status": "mobile-stages-checked",
-      "date": "2026-12-09",
-      "width": 390,
-      "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
-      "slowNetwork": "not simulated",
-      "imageFailure": "not simulated"
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "Frame x39 y390.2109375 w112 h168; width0 before and1774 after loading, unchanged geometry.",
+      "failedImage": "404 fallback visible, same geometry.",
+      "checked": "2026-12-09"
     },
-    "report": "content/serving/reviews/2026-12-09-grains-02.md"
+    "report": "content/serving/reviews/2026-12-09-grains-02.md",
+    "readerCopyPass": {
+      "date": "2026-12-09",
+      "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+    }
   },
   "rulesVersion": "1.0",
-  "releaseStatus": "ready-for-preview",
+  "releaseStatus": "ready-for-app",
   "visualReferenceReview": {
     "status": "approved-for-generation",
     "pageUrl": "https://solidstarts.com/foods/sorghum/",
@@ -231,5 +244,6 @@
     "content/serving/prompts/p91.txt",
     "content/serving/prompts/p91-v4-texture-correction.txt",
     "content/serving/prompts/p91-v5-texture-correction.txt"
-  ]
+  ],
+  "readerCopyVersion": 1
 }

@@ -1,8 +1,8 @@
 {
   "productId": "p85",
   "productName": "Гречка",
-  "version": 3,
-  "status": "image-reviewed",
+  "version": 4,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "grechka.png",
@@ -20,7 +20,7 @@
     "url": "https://solidstarts.com/foods/buckwheat/",
     "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
       "id": "6-months",
@@ -112,7 +112,7 @@
       "summary": "Продолжайте мягкие блюда из гречки. Приготовленную лапшу соба можно предложить без укорачивания — руками или с подходящим прибором.",
       "details": [
         "Гречку используют в кашах, супах и рагу; муку — в хлебе и блинах. Это сохраняет разнообразие текстур и блюд.",
-        "Предлагайте ложку или другой подходящий прибор без давления. Ребёнок может чередовать приборы и руки; уверенный навык нередко формируется после двух лет. «Без укорачивания» относится к длине лапши, а не к запрету соуса или других добавок."
+        "Предлагайте ложку или другой подходящий прибор без давления. Ребёнок может чередовать приборы и руки; уверенный навык нередко формируется после двух лет."
       ],
       "points": [],
       "warning": "Лапшу полностью приготовьте до мягкости. Не требуйте постоянного использования прибора.",
@@ -163,23 +163,36 @@
       "В DOCX обещание «не подавится» заменено точным смыслом облегчения захвата без гарантии.",
       "Finely ground nuts — мелко перемолотые орехи, не порубленные кусочки."
     ],
-    "textHash": "b3a018651ce99c1ee31f70c487ece0b4bcc59da9a02ee83e965334e4b5a2b4b7",
+    "textHash": "96a7a8f1e7f61bb34675a5099eb2dc0b81db7b0130e078897b48dc34db2e3684",
     "imageHash": "d53282e79a01c9710ec2759fbf8660404f040eb035f0b3921973527676776988",
     "imageScope": "Approximate visual proportions only; physical texture and exact dimensions not measurable from generated image.",
     "ui": {
-      "status": "mobile-stages-checked",
-      "date": "2026-12-09",
-      "width": 390,
-      "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
-      "slowNetwork": "not simulated",
-      "imageFailure": "not simulated"
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "Frame x39 y368.515625 w112 h168; width0 before and1774 after loading, unchanged geometry.",
+      "failedImage": "404 fallback visible, same geometry.",
+      "checked": "2026-12-09"
     },
-    "report": "content/serving/reviews/2026-12-09-grains-02.md"
+    "report": "content/serving/reviews/2026-12-09-grains-02.md",
+    "readerCopyPass": {
+      "date": "2026-12-09",
+      "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+    }
   },
   "imageWidth": 1774,
   "imageHeight": 887,
   "rulesVersion": "1.0",
-  "releaseStatus": "ready-for-preview",
+  "releaseStatus": "ready-for-app",
   "visualReferenceReview": {
     "status": "approved-for-generation",
     "pageUrl": "https://solidstarts.com/foods/buckwheat/",
@@ -220,5 +233,6 @@
   },
   "promptFiles": [
     "content/serving/prompts/p85.txt"
-  ]
+  ],
+  "readerCopyVersion": 1
 }

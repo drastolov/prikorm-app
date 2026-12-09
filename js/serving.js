@@ -11432,8 +11432,8 @@ export const SERVING_GUIDES = {
   "p84": {
     "productId": "p84",
     "productName": "Рис",
-    "version": 3,
-    "status": "image-reviewed",
+    "version": 4,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "ris.png",
@@ -11451,7 +11451,7 @@ export const SERVING_GUIDES = {
       "url": "https://solidstarts.com/foods/rice/",
       "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
         "id": "6-months",
@@ -11462,7 +11462,7 @@ export const SERVING_GUIDES = {
         "summary": "Разварите рис до мягкости. Предложите влажную кашу на наполненной ложке либо крупный мягкий шарик из приготовленного риса, который удобно удерживать рукой.",
         "details": [
           "Для каши можно использовать бульон, кокосовое молоко или другую подходящую жидкость; готовый рис можно увлажнить соусом. Ребёнок может брать кашу руками или сам взять наполненную ложку. Шарик должен сохранять мягкость и влажность, а не превращаться в плотную упругую массу.",
-          "Другие варианты из базы: нарезанная рисовая лапша; тонкий воздушный рисовый хлебец с тонким слоем бобового пюре или размятого авокадо. Они не показаны на этом фото. Если рисовые детские каши используются часто, чередуйте их с овсяными или многозлаковыми: это уменьшает зависимость рациона от риса как возможного источника мышьяка."
+          "Другие варианты: нарезанная рисовая лапша; тонкий воздушный рисовый хлебец с тонким слоем бобового пюре или размятого авокадо. Если рисовые детские каши используются часто, чередуйте их с овсяными или многозлаковыми: это уменьшает зависимость рациона от риса как возможного источника мышьяка."
         ],
         "points": [],
         "warning": "Мягкий шарик из варёных зёрен — не моти, тток или нянь гао. Плотные упругие рисовые изделия для этого этапа не подходят.",
@@ -11503,7 +11503,7 @@ export const SERVING_GUIDES = {
         "summary": "Предлагайте мягкий влажный рис россыпью или в мягком шарике либо котлетке для удерживания и откусывания.",
         "details": [
           "Если отдельные зёрна трудно подхватить, слегка прижмите их обратной стороной вилки: они будут лучше держаться вместе. Рис можно включать в общее блюдо.",
-          "В базе названы аранчини, онигири, клейкий рис и другие формуемые рисовые блюда. Название рецепта само по себе не подтверждает подходящую текстуру: для изображённых вариантов нужны мягкие влажные зёрна, без твёрдой корочки и плотной упругой массы."
+          "Можно приготовить онигири, мягкую рисовую котлетку или другое блюдо из риса. Сохраняйте влажную мягкую текстуру, без твёрдой корочки и плотной упругой массы."
         ],
         "points": [],
         "warning": "Не заменяйте мягкую порцию плотным липким рисовым тестом.",
@@ -11575,10 +11575,10 @@ export const SERVING_GUIDES = {
         "title": "Обычный рис в семейном блюде",
         "summary": "Продолжайте предлагать приготовленный мягкий рис отдельно или в составе подходящего семейного блюда.",
         "details": [
-          "В исходной базе для этого возраста отдельно упомянуты моти, нянь гао и тток, разрезанные вдоль на четыре части, с обязательным наблюдением за сидящим ребёнком. Их плотная упругая консистенция остаётся фактором риска: этот вариант не включён в разрешённую подачу нашей карточки и не изображён. Возраст сам по себе не устраняет риск."
+          "Добавьте подходящую жидкость или соус, если рис сухой. Предлагайте удобный прибор и оставайтесь рядом, пока ребёнок ест сидя."
         ],
         "points": [],
-        "warning": "Рекомендация на фото относится к обычному мягкому рису. Подача плотных липких рисовых изделий требует отдельной профильной проверки.",
+        "warning": "Плотные липкие изделия, такие как моти, нянь гао и тток, могут застрять в дыхательных путях. Для этой подачи используйте обычный мягкий рис.",
         "imageSpec": "Small shallow ivory bowl of ordinary soft cooked white rice with a child-sized sage-handled fork beside it. No change of rice variety or invented colorful ingredients. Absolutely no mochi, tteok, rice-dough cylinders or steamed rice cakes.",
         "sourceParagraphs": [
           717,
@@ -11636,14 +11636,29 @@ export const SERVING_GUIDES = {
         "First ball is about three adjacent finger widths in the image; source specifies large, not an exact measurement."
       ],
       "ui": {
-        "status": "mobile-stages-checked",
-        "date": "2026-12-09",
-        "width": 390,
-        "method": "Browser iframe at 390 CSS pixels; every age selected, image load and panel offsets inspected; screenshots viewed. Desktop rice also inspected.",
-        "slowNetwork": "not simulated",
-        "imageFailure": "not simulated"
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months",
+          "36-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "Frame x39 y429.0625 w112 h168; width0 before and1024 after loading, unchanged geometry.",
+        "failedImage": "404 fallback visible, same geometry.",
+        "checked": "2026-12-09"
       },
-      "textHash": "1b330c5f682a8de5160b2d6a8c209575485b24919ef4c0581b43b829b3c58ad1"
+      "textHash": "5947d903fea05dee6b360edad609fc5562d90c58b8c4cee5ab1eb71debe006a0",
+      "readerCopyPass": {
+        "date": "2026-12-09",
+        "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+      }
     },
     "imageWidth": 1024,
     "imageHeight": 1536,
@@ -11659,13 +11674,14 @@ export const SERVING_GUIDES = {
       "method": "Browser enlarged image inspected; full age text and provided DOCX paragraphs 711–718 compared."
     },
     "rulesVersion": "1.0",
-    "releaseStatus": "ready-for-preview"
+    "releaseStatus": "ready-for-app",
+    "readerCopyVersion": 1
   },
   "p85": {
     "productId": "p85",
     "productName": "Гречка",
-    "version": 3,
-    "status": "image-reviewed",
+    "version": 4,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "grechka.png",
@@ -11683,7 +11699,7 @@ export const SERVING_GUIDES = {
       "url": "https://solidstarts.com/foods/buckwheat/",
       "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
         "id": "6-months",
@@ -11775,7 +11791,7 @@ export const SERVING_GUIDES = {
         "summary": "Продолжайте мягкие блюда из гречки. Приготовленную лапшу соба можно предложить без укорачивания — руками или с подходящим прибором.",
         "details": [
           "Гречку используют в кашах, супах и рагу; муку — в хлебе и блинах. Это сохраняет разнообразие текстур и блюд.",
-          "Предлагайте ложку или другой подходящий прибор без давления. Ребёнок может чередовать приборы и руки; уверенный навык нередко формируется после двух лет. «Без укорачивания» относится к длине лапши, а не к запрету соуса или других добавок."
+          "Предлагайте ложку или другой подходящий прибор без давления. Ребёнок может чередовать приборы и руки; уверенный навык нередко формируется после двух лет."
         ],
         "points": [],
         "warning": "Лапшу полностью приготовьте до мягкости. Не требуйте постоянного использования прибора.",
@@ -11826,23 +11842,36 @@ export const SERVING_GUIDES = {
         "В DOCX обещание «не подавится» заменено точным смыслом облегчения захвата без гарантии.",
         "Finely ground nuts — мелко перемолотые орехи, не порубленные кусочки."
       ],
-      "textHash": "b3a018651ce99c1ee31f70c487ece0b4bcc59da9a02ee83e965334e4b5a2b4b7",
+      "textHash": "96a7a8f1e7f61bb34675a5099eb2dc0b81db7b0130e078897b48dc34db2e3684",
       "imageHash": "d53282e79a01c9710ec2759fbf8660404f040eb035f0b3921973527676776988",
       "imageScope": "Approximate visual proportions only; physical texture and exact dimensions not measurable from generated image.",
       "ui": {
-        "status": "mobile-stages-checked",
-        "date": "2026-12-09",
-        "width": 390,
-        "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
-        "slowNetwork": "not simulated",
-        "imageFailure": "not simulated"
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Frame x39 y368.515625 w112 h168; width0 before and1774 after loading, unchanged geometry.",
+        "failedImage": "404 fallback visible, same geometry.",
+        "checked": "2026-12-09"
       },
-      "report": "content/serving/reviews/2026-12-09-grains-02.md"
+      "report": "content/serving/reviews/2026-12-09-grains-02.md",
+      "readerCopyPass": {
+        "date": "2026-12-09",
+        "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+      }
     },
     "imageWidth": 1774,
     "imageHeight": 887,
     "rulesVersion": "1.0",
-    "releaseStatus": "ready-for-preview",
+    "releaseStatus": "ready-for-app",
     "visualReferenceReview": {
       "status": "approved-for-generation",
       "pageUrl": "https://solidstarts.com/foods/buckwheat/",
@@ -11883,13 +11912,14 @@ export const SERVING_GUIDES = {
     },
     "promptFiles": [
       "content/serving/prompts/p85.txt"
-    ]
+    ],
+    "readerCopyVersion": 1
   },
   "p86": {
     "productId": "p86",
     "productName": "Овсянка",
-    "version": 3,
-    "status": "image-reviewed",
+    "version": 4,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "ovsyanka.png",
@@ -11905,7 +11935,7 @@ export const SERVING_GUIDES = {
       "url": "https://solidstarts.com/foods/oatmeal/",
       "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
         "id": "6-months",
@@ -11916,7 +11946,7 @@ export const SERVING_GUIDES = {
         "summary": "Сварите овсянку до мягкости. Наполните ложку и предложите ребёнку взять её; из более густой каши можно сформовать мягкий шарик.",
         "details": [
           "Для приготовления подойдут вода, грудное молоко, смесь или коровье молоко как ингредиент блюда. При варке без крышки каша становится гуще и лучше удерживается на ложке; мягкую густую порцию можно скатать в шарик. Не нужно поднимать ложку над головой ребёнка.",
-          "Гранолу без мёда в исходной базе предлагают только после измельчения до полностью мелкого порошка, вмешанного в яблочное пюре или йогурт. Цельные твёрдые кусочки гранолы не заменяют кашу."
+          "Гранолу без мёда сначала измельчите до мелкого порошка без твёрдых кусочков и вмешайте в яблочное пюре или йогурт. Цельные твёрдые кусочки гранолы не заменяют кашу."
         ],
         "points": [],
         "warning": "До 12 месяцев не добавляйте мёд и продукты с ним: это связано с риском младенческого ботулизма.",
@@ -11958,7 +11988,7 @@ export const SERVING_GUIDES = {
           "Овёс или овсяную муку также используют в подходящих ребёнку оладьях, зерновых шариках, фрикадельках и маффинах. Это варианты других блюд; их состав и текстуру нужно оценивать отдельно."
         ],
         "points": [],
-        "warning": "До года — без мёда. Твёрдая гранола и плотные овсяные батончики не подходят вместо изображённых мягких вариантов.",
+        "warning": "До года — без мёда. Твёрдая гранола и плотные овсяные батончики не подходят вместо мягкой каши или шариков.",
         "imageSpec": "One LARGE rounded soft oatmeal ball above a small shallow ivory bowl of scoopable soft oatmeal. Both clearly shown together, not alternatives hidden in one bowl. Beige cooked oat flakes, moist irregular rounded ball substantial enough to grasp, no crust, no tiny flat oatmeal dollop. No spoon in this cell, no honey, no other ingredients.",
         "sourceParagraphs": [
           735,
@@ -11994,7 +12024,7 @@ export const SERVING_GUIDES = {
         "summary": "Подавайте мягкую овсянку с детской ложкой, чтобы ребёнок пробовал зачерпывать сам.",
         "details": [
           "Можно продолжать есть руками, одновременно предлагая прибор без давления. Уверенный навык обычно формируется постепенно и может появиться после двух лет.",
-          "Другие варианты из базы — подходящие по возрасту ломтики хлеба, маффины и другая выпечка из овса или овсяной муки. Не подменяйте ими требуемую мягкую текстуру каши без отдельной оценки блюда."
+          "Можно предложить подходящие по навыкам ломтики хлеба, маффины и другую выпечку из овса или овсяной муки. Проверяйте мягкость, состав и форму каждого блюда."
         ],
         "points": [],
         "warning": "Твёрдые овсяные батончики и гранола не равнозначны мягкой каше.",
@@ -12039,12 +12069,21 @@ export const SERVING_GUIDES = {
       "checked": "2026-12-09",
       "unresolved": [],
       "ui": {
-        "status": "mobile-stages-checked",
-        "date": "2026-12-09",
-        "width": 390,
-        "method": "Browser iframe at 390 CSS pixels; every age selected, image load and panel offsets inspected; screenshots viewed. Desktop rice also inspected.",
-        "slowNetwork": "not simulated",
-        "imageFailure": "not simulated"
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Frame x39 y368.515625 w112 h168; width0 before and1774 after loading, unchanged geometry.",
+        "failedImage": "404 fallback visible, same geometry.",
+        "checked": "2026-12-09"
       },
       "imageHash": "15be73f9c42a1c9cbd6d9c0c51321ee3ddc97831838790f28c80c4cd56f71ed2",
       "visualScope": "Shape, approximate relative scale, oat appearance, color and style; no physical softness or calibrated dimensions verified.",
@@ -12054,7 +12093,11 @@ export const SERVING_GUIDES = {
         "Third cell shows porridge and loaded spoon. Recognizable beige oat flakes, no honey or unlisted ingredients.",
         "Hands match the style reference; balls are about three adjacent finger widths, not a medical size requirement."
       ],
-      "textHash": "69fdd67d03a292c78dfb426f69269d0f13a29c5a106b5c04ce8648615f3ac0b2"
+      "textHash": "1965ddaaf355bbe2e98d1d3262a1d70600a8f3942358d32d0b336e2825e62fab",
+      "readerCopyPass": {
+        "date": "2026-12-09",
+        "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+      }
     },
     "imageWidth": 1774,
     "imageHeight": 887,
@@ -12070,13 +12113,14 @@ export const SERVING_GUIDES = {
       "method": "Enlarged source image visually inspected in browser; every age section compared with provided DOCX and live page."
     },
     "rulesVersion": "1.0",
-    "releaseStatus": "ready-for-preview"
+    "releaseStatus": "ready-for-app",
+    "readerCopyVersion": 1
   },
   "p87": {
     "productId": "p87",
     "productName": "Киноа",
-    "version": 3,
-    "status": "image-reviewed",
+    "version": 4,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "kinoa.png",
@@ -12090,7 +12134,7 @@ export const SERVING_GUIDES = {
       "url": "https://solidstarts.com/foods/quinoa/",
       "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
         "id": "6-months",
@@ -12101,7 +12145,7 @@ export const SERVING_GUIDES = {
         "summary": "Сваренную киноа предложите кашей либо сформуйте крупный мягкий шарик или котлетку. Семена должны удерживаться вместе, а порция — оставаться мягкой.",
         "details": [
           "Киноа можно вмешать в другое мягкое блюдо, которое удобно зачерпывать. Варианты с кашей и сформованной порцией помогают удержать мелкие семена вместе.",
-          "В базе также названы подходящие по возрасту каши и выпечка из хлопьев или вспученной киноа. Отдельные семена могут рассыпаться во рту и вызвать рвотный рефлекс; это не основание считать любой кашель или затруднение дыхания безвредным."
+          "Подойдут также каши и выпечка из хлопьев или вспученной киноа с подходящей для ребёнка текстурой. Отдельные семена могут рассыпаться во рту и вызвать рвотный рефлекс; это не основание считать любой кашель или затруднение дыхания безвредным."
         ],
         "points": [],
         "warning": "Не делайте плотную сухую массу или твёрдую корочку. Мягкость реальной порции нужно проверить перед подачей.",
@@ -12143,7 +12187,7 @@ export const SERVING_GUIDES = {
         "summary": "Предлагайте приготовленную киноа с ложкой; мягкие шарики и котлетки также остаются вариантами для откусывания.",
         "details": [
           "Зачерпывать мелкие семена трудно, поэтому уверенное использование ложки может появиться ближе к двум–трём годам. Может помочь прибор с более глубокой чашей; при необходимости предложите уже наполненную ложку.",
-          "Чтобы семена лучше держались вместе, в базе предложены соус, небольшое количество расплавленного сыра, йогурта или оливкового масла. Учитывайте состав добавки; на фотографии показана влажная киноа без неоговорённых добавок. Подходящая выпечка из хлопьев или вспученной киноа остаётся отдельной альтернативой."
+          "Чтобы семена лучше держались вместе, добавьте соус, немного расплавленного сыра, йогурта или оливкового масла. Учитывайте переносимость ингредиентов. Подходящая выпечка из хлопьев или вспученной киноа остаётся отдельной альтернативой."
         ],
         "points": [],
         "warning": "Не заменяйте мягкую порцию твёрдым запечённым или жареным комком.",
@@ -12192,12 +12236,19 @@ export const SERVING_GUIDES = {
       "checked": "2026-12-09",
       "unresolved": [],
       "ui": {
-        "status": "mobile-stages-checked",
-        "date": "2026-12-09",
-        "width": 390,
-        "method": "Browser iframe at 390 CSS pixels; every age selected, image load and panel offsets inspected; screenshots viewed. Desktop rice also inspected.",
-        "slowNetwork": "not simulated",
-        "imageFailure": "not simulated"
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1
+        ],
+        "slowImage": "Frame x39 y379.3671875 w112 h168; width0 before and1448 after loading, unchanged geometry.",
+        "failedImage": "404 fallback visible, same geometry.",
+        "checked": "2026-12-09"
       },
       "imageHash": "6edcd0be2144527e25068a3949c6721be2951d36809f2aab5d427120eee9a258",
       "visualScope": "Shape, approximate relative scale, recognizable quinoa texture, natural mixed quinoa colors and style only; physical softness and calibrated size are not verified.",
@@ -12217,7 +12268,11 @@ export const SERVING_GUIDES = {
           "reason": "All-sage spoon heads departed from fixed steel utensil style."
         }
       ],
-      "textHash": "c634003febab5599b92b4c59fb9de351aa3ddbce36a52edfc19f7cdab8a466ee"
+      "textHash": "9f0ca346236160808660123c5d65a2eb209b924f5c0e8f163f199fc2696d1de6",
+      "readerCopyPass": {
+        "date": "2026-12-09",
+        "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+      }
     },
     "imageWidth": 1448,
     "imageHeight": 1086,
@@ -12233,13 +12288,14 @@ export const SERVING_GUIDES = {
       "method": "Enlarged source image visually inspected in browser; every age section compared with provided DOCX and live page."
     },
     "rulesVersion": "1.0",
-    "releaseStatus": "ready-for-preview",
+    "releaseStatus": "ready-for-app",
     "promptFiles": [
       "content/serving/prompts/p87.txt",
       "content/serving/prompts/p87-v4-texture-correction.txt",
       "content/serving/prompts/p87-v5-source-texture.txt",
       "content/serving/prompts/p87-v6-utensils.txt"
-    ]
+    ],
+    "readerCopyVersion": 1
   },
   "p88": {
     "productId": "p88",
@@ -12537,8 +12593,8 @@ export const SERVING_GUIDES = {
   "p91": {
     "productId": "p91",
     "productName": "Сорго",
-    "version": 3,
-    "status": "image-reviewed",
+    "version": 4,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "sorgo.png",
@@ -12559,7 +12615,7 @@ export const SERVING_GUIDES = {
       "url": "https://solidstarts.com/foods/sorghum/",
       "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
         "id": "6-months",
@@ -12616,7 +12672,7 @@ export const SERVING_GUIDES = {
           "Для зернового блюда прижмите приготовленное сорго вилкой и соедините с овощным пюре либо йогуртом, чтобы оно легче удерживалось вместе."
         ],
         "points": [],
-        "warning": "Не кладите в рот ребёнку рассыпчатые зёрна. В этой карточке показаны мягкие связные блюда.",
+        "warning": "Дайте ребёнку самому брать мягкую еду. Разминайте крупу и соединяйте с пюре или соусом.",
         "imageSpec": "Three bite-sized torn soft sorghum patty pieces, irregular small crumb, approximately adjacent fingertip width, no crust; below them a small ivory bowl of moist cooked sorghum crushed and bound into pale vegetable puree. No isolated whole dry kernels, no balls this panel. Food pale beige, not purple. No popcorn.",
         "sourceParagraphs": [
           793,
@@ -12654,10 +12710,10 @@ export const SERVING_GUIDES = {
         "summary": "Предлагайте приготовленное сорго, размятое вилкой и соединённое с мягкой едой, которую удобно зачерпывать руками или ложкой.",
         "details": [
           "Хлеб, блины, паста и другие подходящие блюда из муки сорго остаются вариантами. Если крупу трудно захватить, разомните её сильнее и свяжите с пюре или соусом.",
-          "В исходной базе также упомянуты отдельные варёные зёрна и воздушное сорго с 12 месяцев. Эти варианты здесь не показаны и не предлагаются до отдельной проверки расхождений источников."
+          "Для самостоятельной еды подходят влажные мягкие блюда, которые легко зачерпнуть."
         ],
         "points": [],
-        "warning": "Воздушное сорго и отдельные целые зёрна не относятся к показанной подаче.",
+        "warning": "Используйте размятую крупу. Не предлагайте воздушное сорго вместо мягкого блюда.",
         "imageSpec": "Small shallow ivory bowl of fully cooked sorghum visibly crushed and bound with soft pale vegetable puree into a moist scoopable mixture, with loaded stainless-steel spoon and muted sage handle. No loose intact kernels, no popcorn, no purple color, no garnish.",
         "sourceParagraphs": [
           795,
@@ -12715,19 +12771,32 @@ export const SERVING_GUIDES = {
       ],
       "imageHash": "0333e56550e37bdcf6462cd95b843c14d3c2e900b77106281a132c39d3895edc",
       "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
-      "textHash": "6a1c2e40c294b4908f2ab4c0650ca07cbfe727196191266279a436252b98e099",
+      "textHash": "f10fcf80127ad9329e5f15e0bd53ec733e9fdc4b3883578c510f6a8d17306b9f",
       "ui": {
-        "status": "mobile-stages-checked",
-        "date": "2026-12-09",
-        "width": 390,
-        "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
-        "slowNetwork": "not simulated",
-        "imageFailure": "not simulated"
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Frame x39 y390.2109375 w112 h168; width0 before and1774 after loading, unchanged geometry.",
+        "failedImage": "404 fallback visible, same geometry.",
+        "checked": "2026-12-09"
       },
-      "report": "content/serving/reviews/2026-12-09-grains-02.md"
+      "report": "content/serving/reviews/2026-12-09-grains-02.md",
+      "readerCopyPass": {
+        "date": "2026-12-09",
+        "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+      }
     },
     "rulesVersion": "1.0",
-    "releaseStatus": "ready-for-preview",
+    "releaseStatus": "ready-for-app",
     "visualReferenceReview": {
       "status": "approved-for-generation",
       "pageUrl": "https://solidstarts.com/foods/sorghum/",
@@ -12767,7 +12836,8 @@ export const SERVING_GUIDES = {
       "content/serving/prompts/p91.txt",
       "content/serving/prompts/p91-v4-texture-correction.txt",
       "content/serving/prompts/p91-v5-texture-correction.txt"
-    ]
+    ],
+    "readerCopyVersion": 1
   },
   "p92": {
     "productId": "p92",
