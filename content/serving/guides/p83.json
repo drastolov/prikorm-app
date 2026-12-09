@@ -1,8 +1,8 @@
 {
   "productId": "p83",
   "productName": "Виноград",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "vinograd.png",
@@ -20,108 +20,212 @@
       707
     ],
     "url": "https://solidstarts.com/foods/grape/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Приготовленный до мягкости",
+      "summary": "Готовьте виноград, пока ягоды не станут мягкими и не лопнут, или измельчите их в соус. Удалите крупные и твёрдые косточки.",
+      "details": [
+        "Подайте отдельно либо смешайте с кашей, рикоттой или натуральным йогуртом для зачерпывания."
+      ],
+      "warning": "Не предлагайте целые плотные ягоды.",
+      "referenceServingForms": [
+        "мягкие приготовленные лопнувшие ягоды",
+        "измельчённый виноградный соус",
+        "подготовленный виноград в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "мягкие приготовленные лопнувшие ягоды"
+      ],
+      "omittedImageFormsWithReasons": [
+        "измельчённый виноградный соус — текстовая альтернатива.",
+        "подготовленный виноград в мягком блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Без целой округлой формы, численный размер не задан.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Приготовленный и размятый",
-      "summary": "Готовьте виноград, пока ягоды не станут мягкими и не лопнут, затем разомните или измельчите.",
-      "details": [
-        "Предлагайте отдельно либо с рикоттой, кашей или йогуртом. Крупные твёрдые косточки обязательно удаляют; мелкие мягкие семена в исходнике не требуют удаления."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of yogurt with cooked burst mashed grape pulp, sage spoon, no whole round grapes or hard seeds.",
-      "sourceParagraphs": [
-        697,
-        698
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/grape/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Четвертинки вдоль",
+      "summary": "Каждую виноградину разрежьте вдоль на четыре части — от места плодоножки к противоположному концу. Удалите крупные и твёрдые косточки.",
+      "details": [
+        "По возможности выбирайте крупные продолговатые ягоды. Если четвертинки пока трудно брать, продолжайте готовить виноград до мягкости и лопнувшей формы, затем смешивайте с мягким блюдом."
+      ],
+      "warning": "Не режьте поперёк круглыми шайбами.",
+      "referenceServingForms": [
+        "продольные четвертинки",
+        "приготовленный мягкий виноград в блюде"
+      ],
+      "selectedImageForms": [
+        "продольные четвертинки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленный мягкий виноград в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Деление продолговатой ягоды на четыре части вдоль.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Четвертинки вдоль",
-      "summary": "Разрежьте каждую ягоду на четыре части вдоль, от плодоножки к основанию.",
-      "details": [
-        "Предпочтительнее крупные продолговатые ягоды. Если четвертинки пока трудно брать, продолжайте подавать приготовленную размятую мякоть и попробуйте нарезку позже. Уберите крупные твёрдые косточки."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four longitudinal quarters of one large elongated green grape, narrow long strips with exposed cut faces, no whole grapes round halves stems or seeds.",
-      "sourceParagraphs": [
-        699,
-        700
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/grape/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Продольные четвертинки",
+      "summary": "Продолжайте разрезать виноград вдоль на четыре части. Предлагайте подготовленные кусочки для самостоятельного захвата.",
+      "details": [
+        "Выбирайте продолговатые ягоды и удаляйте крупные твёрдые косточки."
+      ],
+      "warning": "Целые округлые ягоды не предлагайте.",
+      "referenceServingForms": [
+        "продольные четвертинки"
+      ],
+      "selectedImageForms": [
+        "продольные четвертинки"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Продолжение той же подтверждённой нарезки.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Продолжайте резать вдоль",
-      "summary": "Сохраняйте продольные четвертинки и удаляйте крупные твёрдые косточки.",
-      "details": [
-        "В базе допускаются продольные половинки при развитых навыках; для приложения выбран более осторожный вариант — четвертинки. Предпочтительнее крупный продолговатый виноград."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Several narrow longitudinal grape quarters, one on sage child fork, no whole grapes or halves.",
-      "sourceParagraphs": [
-        701,
-        702
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/grape/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "24-months",
       "minMonths": 24,
+      "title": "Сохраняйте нарезку вдоль",
+      "summary": "Продолжайте подавать виноград продольными четвертинками без крупных и твёрдых косточек.",
+      "details": [
+        "Разрезайте каждую ягоду от плодоножки к противоположному концу."
+      ],
+      "warning": "Уверенное жевание не отменяет подготовку круглых ягод.",
+      "referenceServingForms": [
+        "продольные четвертинки"
+      ],
+      "selectedImageForms": [
+        "продольные четвертинки"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Нет произвольного перехода к целой ягоде.",
+      "id": "24-months",
       "maxMonths": null,
       "label": "24 мес.+",
-      "title": "Четвертинки остаются нужными",
-      "summary": "Продолжайте разрезать виноград вдоль на четыре части. Возраст два года не делает целую ягоду безопасной.",
-      "details": [
-        "Взрослый показывает жевание, остаётся рядом и следит, чтобы ребёнок не набивал рот. Эти меры дополняют правильную нарезку, а не заменяют её."
-      ],
       "points": [],
-      "warning": "Не предлагайте целые ягоды винограда для тренировки жевания.",
-      "imageSpec": "Five narrow longitudinal grape quarters scattered separately, no bunch, stems, whole grapes or round slices.",
-      "sourceParagraphs": [
-        703,
-        704,
-        705
-      ],
-      "panel": 3
+      "sourceAgeHeading": "24 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/grape/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p83-serving-v2.png",
+  "image": "assets/serving/p83-serving-v3.png",
   "imagePanels": 4,
   "imageColumns": 2,
   "imageRows": 2,
   "editorialIssues": [],
-  "safetyOverrides": [
-    {
-      "original": "Половинки с 12 месяцев и обучение целому винограду с 24 месяцев.",
-      "decision": "Для всех старших стадий сохранены продольные четвертинки по актуальной рекомендации NHS.",
-      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-    }
-  ],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": "Масштаб исправлен: продольные четвертинки винограда небольшие, уже подушечки пальца; нет целых ягод и поперечных половинок. Первая панель — измельчённая мякоть.",
-    "imageHash": "fa5854812c0ee14e6d655e71b8807716da7bf6b3fce6ec48b63592a39587a649",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Четыре этапа 6/9/12/24; сохранены приготовление до лопнувшей формы и продольные четвертинки, убрана произвольная вилка.",
+    "report": "content/serving/reviews/2026-12-09-grape.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "20-second delayed image: frame x39 y407.3671875 112x168 before/after, complete true naturalWidth1024 after loading; all 4 age panels and expanded text viewed.",
+      "failedImage": "404 image: frame x39 y407.3671875 112x168, readable fallback text, age text remains available.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "f97e0358ce867720eacb76bcbfeee8af071ed1280fbd7dc0470ddc28f26fe091",
+    "imageNotes": "Просмотрены 4 панели в порядке верхний левый, верхний правый, нижний левый, нижний правый. Первая — приготовленные лопнувшие спавшиеся ягоды без целых объёмных форм, следующие — продольные узкие четвертинки. Первая генерация отклонена за слишком крупные дольки и целые формы; после исправления ширина четвертинки около половины ширины пальца, длина около одной-полутора ширин. Убраны неподтверждённая вилка и йогурт. Это приблизительная визуальная оценка, не физическое измерение.",
+    "textHash": "114caef6c2956b5f0c17f674786bb801a3efc2df1c536f7eb29d1570f373b282"
   },
   "imageWidth": 1024,
-  "imageHeight": 1536
+  "imageHeight": 1536,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/grape/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/0a4cf25f-08c5-4643-bd30-57a5db9d90d9/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактическая схема: 6 приготовленные лопнувшие ягоды, 9 продольные четвертинки, 12 продольные половинки, whole varies. Alt ошибочно указывает 18 для половинок; фактическое изображение и текст указывают 12. Половинки и целые выделены в конфликт с NHS/CDC."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 12,
+      "variant": "Продольные половинки",
+      "reason": "NHS требует четвертовать мелкие круглые фрукты, включая виноград. Продолжены продольные четвертинки.",
+      "evidence": [
+        "https://solidstarts.com/foods/grape/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "status": "blocked-source-conflict",
+      "age": 24,
+      "variant": "Целые ягоды на ветке с обучением жеванию",
+      "reason": "Это прямо обозначенное мнение Solid Starts; целый виноград перечислен CDC как риск. Сохранена подтверждённая нарезка.",
+      "evidence": [
+        "https://solidstarts.com/foods/grape/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p83-v3-grape.txt",
+    "content/serving/prompts/p83-v3-grape-correction.txt"
+  ]
 }

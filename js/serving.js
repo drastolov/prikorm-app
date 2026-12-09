@@ -14381,8 +14381,8 @@ export const SERVING_GUIDES = {
   "p79": {
     "productId": "p79",
     "productName": "Инжир",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "inzhir.png",
@@ -14396,93 +14396,192 @@ export const SERVING_GUIDES = {
         658
       ],
       "url": "https://solidstarts.com/foods/fig/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупные мягкие половинки",
+        "summary": "Срежьте плодоножку и разрежьте крупный очень спелый инжир вдоль на две половины. Мякоть должна легко разминаться между большим и указательным пальцами.",
+        "details": [
+          "Другой вариант: снимите кожицу, разомните мякоть и смешайте с кашей, рикоттой или натуральным йогуртом."
+        ],
+        "warning": "Плотный недозрелый инжир не подходит.",
+        "referenceServingForms": [
+          "крупные продольные половинки свежего мягкого инжира",
+          "размятая очищенная мякоть в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "крупные продольные половинки свежего мягкого инжира"
+        ],
+        "omittedImageFormsWithReasons": [
+          "размятая очищенная мякоть в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупные половинки без численного норматива.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Мягкие крупные половинки",
-        "summary": "Удалите плодоножку и разрежьте очень спелый свежий инжир вдоль, от верхушки к основанию.",
-        "details": [
-          "Мякоть должна легко поддаваться лёгкому нажатию. Если ребёнок откусил много, сохраняйте спокойствие и дайте ему самостоятельно выплюнуть еду.",
-          "Можно снять кожицу, размять мякоть и добавить в овсянку, рикотту или йогурт."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Two longitudinal halves of a large very ripe soft fresh fig, stems completely removed, pink seedy flesh visible, no dried figs.",
-        "sourceParagraphs": [
-          653,
-          654
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/fig/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Продольные четвертинки",
+        "summary": "Удалите плодоножку. Разрежьте мягкий спелый инжир вдоль на четыре части. Можно продолжать давать крупные мягкие половинки.",
+        "details": [
+          "Предлагайте отдельно или добавляйте в приготовленную кашу. Каждая часть должна легко разминаться пальцами."
+        ],
+        "warning": "Используйте свежий мягкий плод.",
+        "referenceServingForms": [
+          "продольные четвертинки",
+          "крупные половинки",
+          "кусочки в приготовленной каше"
+        ],
+        "selectedImageForms": [
+          "продольные четвертинки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные половинки — текстовая альтернатива.",
+          "кусочки в приготовленной каше — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продольное деление того же плода, без выдуманного уменьшения по сантиметрам.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Продольные четвертинки",
-        "summary": "Дайте мягкий спелый инжир без плодоножки продольными четвертинками или крупными половинками.",
-        "details": [
-          "Предлагайте отдельно или в каше. Проверка лёгким нажатием остаётся обязательной."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four longitudinal quarters of ripe soft fresh fig, stems removed, moist pink flesh, no hard dried fruit.",
-        "sourceParagraphs": [
-          655,
-          656
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/fig/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Половинки или четвертинки",
+        "summary": "Продолжайте подавать мягкие половинки без плодоножки для откусывания или продольные четвертинки для рук и вилки.",
+        "details": [
+          "Если используете сушёный инжир в блюде, сначала размягчите его в тёплой воде, затем мелко измельчите и вмешайте в еду."
+        ],
+        "warning": "Не предлагайте целый жёсткий сухофрукт.",
+        "referenceServingForms": [
+          "свежие мягкие половинки",
+          "свежие мягкие четвертинки для рук или прибора",
+          "размягчённый и измельчённый сушёный инжир в блюде"
+        ],
+        "selectedImageForms": [
+          "свежие мягкие четвертинки для рук или прибора"
+        ],
+        "omittedImageFormsWithReasons": [
+          "свежие мягкие половинки — текстовая альтернатива.",
+          "размягчённый и измельчённый сушёный инжир в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжение подтверждённой нарезки; прибор необязателен.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Откусывание и вилка",
-        "summary": "Продолжайте подавать мягкие половинки для откусывания или продольные четвертинки для пальцев и вилки.",
-        "details": [
-          "При уверенных навыках в базе описан целый свежий плод: взрослый показывает, как убрать плодоножку, разломить инжир и откусить небольшую часть с мягкой верхушки, удерживая снизу. Кожицу ребёнок может выплёвывать, пока не научится её разжёвывать.",
-          "Сушёный инжир значительно труднее жевать. Для карточки выбран свежий мягкий плод."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Three longitudinal fresh soft fig quarters, no stems, one on sage child fork, no dried fruit.",
-        "sourceParagraphs": [
-          657,
-          658
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/fig/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p79-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [
+    "review": {
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три исходных возраста 6/9/18; свежие мягкие половинки и четвертинки, прибор только там, где он есть в тексте.",
+      "report": "content/serving/reviews/2026-12-09-fig.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20-second delayed image: frame x39 y368.515625 112x168 before/after, complete true naturalWidth1774 after loading; all 3 age panels and expanded text viewed.",
+        "failedImage": "404 image: frame x39 y368.515625 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "9667cf8d2238735e1df6784d92021c232cd767eb03a1928162dbfb40d79fa8d8",
+      "imageNotes": "Просмотрены все 3 панели: свежие продольные половины с обрезанной плодоножкой, четвертинки, четвертинки с вилкой. Половинки около трёх ширин соседнего пальца, четвертинки заметно уже. Цвет мякоти розово-красный, тонкая фиолетовая кожица, сушёного или целого плода нет. Размер приблизительный, мягкость по изображению не доказана.",
+      "textHash": "9e3b6cb81878c1c3165dd38149405ec4cffe0bf4bddb424d5946309246760c6d"
+    },
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/fig/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/14fdba60-2fda-4c20-9241-2332046e92e9/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактическая схема: половинки без плодоножки 6+, четвертинки 9+, целый плод с обучением 24+. Текст последнего этапа начинается с 18 месяцев; целый плод исключён до разрешения расхождения, продолжены половинки/четвертинки."
+    },
+    "blockedVariants": [
       {
-        "original": "Сушёный инжир при наличии коренных зубов с 18 месяцев.",
-        "decision": "Наличие зубов не используется как достаточный критерий для целого жёсткого сухофрукта; оставлен свежий мягкий вариант.",
-        "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        "status": "blocked-source-conflict",
+        "age": 18,
+        "variant": "Целый свежий плод с обучением удалению плодоножки",
+        "reason": "Текст допускает при навыках с 18 месяцев, фактическая схема подписана 24+. Не переносить один порог на другой.",
+        "evidence": [
+          "https://solidstarts.com/foods/fig/"
+        ]
+      },
+      {
+        "status": "blocked-source-conflict",
+        "age": 18,
+        "variant": "Целый сушёный инжир при наличии моляров",
+        "reason": "Внутреннее расхождение с FAQ о размягчении/измельчении сухофруктов, также NHS/CDC. Сохранена подготовленная измельчённая альтернатива.",
+        "evidence": [
+          "https://solidstarts.com/foods/fig/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
       }
     ],
-    "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+    "promptFiles": [
+      "content/serving/prompts/p79-v3-fig.txt"
+    ]
   },
   "p80": {
     "productId": "p80",
     "productName": "Папайя",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "papaya.png",
@@ -14496,80 +14595,175 @@ export const SERVING_GUIDES = {
         667
       ],
       "url": "https://solidstarts.com/foods/papaya/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупные дольки",
+        "summary": "Очистите спелую папайю от кожуры и семян. Нарежьте крупными дольками или полумесяцами. Мякоть должна легко разминаться пальцами.",
+        "details": [
+          "Для удобного захвата слегка обваляйте скользкую поверхность в сухой детской каше, мелкой кокосовой стружке или орехах/семенах, измельчённых в порошок. Учитывайте аллергены в посыпке.",
+          "Можно размять мякоть для зачерпывания рукой или добавить её в кашу, чиа-пудинг, замоченные овсяные хлопья или йогурт."
+        ],
+        "warning": "Плотную недозрелую мякоть не предлагайте.",
+        "referenceServingForms": [
+          "крупные очищенные дольки или полумесяцы",
+          "крупные дольки с мелкой посыпкой",
+          "размятая мякоть отдельно или в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "крупные очищенные дольки или полумесяцы"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные дольки с мелкой посыпкой — текстовая альтернатива.",
+          "размятая мякоть отдельно или в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупная форма без точной численной нормы.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Крупные мягкие дольки",
-        "summary": "Уберите кожуру и семена. Предлагайте спелую папайю крупными дольками или полумесяцами.",
-        "details": [
-          "Мякоть должна легко разминаться пальцами. Чтобы её легче было держать, можно добавить мелкую кокосовую стружку, сухие детские хлопья, семена конопли или очень мелко перемолотые орехи либо семена, уже подходящие ребёнку.",
-          "Пюре можно предложить на ложке или смешать с кашей, чиа-пудингом, овсянкой либо йогуртом."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Two large soft ripe orange papaya wedges with all skin and black seeds removed, adult finger length, no hard green flesh.",
-        "sourceParagraphs": [
-          662,
-          663
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/papaya/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Мягкие кусочки с посыпкой",
+        "summary": "Нарежьте спелую очищенную папайю небольшими мягкими кусочками. Если они выскальзывают, слегка покройте их сухой детской кашей.",
+        "details": [
+          "Подойдут также мелкая кокосовая стружка или орехи/семена, измельчённые в порошок. Можно продолжать крупные дольки."
+        ],
+        "warning": "Удаляйте кожуру и семена; проверяйте мягкость.",
+        "referenceServingForms": [
+          "небольшие мягкие кусочки",
+          "небольшие мягкие кусочки с мелкой посыпкой",
+          "крупные дольки или полумесяцы"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие кусочки с мелкой посыпкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "небольшие мягкие кусочки — текстовая альтернатива.",
+          "крупные дольки или полумесяцы — текстовая альтернатива."
+        ],
+        "sizeBasis": "Кусочки для захвата двумя пальцами; точного числа в источнике нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие небольшие кусочки",
-        "summary": "Нарежьте мягкую спелую мякоть без кожуры и семян на кусочки для захвата пальцами.",
-        "details": [
-          "Если они скользят, используйте подходящую мелкую посыпку или вернитесь к крупным мягким долькам. Посыпка улучшает захват, но не должна делать кусок твёрдым."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four small soft orange papaya pieces about fingertip size, no rind or seeds.",
-        "sourceParagraphs": [
-          664,
-          665
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/papaya/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Кусочки для рук и вилки",
+        "summary": "Предлагайте небольшие мягкие кусочки папайи без кожуры и семян. Можно дать вилку для самостоятельных попыток.",
+        "details": [
+          "Чередовать вилку и руки нормально: навык владения прибором развивается постепенно."
+        ],
+        "warning": "Мякоть должна легко разминаться пальцами.",
+        "referenceServingForms": [
+          "небольшие мягкие кусочки для рук или вилки"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие кусочки для рук или вилки"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Продолжение небольшой нарезки без произвольного увеличения.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Кусочки для пальцев и вилки",
-        "summary": "Предлагайте те же мягкие кусочки, добавив детскую вилку.",
-        "details": [
-          "Чередование рук и приборов нормально. Навык обращения с вилкой может уверенно закрепиться только ближе к трём годам."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Three small ripe papaya pieces with no seeds or peel, one on sage child fork.",
-        "sourceParagraphs": [
-          666,
-          667
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/papaya/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p80-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Все 3 возраста 6/9/12, сохранены обработка, мягкость, посыпка и альтернативы.",
+      "report": "content/serving/reviews/2026-12-09-papaya.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20-second delayed image: frame x39 y357.265625 112x168 before/after, complete true naturalWidth1774 after loading; all 3 age panels and expanded text viewed.",
+        "failedImage": "404 image: frame x39 y357.265625 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "bd464574f39bd3d56a2b62bcbf6fb5dc4e039dc66a70a00a7d2272f820a00d11",
+      "imageNotes": "Просмотрены все 3 панели: крупная очищенная долька и полумесяц, небольшие кусочки с мелкой светлой посыпкой, небольшие кусочки с вилкой. Первая итерация уменьшена в двух поздних панелях; итоговые кусочки примерно одна-полторы ширины соседнего пальца, первая форма значительно крупнее. Семян/кожуры нет, посыпка без целых орехов или семян. Мягкость проверяется на реальной еде.",
+      "textHash": "9aa79eef7d12608e480ce404a34ac0d1b6d5b13511c6cd11ef7eb282d08f2a7d"
+    },
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/papaya/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/888f54cf-6e66-4239-8c25-4ea9003c691d/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема: 6 крупная долька и полумесяц, 9 небольшие кусочки с мелкой посыпкой для захвата, 12 небольшие кусочки рядом с вилкой."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 6,
+        "variant": "Посыпка цельными семенами конопли, также 9 месяцев",
+        "reason": "CDC отдельно ограничивает цельные семена; сохранены мелкая детская каша, кокос и орехи/семена, измельчённые в порошок.",
+        "evidence": [
+          "https://solidstarts.com/foods/papaya/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p80-v3-papaya.txt",
+      "content/serving/prompts/p80-v3-papaya-correction.txt"
+    ]
   },
   "p81": {
     "productId": "p81",
@@ -14782,8 +14976,8 @@ export const SERVING_GUIDES = {
   "p83": {
     "productId": "p83",
     "productName": "Виноград",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "vinograd.png",
@@ -14801,105 +14995,214 @@ export const SERVING_GUIDES = {
         707
       ],
       "url": "https://solidstarts.com/foods/grape/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Приготовленный до мягкости",
+        "summary": "Готовьте виноград, пока ягоды не станут мягкими и не лопнут, или измельчите их в соус. Удалите крупные и твёрдые косточки.",
+        "details": [
+          "Подайте отдельно либо смешайте с кашей, рикоттой или натуральным йогуртом для зачерпывания."
+        ],
+        "warning": "Не предлагайте целые плотные ягоды.",
+        "referenceServingForms": [
+          "мягкие приготовленные лопнувшие ягоды",
+          "измельчённый виноградный соус",
+          "подготовленный виноград в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "мягкие приготовленные лопнувшие ягоды"
+        ],
+        "omittedImageFormsWithReasons": [
+          "измельчённый виноградный соус — текстовая альтернатива.",
+          "подготовленный виноград в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Без целой округлой формы, численный размер не задан.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Приготовленный и размятый",
-        "summary": "Готовьте виноград, пока ягоды не станут мягкими и не лопнут, затем разомните или измельчите.",
-        "details": [
-          "Предлагайте отдельно либо с рикоттой, кашей или йогуртом. Крупные твёрдые косточки обязательно удаляют; мелкие мягкие семена в исходнике не требуют удаления."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of yogurt with cooked burst mashed grape pulp, sage spoon, no whole round grapes or hard seeds.",
-        "sourceParagraphs": [
-          697,
-          698
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/grape/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Четвертинки вдоль",
+        "summary": "Каждую виноградину разрежьте вдоль на четыре части — от места плодоножки к противоположному концу. Удалите крупные и твёрдые косточки.",
+        "details": [
+          "По возможности выбирайте крупные продолговатые ягоды. Если четвертинки пока трудно брать, продолжайте готовить виноград до мягкости и лопнувшей формы, затем смешивайте с мягким блюдом."
+        ],
+        "warning": "Не режьте поперёк круглыми шайбами.",
+        "referenceServingForms": [
+          "продольные четвертинки",
+          "приготовленный мягкий виноград в блюде"
+        ],
+        "selectedImageForms": [
+          "продольные четвертинки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленный мягкий виноград в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Деление продолговатой ягоды на четыре части вдоль.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Четвертинки вдоль",
-        "summary": "Разрежьте каждую ягоду на четыре части вдоль, от плодоножки к основанию.",
-        "details": [
-          "Предпочтительнее крупные продолговатые ягоды. Если четвертинки пока трудно брать, продолжайте подавать приготовленную размятую мякоть и попробуйте нарезку позже. Уберите крупные твёрдые косточки."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four longitudinal quarters of one large elongated green grape, narrow long strips with exposed cut faces, no whole grapes round halves stems or seeds.",
-        "sourceParagraphs": [
-          699,
-          700
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/grape/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Продольные четвертинки",
+        "summary": "Продолжайте разрезать виноград вдоль на четыре части. Предлагайте подготовленные кусочки для самостоятельного захвата.",
+        "details": [
+          "Выбирайте продолговатые ягоды и удаляйте крупные твёрдые косточки."
+        ],
+        "warning": "Целые округлые ягоды не предлагайте.",
+        "referenceServingForms": [
+          "продольные четвертинки"
+        ],
+        "selectedImageForms": [
+          "продольные четвертинки"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Продолжение той же подтверждённой нарезки.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Продолжайте резать вдоль",
-        "summary": "Сохраняйте продольные четвертинки и удаляйте крупные твёрдые косточки.",
-        "details": [
-          "В базе допускаются продольные половинки при развитых навыках; для приложения выбран более осторожный вариант — четвертинки. Предпочтительнее крупный продолговатый виноград."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Several narrow longitudinal grape quarters, one on sage child fork, no whole grapes or halves.",
-        "sourceParagraphs": [
-          701,
-          702
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/grape/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "24-months",
         "minMonths": 24,
+        "title": "Сохраняйте нарезку вдоль",
+        "summary": "Продолжайте подавать виноград продольными четвертинками без крупных и твёрдых косточек.",
+        "details": [
+          "Разрезайте каждую ягоду от плодоножки к противоположному концу."
+        ],
+        "warning": "Уверенное жевание не отменяет подготовку круглых ягод.",
+        "referenceServingForms": [
+          "продольные четвертинки"
+        ],
+        "selectedImageForms": [
+          "продольные четвертинки"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Нет произвольного перехода к целой ягоде.",
+        "id": "24-months",
         "maxMonths": null,
         "label": "24 мес.+",
-        "title": "Четвертинки остаются нужными",
-        "summary": "Продолжайте разрезать виноград вдоль на четыре части. Возраст два года не делает целую ягоду безопасной.",
-        "details": [
-          "Взрослый показывает жевание, остаётся рядом и следит, чтобы ребёнок не набивал рот. Эти меры дополняют правильную нарезку, а не заменяют её."
-        ],
         "points": [],
-        "warning": "Не предлагайте целые ягоды винограда для тренировки жевания.",
-        "imageSpec": "Five narrow longitudinal grape quarters scattered separately, no bunch, stems, whole grapes or round slices.",
-        "sourceParagraphs": [
-          703,
-          704,
-          705
-        ],
-        "panel": 3
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/grape/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p83-serving-v3.png",
     "imagePanels": 4,
-    "imageColumns": 4,
-    "imageRows": 1,
+    "imageColumns": 2,
+    "imageRows": 2,
     "editorialIssues": [],
-    "safetyOverrides": [
+    "review": {
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Четыре этапа 6/9/12/24; сохранены приготовление до лопнувшей формы и продольные четвертинки, убрана произвольная вилка.",
+      "report": "content/serving/reviews/2026-12-09-grape.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "20-second delayed image: frame x39 y407.3671875 112x168 before/after, complete true naturalWidth1024 after loading; all 4 age panels and expanded text viewed.",
+        "failedImage": "404 image: frame x39 y407.3671875 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "f97e0358ce867720eacb76bcbfeee8af071ed1280fbd7dc0470ddc28f26fe091",
+      "imageNotes": "Просмотрены 4 панели в порядке верхний левый, верхний правый, нижний левый, нижний правый. Первая — приготовленные лопнувшие спавшиеся ягоды без целых объёмных форм, следующие — продольные узкие четвертинки. Первая генерация отклонена за слишком крупные дольки и целые формы; после исправления ширина четвертинки около половины ширины пальца, длина около одной-полутора ширин. Убраны неподтверждённая вилка и йогурт. Это приблизительная визуальная оценка, не физическое измерение.",
+      "textHash": "114caef6c2956b5f0c17f674786bb801a3efc2df1c536f7eb29d1570f373b282"
+    },
+    "imageWidth": 1024,
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/grape/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/0a4cf25f-08c5-4643-bd30-57a5db9d90d9/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактическая схема: 6 приготовленные лопнувшие ягоды, 9 продольные четвертинки, 12 продольные половинки, whole varies. Alt ошибочно указывает 18 для половинок; фактическое изображение и текст указывают 12. Половинки и целые выделены в конфликт с NHS/CDC."
+    },
+    "blockedVariants": [
       {
-        "original": "Половинки с 12 месяцев и обучение целому винограду с 24 месяцев.",
-        "decision": "Для всех старших стадий сохранены продольные четвертинки по актуальной рекомендации NHS.",
-        "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        "status": "blocked-source-conflict",
+        "age": 12,
+        "variant": "Продольные половинки",
+        "reason": "NHS требует четвертовать мелкие круглые фрукты, включая виноград. Продолжены продольные четвертинки.",
+        "evidence": [
+          "https://solidstarts.com/foods/grape/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "status": "blocked-source-conflict",
+        "age": 24,
+        "variant": "Целые ягоды на ветке с обучением жеванию",
+        "reason": "Это прямо обозначенное мнение Solid Starts; целый виноград перечислен CDC как риск. Сохранена подтверждённая нарезка.",
+        "evidence": [
+          "https://solidstarts.com/foods/grape/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
       }
     ],
-    "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+    "promptFiles": [
+      "content/serving/prompts/p83-v3-grape.txt",
+      "content/serving/prompts/p83-v3-grape-correction.txt"
+    ]
   },
   "p84": {
     "productId": "p84",
