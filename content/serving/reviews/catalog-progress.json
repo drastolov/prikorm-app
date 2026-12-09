@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-12-09T15:14:41.655Z",
+  "checkedAt": "2026-12-09T15:20:12.889Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
-    "guides": 166,
-    "images": 79,
-    "runtimeGuides": 149,
-    "runtimeImages": 73,
+    "guides": 167,
+    "images": 80,
+    "runtimeGuides": 150,
+    "runtimeImages": 74,
     "reviewedForPreview": 8,
-    "readyForApp": 5,
-    "missingGuides": 23,
+    "readyForApp": 6,
+    "missingGuides": 22,
     "technicalIssueProducts": 0,
     "readerCopyProducts": 69,
     "readerCopyFindings": 104
@@ -678,8 +678,16 @@
     {
       "id": "p43",
       "name": "Фенхель",
-      "status": "missing-guide",
-      "runtime": false,
+      "status": "ready-for-app",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
+      ],
+      "image": "assets/serving/p43-serving-v1.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
