@@ -1,8 +1,8 @@
 {
   "productId": "p79",
   "productName": "Инжир",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "inzhir.png",
@@ -16,90 +16,184 @@
       658
     ],
     "url": "https://solidstarts.com/foods/fig/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Крупные мягкие половинки",
+      "summary": "Срежьте плодоножку и разрежьте крупный очень спелый инжир вдоль на две половины. Мякоть должна легко разминаться между большим и указательным пальцами.",
+      "details": [
+        "Другой вариант: снимите кожицу, разомните мякоть и смешайте с кашей, рикоттой или натуральным йогуртом."
+      ],
+      "warning": "Плотный недозрелый инжир не подходит.",
+      "referenceServingForms": [
+        "крупные продольные половинки свежего мягкого инжира",
+        "размятая очищенная мякоть в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "крупные продольные половинки свежего мягкого инжира"
+      ],
+      "omittedImageFormsWithReasons": [
+        "размятая очищенная мякоть в мягком блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупные половинки без численного норматива.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Мягкие крупные половинки",
-      "summary": "Удалите плодоножку и разрежьте очень спелый свежий инжир вдоль, от верхушки к основанию.",
-      "details": [
-        "Мякоть должна легко поддаваться лёгкому нажатию. Если ребёнок откусил много, сохраняйте спокойствие и дайте ему самостоятельно выплюнуть еду.",
-        "Можно снять кожицу, размять мякоть и добавить в овсянку, рикотту или йогурт."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Two longitudinal halves of a large very ripe soft fresh fig, stems completely removed, pink seedy flesh visible, no dried figs.",
-      "sourceParagraphs": [
-        653,
-        654
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/fig/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Продольные четвертинки",
+      "summary": "Удалите плодоножку. Разрежьте мягкий спелый инжир вдоль на четыре части. Можно продолжать давать крупные мягкие половинки.",
+      "details": [
+        "Предлагайте отдельно или добавляйте в приготовленную кашу. Каждая часть должна легко разминаться пальцами."
+      ],
+      "warning": "Используйте свежий мягкий плод.",
+      "referenceServingForms": [
+        "продольные четвертинки",
+        "крупные половинки",
+        "кусочки в приготовленной каше"
+      ],
+      "selectedImageForms": [
+        "продольные четвертинки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крупные половинки — текстовая альтернатива.",
+        "кусочки в приготовленной каше — текстовая альтернатива."
+      ],
+      "sizeBasis": "Продольное деление того же плода, без выдуманного уменьшения по сантиметрам.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Продольные четвертинки",
-      "summary": "Дайте мягкий спелый инжир без плодоножки продольными четвертинками или крупными половинками.",
-      "details": [
-        "Предлагайте отдельно или в каше. Проверка лёгким нажатием остаётся обязательной."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four longitudinal quarters of ripe soft fresh fig, stems removed, moist pink flesh, no hard dried fruit.",
-      "sourceParagraphs": [
-        655,
-        656
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/fig/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Половинки или четвертинки",
+      "summary": "Продолжайте подавать мягкие половинки без плодоножки для откусывания или продольные четвертинки для рук и вилки.",
+      "details": [
+        "Если используете сушёный инжир в блюде, сначала размягчите его в тёплой воде, затем мелко измельчите и вмешайте в еду."
+      ],
+      "warning": "Не предлагайте целый жёсткий сухофрукт.",
+      "referenceServingForms": [
+        "свежие мягкие половинки",
+        "свежие мягкие четвертинки для рук или прибора",
+        "размягчённый и измельчённый сушёный инжир в блюде"
+      ],
+      "selectedImageForms": [
+        "свежие мягкие четвертинки для рук или прибора"
+      ],
+      "omittedImageFormsWithReasons": [
+        "свежие мягкие половинки — текстовая альтернатива.",
+        "размягчённый и измельчённый сушёный инжир в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Продолжение подтверждённой нарезки; прибор необязателен.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Откусывание и вилка",
-      "summary": "Продолжайте подавать мягкие половинки для откусывания или продольные четвертинки для пальцев и вилки.",
-      "details": [
-        "При уверенных навыках в базе описан целый свежий плод: взрослый показывает, как убрать плодоножку, разломить инжир и откусить небольшую часть с мягкой верхушки, удерживая снизу. Кожицу ребёнок может выплёвывать, пока не научится её разжёвывать.",
-        "Сушёный инжир значительно труднее жевать. Для карточки выбран свежий мягкий плод."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Three longitudinal fresh soft fig quarters, no stems, one on sage child fork, no dried fruit.",
-      "sourceParagraphs": [
-        657,
-        658
-      ],
-      "panel": 2
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/fig/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p79-serving-v2.png",
+  "image": "assets/serving/p79-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [
-    {
-      "original": "Сушёный инжир при наличии коренных зубов с 18 месяцев.",
-      "decision": "Наличие зубов не используется как достаточный критерий для целого жёсткого сухофрукта; оставлен свежий мягкий вариант.",
-      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-    }
-  ],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": "Свежий мягкий инжир: продольные половины, четвертинки, четвертинка с вилкой. Плодоножки удалены; сушёного инжира нет.",
-    "imageHash": "c18fe01a6d6b61e5c91f1535e5cefe146bf135da557a0038ae5d8fc0aa2f340a",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три исходных возраста 6/9/18; свежие мягкие половинки и четвертинки, прибор только там, где он есть в тексте.",
+    "report": "content/serving/reviews/2026-12-09-fig.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "20-second delayed image: frame x39 y368.515625 112x168 before/after, complete true naturalWidth1774 after loading; all 3 age panels and expanded text viewed.",
+      "failedImage": "404 image: frame x39 y368.515625 112x168, readable fallback text, age text remains available.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "9667cf8d2238735e1df6784d92021c232cd767eb03a1928162dbfb40d79fa8d8",
+    "imageNotes": "Просмотрены все 3 панели: свежие продольные половины с обрезанной плодоножкой, четвертинки, четвертинки с вилкой. Половинки около трёх ширин соседнего пальца, четвертинки заметно уже. Цвет мякоти розово-красный, тонкая фиолетовая кожица, сушёного или целого плода нет. Размер приблизительный, мягкость по изображению не доказана.",
+    "textHash": "9e3b6cb81878c1c3165dd38149405ec4cffe0bf4bddb424d5946309246760c6d"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/fig/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/14fdba60-2fda-4c20-9241-2332046e92e9/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Фактическая схема: половинки без плодоножки 6+, четвертинки 9+, целый плод с обучением 24+. Текст последнего этапа начинается с 18 месяцев; целый плод исключён до разрешения расхождения, продолжены половинки/четвертинки."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 18,
+      "variant": "Целый свежий плод с обучением удалению плодоножки",
+      "reason": "Текст допускает при навыках с 18 месяцев, фактическая схема подписана 24+. Не переносить один порог на другой.",
+      "evidence": [
+        "https://solidstarts.com/foods/fig/"
+      ]
+    },
+    {
+      "status": "blocked-source-conflict",
+      "age": 18,
+      "variant": "Целый сушёный инжир при наличии моляров",
+      "reason": "Внутреннее расхождение с FAQ о размягчении/измельчении сухофруктов, также NHS/CDC. Сохранена подготовленная измельчённая альтернатива.",
+      "evidence": [
+        "https://solidstarts.com/foods/fig/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p79-v3-fig.txt"
+  ]
 }

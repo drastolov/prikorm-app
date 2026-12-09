@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-09T20:33:36.682Z",
+  "checkedAt": "2026-12-09T20:45:59.910Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
     "guides": 172,
     "images": 85,
     "runtimeGuides": 155,
-    "runtimeImages": 80,
+    "runtimeImages": 83,
     "reviewedForPreview": 0,
-    "readyForApp": 80,
+    "readyForApp": 83,
     "missingGuides": 17,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 24,
-    "readerCopyFindings": 31
+    "readerCopyProducts": 22,
+    "readerCopyFindings": 29
   },
   "products": [
     {
@@ -1160,32 +1160,30 @@
     {
       "id": "p79",
       "name": "Инжир",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "18 мес.+"
       ],
-      "image": "assets/serving/p79-serving-v2.png",
+      "image": "assets/serving/p79-serving-v3.png",
       "runtime": true,
-      "runtimeMatchesEditorial": false,
-      "readerCopyIssues": [
-        "18-months.details.1"
-      ],
+      "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p80",
       "name": "Папайя",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p80-serving-v2.png",
+      "image": "assets/serving/p80-serving-v3.png",
       "runtime": true,
-      "runtimeMatchesEditorial": false,
+      "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
       "technicalIssues": []
     },
@@ -1225,19 +1223,17 @@
     {
       "id": "p83",
       "name": "Виноград",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+",
         "24 мес.+"
       ],
-      "image": "assets/serving/p83-serving-v2.png",
+      "image": "assets/serving/p83-serving-v3.png",
       "runtime": true,
-      "runtimeMatchesEditorial": false,
-      "readerCopyIssues": [
-        "6-months.details.0"
-      ],
+      "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
