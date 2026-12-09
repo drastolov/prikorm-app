@@ -1204,6 +1204,8 @@ dialog::backdrop {
   border-radius: 20px;
   background: #f4f0e8;
 }
+.serving-photo img.failed { visibility: hidden; }
+.serving-photo figcaption { position: absolute; inset: 0; display: grid; place-content: center; padding: 10px; font-size: 12px; line-height: 1.4; color: var(--muted); text-align: center; }
 .serving-photo img {
   position: absolute;
   top: 0;
