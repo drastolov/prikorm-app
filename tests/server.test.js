@@ -102,3 +102,58 @@ test("API detects atomic revision conflicts and does not report saved", async ()
     delete process.env.SUPABASE_SERVICE_ROLE_KEY;
   }
 });
+
+for (const concurrentSave of [false, true]) {
+  test(`legacy import returns a persisted revision${concurrentSave ? " and preserves a concurrent save" : ""}`, async () => {
+    const originalFetch = globalThis.fetch;
+    const env = {
+      TELEGRAM_BOT_TOKEN: token,
+      SUPABASE_URL: "https://test.invalid",
+      SUPABASE_SERVICE_ROLE_KEY: "test",
+      PRIKORM_LEGACY_IMPORT: "true",
+    };
+    const originalEnv = Object.fromEntries(Object.keys(env).map(key => [key, process.env[key]]));
+    Object.assign(process.env, env);
+    const legacy = { logs: [{ pid: "p0", date: "2026-12-01", note: "Old cloud entry" }] };
+    const newer = blank();
+    newer.logs = [{ id: "new", pids: ["p1"], date: "2026-12-02", symptoms: [], note: "Other device" }];
+    let stored = null;
+    const writes = [];
+    globalThis.fetch = async (url, options) => {
+      let payload;
+      if (url.includes("prikorm_members?")) payload = [];
+      else if (url.includes("prikorm_diaries?")) payload = stored ? [stored] : [];
+      else if (url.includes("user_data?telegram_id=eq.12345&select=data")) payload = [{ data: legacy }];
+      else if (url.endsWith("rpc/prikorm_save")) {
+        assert.equal(options.method, "POST");
+        const args = JSON.parse(options.body);
+        writes.push(args);
+        // Simulate another device winning the atomic insert before this request.
+        stored = concurrentSave ? { data: newer, revision: 2 } : { data: args.p_data, revision: 1 };
+        payload = concurrentSave ? null : 1;
+      } else throw Error(`Unexpected request: ${url}`);
+      return { ok: true, status: 200, json: async () => payload };
+    };
+    try {
+      const r = res();
+      await handler({ method: "GET", headers: {
+        "x-telegram-init-data": signed(Math.floor(Date.now() / 1000)),
+      } }, r);
+      assert.equal(r.code, 200);
+      assert.equal(r.body.owner, "12345");
+      assert.equal(r.body.revision, concurrentSave ? 2 : 1);
+      assert.deepEqual(r.body.data, stored.data);
+      assert.equal(writes.length, 1);
+      assert.equal(writes[0].p_owner, "12345");
+      assert.equal(writes[0].p_revision, 0);
+      assert.deepEqual(writes[0].p_data.logs[0].pids, ["p0"]);
+      assert.equal(r.body.data.logs[0].note, concurrentSave ? "Other device" : "Old cloud entry");
+    } finally {
+      globalThis.fetch = originalFetch;
+      for (const [key, value] of Object.entries(originalEnv)) {
+        if (value === undefined) delete process.env[key];
+        else process.env[key] = value;
+      }
+    }
+  });
+}
