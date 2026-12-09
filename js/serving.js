@@ -5209,8 +5209,8 @@ export const SERVING_GUIDES = {
   "p28": {
     "productId": "p28",
     "productName": "Лук-порей",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "luk_porey.png",
@@ -5224,95 +5224,201 @@ export const SERVING_GUIDES = {
         249
       ],
       "url": "https://solidstarts.com/foods/leek/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Порей в полоске омлета",
+        "summary": "Тщательно промойте порей между слоями. Мелко нарежьте, приготовьте до мягкости и добавьте в омлет, нарезанный полосками.",
+        "details": [
+          "Подойдут также мягкие тефтели, блюда из круп или пасты с измельчённым приготовленным пореем.",
+          "Пюре и густой суп-пюре можно предложить для зачерпывания руками или с заранее наполненной ложки."
+        ],
+        "warning": "Вариант с омлетом содержит яйцо.",
+        "referenceServingForms": [
+          "полоски омлета с мелко нарезанным мягким приготовленным пореем",
+          "мягкие тефтели с измельчённым приготовленным пореем",
+          "приготовленный измельчённый порей в крупах или пасте",
+          "пюре или густой суп-пюре из порея для рук или наполненной ложки"
+        ],
+        "selectedImageForms": [
+          "полоски омлета с мелко нарезанным мягким приготовленным пореем"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мягкие тефтели с измельчённым приготовленным пореем — текстовая альтернатива.",
+          "приготовленный измельчённый порей в крупах или пасте — текстовая альтернатива.",
+          "пюре или густой суп-пюре из порея для рук или наполненной ложки — текстовая альтернатива."
+        ],
+        "sizeBasis": "Полоски для удерживания рукой; точная длина не задана.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Мелко нарезанный порей",
-        "summary": "Приготовьте мелко нарезанный порей до мягкости и вмешайте в блюдо или пюре.",
-        "details": [
-          "Мягкий мелко порубленный порей можно добавить в полоски омлета или крупные мягкие тефтели. Подойдут также блюда с пастой или крупами для зачерпывания рукой.",
-          "Другие варианты — пюре из порея и густой суп-пюре, которые ребёнок может есть с заранее наполненной ложки или руками."
-        ],
         "points": [],
-        "warning": "Жёсткие волокнистые части приготовьте и измельчите.",
-        "imageSpec": "Small shallow ivory bowl of thick pale leek puree with finely blended cooked leek; sage child spoon.",
-        "sourceParagraphs": [
-          244,
-          245
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/leek/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшая мягкая нарезка",
+        "summary": "Приготовьте тонкие ломтики или мелкие части порея до мягкости. Предложите отдельно для захвата двумя пальцами или добавьте в блюдо.",
+        "details": [
+          "Можно продолжать омлетные полоски, мягкие тефтели, пасту и каши с измельчённым приготовленным пореем."
+        ],
+        "warning": "Не оставляйте жёсткие волокнистые части.",
+        "referenceServingForms": [
+          "небольшие тонкие мягкие приготовленные части порея",
+          "измельчённый приготовленный порей в семейном блюде"
+        ],
+        "selectedImageForms": [
+          "небольшие тонкие мягкие приготовленные части порея"
+        ],
+        "omittedImageFormsWithReasons": [
+          "измельчённый приготовленный порей в семейном блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части для пинцетного захвата, без точных сантиметров.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие тонкие полоски",
-        "summary": "Тонкие ломтики или мелкие части приготовленного порея можно предлагать отдельно и в блюдах.",
-        "details": [
-          "Приготовьте порей до мягкости. Небольшие кусочки позволяют тренировать пинцетный захват; их можно добавить и в семейную еду.",
-          "Продолжайте использовать мелко порубленный приготовленный порей в омлетных полосках, мягких тефтелях, пасте и тёплой каше."
-        ],
         "points": [],
-        "warning": "Не заменяйте мягкие полоски жёсткими круглыми частями стебля.",
-        "imageSpec": "Small short soft cooked leek ribbons, pale green and white, separated loose strands, no thick whole cylindrical leek rounds.",
-        "sourceParagraphs": [
-          246,
-          247
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/leek/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Густой суп-пюре",
+        "summary": "Предложите густой протёртый суп с пореем для самостоятельной еды ложкой.",
+        "details": [
+          "Например, приготовьте суп-пюре из картофеля и порея. Продолжайте добавлять мягкий измельчённый порей в семейные блюда."
+        ],
+        "warning": "Остудите суп перед подачей.",
+        "referenceServingForms": [
+          "густой картофельно-пореевый суп-пюре с ложкой",
+          "приготовленный порей в семейных блюдах"
+        ],
+        "selectedImageForms": [
+          "густой картофельно-пореевый суп-пюре с ложкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленный порей в семейных блюдах — текстовая альтернатива."
+        ],
+        "sizeBasis": "Густая протёртая текстура, точная порция не задана.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Густой суп-пюре",
-        "summary": "Предложите густой суп-пюре с пореем для практики еды ложкой.",
-        "details": [
-          "На этом этапе ребёнку может быть интересно пробовать суп. Выбирайте густые протёртые варианты с пореем и продолжайте добавлять его в семейные блюда."
-        ],
         "points": [],
-        "warning": "Остудите блюдо до безопасной температуры.",
-        "imageSpec": "Small shallow ivory bowl of thick smooth leek soup, sage child spoon with a little soup; no raw stalk.",
-        "sourceParagraphs": [
-          248,
-          249
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/leek/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p28-serving-v2.png",
+    "image": "assets/serving/p28-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Мягкое пюре, тонкие приготовленные полоски, густой суп-пюре с ложкой.",
-        "Нет целого жёсткого стебля; рука и кадр соответствуют референсу."
-      ],
-      "imageHash": "a9fd81ce814b142fd3c554fa00d70d058cc505233a1bf9fb2d9df2ae5bb288a4",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Лук-порей 6/9/18: омлет с измельчённым мягким пореем, небольшая мягкая нарезка, густой суп-пюре.",
+      "report": "content/serving/reviews/2026-12-09-leek.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Frame x39 y357.671875 w112 h168; initial width0, loaded1774; unchanged geometry.",
+        "failedImage": "404 fallback visible, same frame112x168.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "89a0440fe54a1389a08bf706c59b5c5eb0c5d682e8a8064727d5b2c51274b61e",
+      "imageNotes": "Все три панели просмотрены. После трёх уточнений первая панель показывает тонкие полоски омлета с мелкими зелёными включениями порея, без зерноподобных комков. Длина полоски приблизительно равна длине пальца, ширина около одного пальца, это визуальная оценка, не рекомендация сантиметров. Средние части небольшие тонкие слои приготовленного порея, справа густой картофельно-пореевый суп с наполненной ложкой. Первая версия зерноподобной фактуры отклонена. Мягкость, готовность и температуру проверяют на реальной еде.",
+      "textHash": "d67f56389680217cc726c7f42f690ff8c7970533a003a5b274eb68c6a4c97dd2"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/leek/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "Статичной схемы нет, просмотрены перечисленные кадры трёх видео. Возрастные этапы 6/9/18 взяты из полного текста, возраст ребёнка в видео не меняет пороги.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/leek/",
+          "caption": "Tifa, 8 months, eats an egg strip made with finely chopped leeks.",
+          "observedFrames": [
+            "00:00",
+            "промежуточный кадр без таймкода",
+            "00:39"
+          ],
+          "observed": "Ребёнок держит и ест полосу омлета с мелкими зелёными включениями."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/leek/",
+          "caption": "Cooper, 11 months, tastes sautéed leeks for the first time.",
+          "observedFrames": [
+            "00:00",
+            "промежуточный кадр без таймкода",
+            "00:41"
+          ],
+          "observed": "Небольшие светлые мягкие полоски порея в миске, ребёнок берёт их рукой."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/leek/",
+          "caption": "Callie, 17 months, eats potato leek soup.",
+          "observedFrames": [
+            "00:00",
+            "00:51"
+          ],
+          "observed": "Ребёнок самостоятельно пользуется ложкой с супом в миске. Густота задана полным текстом, не измеряется по кадру."
+        }
+      ]
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p28-v3-omelet-and-short-pieces.txt"
+    ]
   },
   "p29": {
     "productId": "p29",
     "productName": "Чеснок",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "chesnok.png",
@@ -5326,89 +5432,198 @@ export const SERVING_GUIDES = {
         258
       ],
       "url": "https://solidstarts.com/foods/garlic/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Запечённый чеснок на хлебе",
+        "summary": "Запеките чеснок до мягкости, разомните и тонко намажьте на полоску слегка подсушенного хлеба.",
+        "details": [
+          "Тёртый чеснок или порошок можно понемногу добавлять в кашу, овощное пюре, сметану и соусы. Подойдёт и немного готового чесночного масла в блюде.",
+          "Сырой чеснок острее: начните с совсем небольшого количества, мелко натрите или порубите."
+        ],
+        "warning": "Крупные сырые куски чеснока не подходят.",
+        "referenceServingForms": [
+          "тонкий слой размятого запечённого чеснока на полоске слегка подсушенного хлеба",
+          "тёртый чеснок или порошок в мягкой пище",
+          "чеснок в соусах",
+          "немного готового чесночного масла в блюде"
+        ],
+        "selectedImageForms": [
+          "тонкий слой размятого запечённого чеснока на полоске слегка подсушенного хлеба"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тёртый чеснок или порошок в мягкой пище — текстовая альтернатива.",
+          "чеснок в соусах — текстовая альтернатива.",
+          "немного готового чесночного масла в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Полоска хлеба и тонкий слой; точных сантиметров и граммов нет.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Немного в составе еды",
-        "summary": "Чеснок используйте как приправу: натёртый, молотый или мягкий запечённый, размазанный тонким слоем.",
-        "details": [
-          "Натёртый чеснок или чесночный порошок можно добавить в рисовую кашу, овощное пюре, сметану и другую мягкую пищу. Источник также предлагает немного чесночного масла на подходящей еде, запечённый мягкий чеснок на полосках тоста и соусы вроде песто, чимичурри или сальсы верде.",
-          "Приготовленный чеснок мягче по вкусу сырого. Если знакомите с сырым, начните с совсем небольшого количества, обязательно мелко натрите или порубите и ориентируйтесь на реакцию ребёнка."
-        ],
         "points": [],
-        "warning": "Сырые кусочки чеснока опасны: используйте тёртый или очень мелко измельчённый.",
-        "imageSpec": "One narrow lightly toasted bread strip with a THIN smear of fully roasted soft garlic paste, no whole garlic cloves or raw chunks.",
-        "sourceParagraphs": [
-          253,
-          254
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/garlic/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Тонкие ломтики в блюде",
+        "summary": "Добавляйте в еду тонкие приготовленные ломтики чеснока, например в овощное пюре.",
+        "details": [
+          "Тёртый чеснок, порошок, готовое чесночное масло и мягкая запечённая паста тоже подходят для приправления блюда. Сырой чеснок — мелко измельчённый и понемногу."
+        ],
+        "warning": "Не оставляйте объёмные сырые кусочки.",
+        "referenceServingForms": [
+          "тонкие приготовленные ломтики чеснока в овощном пюре",
+          "тёртый чеснок или порошок в блюде",
+          "размятый запечённый чеснок",
+          "немного готового чесночного масла в блюде"
+        ],
+        "selectedImageForms": [
+          "тонкие приготовленные ломтики чеснока в овощном пюре"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тёртый чеснок или порошок в блюде — текстовая альтернатива.",
+          "размятый запечённый чеснок — текстовая альтернатива.",
+          "немного готового чесночного масла в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Тонкие ломтики зубчика в составе еды, без точных миллиметров.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Тонко нарезанный приготовленный",
-        "summary": "Добавляйте в блюда тонкие приготовленные ломтики или измельчённый чеснок.",
-        "details": [
-          "Подойдут блюда с тонкими приготовленными ломтиками, тёртым чесноком, порошком, небольшим количеством чесночного масла или мягкой запечённой чесночной пастой.",
-          "Сырой чеснок — только совсем понемногу и мелко натёртый либо порубленный: он острее по вкусу и объёмными кусками не подходит."
-        ],
         "points": [],
-        "warning": "Не подавайте целые зубчики и объёмные сырые куски.",
-        "imageSpec": "Small shallow ivory bowl of vegetable mash with a tiny amount of finely minced cooked garlic blended in, sage child spoon; no isolated cloves.",
-        "sourceParagraphs": [
-          255,
-          256
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/garlic/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Чеснок в семейной еде",
+        "summary": "Продолжайте приправлять блюда чесноком. Подойдёт и полоска подсушенного хлеба с тонким слоем мягкого запечённого чеснока.",
+        "details": [
+          "Если сырой чеснок ещё не пробовали, начните с небольшого количества мелко натёртого или порубленного. Приготовленный чеснок мягче по вкусу."
+        ],
+        "warning": "Куски сырого чеснока по-прежнему не подходят.",
+        "referenceServingForms": [
+          "полоска подсушенного хлеба с тонким слоем размятого запечённого чеснока",
+          "семейные блюда с измельчённым чесноком"
+        ],
+        "selectedImageForms": [
+          "полоска подсушенного хлеба с тонким слоем размятого запечённого чеснока"
+        ],
+        "omittedImageFormsWithReasons": [
+          "семейные блюда с измельчённым чесноком — текстовая альтернатива."
+        ],
+        "sizeBasis": "Размер по навыкам, новый числовой порог не создаётся.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Приправа к семейным блюдам",
-        "summary": "Продолжайте использовать чеснок для вкуса, избегая крупных сырых кусочков.",
-        "details": [
-          "Приправляйте подходящие семейные блюда чесноком. Куски сырого чеснока по-прежнему представляют риск.",
-          "Если ребёнок ещё не пробовал сырой чеснок, начните с малого количества измельчённой добавки. Приготовленный вариант остаётся более мягким по вкусу."
-        ],
         "points": [],
-        "warning": "Чеснок здесь добавка к еде, а не отдельный зубчик для жевания.",
-        "imageSpec": "Small shallow ivory bowl of mashed vegetables lightly flavored with cooked garlic, sage spoon; no whole cloves, garlic bulb, or large raw pieces.",
-        "sourceParagraphs": [
-          257,
-          258
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/garlic/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p29-serving-v2.png",
+    "image": "assets/serving/p29-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Тонкий слой запечённого чеснока на тосте; далее измельчённый чеснок в блюде. Целых зубчиков нет."
-      ],
-      "imageHash": "9efb7acc54667672576f86494ef72dee9454c19ba9959cd4a21227c941817c4b",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Чеснок как добавка: запечённая паста на хлебе, тонкие приготовленные ломтики в мягкой еде, семейная еда с измельчённым чесноком.",
+      "report": "content/serving/reviews/2026-12-09-garlic.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Frame x39 y350.0859375 w112 h168.09375; initial width0, loaded1773; unchanged geometry.",
+        "failedImage": "404 fallback visible, same frame.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "6f31a4a6ffa746a89f1f1d0425547a82ecc09e6810e615975f67613e4b253e75",
+      "imageNotes": "Viewed all three panels: thin pale roasted garlic spread with bread visible at 6 and 12; thin flat cooked garlic slices in vegetable mash at 9. Right adult hand on left, warm ivory, no text. Bread size is approximate, not a calibrated measurement; softness must be checked physically.",
+      "textHash": "5d4641c5b23ddd824fbdae86f53bd5c7c1c03344c430744a9557a9c7495498b5"
     },
     "imageWidth": 1773,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/garlic/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "Статичной схемы нет. Просмотрены начальные кадры двух видеороликов; возраст 9 и тонкие приготовленные ломтики подтверждены полным текстом, не отдельным кадром. Видео Hawii не используется.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/garlic/",
+          "caption": "Eunoia, 6 months, eats roasted garlic on a piece of baguette",
+          "observedFrames": [
+            "00:00",
+            "00:30"
+          ],
+          "observed": "Ребёнок держит кусок хлеба с мягкой светлой намазкой."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/garlic/",
+          "caption": "Callie, 13 months, eats garlicky bread",
+          "observedFrames": [
+            "00:00",
+            "00:38"
+          ],
+          "observed": "Ребёнок держит длинную полосу хлеба с чесноком."
+        }
+      ]
+    },
+    "blockedVariants": [
+      {
+        "stage": "all",
+        "form": "домашнее хранение чеснока в масле без полного рецепта",
+        "status": "blocked-incomplete-recipe",
+        "reason": "Страница предупреждает о ботулизме при неправильной подготовке и хранении. Карточка не является рецептом заготовки.",
+        "evidence": [
+          "https://solidstarts.com/foods/garlic/"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p29-v3-garlic-forms.txt"
+    ]
   },
   "p31": {
     "productId": "p31",
@@ -6155,8 +6370,8 @@ export const SERVING_GUIDES = {
   "p36": {
     "productId": "p36",
     "productName": "Грибы",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "griby.png",
@@ -6169,92 +6384,200 @@ export const SERVING_GUIDES = {
         303,
         304
       ],
-      "url": "https://solidstarts.com/foods/mushroom/",
-      "checked": "2026-12-06"
+      "url": "https://solidstarts.com/foods/mushroom-white-button/",
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Шампиньоны в омлете",
+        "summary": "Приготовьте белые шампиньоны, очень мелко порубите и добавьте в мягкий омлет, нарезанный полосками.",
+        "details": [
+          "Мелко нарезанные приготовленные шампиньоны можно вмешать в овощное пюре или кашу для зачерпывания. Используйте покупные культивируемые шампиньоны."
+        ],
+        "warning": "Омлет содержит яйцо. Эти способы не подходят для неизвестных лесных грибов.",
+        "referenceServingForms": [
+          "очень мелко нарезанные приготовленные белые шампиньоны в полосках омлета",
+          "очень мелко нарезанные приготовленные белые шампиньоны в пюре или каше"
+        ],
+        "selectedImageForms": [
+          "очень мелко нарезанные приготовленные белые шампиньоны в полосках омлета"
+        ],
+        "omittedImageFormsWithReasons": [
+          "очень мелко нарезанные приготовленные белые шампиньоны в пюре или каше — текстовая альтернатива."
+        ],
+        "sizeBasis": "Полоски удобные для ладонного захвата, точный размер не задан.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Мелко нарезанные шампиньоны",
-        "summary": "Эта карточка относится к белым шампиньонам. Приготовьте их и мелко порубите, затем вмешайте в мягкую еду.",
-        "details": [
-          "В исходнике описаны белые шампиньоны, а не любые лесные грибы. Мелко нарезанные приготовленные шампиньоны можно добавить в полоски омлета или другую удобную еду для руки.",
-          "Подойдут также овощное пюре и каша, которые ребёнок может зачерпывать."
-        ],
         "points": [],
-        "warning": "Правила этой карточки нельзя переносить на неизвестные или дикорастущие грибы.",
-        "imageSpec": "Small shallow ivory bowl of vegetable mash containing very finely minced COOKED white button mushrooms, sage spoon; no whole mushrooms or wild species.",
-        "sourceParagraphs": [
-          299,
-          300
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/mushroom-white-button/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Приготовленные ломтики",
+        "summary": "Приготовьте белые шампиньоны и нарежьте небольшими ломтиками. Для захвата двумя пальцами предложите отдельно; ножку удалите.",
+        "details": [
+          "Измельчённые приготовленные грибы можно добавить в яйца, бобовые блюда или лапшу."
+        ],
+        "warning": "Круглую плотную ножку не оставляйте.",
+        "referenceServingForms": [
+          "небольшие ломтики приготовленных белых шампиньонов без ножки",
+          "измельчённые приготовленные белые шампиньоны в блюде"
+        ],
+        "selectedImageForms": [
+          "небольшие ломтики приготовленных белых шампиньонов без ножки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "измельчённые приготовленные белые шампиньоны в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие ломтики по навыкам; без измерений в сантиметрах.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие ломтики",
-        "summary": "Приготовленные шампиньоны можно мелко нарезать в блюдо или предложить мягкими ломтиками.",
-        "details": [
-          "Добавляйте нарезанные приготовленные грибы в яйца, бобовые блюда, лапшу или другую подходящую еду.",
-          "При пинцетном захвате можно подать отдельные приготовленные ломтики белого шампиньона. Чтобы уменьшить риск, ножку можно удалить."
-        ],
         "points": [],
-        "warning": "При необходимости удалите ножку; ломтики должны быть приготовлены.",
-        "imageSpec": "Three thin cooked white button mushroom cap slices, stems removed, tender brown-grey flesh; no whole round caps or raw mushrooms.",
-        "sourceParagraphs": [
-          301,
-          302
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/mushroom-white-button/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Ломтики в семейных блюдах",
+        "summary": "Предлагайте приготовленные белые шампиньоны небольшими кусочками или ломтиками. Если оставляете ножку, разрежьте её вдоль.",
+        "details": [
+          "Можно попробовать тонкие ломтики вымытых сырых белых шампиньонов. Продолжайте добавлять приготовленные нарезанные грибы в блюда."
+        ],
+        "warning": "Грибы бывают скользкими и упругими: проверяйте, как ребёнок справляется с текстурой.",
+        "referenceServingForms": [
+          "небольшие кусочки или ломтики приготовленных белых шампиньонов с продольно разрезанной ножкой",
+          "тонкие ломтики сырых белых шампиньонов"
+        ],
+        "selectedImageForms": [
+          "небольшие кусочки или ломтики приготовленных белых шампиньонов с продольно разрезанной ножкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тонкие ломтики сырых белых шампиньонов — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие ломтики, ножка не круглая в сечении.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Приготовленные ломтики",
-        "summary": "Продолжайте приготовленные кусочки и ломтики шампиньонов в семейной еде.",
-        "details": [
-          "Источник допускает также очень тонкие сырые ломтики белых шампиньонов и крупные части либо целый приготовленный гриб. Последние труднее откусывать и пережёвывать, поэтому возможны выплёвывания; для фото выбран приготовленный нарезанный вариант.",
-          "Если оставляете ножку приготовленного шампиньона, разрежьте её вдоль, чтобы убрать круглое поперечное сечение."
-        ],
         "points": [],
-        "warning": "Плотная ножка — с продольным разрезом; целый гриб не обязателен для этого возраста.",
-        "imageSpec": "Several soft cooked white button mushroom slices, any stem split lengthwise, one on sage child fork; no whole cap or raw mushroom.",
-        "sourceParagraphs": [
-          303,
-          304
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/mushroom-white-button/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p36-serving-v2.png",
+    "image": "assets/serving/p36-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "Исходник только о white button mushrooms; общая карточка Грибы уточнена как шампиньоны."
-    ],
-    "safetyOverrides": [],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Слева мелко измельчённые приготовленные грибы в мягком блюде, далее тонкие срезы шляпок и продольные срезы с ножкой."
-      ],
-      "imageHash": "5d855095efc8d693cfbbd0d4872f5f6eaf4f0cbdaf5bc935150b90a11802b991",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/18 для белых шампиньонов: мелкая нарезка в омлете, приготовленные ломтики без ножки, приготовленные ломтики с продольным разрезом ножки.",
+      "report": "content/serving/reviews/2026-12-09-white-button-mushroom.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Frame x39 y350.0859375 w112 h168; image width0 to1774, unchanged frame.",
+        "failedImage": "404 fallback visible, same geometry.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "e3db68e47426c8780a0ec1ccd210bd458a41a79253b1fe3522da48010f62b71e",
+      "imageNotes": "Final three panels inspected: cut egg rectangles with fine tan mushroom flecks; small cap-only cooked slices without stems; cooked flat longitudinal slices with stems and fork. Earlier long rounded bars and porous cheese texture rejected. Relative sizes approximate, no calibrated measurement; softness not determined from photo.",
+      "textHash": "ec04bb41014f03b9df2aba8d8bc33476526f481f7ee1516873bd484d52f0df2b"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/mushroom-white-button/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "Нет статичной схемы. Просмотрены три встроенных ролика, форма отдельных приготовленных ломтиков взята из полного текста. Карточка относится только к белым культивируемым шампиньонам.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/mushroom-white-button/",
+          "caption": "Juliet Rose, 7 months, eats scrambled egg with chopped white button mushrooms.",
+          "observedFrames": [
+            "00:00",
+            "00:58"
+          ],
+          "observed": "Яйцо с измельчёнными шампиньонами; полоска омлета подтверждена текстом."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/mushroom-white-button/",
+          "caption": "Hawii, 11 months, eats corn meal with cooked white button mushrooms.",
+          "observedFrames": [
+            "00:00",
+            "00:46"
+          ],
+          "observed": "Мелко нарезанные приготовленные грибы смешаны с кукурузной кашей."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/mushroom-white-button/",
+          "caption": "Kai, 16 months, eats spaghetti with mushrooms.",
+          "observedFrames": [
+            "00:00",
+            "01:21"
+          ],
+          "observed": "Нарезанные грибы в пасте, ребёнок пользуется прибором; это не подтверждает отдельный возраст 16+."
+        }
+      ]
+    },
+    "blockedVariants": [
+      {
+        "stage": "18-months",
+        "form": "целые приготовленные шампиньоны и крупные части",
+        "status": "blocked-pending-clinical-review",
+        "reason": "Полный текст допускает, но отдельно предупреждает о трудном откусывании и жевании. Круглая форма и плотная текстура не получили самостоятельной профильной проверки; сохраняются нарезанные варианты.",
+        "evidence": [
+          "https://solidstarts.com/foods/mushroom-white-button/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p36-v3-omelet-and-slices.txt"
+    ]
   },
   "p37": {
     "productId": "p37",
@@ -6743,6 +7066,218 @@ export const SERVING_GUIDES = {
       ],
       "textHash": "d0f8b45364a353f27fc75e441cec4b40f2a3c79f4e4f66f82f61e3e637772c2b"
     }
+  },
+  "p44": {
+    "productId": "p44",
+    "productName": "Артишок",
+    "version": 1,
+    "source": {
+      "url": "https://solidstarts.com/foods/artichoke/",
+      "checked": "2026-12-09"
+    },
+    "status": "ready-for-app",
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
+    "image": "assets/serving/p44-serving-v1.png",
+    "stages": [
+      {
+        "minMonths": 6,
+        "title": "Мягкая сердцевина со стеблем",
+        "summary": "Сварите крупную сердцевину до полной мягкости. Удалите пушок и все лепестки; стебель оставьте ручкой. Предложите целиком или половинкой.",
+        "details": [
+          "Другой вариант — размятая или мелко нарезанная приготовленная либо консервированная сердцевина с авокадо или йогуртом."
+        ],
+        "warning": "Пушок и жёсткие части должны быть удалены.",
+        "referenceServingForms": [
+          "крупная мягкая сердцевина со стеблем целиком или половинкой без всех лепестков и пушка",
+          "размятая или мелко нарезанная сердцевина в мягкой еде"
+        ],
+        "selectedImageForms": [
+          "крупная мягкая сердцевина со стеблем целиком или половинкой без всех лепестков и пушка"
+        ],
+        "omittedImageFormsWithReasons": [
+          "размятая или мелко нарезанная сердцевина в мягкой еде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупная сердцевина и стебель-ручка; числового размера нет.",
+        "id": "6-months",
+        "maxMonths": null,
+        "label": "6 мес.+",
+        "points": [],
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/artichoke/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "minMonths": 9,
+        "title": "Небольшие кусочки",
+        "summary": "При захвате двумя пальцами предложите небольшие кусочки или тонкие ломтики приготовленной мягкой сердцевины без пушка и всех лепестков.",
+        "details": [
+          "Можно продолжать крупную сердцевину со стеблем или размятый артишок."
+        ],
+        "warning": "Уберите и наружные, и мягкие внутренние лепестки.",
+        "referenceServingForms": [
+          "небольшие кусочки или тонкие ломтики мягкой сердцевины без всех лепестков и пушка",
+          "крупная сердцевина со стеблем",
+          "размятая сердцевина"
+        ],
+        "selectedImageForms": [
+          "небольшие кусочки или тонкие ломтики мягкой сердцевины без всех лепестков и пушка"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупная сердцевина со стеблем — текстовая альтернатива.",
+          "размятая сердцевина — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшая нарезка по навыку пинцетного захвата, без выдуманных сантиметров.",
+        "id": "9-months",
+        "maxMonths": null,
+        "label": "9 мес.+",
+        "points": [],
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/artichoke/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "minMonths": 12,
+        "title": "Четвертинки с мягкими лепестками",
+        "summary": "Полностью приготовленную мягкую сердцевину разделите на четвертинки или небольшие кусочки. Пушок и жёсткие наружные лепестки удалите; мягкие внутренние можно оставить.",
+        "details": [
+          "Предложите руками или вилкой; при необходимости заранее наколите кусочек. Добавляйте нарезанный артишок в семейные блюда."
+        ],
+        "warning": "Оставляйте только мягкие внутренние лепестки.",
+        "referenceServingForms": [
+          "четвертинки или небольшие кусочки сердцевины с мягкими внутренними лепестками",
+          "нарезанный артишок в семейных блюдах"
+        ],
+        "selectedImageForms": [
+          "четвертинки или небольшие кусочки сердцевины с мягкими внутренними лепестками"
+        ],
+        "omittedImageFormsWithReasons": [
+          "нарезанный артишок в семейных блюдах — текстовая альтернатива."
+        ],
+        "sizeBasis": "Четвертинки или небольшая нарезка, точные размеры не заданы.",
+        "id": "12-months",
+        "maxMonths": null,
+        "label": "12 мес.+",
+        "points": [],
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/artichoke/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "minMonths": 24,
+        "title": "Сердцевина для откусывания",
+        "summary": "Предлагайте приготовленную мягкую сердцевину целиком, ломтиками или небольшими кусочками. Удалите пушок и жёсткие наружные части.",
+        "details": [
+          "Если ребёнок выполняет инструкции, покажите, как соскоблить нижними зубами мягкую мякоть у основания лепестка, а сам лист выбросить на отдельную тарелку."
+        ],
+        "warning": "Лепесток целиком не едят.",
+        "referenceServingForms": [
+          "целая приготовленная сердцевина без пушка и жёстких наружных частей",
+          "ломтики или небольшие кусочки сердцевины",
+          "мякоть основания лепестка с выбрасыванием листа при выполнении инструкций"
+        ],
+        "selectedImageForms": [
+          "целая приготовленная сердцевина без пушка и жёстких наружных частей"
+        ],
+        "omittedImageFormsWithReasons": [
+          "ломтики или небольшие кусочки сердцевины — текстовая альтернатива.",
+          "мякоть основания лепестка с выбрасыванием листа при выполнении инструкций — текстовая альтернатива."
+        ],
+        "sizeBasis": "Целая сердцевина для откусывания; работа с лепестком зависит от навыка следовать инструкции.",
+        "id": "24-months",
+        "maxMonths": null,
+        "label": "24 мес.+",
+        "points": [],
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/artichoke/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      }
+    ],
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/artichoke/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/7bd4965c-a2e5-478f-af15-6494777a3524/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема: большая сердцевина со стеблем 6+, кусочки 9+, кусочки с внутренними лепестками 12+, целый артишок Varies. Последняя подпись не является возрастом; этап 24+ взят из полного текста. Все лепестки в первых двух панелях удаляются по тексту."
+    },
+    "blockedVariants": [
+      {
+        "stage": "24-months",
+        "form": "целый жареный артишок",
+        "status": "blocked-pending-clinical-review",
+        "reason": "Требует отдельной оценки навыков жевания твёрдой хрустящей еды; не переносится на всех двухлетних детей.",
+        "evidence": [
+          "https://solidstarts.com/foods/artichoke/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "editorialIssues": [],
+    "promptFiles": [
+      "content/serving/prompts/p44-v1-four-stages.txt"
+    ],
+    "review": {
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Сердцевины с удалённым пушком, различие всех и только наружных лепестков, условия знакомства с лепестками в 24+.",
+      "report": "content/serving/reviews/2026-12-09-artichoke.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "Frame x39 y418.2109375 w112 h168; width0 before loading and1024 after, unchanged frame.",
+        "failedImage": "404 fallback visible, same geometry.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "802b6bedec6381a89b5bf4749a793c1015688b1fe15e21f4ba1868dd1e57202c",
+      "imageNotes": "Four panels inspected: cleaned large stemmed heart without petals/fuzz; small cooked heart pieces; quarters with tender inner petals and preloaded fork; whole cleaned cooked heart. Natural olive-cream, no spiky outer flower. 6+ base approx 2-3 adjacent finger widths and total length near adult finger length, qualitative comparison only, not a medical size threshold. Softness not verifiable from photo.",
+      "textHash": "4c7d398136a30250cec402e8d2f08bc467fb2aa9bb39016975c8ecab884d42bf"
+    },
+    "imageWidth": 1024,
+    "imageHeight": 1536,
+    "imagePanels": 4,
+    "imageColumns": 2,
+    "imageRows": 2
   },
   "p45": {
     "productId": "p45",
@@ -16539,6 +17074,209 @@ export const SERVING_GUIDES = {
       "image": "pending",
       "clinical": "not performed"
     }
+  },
+  "p137": {
+    "productId": "p137",
+    "productName": "Темпе",
+    "version": 1,
+    "source": {
+      "url": "https://solidstarts.com/foods/tempeh/",
+      "checked": "2026-12-09"
+    },
+    "status": "ready-for-app",
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
+    "image": "assets/serving/p137-serving-v1.png",
+    "stages": [
+      {
+        "minMonths": 6,
+        "title": "Крупная приготовленная полоска",
+        "summary": "Нарежьте темпе полосками размером с два сложенных вместе пальца взрослого. Приготовьте до размягчения и предложите в руку.",
+        "details": [
+          "Для первого знакомства выберите простой пастеризованный темпе. Даже после приготовления он может оставаться плотным; проверьте текстуру.",
+          "Можно добавить немного масла и сочетать темпе с овощами или фруктами, содержащими витамин C."
+        ],
+        "warning": "Содержит сою. Проверьте упаковку: возможны пшеница и кунжут.",
+        "referenceServingForms": [
+          "крупные приготовленные полоски размером с два пальца взрослого",
+          "приготовленные полоски с небольшим количеством масла"
+        ],
+        "selectedImageForms": [
+          "крупные приготовленные полоски размером с два пальца взрослого"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные полоски с небольшим количеством масла — текстовая альтернатива."
+        ],
+        "sizeBasis": "Длина и ширина полоски сопоставимы с двумя соседними пальцами; не переводить в сантиметры.",
+        "sourceAgeHeading": "6 to 9 months old:",
+        "maxMonths": 9,
+        "label": "6–9 мес.",
+        "id": "6-months",
+        "points": [],
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/tempeh/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "minMonths": 9,
+        "title": "Небольшие кусочки и крошка",
+        "summary": "При захвате двумя пальцами предложите небольшие кусочки или крошку приготовленного темпе.",
+        "details": [
+          "Измельчённым темпе можно заменить фарш в блюде. Для размягчения потушите его в бульоне или кокосовом молоке."
+        ],
+        "warning": "Темпе должен быть приготовлен и размягчён.",
+        "referenceServingForms": [
+          "небольшие кусочки приготовленного темпе",
+          "крошка приготовленного темпе",
+          "измельчённый темпе в семейном блюде"
+        ],
+        "selectedImageForms": [
+          "небольшие кусочки приготовленного темпе",
+          "крошка приготовленного темпе"
+        ],
+        "omittedImageFormsWithReasons": [
+          "измельчённый темпе в семейном блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшая нарезка для пинцетного захвата, без точного числового размера.",
+        "sourceAgeHeading": "9 to 12 months old:",
+        "maxMonths": 12,
+        "label": "9–12 мес.",
+        "id": "9-months",
+        "points": [],
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/tempeh/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "minMonths": 12,
+        "title": "Кусочки для вилки",
+        "summary": "Предлагайте небольшие приготовленные кусочки или крошку темпе. Дайте вилку или учебные палочки; при необходимости заранее наколите кусочек.",
+        "details": [
+          "Добавляйте темпе в рагу, карри и другие семейные блюда. Острые приправы вводите постепенно."
+        ],
+        "warning": "Проверяйте мягкость: приготовленный темпе тоже бывает плотным.",
+        "referenceServingForms": [
+          "небольшие приготовленные кусочки с вилкой или учебными палочками",
+          "крошка в семейных блюдах"
+        ],
+        "selectedImageForms": [
+          "небольшие приготовленные кусочки с вилкой или учебными палочками"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крошка в семейных блюдах — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие кусочки по навыкам; размер не увеличивается автоматически в год.",
+        "sourceAgeHeading": "12 to 24 months old:",
+        "maxMonths": 24,
+        "label": "12–24 мес.",
+        "id": "12-months",
+        "points": [],
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/tempeh/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      }
+    ],
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/tempeh/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "Статичной схемы нет; просмотрены встроенные видео. Крупные полоски 6–9, небольшие кусочки и крошка 9–12 и 12–24 подтверждены полным текстом.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/tempeh/",
+          "caption": "Eunoia, 8 months, eats strips of tempeh.",
+          "observedFrames": [
+            "00:00",
+            "00:58"
+          ],
+          "observed": "В руке и на столе видны длинные полоски темпе с характерной соевой структурой."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/tempeh/",
+          "caption": "Cooper, 11 months, eats tempeh for the first time.",
+          "observedFrames": [
+            "00:00",
+            "intermediate frame, time not visible"
+          ],
+          "observed": "На начальном кадре крупный кусок в руке и кусочек в миске; размер для пинцетного захвата берётся из текста, не из этого кадра."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/tempeh/",
+          "caption": "Isar, 18 months, eats pasta with a tempeh-Bolognese sauce.",
+          "observedFrames": [
+            "00:00",
+            "00:46"
+          ],
+          "observed": "Паста в соусе; измельчённый темпе в составе блюда."
+        }
+      ]
+    },
+    "blockedVariants": [
+      {
+        "stage": "all",
+        "form": "сырой непастеризованный или перезрелый темпе",
+        "status": "blocked-food-safety",
+        "reason": "Непастеризованный домашний темпе требует приготовления; перезрелый tempeh semangit не предназначен для маленьких детей.",
+        "evidence": [
+          "https://solidstarts.com/foods/tempeh/"
+        ]
+      }
+    ],
+    "editorialIssues": [],
+    "promptFiles": [
+      "content/serving/prompts/p137-v1-cooked-tempeh.txt"
+    ],
+    "review": {
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Приготовленный соевый темпе: крупная полоска, небольшие кусочки и крошка, приборы; соя и дополнительные аллергены на упаковке.",
+      "report": "content/serving/reviews/2026-12-09-tempeh.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Frame x39 y379.765625 w112 h168; width0 before loading and1774 after, unchanged frame.",
+        "failedImage": "404 fallback visible, same geometry.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "6d90692a3461cc9c91eed4c3b8e7e4786ffc6ad668a6135cd39fd1509ec4d634",
+      "imageNotes": "All panels viewed. Authentic bound soybean cake, pale cream, no crispy crust. Left strip approx 120px wide versus adjacent pair of fingers about100-120px; length about330px versus adult finger about270px: approximate scale, not calibrated cm. Small irregular pieces and crumbles at9, small fork piece at12. Five fingers, warm ivory, no text. Softness not established by image.",
+      "textHash": "1e1e177c472395295be6ce5eb1a1941552d0e9467d0bd529e1838fdb9599b3f3"
+    },
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "imagePanels": 3,
+    "imageColumns": 3,
+    "imageRows": 1
   },
   "p138": {
     "productId": "p138",

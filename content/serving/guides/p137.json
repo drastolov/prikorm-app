@@ -1,0 +1,203 @@
+{
+  "productId": "p137",
+  "productName": "Темпе",
+  "version": 1,
+  "source": {
+    "url": "https://solidstarts.com/foods/tempeh/",
+    "checked": "2026-12-09"
+  },
+  "status": "ready-for-app",
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
+  "image": "assets/serving/p137-serving-v1.png",
+  "stages": [
+    {
+      "minMonths": 6,
+      "title": "Крупная приготовленная полоска",
+      "summary": "Нарежьте темпе полосками размером с два сложенных вместе пальца взрослого. Приготовьте до размягчения и предложите в руку.",
+      "details": [
+        "Для первого знакомства выберите простой пастеризованный темпе. Даже после приготовления он может оставаться плотным; проверьте текстуру.",
+        "Можно добавить немного масла и сочетать темпе с овощами или фруктами, содержащими витамин C."
+      ],
+      "warning": "Содержит сою. Проверьте упаковку: возможны пшеница и кунжут.",
+      "referenceServingForms": [
+        "крупные приготовленные полоски размером с два пальца взрослого",
+        "приготовленные полоски с небольшим количеством масла"
+      ],
+      "selectedImageForms": [
+        "крупные приготовленные полоски размером с два пальца взрослого"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленные полоски с небольшим количеством масла — текстовая альтернатива."
+      ],
+      "sizeBasis": "Длина и ширина полоски сопоставимы с двумя соседними пальцами; не переводить в сантиметры.",
+      "sourceAgeHeading": "6 to 9 months old:",
+      "maxMonths": 9,
+      "label": "6–9 мес.",
+      "id": "6-months",
+      "points": [],
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/tempeh/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "minMonths": 9,
+      "title": "Небольшие кусочки и крошка",
+      "summary": "При захвате двумя пальцами предложите небольшие кусочки или крошку приготовленного темпе.",
+      "details": [
+        "Измельчённым темпе можно заменить фарш в блюде. Для размягчения потушите его в бульоне или кокосовом молоке."
+      ],
+      "warning": "Темпе должен быть приготовлен и размягчён.",
+      "referenceServingForms": [
+        "небольшие кусочки приготовленного темпе",
+        "крошка приготовленного темпе",
+        "измельчённый темпе в семейном блюде"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки приготовленного темпе",
+        "крошка приготовленного темпе"
+      ],
+      "omittedImageFormsWithReasons": [
+        "измельчённый темпе в семейном блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшая нарезка для пинцетного захвата, без точного числового размера.",
+      "sourceAgeHeading": "9 to 12 months old:",
+      "maxMonths": 12,
+      "label": "9–12 мес.",
+      "id": "9-months",
+      "points": [],
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/tempeh/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "minMonths": 12,
+      "title": "Кусочки для вилки",
+      "summary": "Предлагайте небольшие приготовленные кусочки или крошку темпе. Дайте вилку или учебные палочки; при необходимости заранее наколите кусочек.",
+      "details": [
+        "Добавляйте темпе в рагу, карри и другие семейные блюда. Острые приправы вводите постепенно."
+      ],
+      "warning": "Проверяйте мягкость: приготовленный темпе тоже бывает плотным.",
+      "referenceServingForms": [
+        "небольшие приготовленные кусочки с вилкой или учебными палочками",
+        "крошка в семейных блюдах"
+      ],
+      "selectedImageForms": [
+        "небольшие приготовленные кусочки с вилкой или учебными палочками"
+      ],
+      "omittedImageFormsWithReasons": [
+        "крошка в семейных блюдах — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие кусочки по навыкам; размер не увеличивается автоматически в год.",
+      "sourceAgeHeading": "12 to 24 months old:",
+      "maxMonths": 24,
+      "label": "12–24 мес.",
+      "id": "12-months",
+      "points": [],
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/tempeh/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    }
+  ],
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/tempeh/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+    "observed": "Статичной схемы нет; просмотрены встроенные видео. Крупные полоски 6–9, небольшие кусочки и крошка 9–12 и 12–24 подтверждены полным текстом.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/tempeh/",
+        "caption": "Eunoia, 8 months, eats strips of tempeh.",
+        "observedFrames": [
+          "00:00",
+          "00:58"
+        ],
+        "observed": "В руке и на столе видны длинные полоски темпе с характерной соевой структурой."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/tempeh/",
+        "caption": "Cooper, 11 months, eats tempeh for the first time.",
+        "observedFrames": [
+          "00:00",
+          "intermediate frame, time not visible"
+        ],
+        "observed": "На начальном кадре крупный кусок в руке и кусочек в миске; размер для пинцетного захвата берётся из текста, не из этого кадра."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/tempeh/",
+        "caption": "Isar, 18 months, eats pasta with a tempeh-Bolognese sauce.",
+        "observedFrames": [
+          "00:00",
+          "00:46"
+        ],
+        "observed": "Паста в соусе; измельчённый темпе в составе блюда."
+      }
+    ]
+  },
+  "blockedVariants": [
+    {
+      "stage": "all",
+      "form": "сырой непастеризованный или перезрелый темпе",
+      "status": "blocked-food-safety",
+      "reason": "Непастеризованный домашний темпе требует приготовления; перезрелый tempeh semangit не предназначен для маленьких детей.",
+      "evidence": [
+        "https://solidstarts.com/foods/tempeh/"
+      ]
+    }
+  ],
+  "editorialIssues": [],
+  "promptFiles": [
+    "content/serving/prompts/p137-v1-cooked-tempeh.txt"
+  ],
+  "review": {
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Приготовленный соевый темпе: крупная полоска, небольшие кусочки и крошка, приборы; соя и дополнительные аллергены на упаковке.",
+    "report": "content/serving/reviews/2026-12-09-tempeh.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "Frame x39 y379.765625 w112 h168; width0 before loading and1774 after, unchanged frame.",
+      "failedImage": "404 fallback visible, same geometry.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "6d90692a3461cc9c91eed4c3b8e7e4786ffc6ad668a6135cd39fd1509ec4d634",
+    "imageNotes": "All panels viewed. Authentic bound soybean cake, pale cream, no crispy crust. Left strip approx 120px wide versus adjacent pair of fingers about100-120px; length about330px versus adult finger about270px: approximate scale, not calibrated cm. Small irregular pieces and crumbles at9, small fork piece at12. Five fingers, warm ivory, no text. Softness not established by image.",
+    "textHash": "1e1e177c472395295be6ce5eb1a1941552d0e9467d0bd529e1838fdb9599b3f3"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1
+}

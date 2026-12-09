@@ -1,8 +1,8 @@
 {
   "productId": "p29",
   "productName": "Чеснок",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "chesnok.png",
@@ -16,87 +16,196 @@
       258
     ],
     "url": "https://solidstarts.com/foods/garlic/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Запечённый чеснок на хлебе",
+      "summary": "Запеките чеснок до мягкости, разомните и тонко намажьте на полоску слегка подсушенного хлеба.",
+      "details": [
+        "Тёртый чеснок или порошок можно понемногу добавлять в кашу, овощное пюре, сметану и соусы. Подойдёт и немного готового чесночного масла в блюде.",
+        "Сырой чеснок острее: начните с совсем небольшого количества, мелко натрите или порубите."
+      ],
+      "warning": "Крупные сырые куски чеснока не подходят.",
+      "referenceServingForms": [
+        "тонкий слой размятого запечённого чеснока на полоске слегка подсушенного хлеба",
+        "тёртый чеснок или порошок в мягкой пище",
+        "чеснок в соусах",
+        "немного готового чесночного масла в блюде"
+      ],
+      "selectedImageForms": [
+        "тонкий слой размятого запечённого чеснока на полоске слегка подсушенного хлеба"
+      ],
+      "omittedImageFormsWithReasons": [
+        "тёртый чеснок или порошок в мягкой пище — текстовая альтернатива.",
+        "чеснок в соусах — текстовая альтернатива.",
+        "немного готового чесночного масла в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Полоска хлеба и тонкий слой; точных сантиметров и граммов нет.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Немного в составе еды",
-      "summary": "Чеснок используйте как приправу: натёртый, молотый или мягкий запечённый, размазанный тонким слоем.",
-      "details": [
-        "Натёртый чеснок или чесночный порошок можно добавить в рисовую кашу, овощное пюре, сметану и другую мягкую пищу. Источник также предлагает немного чесночного масла на подходящей еде, запечённый мягкий чеснок на полосках тоста и соусы вроде песто, чимичурри или сальсы верде.",
-        "Приготовленный чеснок мягче по вкусу сырого. Если знакомите с сырым, начните с совсем небольшого количества, обязательно мелко натрите или порубите и ориентируйтесь на реакцию ребёнка."
-      ],
       "points": [],
-      "warning": "Сырые кусочки чеснока опасны: используйте тёртый или очень мелко измельчённый.",
-      "imageSpec": "One narrow lightly toasted bread strip with a THIN smear of fully roasted soft garlic paste, no whole garlic cloves or raw chunks.",
-      "sourceParagraphs": [
-        253,
-        254
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/garlic/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Тонкие ломтики в блюде",
+      "summary": "Добавляйте в еду тонкие приготовленные ломтики чеснока, например в овощное пюре.",
+      "details": [
+        "Тёртый чеснок, порошок, готовое чесночное масло и мягкая запечённая паста тоже подходят для приправления блюда. Сырой чеснок — мелко измельчённый и понемногу."
+      ],
+      "warning": "Не оставляйте объёмные сырые кусочки.",
+      "referenceServingForms": [
+        "тонкие приготовленные ломтики чеснока в овощном пюре",
+        "тёртый чеснок или порошок в блюде",
+        "размятый запечённый чеснок",
+        "немного готового чесночного масла в блюде"
+      ],
+      "selectedImageForms": [
+        "тонкие приготовленные ломтики чеснока в овощном пюре"
+      ],
+      "omittedImageFormsWithReasons": [
+        "тёртый чеснок или порошок в блюде — текстовая альтернатива.",
+        "размятый запечённый чеснок — текстовая альтернатива.",
+        "немного готового чесночного масла в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Тонкие ломтики зубчика в составе еды, без точных миллиметров.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Тонко нарезанный приготовленный",
-      "summary": "Добавляйте в блюда тонкие приготовленные ломтики или измельчённый чеснок.",
-      "details": [
-        "Подойдут блюда с тонкими приготовленными ломтиками, тёртым чесноком, порошком, небольшим количеством чесночного масла или мягкой запечённой чесночной пастой.",
-        "Сырой чеснок — только совсем понемногу и мелко натёртый либо порубленный: он острее по вкусу и объёмными кусками не подходит."
-      ],
       "points": [],
-      "warning": "Не подавайте целые зубчики и объёмные сырые куски.",
-      "imageSpec": "Small shallow ivory bowl of vegetable mash with a tiny amount of finely minced cooked garlic blended in, sage child spoon; no isolated cloves.",
-      "sourceParagraphs": [
-        255,
-        256
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/garlic/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Чеснок в семейной еде",
+      "summary": "Продолжайте приправлять блюда чесноком. Подойдёт и полоска подсушенного хлеба с тонким слоем мягкого запечённого чеснока.",
+      "details": [
+        "Если сырой чеснок ещё не пробовали, начните с небольшого количества мелко натёртого или порубленного. Приготовленный чеснок мягче по вкусу."
+      ],
+      "warning": "Куски сырого чеснока по-прежнему не подходят.",
+      "referenceServingForms": [
+        "полоска подсушенного хлеба с тонким слоем размятого запечённого чеснока",
+        "семейные блюда с измельчённым чесноком"
+      ],
+      "selectedImageForms": [
+        "полоска подсушенного хлеба с тонким слоем размятого запечённого чеснока"
+      ],
+      "omittedImageFormsWithReasons": [
+        "семейные блюда с измельчённым чесноком — текстовая альтернатива."
+      ],
+      "sizeBasis": "Размер по навыкам, новый числовой порог не создаётся.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Приправа к семейным блюдам",
-      "summary": "Продолжайте использовать чеснок для вкуса, избегая крупных сырых кусочков.",
-      "details": [
-        "Приправляйте подходящие семейные блюда чесноком. Куски сырого чеснока по-прежнему представляют риск.",
-        "Если ребёнок ещё не пробовал сырой чеснок, начните с малого количества измельчённой добавки. Приготовленный вариант остаётся более мягким по вкусу."
-      ],
       "points": [],
-      "warning": "Чеснок здесь добавка к еде, а не отдельный зубчик для жевания.",
-      "imageSpec": "Small shallow ivory bowl of mashed vegetables lightly flavored with cooked garlic, sage spoon; no whole cloves, garlic bulb, or large raw pieces.",
-      "sourceParagraphs": [
-        257,
-        258
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/garlic/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p29-serving-v2.png",
+  "image": "assets/serving/p29-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Тонкий слой запечённого чеснока на тосте; далее измельчённый чеснок в блюде. Целых зубчиков нет."
-    ],
-    "imageHash": "9efb7acc54667672576f86494ef72dee9454c19ba9959cd4a21227c941817c4b",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Чеснок как добавка: запечённая паста на хлебе, тонкие приготовленные ломтики в мягкой еде, семейная еда с измельчённым чесноком.",
+    "report": "content/serving/reviews/2026-12-09-garlic.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "Frame x39 y350.0859375 w112 h168.09375; initial width0, loaded1773; unchanged geometry.",
+      "failedImage": "404 fallback visible, same frame.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "6f31a4a6ffa746a89f1f1d0425547a82ecc09e6810e615975f67613e4b253e75",
+    "imageNotes": "Viewed all three panels: thin pale roasted garlic spread with bread visible at 6 and 12; thin flat cooked garlic slices in vegetable mash at 9. Right adult hand on left, warm ivory, no text. Bread size is approximate, not a calibrated measurement; softness must be checked physically.",
+    "textHash": "5d4641c5b23ddd824fbdae86f53bd5c7c1c03344c430744a9557a9c7495498b5"
   },
   "imageWidth": 1773,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/garlic/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+    "observed": "Статичной схемы нет. Просмотрены начальные кадры двух видеороликов; возраст 9 и тонкие приготовленные ломтики подтверждены полным текстом, не отдельным кадром. Видео Hawii не используется.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/garlic/",
+        "caption": "Eunoia, 6 months, eats roasted garlic on a piece of baguette",
+        "observedFrames": [
+          "00:00",
+          "00:30"
+        ],
+        "observed": "Ребёнок держит кусок хлеба с мягкой светлой намазкой."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/garlic/",
+        "caption": "Callie, 13 months, eats garlicky bread",
+        "observedFrames": [
+          "00:00",
+          "00:38"
+        ],
+        "observed": "Ребёнок держит длинную полосу хлеба с чесноком."
+      }
+    ]
+  },
+  "blockedVariants": [
+    {
+      "stage": "all",
+      "form": "домашнее хранение чеснока в масле без полного рецепта",
+      "status": "blocked-incomplete-recipe",
+      "reason": "Страница предупреждает о ботулизме при неправильной подготовке и хранении. Карточка не является рецептом заготовки.",
+      "evidence": [
+        "https://solidstarts.com/foods/garlic/"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p29-v3-garlic-forms.txt"
+  ]
 }

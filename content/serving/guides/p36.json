@@ -1,8 +1,8 @@
 {
   "productId": "p36",
   "productName": "Грибы",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "griby.png",
@@ -15,90 +15,198 @@
       303,
       304
     ],
-    "url": "https://solidstarts.com/foods/mushroom/",
-    "checked": "2026-12-06"
+    "url": "https://solidstarts.com/foods/mushroom-white-button/",
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Шампиньоны в омлете",
+      "summary": "Приготовьте белые шампиньоны, очень мелко порубите и добавьте в мягкий омлет, нарезанный полосками.",
+      "details": [
+        "Мелко нарезанные приготовленные шампиньоны можно вмешать в овощное пюре или кашу для зачерпывания. Используйте покупные культивируемые шампиньоны."
+      ],
+      "warning": "Омлет содержит яйцо. Эти способы не подходят для неизвестных лесных грибов.",
+      "referenceServingForms": [
+        "очень мелко нарезанные приготовленные белые шампиньоны в полосках омлета",
+        "очень мелко нарезанные приготовленные белые шампиньоны в пюре или каше"
+      ],
+      "selectedImageForms": [
+        "очень мелко нарезанные приготовленные белые шампиньоны в полосках омлета"
+      ],
+      "omittedImageFormsWithReasons": [
+        "очень мелко нарезанные приготовленные белые шампиньоны в пюре или каше — текстовая альтернатива."
+      ],
+      "sizeBasis": "Полоски удобные для ладонного захвата, точный размер не задан.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Мелко нарезанные шампиньоны",
-      "summary": "Эта карточка относится к белым шампиньонам. Приготовьте их и мелко порубите, затем вмешайте в мягкую еду.",
-      "details": [
-        "В исходнике описаны белые шампиньоны, а не любые лесные грибы. Мелко нарезанные приготовленные шампиньоны можно добавить в полоски омлета или другую удобную еду для руки.",
-        "Подойдут также овощное пюре и каша, которые ребёнок может зачерпывать."
-      ],
       "points": [],
-      "warning": "Правила этой карточки нельзя переносить на неизвестные или дикорастущие грибы.",
-      "imageSpec": "Small shallow ivory bowl of vegetable mash containing very finely minced COOKED white button mushrooms, sage spoon; no whole mushrooms or wild species.",
-      "sourceParagraphs": [
-        299,
-        300
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/mushroom-white-button/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Приготовленные ломтики",
+      "summary": "Приготовьте белые шампиньоны и нарежьте небольшими ломтиками. Для захвата двумя пальцами предложите отдельно; ножку удалите.",
+      "details": [
+        "Измельчённые приготовленные грибы можно добавить в яйца, бобовые блюда или лапшу."
+      ],
+      "warning": "Круглую плотную ножку не оставляйте.",
+      "referenceServingForms": [
+        "небольшие ломтики приготовленных белых шампиньонов без ножки",
+        "измельчённые приготовленные белые шампиньоны в блюде"
+      ],
+      "selectedImageForms": [
+        "небольшие ломтики приготовленных белых шампиньонов без ножки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "измельчённые приготовленные белые шампиньоны в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие ломтики по навыкам; без измерений в сантиметрах.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие ломтики",
-      "summary": "Приготовленные шампиньоны можно мелко нарезать в блюдо или предложить мягкими ломтиками.",
-      "details": [
-        "Добавляйте нарезанные приготовленные грибы в яйца, бобовые блюда, лапшу или другую подходящую еду.",
-        "При пинцетном захвате можно подать отдельные приготовленные ломтики белого шампиньона. Чтобы уменьшить риск, ножку можно удалить."
-      ],
       "points": [],
-      "warning": "При необходимости удалите ножку; ломтики должны быть приготовлены.",
-      "imageSpec": "Three thin cooked white button mushroom cap slices, stems removed, tender brown-grey flesh; no whole round caps or raw mushrooms.",
-      "sourceParagraphs": [
-        301,
-        302
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/mushroom-white-button/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Ломтики в семейных блюдах",
+      "summary": "Предлагайте приготовленные белые шампиньоны небольшими кусочками или ломтиками. Если оставляете ножку, разрежьте её вдоль.",
+      "details": [
+        "Можно попробовать тонкие ломтики вымытых сырых белых шампиньонов. Продолжайте добавлять приготовленные нарезанные грибы в блюда."
+      ],
+      "warning": "Грибы бывают скользкими и упругими: проверяйте, как ребёнок справляется с текстурой.",
+      "referenceServingForms": [
+        "небольшие кусочки или ломтики приготовленных белых шампиньонов с продольно разрезанной ножкой",
+        "тонкие ломтики сырых белых шампиньонов"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки или ломтики приготовленных белых шампиньонов с продольно разрезанной ножкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "тонкие ломтики сырых белых шампиньонов — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие ломтики, ножка не круглая в сечении.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Приготовленные ломтики",
-      "summary": "Продолжайте приготовленные кусочки и ломтики шампиньонов в семейной еде.",
-      "details": [
-        "Источник допускает также очень тонкие сырые ломтики белых шампиньонов и крупные части либо целый приготовленный гриб. Последние труднее откусывать и пережёвывать, поэтому возможны выплёвывания; для фото выбран приготовленный нарезанный вариант.",
-        "Если оставляете ножку приготовленного шампиньона, разрежьте её вдоль, чтобы убрать круглое поперечное сечение."
-      ],
       "points": [],
-      "warning": "Плотная ножка — с продольным разрезом; целый гриб не обязателен для этого возраста.",
-      "imageSpec": "Several soft cooked white button mushroom slices, any stem split lengthwise, one on sage child fork; no whole cap or raw mushroom.",
-      "sourceParagraphs": [
-        303,
-        304
-      ],
-      "panel": 2
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/mushroom-white-button/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p36-serving-v2.png",
+  "image": "assets/serving/p36-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
-  "editorialIssues": [
-    "Исходник только о white button mushrooms; общая карточка Грибы уточнена как шампиньоны."
-  ],
-  "safetyOverrides": [],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Слева мелко измельчённые приготовленные грибы в мягком блюде, далее тонкие срезы шляпок и продольные срезы с ножкой."
-    ],
-    "imageHash": "5d855095efc8d693cfbbd0d4872f5f6eaf4f0cbdaf5bc935150b90a11802b991",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три этапа 6/9/18 для белых шампиньонов: мелкая нарезка в омлете, приготовленные ломтики без ножки, приготовленные ломтики с продольным разрезом ножки.",
+    "report": "content/serving/reviews/2026-12-09-white-button-mushroom.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "Frame x39 y350.0859375 w112 h168; image width0 to1774, unchanged frame.",
+      "failedImage": "404 fallback visible, same geometry.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "e3db68e47426c8780a0ec1ccd210bd458a41a79253b1fe3522da48010f62b71e",
+    "imageNotes": "Final three panels inspected: cut egg rectangles with fine tan mushroom flecks; small cap-only cooked slices without stems; cooked flat longitudinal slices with stems and fork. Earlier long rounded bars and porous cheese texture rejected. Relative sizes approximate, no calibrated measurement; softness not determined from photo.",
+    "textHash": "ec04bb41014f03b9df2aba8d8bc33476526f481f7ee1516873bd484d52f0df2b"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/mushroom-white-button/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+    "observed": "Нет статичной схемы. Просмотрены три встроенных ролика, форма отдельных приготовленных ломтиков взята из полного текста. Карточка относится только к белым культивируемым шампиньонам.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/mushroom-white-button/",
+        "caption": "Juliet Rose, 7 months, eats scrambled egg with chopped white button mushrooms.",
+        "observedFrames": [
+          "00:00",
+          "00:58"
+        ],
+        "observed": "Яйцо с измельчёнными шампиньонами; полоска омлета подтверждена текстом."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/mushroom-white-button/",
+        "caption": "Hawii, 11 months, eats corn meal with cooked white button mushrooms.",
+        "observedFrames": [
+          "00:00",
+          "00:46"
+        ],
+        "observed": "Мелко нарезанные приготовленные грибы смешаны с кукурузной кашей."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/mushroom-white-button/",
+        "caption": "Kai, 16 months, eats spaghetti with mushrooms.",
+        "observedFrames": [
+          "00:00",
+          "01:21"
+        ],
+        "observed": "Нарезанные грибы в пасте, ребёнок пользуется прибором; это не подтверждает отдельный возраст 16+."
+      }
+    ]
+  },
+  "blockedVariants": [
+    {
+      "stage": "18-months",
+      "form": "целые приготовленные шампиньоны и крупные части",
+      "status": "blocked-pending-clinical-review",
+      "reason": "Полный текст допускает, но отдельно предупреждает о трудном откусывании и жевании. Круглая форма и плотная текстура не получили самостоятельной профильной проверки; сохраняются нарезанные варианты.",
+      "evidence": [
+        "https://solidstarts.com/foods/mushroom-white-button/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p36-v3-omelet-and-slices.txt"
+  ]
 }
