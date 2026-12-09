@@ -1,8 +1,8 @@
 {
   "productId": "p60",
   "productName": "Мандарин",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "mandarin.png",
@@ -16,87 +16,179 @@
       497
     ],
     "url": "https://solidstarts.com/foods/mandarin-orange/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Размятая очищенная мякоть",
+      "summary": "Удалите кожуру, плёнки долек и семена. Разомните мякоть мандарина. Можно положить её поверх натурального йогурта, чтобы было удобнее зачерпывать.",
+      "details": [
+        "Подойдёт и размятая консервированная мякоть: предварительно проверьте, что плёнок и семян нет. Йогурт содержит молочный белок."
+      ],
+      "warning": "Не предлагайте целые маленькие дольки в плёнке.",
+      "referenceServingForms": [
+        "размятая мякоть без плёнок и семян",
+        "размятая мякоть поверх йогурта",
+        "размятая очищенная консервированная мякоть"
+      ],
+      "selectedImageForms": [
+        "размятая мякоть поверх йогурта"
+      ],
+      "omittedImageFormsWithReasons": [
+        "размятая мякоть без плёнок и семян — текстовая альтернатива.",
+        "размятая очищенная консервированная мякоть — текстовая альтернатива."
+      ],
+      "sizeBasis": "Размятая масса, без заданного размера комочков.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Размятая мякоть",
-      "summary": "Уберите кожуру, плёнки и косточки, разомните мякоть и добавьте в мягкую еду.",
-      "details": [
-        "Подойдёт, например, йогурт. Консервированные дольки без плёнок и косточек тоже нужно размять перед такой подачей. Целые маленькие дольки с оболочкой могут перекрыть дыхательные пути."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of soft plain yogurt with mashed mandarin pulp, sage spoon; no intact mandarin segments, membranes, seeds or rind.",
-      "sourceParagraphs": [
-        492,
-        493
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/mandarin-orange/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Кусочки без плёнок",
+      "summary": "Снимите кожуру. Надрежьте верх долек, выньте мякоть из каждой плёнки, удалите семена и разделите на небольшие кусочки.",
+      "details": [
+        "Предлагайте мягкие части для захвата двумя пальцами."
+      ],
+      "warning": "Удаляйте плёнки со всех кусочков.",
+      "referenceServingForms": [
+        "небольшие кусочки без плёнок и семян"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки без плёнок и семян"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Небольшие части натуральной дольки, не целая долька в оболочке.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Кусочки без плёнок",
-      "summary": "Очистите дольки от оболочек и косточек и разделите мякоть на небольшие кусочки.",
-      "details": [
-        "Размер выбирайте с учётом того, как ребёнок берёт еду и справляется с ней во рту."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four irregular small mandarin pulp pieces without membrane, seeds or rind, half adult fingertip wide, not intact whole small segments.",
-      "sourceParagraphs": [
-        494,
-        495
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/mandarin-orange/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Половинки долек по навыкам",
+      "summary": "При уверенном жевании и глотании можно предложить дольку без семян, разрезанную пополам, с сохранённой плёнкой.",
+      "details": [
+        "После освоения половинок можно учиться откусывать от целой дольки, не отправляя её целиком в рот. Можно продолжать небольшие кусочки без плёнок. Примерно с двух лет предложите вместе очистить мандарин."
+      ],
+      "warning": "Если плёнка затрудняет жевание, снимайте её.",
+      "referenceServingForms": [
+        "половинки долек с плёнкой при уверенном жевании",
+        "целые дольки после освоения половинок с откусыванием",
+        "небольшие кусочки без плёнки"
+      ],
+      "selectedImageForms": [
+        "половинки долек с плёнкой при уверенном жевании"
+      ],
+      "omittedImageFormsWithReasons": [
+        "целые дольки после освоения половинок с откусыванием — текстовая альтернатива.",
+        "небольшие кусочки без плёнки — текстовая альтернатива."
+      ],
+      "sizeBasis": "Каждая натуральная долька разрезана пополам; возраст не заменяет навык.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Очищенные кусочки",
-      "summary": "Продолжайте давать очищенную мякоть кусочками; при желании предложите вилку.",
-      "details": [
-        "База допускает половинки долек с оболочкой при развитых навыках, а целые — лишь после уверенного освоения половинок. Важно, чтобы ребёнок откусывал и жевал, а не набивал рот. В карточке оставлен вариант без оболочки.",
-        "Примерно с двух лет можно вместе очищать мандарин: это тренирует движения пальцев. Взрослый затем проверяет, не остались ли косточки и плотные плёнки."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Several small irregular clean mandarin pulp pieces beside hand, one on sage child fork, absolutely no intact membrane-covered segments.",
-      "sourceParagraphs": [
-        496,
-        497
-      ],
-      "panel": 2
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/mandarin-orange/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p60-serving-v2.png",
+  "image": "assets/serving/p60-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
-  "editorialIssues": [
-    "В машинном переводе местами смешаны кожура и оболочки долек. Упражнение с апельсиновой кожурой не выбрано для иллюстрации."
-  ],
-  "safetyOverrides": [],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Мандарин в йогурте, затем отдельная очищенная мякоть и кусочки с вилкой; плотных оболочек и косточек нет."
-    ],
-    "imageHash": "3c31a7fede77cb60ff4d7c513ca4dd2896052a47b54daf403470b563d20e5821",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три этапа 6/9/18, полное удаление плёнок сначала и условный переход при уверенном жевании позже.",
+    "report": "content/serving/reviews/2026-12-09-mandarin.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y379.3671875 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y379.3671875 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "5e326a368223469e953928fdd387a791b8c2d38ea7254a2a5bc79c1efc823613",
+    "imageNotes": "Три панели: размятая мякоть поверх йогурта, небольшие очищенные части, половинки долек с тонкой плёнкой. Первая итерация 18 отклонена: выглядела половинками целого маленького мандарина. Исправлено на плоские сужающиеся части отдельной дольки с одним срезом. Размер около ширины подушечки пальца, не калиброван. Йогурт явно указан в тексте, молочный белок обозначен.",
+    "textHash": "cde569b725fea779584996664219e419cf432d390d5eb97c24f74ea5fa9a3519"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/mandarin-orange/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+    "observed": "Статической схемы на странице нет; просмотрены указанные кадры двух видеопримеров. Размятое 6 и половинки с плёнкой 18 установлены по полному тексту, не приписаны видео.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/mandarin-orange/",
+        "caption": "Hawii, 11 months, eats mandarin oranges removed from the membrane.",
+        "observed": "Видны очищенная оранжевая мякоть и самостоятельный захват рукой.",
+        "observedFrames": [
+          "00:00",
+          "00:26"
+        ]
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/mandarin-orange/",
+        "caption": "Callie, 12 months, eats mandarin oranges cut into bite-size pieces.",
+        "observed": "На столике небольшие части очищенной мякоти, ребёнок берёт их пальцами.",
+        "observedFrames": [
+          "00:00",
+          "00:38"
+        ]
+      }
+    ]
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p60-v3-mandarin.txt",
+    "content/serving/prompts/p60-v3-mandarin-correction.txt"
+  ]
 }

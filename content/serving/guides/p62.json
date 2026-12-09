@@ -1,8 +1,8 @@
 {
   "productId": "p62",
   "productName": "Помело",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "pomelo.png",
@@ -18,103 +18,194 @@
       519
     ],
     "url": "https://solidstarts.com/foods/pomelo/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Если ребёнок принимает лекарства, согласуйте этот фрукт с лечащим врачом или фармацевтом. Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Крупные очищенные части",
+      "summary": "Снимите толстую кожуру, удалите плотные плёнки и все семена. Предложите крупные части очищенных долек помело для захвата рукой.",
+      "details": [
+        "Проверяйте мякоть на оставшиеся семена и оболочки."
+      ],
+      "warning": "Удаляйте все семена и плотные плёнки.",
+      "referenceServingForms": [
+        "крупные части долек без кожуры, плёнок и семян"
+      ],
+      "selectedImageForms": [
+        "крупные части долек без кожуры, плёнок и семян"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Крупная часть натуральной дольки, без заданного размера в сантиметрах.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Крупная мягкая мякоть",
-      "summary": "Уберите толстую кожуру, жёсткие плёнки и косточки. Дайте крупные куски мякоти.",
-      "details": [
-        "Если откушен большой кусок, сохраняйте спокойствие и дайте ребёнку выплюнуть его самому. Не доставайте еду пальцами вслепую."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Two large soft pale pomelo pulp segments, all thick membrane rind and seeds removed, visible loose juicy vesicles.",
-      "sourceParagraphs": [
-        512,
-        513
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pomelo/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Ломтики или кусочки",
+      "summary": "Нарежьте очищенные дольки тонкими ломтиками или небольшими кусочками для пинцетного захвата.",
+      "details": [
+        "Полностью убирайте кожуру, плёнки и семена."
+      ],
+      "warning": "Не оставляйте плотную оболочку на мякоти.",
+      "referenceServingForms": [
+        "тонкие очищенные ломтики",
+        "небольшие очищенные кусочки"
+      ],
+      "selectedImageForms": [
+        "небольшие очищенные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "тонкие очищенные ломтики — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части для захвата двумя пальцами.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Небольшие тонкие кусочки",
-      "summary": "Разделите очищенную мякоть на маленькие тонкие части для захвата пальцами.",
-      "details": [
-        "В каждой порции проверяйте отсутствие плёнок и косточек."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four small thin pale pomelo pulp pieces no bigger than adult fingertip, no rind membranes or seeds.",
-      "sourceParagraphs": [
-        514,
-        515
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pomelo/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Кусочки и прибор",
+      "summary": "Продолжайте небольшие кусочки помело без кожуры, плёнок и семян. Предложите детскую вилку для практики.",
+      "details": [
+        "Ребёнок может чередовать еду руками и прибором."
+      ],
+      "warning": "Проверяйте отсутствие семян.",
+      "referenceServingForms": [
+        "небольшие очищенные кусочки с прибором"
+      ],
+      "selectedImageForms": [
+        "небольшие очищенные кусочки с прибором"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Кусочки мякоти, не миска размятой массы.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Мякоть на ложке",
-      "summary": "Предлагайте небольшие очищенные кусочки и ложку для самостоятельной еды.",
-      "details": [
-        "Мякоть помело легко распадается на волокна, поэтому ложка может оказаться удобнее вилки."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl with loose clean pomelo pulp and a sage child spoon carrying a small portion, no peel or membranes.",
-      "sourceParagraphs": [
-        516,
-        517
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pomelo/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+      ]
     },
     {
-      "id": "24-months",
       "minMonths": 24,
+      "title": "Продолжаем нарезку",
+      "summary": "Предлагайте очищенную мякоть помело небольшими кусочками или тонкими ломтиками.",
+      "details": [
+        "Можно вместе добавить подготовленные кусочки в салат и перемешать его. Остальные ингредиенты тоже подготовьте по навыкам ребёнка."
+      ],
+      "warning": "Удаляйте кожуру, плотные плёнки и семена.",
+      "referenceServingForms": [
+        "небольшие очищенные кусочки",
+        "тонкие очищенные ломтики",
+        "подготовленные кусочки в салате"
+      ],
+      "selectedImageForms": [
+        "небольшие очищенные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "тонкие очищенные ломтики — текстовая альтернатива.",
+        "подготовленные кусочки в салате — текстовая альтернатива."
+      ],
+      "sizeBasis": "Та же подтверждённая нарезка; возраст не требует новой формы.",
+      "id": "24-months",
       "maxMonths": null,
       "label": "24 мес.+",
-      "title": "Кусочки в привычных блюдах",
-      "summary": "Оставьте небольшие очищенные кусочки или тонкие ломтики; предложите добавить их в салат.",
-      "details": [
-        "В период избирательности приглашайте ребёнка перемешать салат или познакомиться с продуктом без уговоров съесть порцию."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Several small clean pomelo pulp pieces in shallow ivory bowl, sage spoon; no whole fruit or thick membranes.",
-      "sourceParagraphs": [
-        518,
-        519
-      ],
-      "panel": 3
+      "sourceAgeHeading": "24 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pomelo/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+      ]
     }
   ],
-  "image": "assets/serving/p62-serving-v2.png",
+  "image": "assets/serving/p62-serving-v3.png",
   "imagePanels": 4,
   "imageColumns": 2,
   "imageRows": 2,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Помело без кожицы, косточек и плотных плёнок: крупные сегменты, маленькие части, разрыхлённая мякоть с ложкой."
-    ],
-    "imageHash": "72081a973874c9e7f3f7a997841835e4683cbdd5579c3e975aad8137f7e18d26",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Четыре этапа 6/9/12/24; кожура, плотные плёнки и семена удалены; сохраняются тонкие ломтики и кусочки.",
+    "report": "content/serving/reviews/2026-12-09-pomelo.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1024; рамка x39 y407.3671875 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y407.3671875 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "29a201228065e3bc927a86b6c8cd0440cf2f9925020513de526b55788a652314",
+    "imageNotes": "Четыре панели: крупные очищенные части, мелкие части, кусочки с вилкой, продолжение кусочков. Миски с волокнистой массой удалены. Первая итерация с вилкой поверх запястья исправлена: прибор полностью справа от руки. Светлая мякоть помело, длинные соковые мешочки не подменены рисом. Крупные части около длины пальца, небольшие около 1–1,5 ширин пальца. Масштаб приблизительный, не сантиметровая норма.",
+    "textHash": "f8935a446061c65541caf01f709bfb90923892766939abd2cdd82a70f1fc192b"
   },
   "imageWidth": 1024,
-  "imageHeight": 1536
+  "imageHeight": 1536,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/pomelo/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/302b571c-930f-4d98-ad24-1826c9cfc3d5/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена схема: 6+ крупные очищенные части дольки, 9+ небольшие кусочки/тонкие ломтики, 12+ кусочки с прибором. Этап 24 есть в тексте и продолжает ту же нарезку; новой формы в схеме нет."
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p62-v3-pomelo.txt",
+    "content/serving/prompts/p62-v3-pomelo-correction.txt"
+  ]
 }
