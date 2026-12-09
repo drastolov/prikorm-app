@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T19:03:11.919Z",
+  "checkedAt": "2026-12-09T19:16:40.062Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
@@ -8,11 +8,11 @@
     "runtimeGuides": 154,
     "runtimeImages": 78,
     "reviewedForPreview": 0,
-    "readyForApp": 65,
+    "readyForApp": 70,
     "missingGuides": 18,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 28,
-    "readerCopyFindings": 37
+    "readerCopyProducts": 26,
+    "readerCopyFindings": 34
   },
   "products": [
     {
@@ -928,12 +928,12 @@
     {
       "id": "p63",
       "name": "Лимон",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p63-serving-v2.png",
+      "image": "assets/serving/p63-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -942,30 +942,28 @@
     {
       "id": "p64",
       "name": "Клубника",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6–8 мес.",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p64-serving-v2.png",
+      "image": "assets/serving/p64-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "12-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p65",
       "name": "Малина",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p65-serving-v2.png",
+      "image": "assets/serving/p65-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
@@ -974,31 +972,28 @@
     {
       "id": "p66",
       "name": "Ежевика",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p66-serving-v2.png",
+      "image": "assets/serving/p66-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "9-months.details.0",
-        "12-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
       "id": "p67",
       "name": "Голубика",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p67-serving-v2.png",
+      "image": "assets/serving/p67-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
       "readerCopyIssues": [],
