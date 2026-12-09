@@ -33,7 +33,7 @@ export function authenticate(req, res) {
   if (
     !process.env.TELEGRAM_BOT_TOKEN ||
     !process.env.SUPABASE_URL ||
-    !process.env.SUPABASE_SERVICE_ROLE_KEY
+    !supabaseKey()
   ) {
     res.status(503).json({ error: "Cloud is not configured" });
     return null;
@@ -48,12 +48,17 @@ export function authenticate(req, res) {
     return null;
   }
 }
+function supabaseKey() {
+  return process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY;
+}
 export async function database(path, options = {}) {
+  const key = supabaseKey();
   const r = await fetch(`${process.env.SUPABASE_URL}/rest/v1/${path}`, {
     ...options,
     headers: {
-      apikey: process.env.SUPABASE_SERVICE_ROLE_KEY,
-      Authorization: `Bearer ${process.env.SUPABASE_SERVICE_ROLE_KEY}`,
+      apikey: key,
+      // Modern secret keys are not JWTs. Only legacy keys use Bearer auth.
+      ...(key?.startsWith("sb_secret_") ? {} : { Authorization: `Bearer ${key}` }),
       "Content-Type": "application/json",
       ...options.headers,
     },

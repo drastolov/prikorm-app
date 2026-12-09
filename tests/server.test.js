@@ -65,6 +65,40 @@ test("unconfigured cloud returns explicit 503", async () => {
   assert.equal(r.code, 503);
   if (old) process.env.TELEGRAM_BOT_TOKEN = old;
 });
+for (const modern of [true, false]) {
+  test(`cloud GET supports ${modern ? "modern secret" : "legacy service-role"} key headers`, async (t) => {
+    const env = {
+      TELEGRAM_BOT_TOKEN: token,
+      SUPABASE_URL: "https://test.invalid",
+      SUPABASE_SERVICE_ROLE_KEY: "legacy-test-key",
+      SUPABASE_SECRET_KEY: modern ? "sb_secret_test-only" : "",
+      PRIKORM_LEGACY_IMPORT: "false",
+    };
+    const previous = Object.fromEntries(Object.keys(env).map(key => [key, process.env[key]]));
+    t.after(() => {
+      for (const [key, value] of Object.entries(previous)) {
+        if (value === undefined) delete process.env[key];
+        else process.env[key] = value;
+      }
+    });
+    Object.assign(process.env, env);
+    const calls = [];
+    t.mock.method(globalThis, "fetch", async (url, options) => {
+      calls.push(url);
+      assert.equal(options.headers.apikey, modern ? "sb_secret_test-only" : "legacy-test-key");
+      assert.equal(options.headers.Authorization, modern ? undefined : "Bearer legacy-test-key");
+      return { ok: true, status: 200, json: async () => [] };
+    });
+    const r = res();
+    await handler({ method: "GET", headers: {
+      "x-telegram-init-data": signed(Math.floor(Date.now() / 1000)),
+    } }, r);
+    assert.equal(r.code, 200);
+    assert.equal(r.body.revision, 0);
+    assert.equal(r.body.data, null);
+    assert.equal(calls.length, 2);
+  });
+}
 test("API detects atomic revision conflicts and does not report saved", async () => {
   const original = globalThis.fetch;
   Object.assign(process.env, {
