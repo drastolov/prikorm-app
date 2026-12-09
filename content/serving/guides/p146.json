@@ -1,0 +1,94 @@
+{
+  "productId": "p146",
+  "productName": "Рикотта",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "rikotta.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1309,
+      1310,
+      1311,
+      1312,
+      1313,
+      1314,
+      1315,
+      1316
+    ],
+    "url": "https://solidstarts.com/foods/ricotta-cheese/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Свежая мягкая рикотта",
+      "summary": "Предложите немного свежей пастеризованной рикотты в миске для еды руками или с наполненной ложки.",
+      "details": [
+        "Можно вмешать немного уже введённой ореховой пасты либо фруктового пюре; до года — без мёда. Подойдёт тонкая намазка на тост. В базе также допускаются редкие небольшие пробы блюд с тёртой или расплавленной рикоттой салата."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a small soft portion of plain pasteurized fresh ricotta, sage child spoon, no packaging text honey hard lumps or whole nuts.",
+      "sourceParagraphs": [
+        1311,
+        1312
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Рикотта для обмакивания",
+      "summary": "Продолжайте давать свежую пастеризованную рикотту и используйте как дип для подходящих мягких фруктов и овощей.",
+      "details": [
+        "Полоску мягкого овоща можно поставить в рикотту вертикально, чтобы её было проще заметить и взять. Уже введённая ореховая паста или фруктовое пюре добавят вкус."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a modest amount of smooth pasteurized fresh ricotta dip, beside two soft cooked peeled zucchini strips, sage spoon, no raw hard vegetables.",
+      "sourceParagraphs": [
+        1313,
+        1314
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Ложка и семейные блюда",
+      "summary": "Подавайте рикотту с фруктовым пюре либо в блюдах, например лазанье.",
+      "details": [
+        "Лапшу и другие компоненты разделите на удобные небольшие части. Твёрдую рикотту салата можно добавлять к блюду мелко натёртой."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a small soft portion of plain pasteurized fresh ricotta with a little mashed fruit, sage child spoon, no packaging text honey hard lumps or whole nuts.",
+      "sourceParagraphs": [
+        1315,
+        1316
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "productId": "p127",
+  "productName": "Нут",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "nut.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1154,
+      1155,
+      1156,
+      1157,
+      1158,
+      1159
+    ],
+    "url": "https://solidstarts.com/foods/chickpea/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Пюре из нута",
+      "summary": "Полностью приготовленный нут измельчите в мягкую пасту или пюре и предложите в миске либо на ложке.",
+      "details": [
+        "Тонкую оболочку можно снять или оставить; она иногда прилипает во рту и вызывает рвотный рефлекс. В хумусе часто есть кунжут — учитывайте знакомство с этим аллергеном. Из нутовой муки также готовят доса, идли и блины."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of fully cooked soft mashed chickpeas, sage child spoon, no whole round beans or raw dry legumes.",
+      "sourceParagraphs": [
+        1154,
+        1155
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Расплющенные нутовые бобы",
+      "summary": "При захвате двумя пальцами полностью мягкий нут раздавите пальцем или вилкой.",
+      "details": [
+        "Можно дать маленькие кусочки доса, идли и блинов из нутовой муки. Хумус и пюре остаются подходящими."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four individually flattened fully cooked soft chickpeas, visible broken skins and flat mashed profiles, each no wider than adult fingertip, no intact beans or pods.",
+      "sourceParagraphs": [
+        1156,
+        1157
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Сохраняйте плоскую форму",
+      "summary": "Продолжайте расплющивать мягкий нут и предлагать небольшими порциями.",
+      "details": [
+        "Оценивайте жевание и отсутствие набивания рта, показывайте пример и оставайтесь рядом. Целый круглый нут не становится обязательным следующим этапом по возрасту."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few flattened fully cooked soft chickpeas, one small crushed portion on sage child fork, no whole intact beans pods or dry legumes.",
+      "sourceParagraphs": [
+        1158,
+        1159
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "original": "Целый мягкий нут с 12 месяцев при развитых навыках.",
+      "decision": "Основная подача сохраняет расплющенную форму.",
+      "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "productId": "p125",
+  "productName": "Яйцо перепелиное",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "yaico_perepel.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1127,
+      1128,
+      1129,
+      1130,
+      1131,
+      1132,
+      1133,
+      1134
+    ],
+    "url": "https://solidstarts.com/foods/quail-egg/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-9-months",
+      "minMonths": 6,
+      "maxMonths": 9,
+      "label": "6–9 мес.",
+      "title": "Полностью приготовленное яйцо",
+      "summary": "Перепелиное яйцо можно использовать в полностью приготовленном блюде, если ребёнок готов к прикорму.",
+      "details": [
+        "В исходнике предложено пока предпочесть обычное крупное яйцо: из него проще сделать омлет, а маленькие части перепелиного удобнее после развития захвата двумя пальцами. Это вопрос удобства, а не запрет по возрасту."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One sage child spoon with finely mashed fully cooked quail egg white and yolk moistened with water, no whole eggs shells or runny yolk.",
+      "sourceParagraphs": [
+        1129,
+        1130
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-12-months",
+      "minMonths": 9,
+      "maxMonths": 12,
+      "label": "9–12 мес.",
+      "title": "Продольные четвертинки",
+      "summary": "Сварите яйцо до полного схватывания белка и желтка, очистите и разрежьте вдоль на четыре части.",
+      "details": [
+        "В базе также допускаются половинки; для фотографии выбраны более узкие продольные четвертинки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four longitudinal quarters of one fully hard-boiled quail egg, tiny wedges about half adult fingertip width, no whole eggs shells or round coin slices.",
+      "sourceParagraphs": [
+        1131,
+        1132
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-24-months",
+      "minMonths": 12,
+      "maxMonths": 24,
+      "label": "12–24 мес.",
+      "title": "Нарезанное яйцо в блюде",
+      "summary": "Продолжайте подавать полностью приготовленное очищенное яйцо продольно нарезанным.",
+      "details": [
+        "Можно добавить его в подходящее карри или другое семейное блюдо. В изображении сохранены четвертинки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four tiny longitudinal hard-boiled quail egg quarters, one on sage child fork, no whole eggs or shells.",
+      "sourceParagraphs": [
+        1133,
+        1134
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

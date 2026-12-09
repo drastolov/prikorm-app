@@ -1,0 +1,99 @@
+{
+  "productId": "p126",
+  "productName": "Чечевица",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "chechevica.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1138,
+      1139,
+      1140,
+      1141,
+      1142,
+      1143,
+      1144,
+      1145,
+      1146,
+      1147,
+      1148
+    ],
+    "url": "https://solidstarts.com/foods/green-lentil/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкая размятая чечевица",
+      "summary": "Полностью разварите зелёную чечевицу и смешайте с картофельным пюре, йогуртом или кашей.",
+      "details": [
+        "В рисовых блюдах, например меджадре, разомните чечевицу вместе с рисом для удобного захвата. Подойдут мягкие крупные чечевичные котлетки, супы и рагу. Можно предложить отдельное чечевичное пюре."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of fully cooked soft mashed green lentils, sage child spoon, no whole round beans or raw dry legumes.",
+      "sourceParagraphs": [
+        1140,
+        1141
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Размять для связности",
+      "summary": "Мягкую варёную чечевицу слегка прижмите вилкой, чтобы зёрна лучше держались вместе.",
+      "details": [
+        "В базе допускаются отдельные мягкие зёрна, но они очень мелкие и пока могут быть неудобны для захвата. Можно добавлять чечевицу в рис, мягкие котлетки или полоски омлета."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of fully cooked soft mashed green lentils lightly mashed with fork, sage child spoon, no whole round beans or raw dry legumes.",
+      "sourceParagraphs": [
+        1142,
+        1143
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "В супах и других блюдах",
+      "summary": "Предлагайте хорошо приготовленную зелёную чечевицу в супах, зерновых блюдах и дале.",
+      "details": [
+        "Текстура может быть менее однородной, но твёрдые недоваренные зёрна не подходят. Чтобы чечевица не рассыпалась с ложки, смешайте её с мягкой пищей или немного разомните."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of fully cooked soft mashed soft green lentil dal, sage child spoon, no whole round beans or raw dry legumes.",
+      "sourceParagraphs": [
+        1144,
+        1145
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Раздел относится к зелёной чечевице. Другие сорта могут требовать другого времени приготовления."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

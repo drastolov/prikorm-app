@@ -1,0 +1,102 @@
+{
+  "productId": "p28",
+  "productName": "Лук-порей",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "luk_porey.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      244,
+      245,
+      246,
+      247,
+      248,
+      249
+    ],
+    "url": "https://solidstarts.com/foods/leek/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелко нарезанный порей",
+      "summary": "Приготовьте мелко нарезанный порей до мягкости и вмешайте в блюдо или пюре.",
+      "details": [
+        "Мягкий мелко порубленный порей можно добавить в полоски омлета или крупные мягкие тефтели. Подойдут также блюда с пастой или крупами для зачерпывания рукой.",
+        "Другие варианты — пюре из порея и густой суп-пюре, которые ребёнок может есть с заранее наполненной ложки или руками."
+      ],
+      "points": [],
+      "warning": "Жёсткие волокнистые части приготовьте и измельчите.",
+      "imageSpec": "Small shallow ivory bowl of thick pale leek puree with finely blended cooked leek; sage child spoon.",
+      "sourceParagraphs": [
+        244,
+        245
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие тонкие полоски",
+      "summary": "Тонкие ломтики или мелкие части приготовленного порея можно предлагать отдельно и в блюдах.",
+      "details": [
+        "Приготовьте порей до мягкости. Небольшие кусочки позволяют тренировать пинцетный захват; их можно добавить и в семейную еду.",
+        "Продолжайте использовать мелко порубленный приготовленный порей в омлетных полосках, мягких тефтелях, пасте и тёплой каше."
+      ],
+      "points": [],
+      "warning": "Не заменяйте мягкие полоски жёсткими круглыми частями стебля.",
+      "imageSpec": "Small short soft cooked leek ribbons, pale green and white, separated loose strands, no thick whole cylindrical leek rounds.",
+      "sourceParagraphs": [
+        246,
+        247
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Густой суп-пюре",
+      "summary": "Предложите густой суп-пюре с пореем для практики еды ложкой.",
+      "details": [
+        "На этом этапе ребёнку может быть интересно пробовать суп. Выбирайте густые протёртые варианты с пореем и продолжайте добавлять его в семейные блюда."
+      ],
+      "points": [],
+      "warning": "Остудите блюдо до безопасной температуры.",
+      "imageSpec": "Small shallow ivory bowl of thick smooth leek soup, sage child spoon with a little soup; no raw stalk.",
+      "sourceParagraphs": [
+        248,
+        249
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p28-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Мягкое пюре, тонкие приготовленные полоски, густой суп-пюре с ложкой.",
+      "Нет целого жёсткого стебля; рука и кадр соответствуют референсу."
+    ],
+    "imageHash": "a9fd81ce814b142fd3c554fa00d70d058cc505233a1bf9fb2d9df2ae5bb288a4",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

@@ -1,0 +1,75 @@
+{
+  "productId": "p157",
+  "productName": "Семена конопли",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "semena_konopli.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1433,
+      1434,
+      1435,
+      1436,
+      1437,
+      1438
+    ],
+    "url": "https://solidstarts.com/foods/hemp-seed/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Только очищенные пищевые семена",
+      "summary": "Добавляйте очищенные пищевые сердцевины семян конопли в овощное пюре, кашу или йогурт.",
+      "details": [
+        "Ими можно слегка обвалять мягкие скользкие фрукты, например авокадо, для удобного захвата. Сердцевины также используют в полностью приготовленных хлебе, маффинах и блинах; пищевое конопляное масло — в пюре и соусах."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of a small amount of tiny hulled hemp hearts thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1435,
+        1436
+      ],
+      "panel": 0
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "В привычных блюдах",
+      "summary": "Продолжайте добавлять очищенные сердцевины семян в кашу, выпечку и другие блюда.",
+      "details": [
+        "Можно использовать их как мелкую посыпку на мягкой скользкой еде; пищевое масло добавлять в заправки, маринады и соусы. В базе также упомянуто добавление семян в смузи."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with a modest amount of tiny hulled hemp hearts thoroughly mixed in, sage child spoon, no loose spoonful of dry seeds, whole nuts, shells or thick paste clumps.",
+      "sourceParagraphs": [
+        1437,
+        1438
+      ],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Речь о пищевых очищенных семенах и пищевом масле, не об экстрактах каннабиноидов."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

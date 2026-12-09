@@ -1,0 +1,79 @@
+{
+  "productId": "p63",
+  "productName": "Лимон",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "limon.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      523,
+      524,
+      525,
+      526
+    ],
+    "url": "https://solidstarts.com/foods/lemon/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Немного сока или цедры",
+      "summary": "Добавляйте лимонный сок или мелкую цедру в овощи, фрукты или кашу как приправу.",
+      "details": [
+        "Витамин C помогает усваивать железо из растительных продуктов. Для знакомства с кислым вкусом достаточно небольшого количества лимона в еде.",
+        "В базе есть вариант попробовать большую половинку лимона без косточек. Здесь для изображения выбрана приправа в блюде. Можно назвать вкус словом «кислый», наблюдая за реакцией ребёнка."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft vegetable mash with tiny fine lemon zest flecks, sage spoon, no whole lemon, lemon wedge, seeds or thick peel.",
+      "sourceParagraphs": [
+        523,
+        524
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Лимон как приправа",
+      "summary": "Продолжайте добавлять сок и мелкую цедру в еду. Можно вместе выжимать сок из крупной дольки без косточек.",
+      "details": [
+        "Взрослый заранее проверяет дольку и готовое блюдо. Если в семейном рецепте используется солёный консервированный лимон, его режут на подходящие ребёнку маленькие кусочки и полностью убирают косточки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft food with fine lemon zest, one large seedless lemon wedge placed separately for adult-assisted squeezing, sage spoon; no loose seeds.",
+      "sourceParagraphs": [
+        525,
+        526
+      ],
+      "panel": 1
+    }
+  ],
+  "image": "assets/serving/p63-serving-v2.png",
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Лимон представлен небольшим количеством цедры в мягком блюде; на второй стадии отдельно долька без видимых косточек для совместного выжимания."
+    ],
+    "imageHash": "dacd3f5ee0311225040b287a7d1e164da311892bed3d29367631416f13554068",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1447,
+  "imageHeight": 1087
+}

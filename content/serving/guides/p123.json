@@ -1,0 +1,98 @@
+{
+  "productId": "p123",
+  "productName": "Кальмар",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "kalmar.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1096,
+      1097,
+      1098,
+      1099,
+      1100,
+      1101
+    ],
+    "url": "https://solidstarts.com/foods/squid/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-9-months",
+      "minMonths": 6,
+      "maxMonths": 9,
+      "label": "6–9 мес.",
+      "title": "Измельчённый кальмар в мягком блюде",
+      "summary": "Полностью приготовленного кальмара мелко измельчите и смешайте с пищей для ложки.",
+      "details": [
+        "В базе также описаны крупные части и тонкие полоски мантии для жевания и откусывания; ребёнок при этом может почти не проглатывать мясо. Для карточки выбран измельчённый вариант."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft vegetable mash with finely minced fully cooked squid, sage child spoon, no shells tails raw seafood or large rubbery pieces.",
+      "sourceParagraphs": [
+        1096,
+        1097
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-18-months",
+      "minMonths": 9,
+      "maxMonths": 18,
+      "label": "9–18 мес.",
+      "title": "Мелкие тонкие части",
+      "summary": "При захвате двумя пальцами можно предложить небольшие тонкие части приготовленного кальмара.",
+      "details": [
+        "Если текстура остаётся жёсткой или резиновой, измельчите кальмара и соедините с мягким блюдом. Показывайте, как выплёвывать слишком большой кусок."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small loose portion of finely minced fully cooked squid, tiny thin white pieces, no rings tentacles or rubbery large chunks.",
+      "sourceParagraphs": [
+        1098,
+        1099
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Мягкое блюдо с кальмаром",
+      "summary": "Продолжайте выбирать мелкую нарезку и мягкое сочетание, с которым ребёнок справляется.",
+      "details": [
+        "Кольца кальмара требуют сложного откусывания и жевания. Для изображения они не используются; взрослый постоянно находится рядом."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft vegetable mash with finely minced fully cooked squid, sage child spoon, no shells tails raw seafood or large rubbery pieces.",
+      "sourceParagraphs": [
+        1100,
+        1101
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "original": "Кольца кальмара как тренировка с 6 месяцев и отдельная подача с 18.",
+      "decision": "Кольца не показаны как возрастная норма; выбран измельчённый приготовленный кальмар.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

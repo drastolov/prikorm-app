@@ -1,0 +1,73 @@
+{
+  "productId": "p169",
+  "productName": "Кедровые орехи",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "kedrovye_orehi.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1596,
+      1597,
+      1598,
+      1599,
+      1600,
+      1601
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелкий помол или разведённая паста",
+      "summary": "Размелите очищенные кедровые орехи в мелкий порошок и понемногу смешивайте с едой.",
+      "details": [
+        "Подойдут йогурт, мягкие рис и киноа, тыквенная каша; можно присыпать скользкую мякоть фруктов.",
+        "Гладкую пасту разведите водой или йогуртом, чтобы не оставалось липких комков. На хлеб наносите её тончайшим слоем."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of plain yogurt with a small amount of finely ground pine nuts stirred throughout, sage child spoon beside bowl. No whole nuts, hard fragments, thick sticky paste or shell.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "Продолжайте измельчать",
+      "summary": "Добавляйте мелкий помол или разведённую пасту в блюда.",
+      "details": [
+        "До пяти лет не предлагайте целые орехи, в том числе внутри других блюд."
+      ],
+      "points": [],
+      "warning": "Целые кедровые орехи тоже могут попасть в дыхательные пути.",
+      "imageSpec": "One lightly toasted soft bread strip about adult finger long, a VERY THIN even smear of smooth diluted pine nut butter. No dollop, whole nuts, chunks or hard crust.",
+      "sourceParagraphs": [],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "reason": "Допущенные в источнике целые орехи с 24 месяцев заменены измельчёнными формами до пяти лет.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

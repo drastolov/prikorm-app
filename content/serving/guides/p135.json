@@ -1,0 +1,92 @@
+{
+  "productId": "p135",
+  "productName": "Тофу",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "tofu.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1218,
+      1219,
+      1220,
+      1221,
+      1222,
+      1223
+    ],
+    "url": "https://solidstarts.com/foods/tofu/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкая масса или крупные полоски",
+      "summary": "Шелковый тофу предложите отдельно или в мягком блюде для ложки; плотный тофу — длинными толстыми полосками.",
+      "details": [
+        "Если отломился крупный кусок, дайте ребёнку возможность выплюнуть его и покажите движение языком. Солёные ферментированные варианты в рассоле или маринаде для этой начальной подачи не выбирают."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two long thick soft plain firm tofu strips, adult finger length and two finger widths wide, white porous tofu, no fried hard crust or whole soybeans.",
+      "sourceParagraphs": [
+        1218,
+        1219
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Небольшие мягкие кусочки",
+      "summary": "При захвате двумя пальцами предложите небольшие кубики мягкого плотного тофу; крупные полоски можно сохранить для откусывания.",
+      "details": [
+        "Если ребёнок набивает рот, давайте меньше за один раз. Шелковый тофу на заранее наполненной ложке подходит для знакомства с прибором."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four small soft plain tofu cubes about fingertip width, no hard fried crust.",
+      "sourceParagraphs": [
+        1220,
+        1221
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Тофу и приборы",
+      "summary": "Предлагайте небольшие мягкие кубики тофу с вилкой или подходящими учебными палочками.",
+      "details": [
+        "Шелковый тофу можно заранее набрать на ложку и положить её рядом. Чередовать руки и приборы нормально; уверенное использование часто приходит после двух лет."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three small soft plain tofu cubes, one on sage child fork, no hard fried crust.",
+      "sourceParagraphs": [
+        1222,
+        1223
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

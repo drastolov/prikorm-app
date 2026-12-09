@@ -1,0 +1,92 @@
+{
+  "productId": "p138",
+  "productName": "Йогурт",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "yogurt.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1238,
+      1239,
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "url": "https://solidstarts.com/foods/yogurt/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Густой натуральный йогурт",
+      "summary": "Выберите пастеризованный йогурт из цельного молока без добавок; густой греческий вариант удобен для самостоятельной еды.",
+      "details": [
+        "Пусть ребёнок пробует зачерпывать руками или берёт заранее наполненную ложку. Уже введённую ореховую или семечковую пасту можно тщательно вмешать в йогурт, чтобы добавить вкус и сделать его гуще."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a small soft portion of plain pasteurized full-fat Greek yogurt, sage child spoon, no packaging text honey hard lumps or whole nuts.",
+      "sourceParagraphs": [
+        1238,
+        1239
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Самостоятельно взять ложку",
+      "summary": "Продолжайте давать натуральный пастеризованный йогурт из цельного молока и предлагайте ребёнку самому брать наполненную ложку.",
+      "details": [
+        "Он может быстро уставать и менять способ еды. Можно чередовать руки, поданную взрослым ложку и ложку на краю миски; иногда удобно иметь несколько ложек."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a small soft portion of plain pasteurized full-fat Greek yogurt with a preloaded spoon resting beside it, sage child spoon, no packaging text honey hard lumps or whole nuts.",
+      "sourceParagraphs": [
+        1240,
+        1241
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Ложка рядом с миской",
+      "summary": "Наполняйте ложку и кладите у края миски, чтобы ребёнок пробовал брать её сам.",
+      "details": [
+        "Уверенная работа приборами может прийти после двух лет. Не позволяйте молочным продуктам вытеснять разнообразную еду, особенно источники железа. В исходнике указан ориентир 2–2,5 порции молочных или равноценных по кальцию продуктов в день; размер порции зависит от возраста и общего рациона."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a small soft portion of plain pasteurized plain full-fat yogurt, sage child spoon, no packaging text honey hard lumps or whole nuts.",
+      "sourceParagraphs": [
+        1242,
+        1243
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

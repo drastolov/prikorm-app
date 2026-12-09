@@ -1,0 +1,16 @@
+Use the attached broccoli-triptych-v2.png as the visual reference. Create a photorealistic overhead food-preparation reference sheet for a baby-feeding app. Match the reference hand, background, light, framing and natural color grading.
+
+LOCKED: 90-degree overhead camera. Warm matte ivory tabletop #F4F0E8. Soft diffuse daylight from upper left. One adult left hand per panel, palm up, five relaxed extended fingers, short unpolished nails, no jewelry, wrist entering from bottom. Hand in left half, food in right half, both on the same plane. Identical hand scale and camera distance across panels. No text, numbers, labels, arrows, watermarks or rulers. Food retains its natural colors. Any explicitly requested utensil uses a muted sage handle and stainless steel.
+
+VARIABLES TO COMPLETE FROM THE VERIFIED SOURCE:
+Product: {{PRODUCT}}
+Number of equal vertical panels: {{PANEL_COUNT}}
+Panel 1 preparation and exact shape: {{PREPARATION_AND_SHAPE}}
+Panel 1 approximate size relative to the reference hand: {{RELATIVE_SIZE}}
+Panel 1 necessary removed parts: {{PEEL_SEEDS_PITS_BONES_ETC}}
+Panel 1 utensil, only if supported by the source: {{UTENSIL_OR_NONE}}
+Repeat panel specification for every additional source-supported serving form.
+
+Preserve the reference proportions of each panel (about 2:3), adapting the total sheet width to the panel count. Show only explicitly specified preparations. Do not invent extra serving methods, decorative ingredients or age labels. Make cooked foods visibly prepared as specified; do not make hard raw food look ready to serve. Do not conceal important cuts or peeled surfaces behind the hand or other objects. Leave clear space between hand and food.
+
+Human visual review is required. The output is an illustrative photo, not a calibrated measurement. Compare the generated cut, texture appearance and approximate proportions to the source before integrating it into a card.

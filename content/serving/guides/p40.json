@@ -1,0 +1,102 @@
+{
+  "productId": "p40",
+  "productName": "Руккола",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "rukkola.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      318,
+      319,
+      320,
+      321,
+      322,
+      323
+    ],
+    "url": "https://solidstarts.com/foods/arugula/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Руккола в соусе",
+      "summary": "Мелко порубите или измельчите рукколу в соус и добавьте совсем немного к знакомой еде.",
+      "details": [
+        "Сырые листья трудно пережёвывать и перемещать во рту. Соус или песто из рукколы позволяет познакомиться с её перечным вкусом; начните с небольшого количества.",
+        "Мелко порубленные листья можно также добавить в полоски омлета, мясные котлетки или овощные оладьи."
+      ],
+      "points": [],
+      "warning": "Учитывайте состав соуса и знакомство с его ингредиентами.",
+      "imageSpec": "Small shallow ivory bowl with smooth finely blended arugula sauce, sage spoon with tiny smear, no intact raw leaves.",
+      "sourceParagraphs": [
+        318,
+        319
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Измельчённые листья",
+      "summary": "Продолжайте соус или вмешивайте мелко нарезанную рукколу в блюда.",
+      "details": [
+        "Можно предложить и отдельные нарезанные листья, но ребёнок может их выплёвывать. Они иногда прилипают к языку и слизистой, вызывая рвотный рефлекс.",
+        "Немного оливкового масла, подходящей заправки или соуса помогает листьям меньше прилипать. При необходимости предложите немного питья из открытой чашки. Небольшое количество съеденного ожидаемо: ребёнок осваивает откусывание, отрывание и перемещение листовой текстуры."
+      ],
+      "points": [],
+      "warning": "При трудностях вернитесь к мелко измельчённому соусу.",
+      "imageSpec": "Small portion of finely chopped tender arugula lightly coated in sauce, short leaf pieces, no large handful of whole leaves.",
+      "sourceParagraphs": [
+        320,
+        321
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Нежные молодые листья",
+      "summary": "Молодую рукколу можно нарезать крупнее для практики откусывания и предложить с вилкой.",
+      "details": [
+        "Источник допускает крупно нарезанные и целые листья. Молодая руккола обычно нежнее и мягче по вкусу, чем крупные зрелые листья, поэтому с ней бывает проще.",
+        "Выплёвывание ещё возможно. По мере развития жевания и появления коренных зубов ребёнок может съедать больше. Для тренировки прибора заранее наберите немного рукколы на вилку и положите рядом."
+      ],
+      "points": [],
+      "warning": "Нежные молодые листья не равны грубым зрелым стеблям.",
+      "imageSpec": "A few small tender young arugula leaves, some roughly chopped, small portion on sage child fork, no tough large mature stalks.",
+      "sourceParagraphs": [
+        322,
+        323
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p40-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Соус, мелко нарезанные листья, затем небольшие нежные листочки. Крупных жёстких стеблей нет."
+    ],
+    "imageHash": "95cbe3f67a763c3a7b292a10c3820a92fca587de120c07720a70081672b763a0",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

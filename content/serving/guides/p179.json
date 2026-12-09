@@ -1,0 +1,68 @@
+{
+  "productId": "p179",
+  "productName": "Корица",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "korica.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1697,
+      1698,
+      1699,
+      1700,
+      1701,
+      1702
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Молотая корица в еде",
+      "summary": "Добавьте немного мелко молотой корицы в хорошо приготовленные фрукты или овощи, кашу, рис, соус или маринад.",
+      "details": [
+        "Палочку корицы можно положить в блюдо при готовке для аромата, но перед подачей её обязательно уберите."
+      ],
+      "points": [],
+      "warning": "Не давайте сухую корицу отдельно или палочкой.",
+      "imageSpec": "Small shallow ivory bowl of soft cooked apple puree lightly seasoned with ground cinnamon, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "В сладких и несладких блюдах",
+      "summary": "Используйте молотую корицу в семейных рецептах по вкусу.",
+      "details": [
+        "Она подходит не только к каше и фруктам, но и к овощам, мясным блюдам, соусам и супам.",
+        "Целую палочку после приготовления удалите."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft oatmeal with a small amount of cinnamon fully stirred in, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

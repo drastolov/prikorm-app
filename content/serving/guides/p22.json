@@ -1,0 +1,103 @@
+{
+  "productId": "p22",
+  "productName": "Дайкон",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "daykon.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      194,
+      195,
+      196,
+      197,
+      198,
+      199
+    ],
+    "url": "https://solidstarts.com/foods/daikon/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкие плоские бруски",
+      "summary": "Приготовьте дайкон на пару, сварите или потушите до мягкости. Размер крупных частей — примерно два соседних пальца взрослого.",
+      "details": [
+        "Подавайте крупные плоские ломтики либо дольки примерно длиной и шириной в два сложенных рядом пальца взрослого. Дайкон должен легко разминаться.",
+        "Другие варианты — пюре для рук либо крупные мягкие куски в подходящем бульоне, супе или рагу."
+      ],
+      "points": [],
+      "warning": "Не оставляйте плотную сырую середину.",
+      "imageSpec": "Two peeled very soft cooked daikon flat rectangular pieces, adult-finger-length and width of two adjacent fingers, ivory translucent flesh.",
+      "sourceParagraphs": [
+        194,
+        195
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Небольшие мягкие кусочки",
+      "summary": "Предлагайте тонкие маленькие ломтики приготовленного дайкона или небольшие мягкие кусочки.",
+      "details": [
+        "При пинцетном захвате можно уменьшать размер мягкого хорошо приготовленного дайкона. Подойдут небольшие тонкие ломтики и кусочки на один укус.",
+        "Чтобы познакомить с более острым вкусом, источник допускает мелко натёртый сырой дайкон отдельно, в соусе или мягкой смеси. Сырые и недоготовленные объёмные куски и палочки не подходят."
+      ],
+      "points": [],
+      "warning": "Не подавайте сырые или недоготовленные бруски и кубики.",
+      "imageSpec": "Three small thin soft cooked daikon pieces, flat translucent ivory cut faces; no raw thick sticks.",
+      "sourceParagraphs": [
+        196,
+        197
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Тонкая нарезка и вилка",
+      "summary": "Сырой дайкон — тонкими ломтиками или натёртым. Мягкие приготовленные кусочки можно есть вилкой.",
+      "details": [
+        "Предложите очень тонкие сырые ломтики либо мелко натёртый дайкон, например в ороси. Приготовленные мягкие кусочки остаются альтернативой.",
+        "Дайте подходящую вилку, но не настаивайте: чередование рук и прибора нормально, а устойчивое владение прибором часто складывается после двух лет."
+      ],
+      "points": [],
+      "warning": "Плотность и форма важнее самого возраста.",
+      "imageSpec": "Three small soft cooked daikon pieces, one on sage child fork and two alongside, no raw hard chunks.",
+      "sourceParagraphs": [
+        198,
+        199
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p22-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Плоские приготовленные прямоугольные части ориентировочно в два пальца; мелкие тонкие мягкие кусочки; прибор.",
+      "Нет сырых толстых брусков или цилиндров."
+    ],
+    "imageHash": "ff3af3666d79e7a125e8177519f7745a234ee07fd28752ace3fd9692dc7bee8a",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

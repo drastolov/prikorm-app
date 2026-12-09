@@ -1,0 +1,102 @@
+{
+  "productId": "p60",
+  "productName": "Мандарин",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "mandarin.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      492,
+      493,
+      494,
+      495,
+      496,
+      497
+    ],
+    "url": "https://solidstarts.com/foods/mandarin-orange/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Размятая мякоть",
+      "summary": "Уберите кожуру, плёнки и косточки, разомните мякоть и добавьте в мягкую еду.",
+      "details": [
+        "Подойдёт, например, йогурт. Консервированные дольки без плёнок и косточек тоже нужно размять перед такой подачей. Целые маленькие дольки с оболочкой могут перекрыть дыхательные пути."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft plain yogurt with mashed mandarin pulp, sage spoon; no intact mandarin segments, membranes, seeds or rind.",
+      "sourceParagraphs": [
+        492,
+        493
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Кусочки без плёнок",
+      "summary": "Очистите дольки от оболочек и косточек и разделите мякоть на небольшие кусочки.",
+      "details": [
+        "Размер выбирайте с учётом того, как ребёнок берёт еду и справляется с ней во рту."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four irregular small mandarin pulp pieces without membrane, seeds or rind, half adult fingertip wide, not intact whole small segments.",
+      "sourceParagraphs": [
+        494,
+        495
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Очищенные кусочки",
+      "summary": "Продолжайте давать очищенную мякоть кусочками; при желании предложите вилку.",
+      "details": [
+        "База допускает половинки долек с оболочкой при развитых навыках, а целые — лишь после уверенного освоения половинок. Важно, чтобы ребёнок откусывал и жевал, а не набивал рот. В карточке оставлен вариант без оболочки.",
+        "Примерно с двух лет можно вместе очищать мандарин: это тренирует движения пальцев. Взрослый затем проверяет, не остались ли косточки и плотные плёнки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Several small irregular clean mandarin pulp pieces beside hand, one on sage child fork, absolutely no intact membrane-covered segments.",
+      "sourceParagraphs": [
+        496,
+        497
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p60-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В машинном переводе местами смешаны кожура и оболочки долек. Упражнение с апельсиновой кожурой не выбрано для иллюстрации."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Мандарин в йогурте, затем отдельная очищенная мякоть и кусочки с вилкой; плотных оболочек и косточек нет."
+    ],
+    "imageHash": "3c31a7fede77cb60ff4d7c513ca4dd2896052a47b54daf403470b563d20e5821",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

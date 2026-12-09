@@ -1,0 +1,109 @@
+{
+  "productId": "p72",
+  "productName": "Клюква",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "klyukva.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      583,
+      584,
+      585,
+      586,
+      587,
+      588
+    ],
+    "url": "https://solidstarts.com/foods/cranberry/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Приготовленная или измельчённая клюква",
+      "summary": "Свежую или замороженную клюкву готовьте до растрескивания; свежую можно очень мелко порубить или измельчить блендером.",
+      "details": [
+        "Смешайте ягоды с кашей, рикоттой или йогуртом. В подходящих ребёнку оладьях, вафлях и другой выпечке ягоды могут оставаться целыми до приготовления, если затем они лопнут и станут мягкими."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft porridge with cooked burst mashed red cranberries, sage spoon, no whole hard berries.",
+      "sourceParagraphs": [
+        583,
+        584
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие плоские ягоды",
+      "summary": "Подавайте приготовленную до мягкости лопнувшую клюкву отдельно или в мягких блюдах.",
+      "details": [
+        "Для знакомства с кислым вкусом можно полностью расплющить ягоды и разложить их отдельно. Сырая клюква остаётся плотной даже после созревания: её особенно тщательно раздавливают. Ребёнок может чаще выплёвывать такую мякоть, потому что её сложнее жевать.",
+        "Выпечка с хорошо приготовленными ягодами остаётся вариантом. Для фотографии выбраны приготовленные расплющенные ягоды."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four cooked softened flattened cranberries with burst skins, about half fingertip wide, no intact hard berries.",
+      "sourceParagraphs": [
+        585,
+        586
+      ],
+      "panel": 1
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "Соусы и приготовленные ягоды",
+      "summary": "Продолжайте подавать мягкую клюкву, ягодные соусы и подходящую выпечку; отдельные ягоды расплющивайте.",
+      "details": [
+        "Жевание и отсутствие привычки набивать рот важнее даты рождения. Целая сырая клюква остаётся плотной и повышает риск удушья. Показывайте жевание и оставайтесь рядом."
+      ],
+      "points": [],
+      "warning": "Не показываем целую сырую клюкву как возрастную норму.",
+      "imageSpec": "Small ivory bowl of cooked crushed cranberry sauce, sage spoon, no whole raw cranberries.",
+      "sourceParagraphs": [
+        587,
+        588
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p72-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Параграф 588 содержит пропущенную ссылку."
+  ],
+  "safetyOverrides": [
+    {
+      "stage": "24+",
+      "original": "В исходнике разрешается пробовать целые ягоды после оценки навыков.",
+      "decision": "В приложении сохранена раздавленная или продольно разрезанная форма: возраст сам по себе не устраняет риск круглой ягоды.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "В первой и последней стадиях приготовленная измельчённая клюква; в средней — плоские ягоды с разорванной кожицей, без целой круглой формы."
+    ],
+    "imageHash": "aa0cdf6b66777ba95386e24772e160996f2579a9e71c81e4a06051a3e3ee6710",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

@@ -1,0 +1,121 @@
+{
+  "productId": "p136",
+  "productName": "Эдамаме",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "edamame.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1228,
+      1229,
+      1230,
+      1231,
+      1232,
+      1233,
+      1234,
+      1235
+    ],
+    "url": "https://solidstarts.com/foods/edamame/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Пюре без стручков",
+      "summary": "Отварите или приготовьте эдамаме на пару, извлеките бобы и разомните либо измельчите.",
+      "details": [
+        "Для консистенции можно добавить немного грудного молока, смеси или оливкового масла. Предлагайте отдельно либо тонкой намазкой на тост или другую подходящую еду."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of fully cooked soft mashed shelled green edamame, sage child spoon, no whole round beans or raw dry legumes.",
+      "sourceParagraphs": [
+        1228,
+        1229
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие половинки",
+      "summary": "Извлеките приготовленные бобы из стручков, снимите тонкую оболочку и разделите каждый вдоль пополам.",
+      "details": [
+        "Разложите мягкие половинки отдельно для захвата пальцами. Тонкая оболочка может прилипать во рту и вызывать дискомфорт или рвотный рефлекс."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Six soft cooked edamame bean longitudinal halves, thin skins removed, flat cut faces, small natural bean scale, no pods or whole beans.",
+      "sourceParagraphs": [
+        1230,
+        1231
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Продолжайте делить бобы",
+      "summary": "Предлагайте мягкие продольные половинки без стручков, наблюдая за жеванием.",
+      "details": [
+        "В базе целые бобы допускаются при уверенном жевании без спешки и набивания рта. Для карточки сохранены половинки; возраст не заменяет оценку навыков."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four soft cooked edamame halves with flat faces, one on sage child fork, no pods or whole intact beans.",
+      "sourceParagraphs": [
+        1232,
+        1233
+      ],
+      "panel": 2
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "Можно вместе раскрывать стручки",
+      "summary": "Если ребёнок понимает инструкции, покажите, как раскрыть приготовленный стручок, и предложите попробовать вместе.",
+      "details": [
+        "Перед едой взрослый проверяет, что стручки убраны, а бобы подготовлены удобным способом. Для изображения показаны готовые мягкие половинки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Several cooked edamame bean halves with flat cut faces, no whole pods, no intact whole beans.",
+      "sourceParagraphs": [
+        1234,
+        1235
+      ],
+      "panel": 3
+    }
+  ],
+  "image": null,
+  "imagePanels": 4,
+  "imageColumns": 4,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Следующий раздел yogurt.png ошибочно попал внутрь edamame при извлечении; отделён и сопоставлен с p138."
+  ],
+  "safetyOverrides": [
+    {
+      "original": "Целые эдамаме с 18 месяцев при развитых навыках.",
+      "decision": "Для основной подачи сохранены мягкие продольные половинки.",
+      "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

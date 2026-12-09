@@ -1,0 +1,108 @@
+{
+  "productId": "p111",
+  "productName": "Печень",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "pechen.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      963,
+      964,
+      965,
+      966,
+      967,
+      968,
+      969,
+      970,
+      971,
+      972
+    ],
+    "url": "https://solidstarts.com/foods/beef-liver/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-9-months",
+      "minMonths": 6,
+      "maxMonths": 9,
+      "label": "6–9 мес.",
+      "title": "Маленькая порция пасты",
+      "summary": "Полностью приготовленную говяжью печень измельчите с водой либо небольшим количеством масла до мягкой пасты.",
+      "details": [
+        "В исходнике рекомендуются не более 1 чайной ложки печени за приём и не чаще 1–2 раз в неделю из-за очень высокого содержания витамина A. Это относится именно к говяжьей печени.",
+        "Предложите небольшое количество на детской ложке, с тушёным яблоком или грушей. В документе перепутан перевод температуры; здесь используется 74 °C внутри и проверка пищевым термометром."
+      ],
+      "points": [],
+      "warning": "Говяжья печень: не более 1 ч. л. за приём, не чаще 1–2 раз в неделю по исходной базе.",
+      "imageSpec": "One sage child spoon with a very small amount of smooth cooked beef liver paste, less than a teaspoon, beside adult hand; no full bowl large serving or raw liver.",
+      "sourceParagraphs": [
+        963,
+        964,
+        967,
+        968
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-12-months",
+      "minMonths": 9,
+      "maxMonths": 12,
+      "label": "9–12 мес.",
+      "title": "Тонкие небольшие части",
+      "summary": "Можно предложить тонкие маленькие части полностью приготовленной говяжьей печени либо сохранить домашнюю пасту.",
+      "details": [
+        "Пасту тонко намазывают на тост или тонкий рисовый хлебец. По желанию добавляют приготовленный лук, розмарин и другие подходящие приправы. Ограничение количества печени сохраняется."
+      ],
+      "points": [],
+      "warning": "Сохраняйте небольшую порцию и ограниченную частоту.",
+      "imageSpec": "One narrow small toast strip with a very thin smear of cooked beef liver paste, under one teaspoon total; no large liver chunks.",
+      "sourceParagraphs": [
+        969,
+        970
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-24-months",
+      "minMonths": 12,
+      "maxMonths": 24,
+      "label": "12–24 мес.",
+      "title": "Маленькая порция в удобной форме",
+      "summary": "Предлагайте небольшие тонкие части приготовленной печени или домашнюю пасту тонким слоем на тосте.",
+      "details": [
+        "В исходнике допускается готовый магазинный паштет с контролем соли; учитывайте его состав и пригодность ребёнку. Возраст не отменяет ограничения из-за витамина A и необходимость подходящей консистенции."
+      ],
+      "points": [],
+      "warning": "Не увеличивайте порцию только из-за возраста.",
+      "imageSpec": "One small thin toast rectangle with very thin cooked beef liver paste spread, sage child spoon beside, no large serving or raw liver.",
+      "sourceParagraphs": [
+        971,
+        972
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "160 °F — примерно 71 °C, а не 74 °C. Для приложения выбрано более высокое значение 74 °C; ошибка пересчёта не повторяется.",
+    "Заголовок Печень уточнён до говяжьей: ограничения нельзя автоматически переносить на все виды печени."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  },
+  "additionalSources": [
+    {
+      "label": "FoodSafety.gov: температура готовности",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+    }
+  ]
+}

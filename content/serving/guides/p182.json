@@ -1,0 +1,69 @@
+{
+  "productId": "p182",
+  "productName": "Укроп",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "ukrop.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1727,
+      1728,
+      1729,
+      1730,
+      1731,
+      1732
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелко нарезанная зелень",
+      "summary": "Мелко нарежьте свежую зелень и вмешайте в мягкую еду, соус или заправку к приготовленным овощам.",
+      "details": [
+        "Мягкие нежные стебли можно нарезать вместе с листьями. Жёсткие одревесневшие стебли удалите.",
+        "Подойдёт и сушёная измельчённая зелень либо порошок."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft mashed vegetables with very finely minced dill leaves mixed throughout, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "В составе привычных блюд",
+      "summary": "Используйте свежую или сушёную зелень в блюдах ребёнка.",
+      "details": [
+        "Допустимы более крупные нежные листочки, если ребёнок справляется с их текстурой. Крупные части могут вызывать кашель или рвотный рефлекс.",
+        "Если для аромата при готовке оставляли целую жёсткую веточку, выньте её до подачи."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft cooked vegetables with finely chopped dill leaves, no stems, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

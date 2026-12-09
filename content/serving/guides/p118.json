@@ -1,0 +1,94 @@
+{
+  "productId": "p118",
+  "productName": "Сардины",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "sardiny.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1036,
+      1037,
+      1038,
+      1039,
+      1040,
+      1041
+    ],
+    "url": "https://solidstarts.com/foods/sardine/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкое филе сардины",
+      "summary": "Предложите приготовленное филе сардины без костей либо мягкое филе из консервы.",
+      "details": [
+        "Консервирование размягчает кожу и кости, но перед подачей проверьте содержимое и уберите всё твёрдое. Рыбу можно размять и соединить с овощами, крупой или йогуртом."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One fully cooked soft sardine fillet, no head tail fins skin or hard bones, adult finger length, no whole intact fish.",
+      "sourceParagraphs": [
+        1036,
+        1037
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Небольшие хлопья",
+      "summary": "Разберите филе на мягкие хлопья для захвата двумя пальцами.",
+      "details": [
+        "Добавляйте их к крупе, пасте или овощам либо свяжите небольшим количеством майонеза, тахини или йогурта при переносимости ингредиентов."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few small soft moist flakes of fully cooked sardine, each no wider than fingertip, no skin bones or hard cubes.",
+      "sourceParagraphs": [
+        1038,
+        1039
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Рыба для пальцев и вилки",
+      "summary": "Продолжайте давать маленькие мягкие части филе отдельно или в составе блюда.",
+      "details": [
+        "Подойдут крупы, паста и овощи; мягкий соус облегчает самостоятельную еду."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few small soft moist flakes of fully cooked sardine, one on sage child fork, no skin bones raw fish or hard chunks.",
+      "sourceParagraphs": [
+        1040,
+        1041
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Последнее предложение параграфа 1041 обрывается."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "productId": "p141",
+  "productName": "Творог",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "tvorog.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1261,
+      1262,
+      1263,
+      1264,
+      1265,
+      1266
+    ],
+    "url": "https://solidstarts.com/foods/cottage-cheese/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкий зернёный творог",
+      "summary": "Предложите пастеризованный мягкий зернёный творог в миске для самостоятельной еды либо смешайте с другой мягкой пищей.",
+      "details": [
+        "Можно сделать тонкую намазку на подходящий тост. Крупные мягкие зёрна при необходимости слегка раздавите вилкой. До года не добавляйте мёд."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a small soft portion of plain pasteurized soft cottage cheese with larger curds gently flattened, sage child spoon, no packaging text honey hard lumps or whole nuts.",
+      "sourceParagraphs": [
+        1263,
+        1264
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Творог и ложка",
+      "summary": "Предлагайте мягкий творог отдельно или с подходящими сладкими и несладкими продуктами.",
+      "details": [
+        "Зелень и специи помогают знакомиться с новыми вкусами; можно предложить ребёнку добавить немного приправы вместе со взрослым. Наполненную ложку подайте в руку или оставьте рядом с миской."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a small soft portion of plain pasteurized soft cottage cheese, sage child spoon, no packaging text honey hard lumps or whole nuts.",
+      "sourceParagraphs": [
+        1265,
+        1266
+      ],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Исходник описывает cottage cheese, то есть мягкий зернёный творог, а не любой сухой прессованный творог. В параграфе 1264 потеряны ссылки на тост и мёд."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

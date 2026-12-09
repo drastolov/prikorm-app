@@ -1,0 +1,122 @@
+{
+  "productId": "p50",
+  "productName": "Банан",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "banan.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391
+    ],
+    "url": "https://solidstarts.com/foods/banana/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Продольные части",
+      "summary": "Очищенный банан можно разделить вдоль на три части или размять для ложки.",
+      "details": [
+        "Источник допускает половину очищенного банана, продольные трети или пюре на заранее наполненной ложке. Чтобы разделить вдоль, надавите пальцем в торец очищенного плода: он расходится на три естественные части.",
+        "Банан мягкий и липкий, поэтому может прилипать к нёбу и вызывать выраженный рвотный рефлекс. В таком случае продольные трети могут быть удобнее толстого целого куска; мягкий банан не даёт того же ощущения формы, что более плотная крупная пища."
+      ],
+      "points": [],
+      "warning": "При прилипании к нёбу выбирайте продольные части вместо толстого круглого куска.",
+      "imageSpec": "Three longitudinal thirds from a peeled ripe banana, flat ridged natural split faces, no thick round banana coins or peel.",
+      "sourceParagraphs": [
+        384,
+        385
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Кусочки продольных долек",
+      "summary": "Продолжайте продольные трети. При набивании рта разделите их на небольшие кусочки.",
+      "details": [
+        "Небольшие части, отломленные от продольной трети, обычно менее скользкие и их проще подхватить. Они подходят, если ребёнок пытается затолкнуть много еды сразу.",
+        "Источник также допускает ломтики для пинцетного захвата и добавления в йогурт, овсянку или кашу. На фото показаны небольшие части продольных долек."
+      ],
+      "points": [],
+      "warning": "Не выкладывайте большой липкий комок банана.",
+      "imageSpec": "Four small irregular pieces broken from longitudinal banana thirds, ridged flat faces, not intact round coin slices.",
+      "sourceParagraphs": [
+        386,
+        387
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Кусочки по навыкам",
+      "summary": "Предлагайте маленькие части, продольные дольки или более крупную форму, с которой ребёнок уверенно справляется.",
+      "details": [
+        "Источник оставляет выбор между кусочками на один укус, продольными дольками и целым очищенным бананом. Удобный размер зависит от навыков и влияет на то, сколько ребёнок сможет съесть."
+      ],
+      "points": [],
+      "warning": "Следите за захватом, откусыванием и склонностью набивать рот.",
+      "imageSpec": "Small ripe banana pieces from split thirds, one on sage child fork, no peel or thick round coin.",
+      "sourceParagraphs": [
+        388,
+        389
+      ],
+      "panel": 2
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Учимся чистить банан",
+      "summary": "По навыкам можно предложить банан более крупной формой и показать, как снимать кожуру.",
+      "details": [
+        "Источник предлагает вернуться к целому банану, если ребёнок справляется, и учить его очищать плод. Это также упражнение для рук; кожура не предназначена для еды."
+      ],
+      "points": [],
+      "warning": "Помогайте с кожурой и показывайте небольшие укусы.",
+      "imageSpec": "One whole ripe banana partly peeled with peel folded fully away from edible end, suitable for learning to peel, no loose peel pieces.",
+      "sourceParagraphs": [
+        390,
+        391
+      ],
+      "panel": 3
+    }
+  ],
+  "image": "assets/serving/p50-serving-v2.png",
+  "imagePanels": 4,
+  "imageColumns": 2,
+  "imageRows": 2,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Продольные трети; маленькие части из третей; небольшие кусочки с вилкой; банан для обучения очищению. Круглых шайб нет."
+    ],
+    "imageHash": "7ea4218a61e712643add25a49876dd6847fcab3cfa837a242d94bbfe0b56811b",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1024,
+  "imageHeight": 1536
+}

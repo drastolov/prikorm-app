@@ -1,0 +1,101 @@
+{
+  "productId": "p32",
+  "productName": "Стручковая фасоль",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "struchk_fasol.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      271,
+      272,
+      273,
+      274,
+      275,
+      276
+    ],
+    "url": "https://solidstarts.com/foods/green-bean/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Целый мягкий стручок",
+      "summary": "Приготовьте стручковую фасоль и предложите длинный целый мягкий стручок; его можно слегка расплющить вилкой.",
+      "details": [
+        "Источник предпочитает целый приготовленный стручок маленьким поперечным частям: длинную форму легче удерживать, а при жевании она сплющивается вместе с небольшими фасолинами внутри.",
+        "При необходимости заранее расплющите приготовленный стручок обратной стороной вилки. Можно предложить его с подходящим соусом или мягкой смесью, например хумусом."
+      ],
+      "points": [],
+      "warning": "Стручок должен быть мягким; мелкие круглые поперечные части не используйте для первой подачи.",
+      "imageSpec": "Two whole cooked green bean pods flattened lengthwise with back of fork, long soft slightly wrinkled pods, no round cross-cut segments.",
+      "sourceParagraphs": [
+        271,
+        272
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Мягкие кусочки и вилка",
+      "summary": "Небольшие приготовленные кусочки фасоли можно предложить для тренировки вилки.",
+      "details": [
+        "Приготовленную фасоль нарежьте небольшими кусочками. Она удобно накалывается на вилку и подходит для освоения прибора."
+      ],
+      "points": [],
+      "warning": "Проверьте мягкость и форму кусочков.",
+      "imageSpec": "Small soft cooked flattened green bean pieces with flat profiles, one on sage child fork; not raw hard round chunks.",
+      "sourceParagraphs": [
+        273,
+        274
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Кусочки или целый стручок",
+      "summary": "Продолжайте небольшие приготовленные кусочки или мягкие целые стручки с дипом.",
+      "details": [
+        "Можно есть фасоль руками или вилкой. По мере развития жевания источник предлагает немного уменьшать время приготовления, чтобы постепенно знакомить с более плотной текстурой.",
+        "Целый приготовленный стручок с подходящим дипом остаётся ещё одним вариантом."
+      ],
+      "points": [],
+      "warning": "Уменьшайте приготовление постепенно, сохраняя подходящую ребёнку текстуру.",
+      "imageSpec": "Two whole cooked green bean pods, still soft and pliable, slightly flattened, small ivory bowl of smooth dip if shown.",
+      "sourceParagraphs": [
+        275,
+        276
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p32-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Слева и справа стручки выглядят сплющенными; середина — короткие плоские части, круглых поперечных шайб нет."
+    ],
+    "imageHash": "0c28aed07b36c9c81b06264ae1c9f31e8fa2377ca9fd1e2a34ae6323c00eadf4",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

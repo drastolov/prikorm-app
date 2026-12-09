@@ -1,0 +1,92 @@
+{
+  "productId": "p149",
+  "productName": "Козий сыр",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "koziy_syr.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1343,
+      1344,
+      1345,
+      1346,
+      1347,
+      1348
+    ],
+    "url": "https://solidstarts.com/foods/goat-cheese/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Свежий мягкий козий сыр",
+      "summary": "Пастеризованный свежий козий сыр тонко намажьте на тост или другую подходящую еду.",
+      "details": [
+        "Если консистенция липкая, взбейте с небольшим количеством грудного молока, смеси, йогурта или молока как ингредиента блюда. Крошки можно вмешать в пюре; крупных расплавленных комков быть не должно."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One narrow lightly toasted bread strip with a VERY THIN smooth layer of pasteurized fresh soft goat cheese, no thick dollops whole nuts honey or hard seeds.",
+      "sourceParagraphs": [
+        1343,
+        1344
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Небольшие мягкие крошки",
+      "summary": "Предлагайте маленькие мягкие крошки свежего пастеризованного козьего сыра или сохраняйте тонкую намазку.",
+      "details": [
+        "Сыр может прилипать во рту. Можно смешать его с соусом или овощным пюре. Во время еды предлагайте немного воды из чашки, но не пытайтесь водой протолкнуть застрявшую пищу."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few very small soft crumbles of fresh white goat cheese, smaller than adult fingertip, no hard cubes or sticky large lumps.",
+      "sourceParagraphs": [
+        1345,
+        1346
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Взбитый сыр и блюда",
+      "summary": "Подавайте свежий пастеризованный козий сыр подходящими мягкими крошками, в блюдах, тонкой намазкой или взбитым дипом.",
+      "details": [
+        "Размер и влажность подбирайте по тому, как ребёнок справляется с текстурой."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a modest amount of smooth pasteurized whipped fresh goat cheese dip, beside two soft cooked peeled zucchini strips, sage spoon, no raw hard vegetables.",
+      "sourceParagraphs": [
+        1347,
+        1348
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

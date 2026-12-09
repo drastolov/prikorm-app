@@ -1,0 +1,74 @@
+{
+  "productId": "p117",
+  "productName": "Сельдь",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "seld.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031
+    ],
+    "url": "https://solidstarts.com/foods/herring/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-12-months",
+      "minMonths": 6,
+      "maxMonths": 12,
+      "label": "6–12 мес.",
+      "title": "Приготовленное мягкое филе",
+      "summary": "Предложите полностью приготовленное филе сельди без костей либо подходящую консервированную рыбу.",
+      "details": [
+        "Консервы можно промыть для уменьшения части соли. Кожа и кости при консервировании могут размягчиться; всё твёрдое удалите. Филе предлагают отдельно либо разминают и смешивают с овощами, крупой или йогуртом; возможна тонкая намазка на хлеб.",
+        "Обычная солёная сельдь без термической обработки не равнозначна этой подаче."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two long soft fully cooked cooked herring fillet strips, length and width of TWO adjacent adult fingers, no skin bones hard crust or raw translucent fish.",
+      "sourceParagraphs": [
+        1028,
+        1029
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-24-months",
+      "minMonths": 12,
+      "maxMonths": 24,
+      "label": "12–24 мес.",
+      "title": "Хлопья или мягкие котлетки",
+      "summary": "Предлагайте приготовленную сельдь небольшими мягкими частями или в домашних рыбных котлетках.",
+      "details": [
+        "Хлопья можно добавлять к крупе, пасте, овощам, приготовленному яйцу или на тост."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few small soft moist flakes of fully cooked cooked herring, one on sage child fork, no skin bones raw fish or hard chunks.",
+      "sourceParagraphs": [
+        1030,
+        1031
+      ],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

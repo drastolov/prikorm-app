@@ -1,0 +1,98 @@
+{
+  "productId": "p166",
+  "productName": "Фисташки",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "fistashki.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1551,
+      1552,
+      1553,
+      1554,
+      1555,
+      1556,
+      1557,
+      1558,
+      1559,
+      1560,
+      1561,
+      1562
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелкий помол или гладкая паста",
+      "summary": "Измельчите очищенные фисташки до мелкого порошка без твёрдых кусочков.",
+      "details": [
+        "Добавляйте понемногу в йогурт, мягкий рис, киноа или тыквенную кашу; можно присыпать скользкую мякоть фруктов.",
+        "Гладкую пасту разбавьте водой или йогуртом, чтобы она не была липкой. Используйте в блюдах или как очень тонкую намазку.",
+        "Скорлупу и её осколки полностью удалите. Умение чистить орехи не означает готовность есть их целиком."
+      ],
+      "points": [],
+      "warning": "Орехи — аллерген. Не давайте целые орехи, крупные осколки и густые комки пасты.",
+      "imageSpec": "Small shallow ivory bowl of plain yogurt with a small amount of very finely ground pistachio completely stirred in, sage child spoon beside bowl. No whole nuts, hard fragments, thick sticky paste or shell.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Тонкая намазка и добавка к еде",
+      "summary": "Продолжайте добавлять мелко размолотый орех или разведённую гладкую пасту в знакомые блюда.",
+      "details": [
+        "Пасту распределяйте по хлебу очень тонко; можно вмешивать её в кашу, йогурт или соус.",
+        "Изредка можно предложить немного орехового напитка для знакомства со вкусом. Он не заменяет грудное молоко, смесь или основной молочный рацион."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One lightly toasted soft bread strip about adult finger long, a VERY THIN even smear of smooth diluted pistachio butter. No dollop, whole nuts, chunks or hard crust.",
+      "sourceParagraphs": [],
+      "panel": 1
+    },
+    {
+      "id": "36-months",
+      "minMonths": 36,
+      "maxMonths": null,
+      "label": "36 мес.+",
+      "title": "Сохраняйте измельчённую форму",
+      "summary": "Используйте мелкий помол, разведённую пасту или очень тонкую намазку.",
+      "details": [
+        "Возраст сам по себе не означает, что ребёнок готов к целым орехам. До пяти лет продолжайте измельчать их.",
+        "Во время еды ребёнок должен сидеть спокойно под наблюдением взрослого; не предлагайте орехи во время ходьбы или игры."
+      ],
+      "points": [],
+      "warning": "Целые орехи и крупные кусочки до пяти лет не предлагайте.",
+      "imageSpec": "Small shallow ivory bowl of soft oatmeal with a little smooth diluted pistachio butter mixed throughout, sage child spoon beside bowl. No whole nuts, hard fragments, thick sticky paste or shell.",
+      "sourceParagraphs": [],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "reason": "В исходнике с 36 месяцев допускаются целые орехи по навыкам. В приложении сохранены измельчённые формы до пяти лет; упражнения с целыми орехами не воспроизведены.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

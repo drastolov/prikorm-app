@@ -1,0 +1,187 @@
+{
+  "productId": "p86",
+  "productName": "Овсянка",
+  "version": 3,
+  "status": "image-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "ovsyanka.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      733,
+      734,
+      735,
+      736,
+      737,
+      738
+    ],
+    "url": "https://solidstarts.com/foods/oatmeal/",
+    "checked": "2026-12-09"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Овсянка на ложке и мягкий шарик",
+      "summary": "Сварите овсянку до мягкости. Наполните ложку и предложите ребёнку взять её; из более густой каши можно сформовать мягкий шарик.",
+      "details": [
+        "Для приготовления подойдут вода, грудное молоко, смесь или коровье молоко как ингредиент блюда. При варке без крышки каша становится гуще и лучше удерживается на ложке; мягкую густую порцию можно скатать в шарик. Не нужно поднимать ложку над головой ребёнка.",
+        "Гранолу без мёда в исходной базе предлагают только после измельчения до полностью мелкого порошка, вмешанного в яблочное пюре или йогурт. Цельные твёрдые кусочки гранолы не заменяют кашу."
+      ],
+      "points": [],
+      "warning": "До 12 месяцев не добавляйте мёд и продукты с ним: это связано с риском младенческого ботулизма.",
+      "imageSpec": "Soft cooked rolled-oat porridge, beige with recognizable flattened oat flakes, not white rice grains. Small shallow ivory bowl and a loaded sage-handled child spoon. Above bowl, one LARGE rounded softly formed oatmeal ball, irregular moist surface, no crust. Clearly three-dimensional ball, not a tiny flattened blob. No honey or garnish.",
+      "sourceParagraphs": [
+        733,
+        734
+      ],
+      "panel": 0,
+      "referenceServingForms": [
+        "мягкая овсяная каша на наполненной ложке",
+        "мягкий шарик из густой овсянки",
+        "гранола без мёда, измельчённая в порошок и вмешанная в мягкую пищу"
+      ],
+      "selectedImageForms": [
+        "мягкая овсяная каша на наполненной ложке",
+        "мягкий шарик из густой овсянки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Подготовка гранолы — отдельный вариант, описан в тексте; твёрдые хлопья и батончики не изображаются."
+      ],
+      "sourceAgeHeading": "6 months old +:",
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точных сантиметров источник не задаёт; масштаб руки ориентировочный.",
+      "evidence": [
+        "https://solidstarts.com/foods/oatmeal/"
+      ]
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Два вида: шарик и каша",
+      "summary": "Предложите овсянку в двух видах: мягким шариком для удерживания и кашей, которую можно зачерпывать руками.",
+      "details": [
+        "Шарик делайте из густой приготовленной каши, сохраняя её мягкость. Каша рядом позволяет пробовать другой способ самостоятельной еды.",
+        "Овёс или овсяную муку также используют в подходящих ребёнку оладьях, зерновых шариках, фрикадельках и маффинах. Это варианты других блюд; их состав и текстуру нужно оценивать отдельно."
+      ],
+      "points": [],
+      "warning": "До года — без мёда. Твёрдая гранола и плотные овсяные батончики не подходят вместо изображённых мягких вариантов.",
+      "imageSpec": "One LARGE rounded soft oatmeal ball above a small shallow ivory bowl of scoopable soft oatmeal. Both clearly shown together, not alternatives hidden in one bowl. Beige cooked oat flakes, moist irregular rounded ball substantial enough to grasp, no crust, no tiny flat oatmeal dollop. No spoon in this cell, no honey, no other ingredients.",
+      "sourceParagraphs": [
+        735,
+        736
+      ],
+      "panel": 1,
+      "referenceServingForms": [
+        "мягкий овсяный шарик для удерживания",
+        "каша для зачерпывания руками",
+        "подходящие оладьи, зерновые шарики, фрикадельки или маффины с овсом"
+      ],
+      "selectedImageForms": [
+        "мягкий овсяный шарик для удерживания",
+        "каша для зачерпывания руками"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Составные блюда перечислены в тексте; основная фотография показывает именно два варианта овсянки."
+      ],
+      "sourceAgeHeading": "9 months old +:",
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точных сантиметров источник не задаёт; масштаб руки ориентировочный.",
+      "evidence": [
+        "https://solidstarts.com/foods/oatmeal/"
+      ]
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Каша и практика с ложкой",
+      "summary": "Подавайте мягкую овсянку с детской ложкой, чтобы ребёнок пробовал зачерпывать сам.",
+      "details": [
+        "Можно продолжать есть руками, одновременно предлагая прибор без давления. Уверенный навык обычно формируется постепенно и может появиться после двух лет.",
+        "Другие варианты из базы — подходящие по возрасту ломтики хлеба, маффины и другая выпечка из овса или овсяной муки. Не подменяйте ими требуемую мягкую текстуру каши без отдельной оценки блюда."
+      ],
+      "points": [],
+      "warning": "Твёрдые овсяные батончики и гранола не равнозначны мягкой каше.",
+      "imageSpec": "Small shallow ivory bowl of soft moist beige oatmeal with recognizable cooked oat flakes; loaded sage-handled child spoon alongside. No extra ball in this cell, no honey, no garnish, no rice grains.",
+      "sourceParagraphs": [
+        737,
+        738
+      ],
+      "panel": 2,
+      "referenceServingForms": [
+        "мягкая овсяная каша с ложкой",
+        "подходящие ломтики хлеба, маффины или другая овсяная выпечка"
+      ],
+      "selectedImageForms": [
+        "мягкая овсяная каша с ложкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Выпечка остаётся отдельной альтернативой в тексте, фотография посвящена освоению ложки."
+      ],
+      "sourceAgeHeading": "12 months old +:",
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точных сантиметров источник не задаёт; масштаб руки ориентировочный.",
+      "evidence": [
+        "https://solidstarts.com/foods/oatmeal/"
+      ]
+    }
+  ],
+  "image": "assets/serving/p86-serving-v3.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В параграфах 734 и 736 утрачены ссылки; фраза 738 обрывается. Ошибочное указание поднять ложку над головой не перенесено."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "ui": {
+      "status": "mobile-stages-checked",
+      "date": "2026-12-09",
+      "width": 390,
+      "method": "Browser iframe at 390 CSS pixels; every age selected, image load and panel offsets inspected; screenshots viewed. Desktop rice also inspected.",
+      "slowNetwork": "not simulated",
+      "imageFailure": "not simulated"
+    },
+    "imageHash": "15be73f9c42a1c9cbd6d9c0c51321ee3ddc97831838790f28c80c4cd56f71ed2",
+    "visualScope": "Shape, approximate relative scale, oat appearance, color and style; no physical softness or calibrated dimensions verified.",
+    "imageNotes": [
+      "Cells 1 and 2 have rounded oatmeal balls and porridge; the first also has a loaded spoon.",
+      "Second cell preserves BOTH source-text forms, unlike the former small flat blob.",
+      "Third cell shows porridge and loaded spoon. Recognizable beige oat flakes, no honey or unlisted ingredients.",
+      "Hands match the style reference; balls are about three adjacent finger widths, not a medical size requirement."
+    ],
+    "textHash": "69fdd67d03a292c78dfb426f69269d0f13a29c5a106b5c04ce8648615f3ac0b2"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887,
+  "visualReferenceReview": {
+    "pageUrl": "https://solidstarts.com/foods/oatmeal/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/ed795b27-3bbf-4b11-87d3-a6100361824d/original.jpg?width=1296&quality=85&format=webp&upscaling=off&crop=2550%2C2550"
+    ],
+    "observed": "На увеличенном исходном изображении текстурная овсянка и наполненная ложка без возрастных колонок. Шарик и два способа для 9+ подтверждены возрастным текстом, а не отдельной панелью изображения.",
+    "finding": "План новой фотографии сохраняет сформованные порции наряду с кашей; способы не сведены к мискам.",
+    "status": "approved-for-generation",
+    "viewedAt": "2026-12-09",
+    "method": "Enlarged source image visually inspected in browser; every age section compared with provided DOCX and live page."
+  },
+  "rulesVersion": "1.0",
+  "releaseStatus": "ready-for-preview"
+}

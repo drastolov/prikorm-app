@@ -1,0 +1,79 @@
+{
+  "productId": "p139",
+  "productName": "Кефир",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "kefir.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1246,
+      1247,
+      1248,
+      1249,
+      1250,
+      1251,
+      1252
+    ],
+    "url": "https://solidstarts.com/foods/kefir/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-12-months",
+      "minMonths": 6,
+      "maxMonths": 12,
+      "label": "6–12 мес.",
+      "title": "Кефир в составе еды",
+      "summary": "Используйте натуральный пастеризованный кефир из цельного молока в блюдах, а не как основной напиток.",
+      "details": [
+        "Добавляйте его в кашу, гречку или картофельное пюре. Для более густой консистенции можно смешать с уже введённой ореховой или семечковой пастой, мягким творогом либо использовать густой процеженный кефир.",
+        "Мелко нарезанная зелень и подходящие специи позволяют сделать мягкий соус."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with a small soft portion of plain pasteurized thick strained full-fat kefir, sage child spoon, no packaging text honey hard lumps or whole nuts.",
+      "sourceParagraphs": [
+        1248,
+        1249
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-24-months",
+      "minMonths": 12,
+      "maxMonths": 24,
+      "label": "12–24 мес.",
+      "title": "Кефир как еда или напиток",
+      "summary": "Можно предложить натуральный пастеризованный кефир в блюде или небольшими порциями из чашки.",
+      "details": [
+        "В базе есть вариант с мелко нарезанной мятой. Следите, чтобы молочные продукты не вытесняли источники железа; указанный в исходнике ориентир — 2–2,5 порции молочных либо равноценных по кальцию продуктов в день с учётом размера порций и рациона.",
+        "Кефир с фруктами можно использовать для подходящего замороженного десерта; твёрдые отломившиеся куски не подходят ребёнку."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small plain ivory open cup with a modest serving of pasteurized plain kefir beside adult hand, no bottle text or ice chunks.",
+      "sourceParagraphs": [
+        1250,
+        1251,
+        1252
+      ],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Возрастные рекомендации сохранены из предоставленной базы; объём молочных порций не рассчитан автоматически для конкретного ребёнка."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

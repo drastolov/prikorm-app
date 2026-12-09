@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "status": "style-approved-for-catalogue",
+  "mode": "built-in image_gen",
+  "referenceImage": "assets/serving/p0-serving-v3.png",
+  "canvas": {
+    "layout": "three equal vertical panels in one landscape image",
+    "width": 1774,
+    "height": 887,
+    "scope": "Three panels are specific to the broccoli pilot. Preserve per-panel proportions for products with different source-supported age stages."
+  },
+  "camera": {
+    "angle": "90-degree overhead",
+    "perspective": "50mm equivalent",
+    "scale": "same hand and camera distance in every panel"
+  },
+  "background": {
+    "color": "#F4F0E8",
+    "surface": "warm matte ivory tabletop",
+    "texture": "subtle natural texture"
+  },
+  "lighting": {
+    "source": "diffuse daylight upper left",
+    "shadows": "soft, lower right"
+  },
+  "palette": {
+    "food": "natural product colors, no recoloring",
+    "skin": "natural neutral skin tone",
+    "optionalUtensil": "muted sage handle, stainless steel"
+  },
+  "hand": {
+    "side": "adult left",
+    "pose": "palm up, five relaxed extended fingers",
+    "position": "left half of every panel, wrist enters from bottom",
+    "nails": "short, no polish",
+    "jewelry": false
+  },
+  "foodPosition": "right of the hand, same plane; never on palm",
+  "textInImage": false,
+  "allowedVariables": [
+    "product",
+    "age stages exactly from source",
+    "preparation",
+    "shape",
+    "relative size",
+    "utensil where explicitly supported"
+  ],
+  "lockedVariables": [
+    "hand reference",
+    "camera",
+    "light",
+    "background",
+    "natural color grading",
+    "framing"
+  ],
+  "reviewChecklist": [
+    "five normal fingers",
+    "matching hand scale",
+    "no labels",
+    "correct cut and shape",
+    "relative size matches text approximately",
+    "food and hand on same plane",
+    "no additional serving method invented",
+    "record measured visual ratios against adjacent finger widths; do not infer actual softness from a photo",
+    "Source fidelity includes coverage of meaningful serving alternatives; a permissible bowl alone does not establish a faithful illustration."
+  ],
+  "limitation": "Generated photo is an illustration, not a calibrated measurement or a clinical validation. Text is authoritative over approximate image scale. Use the approved sample as an image reference, not only a textual prompt.",
+  "referenceRole": "Style, hand, framing, light and palette only. This image does not establish how another food should be served.",
+  "generationPrerequisites": [
+    "Open the actual product-specific Solid Starts serving illustration; record page URL, image URL and viewing date.",
+    "Read the source text for every age; picture and text may cover different age ranges.",
+    "List all relevant source-supported serving forms before paraphrasing; preserve balls, patties, strips and other distinctions.",
+    "Select the pictured forms explicitly. Do not silently replace every form with porridge or a bowl.",
+    "If the reference is absent, ambiguous or disagrees with safety guidance, record the gap and do not invent a replacement.",
+    "No invented centimetre measurements from an uncalibrated source photograph.",
+    "Compare the generated result to the original food reference as well as the style reference; inspect shape, approximate scale, texture cues, preparation and age mapping."
+  ]
+}

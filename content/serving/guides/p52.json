@@ -1,0 +1,111 @@
+{
+  "productId": "p52",
+  "productName": "Манго",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "mango.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      405,
+      406,
+      407,
+      408,
+      409,
+      410
+    ],
+    "url": "https://solidstarts.com/foods/mango/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Спелые мягкие дольки",
+      "summary": "Предлагайте длинные дольки очищенного манго или пюре. Мякоть должна легко разминаться пальцами.",
+      "details": [
+        "Проверьте спелость лёгким сжатием большого и указательного пальцев. Очищенные длинные дольки можно держать рукой, а пюре — смешивать с йогуртом, рикоттой или другой подходящей мягкой едой.",
+        "Исходник первым вариантом называет очищенную крупную косточку с большей частью мякоти, снятой для грызения, и предлагает насечки или обсыпку кокосом, конопляными сердцевинами либо детскими хлопьями для сцепления. Этот вариант не перенесён в родительский сценарий: фото показывает мякоть без косточки."
+      ],
+      "points": [],
+      "warning": "Косточка не показана как предмет для самостоятельного грызения.",
+      "imageSpec": "Two long very ripe soft peeled mango wedges, yellow-orange flesh, NO pit or skin anywhere.",
+      "sourceParagraphs": [
+        405,
+        406
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие кусочки",
+      "summary": "При захвате двумя пальцами можно предлагать небольшие части мягкого манго, руками или на подготовленной вилке.",
+      "details": [
+        "Крупные очищенные дольки остаются вариантом. Манго по-прежнему должно легко разминаться лёгким нажатием пальцев.",
+        "Пюре в йогурте, рикотте или другой мягкой пище подходит и дальше. Упомянутая в исходнике косточка как предмет для грызения не используется в этой карточке."
+      ],
+      "points": [],
+      "warning": "Удалите кожуру и косточку; проверьте мягкость.",
+      "imageSpec": "Three small very ripe soft mango pieces, peeled and pit-free, not hard unripe cubes.",
+      "sourceParagraphs": [
+        407,
+        408
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Кусочек на вилке",
+      "summary": "Наколите небольшой мягкий кусочек манго и положите вилку рядом, чтобы ребёнок взял её сам.",
+      "details": [
+        "Небольшие части спелого манго подходят для знакомства с вилкой. Когда навык только развивается, взрослый может заранее наколоть мякоть и положить прибор возле еды."
+      ],
+      "points": [],
+      "warning": "Манго должно легко раздавливаться, а не быть плотным.",
+      "imageSpec": "Small soft ripe mango pieces, one on sage child fork, no pit or peel.",
+      "sourceParagraphs": [
+        409,
+        410
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p52-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "paragraphs": [
+        406,
+        408
+      ],
+      "sourceMeaning": "whole mango pit with most flesh removed as teether",
+      "appChoice": "use peeled soft flesh; withhold pit-teether image",
+      "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Манго очищено: крупные мягкие дольки, затем маленькие кусочки, последняя стадия с вилкой. Косточки и кожуры нет."
+    ],
+    "imageHash": "a7c95effa788d98b82cd18f9e7cb3a60dbda4c35b35294a7c17d6fa96be9306b",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

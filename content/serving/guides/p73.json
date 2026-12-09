@@ -1,0 +1,101 @@
+{
+  "productId": "p73",
+  "productName": "Киви",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "kivi.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      592,
+      593,
+      594,
+      595,
+      596,
+      597
+    ],
+    "url": "https://solidstarts.com/foods/kiwi/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Крупный мягкий киви",
+      "summary": "Выберите спелый киви, который легко разминается при лёгком нажатии; предложите крупным целым очищенным плодом.",
+      "details": [
+        "Кожуру можно сохранить частично как ручку или оставить полностью, если она подходит ребёнку. Допустима половинка мягкого плода, но следите, чтобы ребёнок не пытался поместить её в рот целиком.",
+        "Ещё один вариант — размятая мякоть в йогурте, рикотте или кокосовых сливках."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "One whole large peeled ripe soft kiwi, oval green flesh, about three adult finger widths wide, no hard unripe chunks.",
+      "sourceParagraphs": [
+        592,
+        593
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Тонкие ломтики или мягкие кусочки",
+      "summary": "Нарежьте мягкий спелый киви тонко или на небольшие кусочки, которые легко раздавить.",
+      "details": [
+        "Кожуру можно убрать или оставить. Скользкую мякоть при необходимости обваляйте в мелкой кокосовой стружке, панировочных сухарях, измельчённых хлопьях, семенах конопли или очень мелко перемолотых орехах. Аллергенные добавки должны подходить ребёнку.",
+        "Если маленькие кусочки пока трудно брать, сохраняйте крупную подачу или добавляйте размятый киви в мягкую еду."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three thin peeled kiwi semicircular slices and two very soft small irregular pieces, no thick round coins.",
+      "sourceParagraphs": [
+        594,
+        595
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Кусочки для пальцев или вилки",
+      "summary": "Предлагайте спелую мякоть небольшими кусочками или тонкими ломтиками, с кожурой либо без неё.",
+      "details": [
+        "По мере развития захвата кусочки могут становиться меньше. Вилка помогает знакомиться со столовыми приборами. Киви можно добавлять к овсянке, киноа, рису, йогурту, рыбе или курице."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four small peeled soft kiwi pieces, one on sage child fork, no thick discs or whole small fruit.",
+      "sourceParagraphs": [
+        596,
+        597
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p73-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Крупный очищенный киви; затем тонкие полукруглые срезы и мягкие части; последняя стадия — небольшие кусочки с вилкой."
+    ],
+    "imageHash": "0d12dc9ee1b6d79daa376cfd462576a21b044ec71b79941d1f9b28d30768981d",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

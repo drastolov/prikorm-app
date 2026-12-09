@@ -1,0 +1,109 @@
+{
+  "productId": "p35",
+  "productName": "Кукуруза",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "kukuruza.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      290,
+      291,
+      292,
+      293,
+      294,
+      295
+    ],
+    "url": "https://solidstarts.com/foods/corn/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Приготовленный початок",
+      "summary": "Приготовьте початок и разрежьте поперёк на удобные части: они должны быть больше рта ребёнка и не слишком тяжёлыми.",
+      "details": [
+        "Источник предлагает поперечную половину приготовленного початка. Она должна быть достаточно крупной, чтобы не помещаться во рту целиком, но посильной для удерживания.",
+        "Отдельные целые зёрна на этом этапе не подходят. Чтобы дополнительно уменьшить риск, можно срезать большую часть зёрен и оставить початок для исследования ртом. Ребёнок может съесть совсем немного; удерживание и жевание помогают тренировать движения челюсти."
+      ],
+      "points": [],
+      "warning": "Не выкладывайте отдельные целые зёрна для младенца.",
+      "imageSpec": "One cooked corn-on-cob section cut crosswise, clearly a broad cob at least wider than baby mouth, about three adult finger widths across and adult finger length, held nowhere, no loose kernels.",
+      "sourceParagraphs": [
+        290,
+        291
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Удобная часть початка",
+      "summary": "Продолжайте приготовленный початок, разрезанный поперёк, чтобы до зёрен было удобнее добираться.",
+      "details": [
+        "Можно оставить поперечную половину либо предложить большой початок целиком. Во втором случае ребёнок может держать его вертикально и съедать только зёрна с верхушки.",
+        "Подбирайте вес и размер по тому, как ребёнок удерживает початок."
+      ],
+      "points": [],
+      "warning": "Следите, чтобы початок был удобен по весу и еда проходила сидя.",
+      "imageSpec": "One cooked corn-on-cob half cut crosswise, broad complete cob, no separated whole kernels on tabletop.",
+      "sourceParagraphs": [
+        292,
+        293
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Початок или разрезанная мини-кукуруза",
+      "summary": "Можно продолжать початок. Консервированную мини-кукурузу разрезайте вдоль, убирая круглую форму.",
+      "details": [
+        "Источник после года допускает отдельные целые зёрна сначала по несколько штук, затем в блюдах, при уверенности в навыках. CDC относит целые кукурузные зёрна к рискам удушья у маленьких детей, поэтому этот вариант не выбран для карточки.",
+        "Сохраняйте початок подходящего ребёнку размера либо разминайте снятые зёрна. Консервированную мини-кукурузу источник разрешает только после продольного разреза, чтобы части не оставались круглыми."
+      ],
+      "points": [],
+      "warning": "Отдельные зёрна разминайте; мини-кукурузу разрезайте вдоль.",
+      "imageSpec": "Two cooked baby corn pieces split LENGTHWISE into four flat-faced long halves, clearly small pale miniature cobs, no whole round baby corn or loose whole kernels.",
+      "sourceParagraphs": [
+        294,
+        295
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p35-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "paragraph": 295,
+      "sourceMeaning": "introduce whole loose kernels from 12 months cautiously",
+      "appChoice": "withhold whole kernels; use mash or cob and lengthwise-cut baby corn",
+      "basis": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Исправлен средний початок: обе первые панели показывают полный цилиндрический поперечный отрезок, не продольную половину. Справа мини-початки разрезаны вдоль."
+    ],
+    "imageHash": "8a70b4109dc45fb235bcd10ed8f1734a9ba61929e97ef62e596e376a20e8b0b4",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

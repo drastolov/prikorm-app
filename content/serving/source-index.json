@@ -1,0 +1,2235 @@
+{
+  "sourceFile": "Копия Как подавать продукты.docx",
+  "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+  "items": [
+    {
+      "sourceKey": "brokoli.png",
+      "sourceParagraph": 1,
+      "productId": "p0",
+      "productName": "Брокколи",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "editorial-pilot",
+      "issues": []
+    },
+    {
+      "sourceKey": "cvetnaya_kapusta.png",
+      "sourceParagraph": 14,
+      "productId": "p1",
+      "productName": "Цветная капуста",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "bryusselskaya_kapusta.png",
+      "sourceParagraph": 24,
+      "productId": "p2",
+      "productName": "Брюссельская капуста",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "belokochannaya_kapusta.png",
+      "sourceParagraph": 32,
+      "productId": "p3",
+      "productName": "Белокочанная капуста",
+      "ageHeadings": [
+        "6 мес+\n Крупный кусок варёной или запечённой капусты — такой чтобы малыш мог взять в кулак и жевать",
+        "9 мес+\n Кусочки поменьше варёной капусты — размером с кончик большого пальца, можно брать пальцами",
+        "12 мес+\n Маленькие кусочки или нашинкованная — варёная или сырая"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kolrabi.png",
+      "sourceParagraph": 38,
+      "productId": "p4",
+      "productName": "Кольраби",
+      "ageHeadings": [
+        "6 to 8 months old:",
+        "9 to 12 months old:",
+        "12 to 24 months old:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 40,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "pak_choy.png",
+      "sourceParagraph": 46,
+      "productId": "p5",
+      "productName": "Пак-чой",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kale.png",
+      "sourceParagraph": 55,
+      "productId": "p6",
+      "productName": "Кале",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "bolgarskiy_perec.png",
+      "sourceParagraph": 65,
+      "productId": "p7",
+      "productName": "Болгарский перец",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "baklazan.png",
+      "sourceParagraph": 74,
+      "productId": "p8",
+      "productName": "Баклажан",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "pomidor.png",
+      "sourceParagraph": 84,
+      "productId": "p9",
+      "productName": "Помидор",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "ogurec.png",
+      "sourceParagraph": 94,
+      "productId": "p10",
+      "productName": "Огурец",
+      "ageHeadings": [
+        "9 months old +:",
+        "12 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 97,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "cukini.png",
+      "sourceParagraph": 103,
+      "productId": "p11",
+      "productName": "Цукини",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kabachok.png",
+      "sourceParagraph": 115,
+      "productId": "p12",
+      "productName": "Кабачок",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "tykva.png",
+      "sourceParagraph": 127,
+      "productId": "p13",
+      "productName": "Тыква",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "batat.png",
+      "sourceParagraph": 136,
+      "productId": "p14",
+      "productName": "Батат",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kartofel.png",
+      "sourceParagraph": 145,
+      "productId": "p15",
+      "productName": "Картофель",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 148,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "morkov.png",
+      "sourceParagraph": 155,
+      "productId": "p16",
+      "productName": "Морковь",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "18 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 162,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "svekla.png",
+      "sourceParagraph": 168,
+      "productId": "p17",
+      "productName": "Свёкла",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 172,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "repa.png",
+      "sourceParagraph": 176,
+      "productId": "p18",
+      "productName": "Репа",
+      "ageHeadings": [
+        "6 to 8 months:",
+        "9 to 11 months old:",
+        "12 to 24 months old:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 178,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "redis.png",
+      "sourceParagraph": 184,
+      "productId": "p20",
+      "productName": "Редис",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "daykon.png",
+      "sourceParagraph": 192,
+      "productId": "p22",
+      "productName": "Дайкон",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "pasternak.png",
+      "sourceParagraph": 201,
+      "productId": "p23",
+      "productName": "Пастернак",
+      "ageHeadings": [
+        "6 to 12 months old:",
+        "12 to 24 months old:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 204,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "koren_seldereya.png",
+      "sourceParagraph": 208,
+      "productId": "p24",
+      "productName": "Корень сельдерея",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "topinambur.png",
+      "sourceParagraph": 218,
+      "productId": "p26",
+      "productName": "Топинамбур",
+      "ageHeadings": [
+        "6 to 9 months old:",
+        "9 to 12 months old:",
+        "12 to 24 months old:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "repch_luk.png",
+      "sourceParagraph": 232,
+      "productId": "p27",
+      "productName": "Репчатый лук",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "luk_porey.png",
+      "sourceParagraph": 243,
+      "productId": "p28",
+      "productName": "Лук-порей",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "chesnok.png",
+      "sourceParagraph": 251,
+      "productId": "p29",
+      "productName": "Чеснок",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "sparza.png",
+      "sourceParagraph": 260,
+      "productId": "p31",
+      "productName": "Спаржа",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "struchk_fasol.png",
+      "sourceParagraph": 269,
+      "productId": "p32",
+      "productName": "Стручковая фасоль",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "zelenyy_goroshek.png",
+      "sourceParagraph": 278,
+      "productId": "p129",
+      "productName": "Маш",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        "Название файла ошибочно: весь текст о mung beans (маш), а не о зелёном горошке. Сопоставление исправлено по содержанию."
+      ]
+    },
+    {
+      "sourceKey": "kukuruza.png",
+      "sourceParagraph": 288,
+      "productId": "p35",
+      "productName": "Кукуруза",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "griby.png",
+      "sourceParagraph": 297,
+      "productId": "p36",
+      "productName": "Грибы",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "shpinat.png",
+      "sourceParagraph": 307,
+      "productId": "p37",
+      "productName": "Шпинат",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "rukkola.png",
+      "sourceParagraph": 316,
+      "productId": "p40",
+      "productName": "Руккола",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "mangold.png",
+      "sourceParagraph": 325,
+      "productId": "p42",
+      "productName": "Мангольд",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "goroh.png",
+      "sourceParagraph": 334,
+      "productId": "p33",
+      "productName": "Зелёный горошек",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        "Пользователь подтвердил 06.12.2026: зелёный горошек. Дополнительный раздел для p33, не источник о сухом горохе p128."
+      ]
+    },
+    {
+      "sourceKey": "olive.png",
+      "sourceParagraph": 343,
+      "productId": "p47",
+      "productName": "Оливки",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "yabloko.png",
+      "sourceParagraph": 362,
+      "productId": "p48",
+      "productName": "Яблоко",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "18 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "grusha.png",
+      "sourceParagraph": 373,
+      "productId": "p49",
+      "productName": "Груша",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "banan.png",
+      "sourceParagraph": 382,
+      "productId": "p50",
+      "productName": "Банан",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "avokado.png",
+      "sourceParagraph": 393,
+      "productId": "p51",
+      "productName": "Авокадо",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "mango.png",
+      "sourceParagraph": 403,
+      "productId": "p52",
+      "productName": "Манго",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "persik.png",
+      "sourceParagraph": 413,
+      "productId": "p53",
+      "productName": "Персик",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "nektarin.png",
+      "sourceParagraph": 423,
+      "productId": "p54",
+      "productName": "Нектарин",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "abrikos.png",
+      "sourceParagraph": 434,
+      "productId": "p55",
+      "productName": "Абрикос",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:",
+        "18 месяцев +:",
+        "24 месяца +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "sliva.png",
+      "sourceParagraph": 448,
+      "productId": "p56",
+      "productName": "Слива",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "vishnya.png",
+      "sourceParagraph": 459,
+      "productId": "p57",
+      "productName": "Вишня",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "chereshnya.png",
+      "sourceParagraph": 469,
+      "productId": "p58",
+      "productName": "Черешня",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:",
+        "24 месяца +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "apelsin.png",
+      "sourceParagraph": 481,
+      "productId": "p59",
+      "productName": "Апельсин",
+      "ageHeadings": [
+        "9 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "mandarin.png",
+      "sourceParagraph": 490,
+      "productId": "p60",
+      "productName": "Мандарин",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "greypfrut.png",
+      "sourceParagraph": 499,
+      "productId": "p61",
+      "productName": "Грейпфрут",
+      "ageHeadings": [
+        "9 месяцев +:",
+        "12 месяцев +:",
+        "24 месяца +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "pomelo.png",
+      "sourceParagraph": 510,
+      "productId": "p62",
+      "productName": "Помело",
+      "ageHeadings": [
+        "9 месяцев +:",
+        "12 месяцев +:",
+        "24 месяца +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "limon.png",
+      "sourceParagraph": 521,
+      "productId": "p63",
+      "productName": "Лимон",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "klubnika.png",
+      "sourceParagraph": 528,
+      "productId": "p64",
+      "productName": "Клубника",
+      "ageHeadings": [
+        "6 to 8 months old:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "malina.png",
+      "sourceParagraph": 536,
+      "productId": "p65",
+      "productName": "Малина",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "ezhevika.png",
+      "sourceParagraph": 546,
+      "productId": "p66",
+      "productName": "Ежевика",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "golubika.png",
+      "sourceParagraph": 555,
+      "productId": "p67",
+      "productName": "Голубика",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kryzhevnik.png",
+      "sourceParagraph": 564,
+      "productId": "p69",
+      "productName": "Крыжовник",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "chern_smorodina.png",
+      "sourceParagraph": 573,
+      "productId": "p70",
+      "productName": "Чёрная смородина",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "klyukva.png",
+      "sourceParagraph": 581,
+      "productId": "p72",
+      "productName": "Клюква",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kivi.png",
+      "sourceParagraph": 590,
+      "productId": "p73",
+      "productName": "Киви",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "ananas.png",
+      "sourceParagraph": 598,
+      "productId": "p74",
+      "productName": "Ананас",
+      "ageHeadings": [
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "dynya.png",
+      "sourceParagraph": 608,
+      "productId": "p75",
+      "productName": "Дыня",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "18 месяцев +:",
+        "24 месяца +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "arbuz.png",
+      "sourceParagraph": 623,
+      "productId": "p76",
+      "productName": "Арбуз",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "15 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "khurma.png",
+      "sourceParagraph": 634,
+      "productId": "p77",
+      "productName": "Хурма",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "granat.png",
+      "sourceParagraph": 642,
+      "productId": "p78",
+      "productName": "Гранат",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "inzhir.png",
+      "sourceParagraph": 651,
+      "productId": "p79",
+      "productName": "Инжир",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "papaya.png",
+      "sourceParagraph": 660,
+      "productId": "p80",
+      "productName": "Папайя",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "finiki.png",
+      "sourceParagraph": 669,
+      "productId": "p81",
+      "productName": "Финики",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "12 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "marakuya.png",
+      "sourceParagraph": 683,
+      "productId": "p82",
+      "productName": "Маракуйя",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "vinograd.png",
+      "sourceParagraph": 695,
+      "productId": "p83",
+      "productName": "Виноград",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:",
+        "24 месяца +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "ris.png",
+      "sourceParagraph": 709,
+      "productId": "p84",
+      "productName": "Рис",
+      "ageHeadings": [
+        "9 месяцев +:",
+        "18 месяцев +:",
+        "3 года +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "grechka.png",
+      "sourceParagraph": 720,
+      "productId": "p85",
+      "productName": "Гречка",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "ovsyanka.png",
+      "sourceParagraph": 731,
+      "productId": "p86",
+      "productName": "Овсянка",
+      "ageHeadings": [
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kinoa.png",
+      "sourceParagraph": 741,
+      "productId": "p87",
+      "productName": "Киноа",
+      "ageHeadings": [
+        "6 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kukuruz_krupa.png",
+      "sourceParagraph": 749,
+      "productId": "p88",
+      "productName": "Кукурузная крупа",
+      "ageHeadings": [
+        "9 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "psheno.png",
+      "sourceParagraph": 761,
+      "productId": "p89",
+      "productName": "Пшено",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "amarant.png",
+      "sourceParagraph": 772,
+      "productId": "p90",
+      "productName": "Амарант",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "sorgo.png",
+      "sourceParagraph": 784,
+      "productId": "p91",
+      "productName": "Сорго",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "teff.png",
+      "sourceParagraph": 798,
+      "productId": "p92",
+      "productName": "Тефф",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "khleb.png",
+      "sourceParagraph": 809,
+      "productId": "p94",
+      "productName": "Хлеб",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "pasta.png",
+      "sourceParagraph": 821,
+      "productId": "p95",
+      "productName": "Паста",
+      "ageHeadings": [
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "bulgur.png",
+      "sourceParagraph": 831,
+      "productId": "p96",
+      "productName": "Булгур",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "polba.png",
+      "sourceParagraph": 843,
+      "productId": "p97",
+      "productName": "Полба",
+      "ageHeadings": [
+        "6 months old+:",
+        "9 months old+:",
+        "12 months old+:",
+        "18 months old+:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 848,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "kuskus.png",
+      "sourceParagraph": 859,
+      "productId": "p98",
+      "productName": "Кускус",
+      "ageHeadings": [
+        "6 to 12 months old:",
+        "12 to 24 months old:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "rozh.png",
+      "sourceParagraph": 868,
+      "productId": "p100",
+      "productName": "Рожь",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "yachn_krupa.png",
+      "sourceParagraph": 870,
+      "productId": "p101",
+      "productName": "Ячневая крупа",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "perlovka.png",
+      "sourceParagraph": 872,
+      "productId": "p102",
+      "productName": "Перловка",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kurica.png",
+      "sourceParagraph": 877,
+      "productId": "p103",
+      "productName": "Курица",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "indeyka.png",
+      "sourceParagraph": 889,
+      "productId": "p104",
+      "productName": "Индейка",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 895,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "govyadina.png",
+      "sourceParagraph": 899,
+      "productId": "p105",
+      "productName": "Говядина",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "telyatina.png",
+      "sourceParagraph": 908,
+      "productId": "p106",
+      "productName": "Телятина",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "svinina.png",
+      "sourceParagraph": 920,
+      "productId": "p107",
+      "productName": "Свинина",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "baranina.png",
+      "sourceParagraph": 930,
+      "productId": "p108",
+      "productName": "Баранина",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "krolik.png",
+      "sourceParagraph": 940,
+      "productId": "p109",
+      "productName": "Кролик",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "utka.png",
+      "sourceParagraph": 951,
+      "productId": "p110",
+      "productName": "Утка",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "pechen.png",
+      "sourceParagraph": 962,
+      "productId": "p111",
+      "productName": "Печень",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "treska.png",
+      "sourceParagraph": 974,
+      "productId": "p112",
+      "productName": "Треска",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "piksha.png",
+      "sourceParagraph": 983,
+      "productId": "p113",
+      "productName": "Пикша",
+      "ageHeadings": [
+        "6 to 12 months old:",
+        "12 to 24 months old:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "losos.png",
+      "sourceParagraph": 994,
+      "productId": "p114",
+      "productName": "Лосось",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "forel.png",
+      "sourceParagraph": 1004,
+      "productId": "p115",
+      "productName": "Форель",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "skumbriya.png",
+      "sourceParagraph": 1012,
+      "productId": "p116",
+      "productName": "Скумбрия",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 1017,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "seld.png",
+      "sourceParagraph": 1024,
+      "productId": "p117",
+      "productName": "Сельдь",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "sardiny.png",
+      "sourceParagraph": 1034,
+      "productId": "p118",
+      "productName": "Сардины",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "tilapiya.png",
+      "sourceParagraph": 1044,
+      "productId": "p119",
+      "productName": "Тилапия",
+      "ageHeadings": [
+        "6 to 12 months old:",
+        "12 to 24 months old:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "tunec.png",
+      "sourceParagraph": 1052,
+      "productId": "p120",
+      "productName": "Тунец",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "krevetki.png",
+      "sourceParagraph": 1068,
+      "productId": "p121",
+      "productName": "Креветки",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "midii.png",
+      "sourceParagraph": 1081,
+      "productId": "p122",
+      "productName": "Мидии",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "18 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kalmar.png",
+      "sourceParagraph": 1094,
+      "productId": "p123",
+      "productName": "Кальмар",
+      "ageHeadings": [
+        "6 to 9 months old:",
+        "9 to 18 months old:",
+        "18 months and up:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "yaico_kurinoe.png",
+      "sourceParagraph": 1104,
+      "productId": "p124",
+      "productName": "Яйцо куриное",
+      "ageHeadings": [
+        "4 months old +:",
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "yaico_perepel.png",
+      "sourceParagraph": 1124,
+      "productId": "p125",
+      "productName": "Яйцо перепелиное",
+      "ageHeadings": [
+        "6 to 9 months old:",
+        "9 to 12 months old:",
+        "12 to 24 months old:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "chechevica.png",
+      "sourceParagraph": 1137,
+      "productId": "p126",
+      "productName": "Чечевица",
+      "ageHeadings": [
+        "9 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "nut.png",
+      "sourceParagraph": 1152,
+      "productId": "p127",
+      "productName": "Нут",
+      "ageHeadings": [
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "belaya_fasol.png",
+      "sourceParagraph": 1161,
+      "productId": "p130",
+      "productName": "Белая фасоль",
+      "ageHeadings": [
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 1166,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "krasnaya_fasol.png",
+      "sourceParagraph": 1173,
+      "productId": "p131",
+      "productName": "Красная фасоль",
+      "ageHeadings": [
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 1176,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "chern_fasol.png",
+      "sourceParagraph": 1182,
+      "productId": "p132",
+      "productName": "Чёрная фасоль",
+      "ageHeadings": [
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "fasol_lima.png",
+      "sourceParagraph": 1192,
+      "productId": "p133",
+      "productName": "Фасоль лима",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "boby_fava.png",
+      "sourceParagraph": 1204,
+      "productId": "p134",
+      "productName": "Бобы фава",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "tofu.png",
+      "sourceParagraph": 1216,
+      "productId": "p135",
+      "productName": "Тофу",
+      "ageHeadings": [
+        "9 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "edamame.png",
+      "sourceParagraph": 1226,
+      "productId": "p136",
+      "productName": "Эдамаме",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "18 месяцев +:",
+        "24 месяца +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "yogurt.png",
+      "sourceParagraph": 1237,
+      "productId": "p138",
+      "productName": "Йогурт",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        "Embedded source heading recovered from edamame block."
+      ]
+    },
+    {
+      "sourceKey": "kefir.png",
+      "sourceParagraph": 1245,
+      "productId": "p139",
+      "productName": "Кефир",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "ryazhenka.png",
+      "sourceParagraph": 1257,
+      "productId": "p140",
+      "productName": "Ряженка",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "tvorog.png",
+      "sourceParagraph": 1259,
+      "productId": "p141",
+      "productName": "Творог",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "smetana.png",
+      "sourceParagraph": 1269,
+      "productId": "p142",
+      "productName": "Сметана",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "slivki.png",
+      "sourceParagraph": 1282,
+      "productId": "p143",
+      "productName": "Сливки",
+      "ageHeadings": [],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "slivoch_maslo.png",
+      "sourceParagraph": 1284,
+      "productId": "p144",
+      "productName": "Сливочное масло",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "krem_syr.png",
+      "sourceParagraph": 1294,
+      "productId": "p145",
+      "productName": "Крем-сыр",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "rikotta.png",
+      "sourceParagraph": 1307,
+      "productId": "p146",
+      "productName": "Рикотта",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "mocarella.png",
+      "sourceParagraph": 1319,
+      "productId": "p147",
+      "productName": "Моцарелла",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "maskarpone.png",
+      "sourceParagraph": 1329,
+      "productId": "p148",
+      "productName": "Маскарпоне",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "koziy_syr.png",
+      "sourceParagraph": 1341,
+      "productId": "p149",
+      "productName": "Козий сыр",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "feta.png",
+      "sourceParagraph": 1351,
+      "productId": "p150",
+      "productName": "Фета",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "tverd_syr.png",
+      "sourceParagraph": 1364,
+      "productId": "p151",
+      "productName": "Твёрдый сыр",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 1367,
+          "note": "Possible missing link/example in source; check before rewriting"
+        },
+        {
+          "paragraph": 1369,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "panir.png",
+      "sourceParagraph": 1379,
+      "productId": "p152",
+      "productName": "Панир",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "9 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "semena_chia.png",
+      "sourceParagraph": 1390,
+      "productId": "p153",
+      "productName": "Семена чиа",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "tykv_semechki.png",
+      "sourceParagraph": 1402,
+      "productId": "p154",
+      "productName": "Тыквенные семечки",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "semechki_podsoln.png",
+      "sourceParagraph": 1412,
+      "productId": "p155",
+      "productName": "Семечки подсолнуха",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "semena_lna.png",
+      "sourceParagraph": 1422,
+      "productId": "p156",
+      "productName": "Семена льна",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "semena_konopli.png",
+      "sourceParagraph": 1432,
+      "productId": "p157",
+      "productName": "Семена конопли",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "mak.png",
+      "sourceParagraph": 1440,
+      "productId": "p158",
+      "productName": "Мак",
+      "ageHeadings": [
+        "6 months old+:",
+        "9 months old+:",
+        "24 months old+:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kunzhut.png",
+      "sourceParagraph": 1451,
+      "productId": "p159",
+      "productName": "Кунжут / тахини",
+      "ageHeadings": [
+        "6 месяцев +:",
+        "12 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "arахis_pasta.png",
+      "sourceParagraph": 1459,
+      "productId": "p160",
+      "productName": "Арахисовая паста",
+      "ageHeadings": [
+        "4 месяца +:",
+        "6 месяцев +:",
+        "12 месяцев +:",
+        "18 месяцев +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "mindal.png",
+      "sourceParagraph": 1474,
+      "productId": "p161",
+      "productName": "Миндаль",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "greckiy_oreh.png",
+      "sourceParagraph": 1487,
+      "productId": "p162",
+      "productName": "Грецкий орех",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "funduk.png",
+      "sourceParagraph": 1503,
+      "productId": "p163",
+      "productName": "Фундук",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:",
+        "36 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "keshyu.png",
+      "sourceParagraph": 1519,
+      "productId": "p164",
+      "productName": "Кешью",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "pekan.png",
+      "sourceParagraph": 1533,
+      "productId": "p165",
+      "productName": "Пекан",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "fistashki.png",
+      "sourceParagraph": 1549,
+      "productId": "p166",
+      "productName": "Фисташки",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:",
+        "36 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "brazil_oreh.png",
+      "sourceParagraph": 1565,
+      "productId": "p167",
+      "productName": "Бразильский орех",
+      "ageHeadings": [
+        "6 to 11 months old:",
+        "12 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "makadamiya.png",
+      "sourceParagraph": 1580,
+      "productId": "p168",
+      "productName": "Макадамия",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:",
+        "36 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kedrovye_orehi.png",
+      "sourceParagraph": 1595,
+      "productId": "p169",
+      "productName": "Кедровые орехи",
+      "ageHeadings": [
+        "6 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kokos.png",
+      "sourceParagraph": 1604,
+      "productId": "p170",
+      "productName": "Кокос",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "12 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "olivkovoe_maslo.png",
+      "sourceParagraph": 1619,
+      "productId": "p171",
+      "productName": "Оливковое масло",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 1624,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "maslo_avokado.png",
+      "sourceParagraph": 1629,
+      "productId": "p172",
+      "productName": "Масло авокадо",
+      "ageHeadings": [
+        "6 months old + :",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 1634,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "kokosovoe_maslo.png",
+      "sourceParagraph": 1639,
+      "productId": "p173",
+      "productName": "Кокосовое масло",
+      "ageHeadings": [
+        "6 months old + :",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": [
+        {
+          "paragraph": 1644,
+          "note": "Possible missing link/example in source; check before rewriting"
+        }
+      ]
+    },
+    {
+      "sourceKey": "kurkuma.png",
+      "sourceParagraph": 1649,
+      "productId": "p174",
+      "productName": "Куркума",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "zira.png",
+      "sourceParagraph": 1658,
+      "productId": "p175",
+      "productName": "Зира",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "koriandr.png",
+      "sourceParagraph": 1667,
+      "productId": "p176",
+      "productName": "Кориандр",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "paprika.png",
+      "sourceParagraph": 1677,
+      "productId": "p177",
+      "productName": "Паприка",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "oregano.png",
+      "sourceParagraph": 1686,
+      "productId": "p178",
+      "productName": "Орегано",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "korica.png",
+      "sourceParagraph": 1696,
+      "productId": "p179",
+      "productName": "Корица",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "imbir.png",
+      "sourceParagraph": 1704,
+      "productId": "p180",
+      "productName": "Имбирь",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:",
+        "18 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "bazilik.png",
+      "sourceParagraph": 1714,
+      "productId": "p181",
+      "productName": "Базилик",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "ukrop.png",
+      "sourceParagraph": 1725,
+      "productId": "p182",
+      "productName": "Укроп",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "myata.png",
+      "sourceParagraph": 1734,
+      "productId": "p183",
+      "productName": "Мята",
+      "ageHeadings": [
+        "6 months old +:",
+        "9 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "timyan.png",
+      "sourceParagraph": 1746,
+      "productId": "p184",
+      "productName": "Тимьян",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "rozarin.png",
+      "sourceParagraph": 1755,
+      "productId": "p185",
+      "productName": "Розмарин",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "kardamon.png",
+      "sourceParagraph": 1764,
+      "productId": "p186",
+      "productName": "Кардамон",
+      "ageHeadings": [
+        "6 months old +:",
+        "12 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    },
+    {
+      "sourceKey": "vanil.png",
+      "sourceParagraph": 1773,
+      "productId": "p187",
+      "productName": "Ваниль",
+      "ageHeadings": [
+        "6 months old +:",
+        "24 months old +:"
+      ],
+      "status": "not-rewritten",
+      "issues": []
+    }
+  ]
+}

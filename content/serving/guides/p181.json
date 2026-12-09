@@ -1,0 +1,89 @@
+{
+  "productId": "p181",
+  "productName": "Базилик",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "bazilik.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1716,
+      1717,
+      1718,
+      1719,
+      1720,
+      1721,
+      1722,
+      1723
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелко нарежьте и смешайте",
+      "summary": "Добавляйте мелко нарезанные свежие листья в мягкую еду, нежные котлетки или соус.",
+      "details": [
+        "Можно измельчить зелень блендером в соус и добавить к готовому блюду.",
+        "Подойдёт и раскрошенный сушёный базилик. У соусов вроде песто проверьте состав: они могут содержать орехи, молоко и другие аллергены."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft mashed vegetables with finely minced basil leaves fully mixed in, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Небольшие кусочки листьев",
+      "summary": "Нарежьте листья мелкими кусочками или тонкими полосками и добавляйте в еду; можно предложить немного отдельно.",
+      "details": [
+        "Листья иногда прилипают во рту, вызывая кашель или рвотный рефлекс. Ребёнок может выплёвывать непривычную текстуру; это не повод заставлять его есть.",
+        "По мере развития жевательных навыков, часто ближе к полутора годам, справляться с листьями становится проще."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft vegetables with very small thin ribbons of basil leaves mixed in, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 1
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "По навыкам жевания",
+      "summary": "Продолжайте добавлять нарезанную зелень в блюда, заправки и соусы.",
+      "details": [
+        "Если ребёнок умеет уверенно откусывать и отрывать кусочки, можно предложить попробовать целый нежный лист или блюдо с более крупными листьями."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small shallow ivory bowl of soft cooked vegetables with a few small tender basil leaf pieces, child sage spoon. No loose dry spice heap, raw hard chunks, woody stems or whole spice pods.",
+      "sourceParagraphs": [],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Совет исходника дать воду при кашле не перенесён как универсальная помощь: нельзя путать обычную реакцию на текстуру с закупоркой дыхательных путей."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

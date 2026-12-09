@@ -1,0 +1,108 @@
+{
+  "productId": "p74",
+  "productName": "Ананас",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "ananas.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      600,
+      601,
+      602,
+      603,
+      604,
+      605,
+      606
+    ],
+    "url": "https://solidstarts.com/foods/pineapple/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Длинные плоские ломтики",
+      "summary": "Удалите кожуру и жёсткую сердцевину. Нарежьте мягкую спелую мякоть полосками размером примерно с два сложенных пальца взрослого.",
+      "details": [
+        "Ломтик должен поддаваться лёгкому нажатию между большим и указательным пальцами. Йогурт или кокосовое молоко могут смягчить ощущение кислоты и пощипывания.",
+        "Плотные кубики, в том числе консервированные, мелко измельчайте. В базе также описаны целые консервированные кольца, если они достаточно мягкие; они могут распадаться в руках — это не мешает самостоятельной еде."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two long flat soft ripe pineapple strips, adult index finger long and two finger widths wide, all peel eyes and hard central core removed, no cubes.",
+      "sourceParagraphs": [
+        600,
+        601,
+        602
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие небольшие кусочки",
+      "summary": "Дайте мягкую спелую мякоть маленькими кусочками отдельно или в блюде.",
+      "details": [
+        "Сохраняйте проверку лёгким нажатием. Если ребёнку удобнее крупная подача, можно продолжать предлагать длинные плоские ломтики без сердцевины."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four small soft ripe pineapple pieces no wider than fingertip, no skin eyes or central core.",
+      "sourceParagraphs": [
+        603,
+        604
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Кусочки и ложка",
+      "summary": "Продолжайте подавать мягкие кусочки, предложив детскую ложку.",
+      "details": [
+        "Чередовать руки и приборы нормально. Освоение приборов требует времени; уверенная работа вилкой у многих детей появляется ближе к трём годам."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl of soft pineapple pieces with sage child spoon, no skin or core.",
+      "sourceParagraphs": [
+        605,
+        606
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p74-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Параграф 604 ошибочно говорит не слишком мягкий; следующая проверка подтверждает необходимость мягкости."
+  ],
+  "safetyOverrides": [
+    {
+      "original": "Сердцевина как прорезыватель с 6 месяцев.",
+      "decision": "Жёсткая сердцевина исключена из рекомендуемой подачи и изображения.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": "Кожура и сердцевина отсутствуют; слева полоски примерно с два пальца, по центру небольшие мягкие кусочки, справа кусочки с ложкой.",
+    "imageHash": "95f95bc4d52d6a5e42ffef22c082c38e04bbd13af6a43981ee7b4f1755350612",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

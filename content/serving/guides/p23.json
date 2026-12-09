@@ -1,0 +1,83 @@
+{
+  "productId": "p23",
+  "productName": "Пастернак",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "pasternak.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      203,
+      204,
+      205,
+      206
+    ],
+    "url": "https://solidstarts.com/foods/parsnip/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-12-months",
+      "minMonths": 6,
+      "maxMonths": 12,
+      "label": "6–12 мес.",
+      "title": "Длинные приготовленные части",
+      "summary": "Пастернак приготовьте до мягкости и разрежьте вдоль на крупные длинные части.",
+      "details": [
+        "Крупные продольно разрезанные приготовленные части удобно удерживать рукой и откусывать. Источник предпочитает такую форму маленьким плотным кускам, которые могут целиком попасть в рот.",
+        "Альтернатива — пюре из приготовленного пастернака с небольшим количеством подходящего несолёного жира. Названия конкретных добавок в документе отсутствуют."
+      ],
+      "points": [],
+      "warning": "Проверьте мягкость и уберите жёсткую сердцевину, если она осталась.",
+      "imageSpec": "Two long peeled soft cooked parsnip pieces cut lengthwise with flat faces; no tapered sharp tip or cylindrical coins.",
+      "sourceParagraphs": [
+        203,
+        204
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-24-months",
+      "minMonths": 12,
+      "maxMonths": 24,
+      "label": "12–24 мес.",
+      "title": "Мягкие палочки и кусочки",
+      "summary": "Используйте приготовленный пастернак как другой корнеплод: мягкие палочки, небольшие кусочки или пюре.",
+      "details": [
+        "Пастернаком можно заменять другие корнеплоды в рецептах. Подойдут тонкие приготовленные палочки для еды руками, небольшие мягкие кусочки для тренировки вилки или пюре.",
+        "Приготовленный пастернак также можно добавлять в салаты и блюда из круп."
+      ],
+      "points": [],
+      "warning": "Тонкие палочки здесь приготовленные, а не сырые.",
+      "imageSpec": "Small soft cooked parsnip pieces and thin cooked matchstick-shaped strips, one small piece on sage child fork; not raw hard matchsticks.",
+      "sourceParagraphs": [
+        205,
+        206
+      ],
+      "panel": 1
+    }
+  ],
+  "image": "assets/serving/p23-serving-v2.png",
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [
+    "В абзаце 204 потеряны названия добавок; не восстановлены."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Две панели, как два исходных возрастных диапазона: длинные продольные приготовленные части и мягкие кусочки/приготовленные тонкие палочки.",
+      "Не добавлен отсутствующий этап 9 месяцев."
+    ],
+    "imageHash": "38123aa340740c61dd5c9f2b5cea78e8434ba49375b6c4d76950efb2c439176a",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1448,
+  "imageHeight": 1086
+}

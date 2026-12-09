@@ -1,0 +1,98 @@
+{
+  "productId": "p80",
+  "productName": "Папайя",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "papaya.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      662,
+      663,
+      664,
+      665,
+      666,
+      667
+    ],
+    "url": "https://solidstarts.com/foods/papaya/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Крупные мягкие дольки",
+      "summary": "Уберите кожуру и семена. Предлагайте спелую папайю крупными дольками или полумесяцами.",
+      "details": [
+        "Мякоть должна легко разминаться пальцами. Чтобы её легче было держать, можно добавить мелкую кокосовую стружку, сухие детские хлопья, семена конопли или очень мелко перемолотые орехи либо семена, уже подходящие ребёнку.",
+        "Пюре можно предложить на ложке или смешать с кашей, чиа-пудингом, овсянкой либо йогуртом."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two large soft ripe orange papaya wedges with all skin and black seeds removed, adult finger length, no hard green flesh.",
+      "sourceParagraphs": [
+        662,
+        663
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие небольшие кусочки",
+      "summary": "Нарежьте мягкую спелую мякоть без кожуры и семян на кусочки для захвата пальцами.",
+      "details": [
+        "Если они скользят, используйте подходящую мелкую посыпку или вернитесь к крупным мягким долькам. Посыпка улучшает захват, но не должна делать кусок твёрдым."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four small soft orange papaya pieces about fingertip size, no rind or seeds.",
+      "sourceParagraphs": [
+        664,
+        665
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Кусочки для пальцев и вилки",
+      "summary": "Предлагайте те же мягкие кусочки, добавив детскую вилку.",
+      "details": [
+        "Чередование рук и приборов нормально. Навык обращения с вилкой может уверенно закрепиться только ближе к трём годам."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Three small ripe papaya pieces with no seeds or peel, one on sage child fork.",
+      "sourceParagraphs": [
+        666,
+        667
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p80-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": "Мякоть папайи без кожуры и семян: крупные дольки и затем небольшие кусочки, последняя панель с вилкой.",
+    "imageHash": "6c770b124292478c616d13b6fbfcc925e7c81e382ced358f9dfcbea5db8f4019",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

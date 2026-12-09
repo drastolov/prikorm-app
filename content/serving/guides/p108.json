@@ -1,0 +1,101 @@
+{
+  "productId": "p108",
+  "productName": "Баранина",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "baranina.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      932,
+      933,
+      934,
+      935,
+      936,
+      937
+    ],
+    "url": "https://solidstarts.com/foods/lamb/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мягкие полоски мяса",
+      "summary": "Уберите кости, хрящи, жёсткие плёнки и свободные куски жира. Нарежьте хорошо приготовленную баранину полосками примерно с два сложенных пальца.",
+      "details": [
+        "Ребёнок может в основном сосать и жевать мясо. Если откусил большой кусок, дайте ему возможность выплюнуть; покажите движение своим языком. Не пытайтесь доставать еду пальцами вслепую."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two long flat fully cooked moist tender lamb strips, about adult index finger length and TWO adjacent finger widths wide, visible soft grain, no bones skin cartilage fat lumps burnt crust or cubes.",
+      "sourceParagraphs": [
+        932,
+        933
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мелко разобранное мясо",
+      "summary": "Предлагайте мягкое мясо мелко нарезанным или разобранным на короткие волокна.",
+      "details": [
+        "Если мелкую еду пока трудно брать, смешайте измельчённое мясо с картофельным пюре, полентой или пюре из корнеплодов."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small loose pile of finely shredded fully cooked moist tender lamb, thin short soft fibers, no bones skin cartilage or thick cubes.",
+      "sourceParagraphs": [
+        934,
+        935
+      ],
+      "panel": 1
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "По зрелости жевания",
+      "summary": "При уверенном жевании предложите небольшие мягкие плоские части и детскую вилку.",
+      "details": [
+        "Ориентиры готовности — перенос пищи языком в сторону, тщательное жевание перед глотанием и отсутствие набивания рта. Можно заранее наколоть один кусочек.",
+        "Крупные полоски для откусывания требуют тех же навыков и постоянного наблюдения на расстоянии вытянутой руки. Мясо остаётся продуктом, которым можно подавиться."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few small flat tender fully cooked lamb pieces from thin slices, one on sage child fork, no thick cubes bones skin cartilage or fat lumps.",
+      "sourceParagraphs": [
+        936,
+        937
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Раздел baranina.png использует общее слово стейк без указания отруба; вид мяса следует пользовательскому заголовку."
+  ],
+  "safetyOverrides": [
+    {
+      "original": "В исходнике среди вариантов есть мясо на кости или очищенная кость как прорезыватель.",
+      "decision": "В приложении выбран вариант без костей, кожи, хрящей и жёстких частей; кость не показана как прорезыватель.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

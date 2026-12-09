@@ -1,0 +1,105 @@
+{
+  "productId": "p107",
+  "productName": "Свинина",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "svinina.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      922,
+      923,
+      924,
+      925,
+      926,
+      927
+    ],
+    "url": "https://solidstarts.com/foods/pork/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Полоски или измельчённая свинина",
+      "summary": "Предложите полностью приготовленную свинину без костей полосками примерно с два сложенных пальца взрослого.",
+      "details": [
+        "Мясо может быть упругим, и ребёнок не обязательно съест много. Если откусил крупный кусок, дайте возможность выплюнуть и покажите движение языком своим примером.",
+        "Разобранную на волокна свинину можно смешать с фруктовым или овощным пюре. Крупные мягкие изделия из фарша должны легко разминаться пальцами и быть крупнее рта; готовность фарша — 71 °C внутри."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two long flat fully cooked moist tender slow cooked pork strips, about adult index finger length and TWO adjacent finger widths wide, visible soft grain, no bones skin cartilage fat lumps burnt crust or cubes.",
+      "sourceParagraphs": [
+        922,
+        923
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мелкие влажные волокна",
+      "summary": "Давайте мягкую свинину короткими волокнами отдельно или в блюде, либо маленькими частями мягкой котлетки.",
+      "details": [
+        "Соус, тушение или подходящие ингредиенты в фарше — сухари, яйцо, молоко — помогают удержать влагу. Фарш полностью готовьте до 71 °C."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small loose pile of finely shredded fully cooked moist tender slow cooked pork, thin short soft fibers, no bones skin cartilage or thick cubes.",
+      "sourceParagraphs": [
+        924,
+        925
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Плоские части для вилки",
+      "summary": "Предлагайте небольшие мягкие части свинины, волокна или мягкие блюда из фарша.",
+      "details": [
+        "Избегайте объёмных плотных кусков и ровных кубиков. Можно есть пальцами или пробовать вилку."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few small flat tender fully cooked slow cooked pork pieces from thin slices, one on sage child fork, no thick cubes bones skin cartilage or fat lumps.",
+      "sourceParagraphs": [
+        926,
+        927
+      ],
+      "panel": 2
+    }
+  ],
+  "image": null,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "original": "В исходнике среди вариантов есть мясо на кости или очищенная кость как прорезыватель.",
+      "decision": "В приложении выбран вариант без костей, кожи, хрящей и жёстких частей; кость не показана как прорезыватель.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  },
+  "additionalSources": [
+    {
+      "label": "FoodSafety.gov: температура готовности",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+    }
+  ]
+}

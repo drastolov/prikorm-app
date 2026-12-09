@@ -1,0 +1,103 @@
+{
+  "productId": "p20",
+  "productName": "Редис",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "redis.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      185,
+      186,
+      187,
+      188,
+      189,
+      190
+    ],
+    "url": "https://solidstarts.com/foods/radish/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Приготовленный и размятый",
+      "summary": "Приготовьте редис до очень мягкого состояния и разомните для зачерпывания.",
+      "details": [
+        "Редис должен легко прокалываться вилкой. Разомните его и подайте в миске для еды руками.",
+        "У очень крупных сортов можно приготовить до мягкости крупную дольку или ломтик. Такой кусок должен быть больше рта ребёнка, чтобы его было удобно держать и откусывать."
+      ],
+      "points": [],
+      "warning": "Маленький круглый редис целиком не подавайте.",
+      "imageSpec": "Small shallow ivory bowl of mashed very soft cooked radish, pale pink-white mash, sage spoon; no whole radishes.",
+      "sourceParagraphs": [
+        185,
+        186
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие четвертинки",
+      "summary": "При пинцетном захвате подойдут четвертинки или тонкие ломтики приготовленного редиса.",
+      "details": [
+        "После приготовления до мягкости нарежьте редис четвертинками либо тонкими ломтиками, чтобы ребёнок мог поднимать их большим и указательным пальцами.",
+        "Для знакомства с более выраженным вкусом источник допускает небольшое количество мелко натёртого сырого редиса."
+      ],
+      "points": [],
+      "warning": "Сырой редис на этом этапе — мелко натёртый и понемногу.",
+      "imageSpec": "Four soft cooked radish lengthwise quarters, small white flesh with pale pink skin, clear cut faces, no whole spheres.",
+      "sourceParagraphs": [
+        187,
+        188
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Тонкие ломтики или мягкие кусочки",
+      "summary": "Сырой редис предлагайте тонко нарезанным или натёртым; приготовленный — небольшими мягкими кусочками.",
+      "details": [
+        "Тонкие ломтики и мелкая тёрка подходят для сырого редиса. Приготовленные небольшие кусочки можно предложить рядом с вилкой или ложкой.",
+        "Не настаивайте на приборе: ребёнок может уставать и возвращаться к еде руками. Устойчивый навык часто появляется после второго дня рождения."
+      ],
+      "points": [],
+      "warning": "Сырые ломтики должны быть очень тонкими, не плотными кружочками.",
+      "imageSpec": "A few genuinely paper-thin radish slices with fine red rim and translucent white centers, no thick round coins.",
+      "sourceParagraphs": [
+        189,
+        190
+      ],
+      "panel": 2
+    }
+  ],
+  "image": "assets/serving/p20-serving-v2.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Приготовленное пюре; мелкие приготовленные разрезанные части; очень тонкие почти прозрачные сырые ломтики.",
+      "Нет целых круглых редисок; поздние кружки тонкие, не объёмные."
+    ],
+    "imageHash": "dadccbb2ff0f90e5cbe52ccff3c38d671599e4224b28e5b5519524acb5d816aa",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887
+}

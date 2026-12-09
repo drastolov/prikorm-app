@@ -1,0 +1,224 @@
+{
+  "productId": "p85",
+  "productName": "Гречка",
+  "version": 3,
+  "status": "image-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "grechka.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      722,
+      723,
+      724,
+      725,
+      726,
+      727,
+      728,
+      729
+    ],
+    "url": "https://solidstarts.com/foods/buckwheat/",
+    "checked": "2026-12-09"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Каша и полоски блина",
+      "summary": "Разварите гречку в мягкую кашу. Из гречневой муки можно приготовить мягкий блин и предложить полоску, которую удобно держать рукой.",
+      "details": [
+        "К каше подходят специи, размятые овощи или фрукты. Ореховую добавку измельчайте в мелкую муку, без кусочков, учитывая знакомство с аллергеном. Гречневую муку также используют для подходящего хлеба.",
+        "Ещё один вариант — сваренная лапша соба в миске для самостоятельной еды. На этом этапе её можно укоротить, чтобы облегчить захват; это не гарантия отсутствия поперхивания."
+      ],
+      "points": [],
+      "warning": "Блин должен оставаться мягким, без сухой жёсткой корочки. Орехи — только мелко перемолотые, без кусочков.",
+      "imageSpec": "A small shallow ivory bowl of thick cooked BUCKWHEAT porridge with recognizable soft brown triangular groat fragments, not rice or oats. Above it TWO long rectangular soft buckwheat pancake strips, warm taupe-brown tender crumb, no hard crust. Strips substantial for holding, approximately finger length, never tiny cubes. A small stainless-steel spoon with sage handle beside bowl. No whole raw groats.",
+      "sourceParagraphs": [
+        724,
+        725
+      ],
+      "panel": 0,
+      "sourceAgeHeading": "6 months old +:",
+      "referenceServingForms": [
+        "мягкая гречневая каша",
+        "мягкие полоски гречневого блина",
+        "подходящий гречневый хлеб",
+        "укороченная приготовленная соба"
+      ],
+      "selectedImageForms": [
+        "мягкая гречневая каша",
+        "мягкие полоски гречневого блина"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Хлеб и короткая соба сохранены в тексте; отдельные форматы не помещаются в компактную панель вместе с кашей и блином."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точные сантиметры не заданы. Полоски для удерживания и небольшие кусочки по тексту и видео; масштаб руки приблизительный.",
+      "evidence": [
+        "https://solidstarts.com/foods/buckwheat/"
+      ]
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкие кусочки и размятая гречка",
+      "summary": "При появлении захвата большим и указательным пальцами предложите небольшие кусочки мягкого гречневого блина или котлетки. Варёные зёрна можно прижать вилкой.",
+      "details": [
+        "Продолжайте давать кашу. Варёную гречку можно добавить во фрикадельки и котлетки, а готовое мягкое блюдо разделить на кусочки для захвата двумя пальцами.",
+        "Гречневые хлопья помогают брать скользкие подготовленные фрукты. Мягкую варёную гречку можно подать отдельно или в зерновом блюде. Если зёрна рассыпаются, прижмите их вилкой или соедините с бульоном, кокосовым молоком либо соусом."
+      ],
+      "points": [],
+      "warning": "Небольшие кусочки предлагайте с учётом навыка захвата. Рассыпчатые зёрна при необходимости разомните и увлажните.",
+      "imageSpec": "Three SMALL bite-sized soft buckwheat pancake pieces with moist tender taupe crumb and NO hard crust, each roughly one adjacent adult fingertip wide, not palm-size. Below, a small loose moist mound of COOKED brown buckwheat groats visibly flattened and gently mashed with fork, not dry hard intact seeds. No bowl, no spoon, no uniform spheres.",
+      "sourceParagraphs": [
+        726,
+        727
+      ],
+      "panel": 1,
+      "sourceAgeHeading": "9 months old +:",
+      "referenceServingForms": [
+        "мягкая гречневая каша",
+        "небольшие кусочки мягкого гречневого блина",
+        "небольшие кусочки мягких фрикаделек или котлеток с гречкой",
+        "подготовленные фрукты с гречневыми хлопьями",
+        "варёная гречка, прижатая вилкой"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки мягкого гречневого блина",
+        "варёная гречка, прижатая вилкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Каша показана на первом этапе; фрикадельки/котлетки и посыпка фруктов остаются самостоятельными текстовыми альтернативами."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точные сантиметры не заданы. Полоски для удерживания и небольшие кусочки по тексту и видео; масштаб руки приблизительный.",
+      "evidence": [
+        "https://solidstarts.com/foods/buckwheat/"
+      ]
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Каша, соба и практика с приборами",
+      "summary": "Продолжайте мягкие блюда из гречки. Приготовленную лапшу соба можно предложить без укорачивания — руками или с подходящим прибором.",
+      "details": [
+        "Гречку используют в кашах, супах и рагу; муку — в хлебе и блинах. Это сохраняет разнообразие текстур и блюд.",
+        "Предлагайте ложку или другой подходящий прибор без давления. Ребёнок может чередовать приборы и руки; уверенный навык нередко формируется после двух лет. «Без укорачивания» относится к длине лапши, а не к запрету соуса или других добавок."
+      ],
+      "points": [],
+      "warning": "Лапшу полностью приготовьте до мягкости. Не требуйте постоянного использования прибора.",
+      "imageSpec": "Small shallow matte ivory bowl containing a modest portion of cooked soft BUCKWHEAT SOBA noodles: natural greyish taupe thin strands, long and gently coiled, moist, not yellow egg noodles, not hard raw pasta. Child-sized stainless steel fork with muted sage handle beside bowl, no knife. No garnish or unrelated ingredients.",
+      "sourceParagraphs": [
+        728,
+        729
+      ],
+      "panel": 2,
+      "sourceAgeHeading": "12 months old +:",
+      "referenceServingForms": [
+        "гречневая каша",
+        "хлеб и блины из гречневой муки",
+        "гречка в супе или рагу",
+        "приготовленная соба без укорачивания с подходящим прибором"
+      ],
+      "selectedImageForms": [
+        "приготовленная соба без укорачивания с подходящим прибором"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Каша и блины представлены раньше; супы, рагу и хлеб сохранены в тексте как другие блюда."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точные сантиметры не заданы. Полоски для удерживания и небольшие кусочки по тексту и видео; масштаб руки приблизительный.",
+      "evidence": [
+        "https://solidstarts.com/foods/buckwheat/"
+      ]
+    }
+  ],
+  "image": "assets/serving/p85-serving-v3.png",
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Мелко порубленные орехи в машинном переводе заменены на мелко перемолотые для исключения твёрдых кусочков."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "sourceCorrections": [
+      "В DOCX «unmodified soba» ошибочно стало «лапша без добавок»: исправлено на отсутствие укорачивания.",
+      "В DOCX обещание «не подавится» заменено точным смыслом облегчения захвата без гарантии.",
+      "Finely ground nuts — мелко перемолотые орехи, не порубленные кусочки."
+    ],
+    "textHash": "b3a018651ce99c1ee31f70c487ece0b4bcc59da9a02ee83e965334e4b5a2b4b7",
+    "imageHash": "d53282e79a01c9710ec2759fbf8660404f040eb035f0b3921973527676776988",
+    "imageScope": "Approximate visual proportions only; physical texture and exact dimensions not measurable from generated image.",
+    "ui": {
+      "status": "mobile-stages-checked",
+      "date": "2026-12-09",
+      "width": 390,
+      "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
+      "slowNetwork": "not simulated",
+      "imageFailure": "not simulated"
+    },
+    "report": "content/serving/reviews/2026-12-09-grains-02.md"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887,
+  "rulesVersion": "1.0",
+  "releaseStatus": "ready-for-preview",
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/buckwheat/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Read all age text and DOCX paragraphs 724–729. Opened actual embedded videos in browser; inspected individual frames listed below, not continuous frame-by-frame review.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/buckwheat/",
+        "caption": "Maya, 6 months, eats strips of buckwheat pancake.",
+        "observedFrames": [
+          "00:00",
+          "00:36"
+        ],
+        "observed": "Длинные прямоугольные полоски коричневого блина, ребёнок держит полоску рукой."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/buckwheat/",
+        "caption": "Callie, 11 months, eats buckwheat porridge.",
+        "observedFrames": [
+          "00:00",
+          "00:31"
+        ],
+        "observed": "Густая гречневая каша в миске и ложка."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/buckwheat/",
+        "caption": "Hannah, 15 months, eats buckwheat soba noodles.",
+        "observedFrames": [
+          "00:00",
+          "00:51",
+          "01:17"
+        ],
+        "observed": "Длинная приготовленная соба в миске, ребёнок берёт лапшу руками."
+      }
+    ],
+    "observed": "Отдельной статичной возрастной схемы на доступной странице нет. Разные варианты подтверждены текстом и тремя видеопримерами; маленькие кусочки 9+ подтверждены текстом, не выданы за отдельную увиденную схему."
+  },
+  "promptFiles": [
+    "content/serving/prompts/p85.txt"
+  ]
+}

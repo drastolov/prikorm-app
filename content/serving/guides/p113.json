@@ -1,0 +1,76 @@
+{
+  "productId": "p113",
+  "productName": "Пикша",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "piksha.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      985,
+      986,
+      987,
+      988,
+      989,
+      990,
+      991
+    ],
+    "url": "https://solidstarts.com/foods/haddock/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-12-months",
+      "minMonths": 6,
+      "maxMonths": 12,
+      "label": "6–12 мес.",
+      "title": "Мягкое филе",
+      "summary": "Предложите приготовленную пикшу без костей крупной полоской длиной и шириной примерно с два сложенных мизинца взрослого.",
+      "details": [
+        "Если рыба распадается в руке, это нормально. Можно смешать рыбные хлопья с авокадо, оливковым маслом или натуральным йогуртом и предложить на наполненной ложке либо подходящей вилке."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two long soft fully cooked haddock fillet strips, length and width of TWO adjacent adult little fingers, no skin bones hard crust or raw translucent fish.",
+      "sourceParagraphs": [
+        987,
+        988
+      ],
+      "panel": 0
+    },
+    {
+      "id": "12-24-months",
+      "minMonths": 12,
+      "maxMonths": 24,
+      "label": "12–24 мес.",
+      "title": "Хлопья и мягкие котлетки",
+      "summary": "Предлагайте мягкие домашние рыбные котлетки или хлопья пикши в зерновом блюде, на тосте с маслом либо отдельно.",
+      "details": [
+        "Майонез или тахини в небольшом количестве могут служить соусом при переносимости их ингредиентов. Можно практиковаться с вилкой или сохранить крупные мягкие полоски и рыбное пюре."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Few small soft moist flakes of fully cooked haddock, one on sage child fork, no skin bones raw fish or hard chunks.",
+      "sourceParagraphs": [
+        989,
+        990
+      ],
+      "panel": 1
+    }
+  ],
+  "image": null,
+  "imagePanels": 2,
+  "imageColumns": 2,
+  "imageRows": 1,
+  "editorialIssues": [
+    "Ссылка на рецепт в параграфе 990 утрачена."
+  ],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}

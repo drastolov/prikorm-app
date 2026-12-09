@@ -1,0 +1,120 @@
+{
+  "productId": "p62",
+  "productName": "Помело",
+  "version": 2,
+  "status": "editorial-reviewed",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "pomelo.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519
+    ],
+    "url": "https://solidstarts.com/foods/pomelo/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Крупная мягкая мякоть",
+      "summary": "Уберите толстую кожуру, жёсткие плёнки и косточки. Дайте крупные куски мякоти.",
+      "details": [
+        "Если откушен большой кусок, сохраняйте спокойствие и дайте ребёнку выплюнуть его самому. Не доставайте еду пальцами вслепую."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two large soft pale pomelo pulp segments, all thick membrane rind and seeds removed, visible loose juicy vesicles.",
+      "sourceParagraphs": [
+        512,
+        513
+      ],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Небольшие тонкие кусочки",
+      "summary": "Разделите очищенную мякоть на маленькие тонкие части для захвата пальцами.",
+      "details": [
+        "В каждой порции проверяйте отсутствие плёнок и косточек."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Four small thin pale pomelo pulp pieces no bigger than adult fingertip, no rind membranes or seeds.",
+      "sourceParagraphs": [
+        514,
+        515
+      ],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Мякоть на ложке",
+      "summary": "Предлагайте небольшие очищенные кусочки и ложку для самостоятельной еды.",
+      "details": [
+        "Мякоть помело легко распадается на волокна, поэтому ложка может оказаться удобнее вилки."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Small ivory bowl with loose clean pomelo pulp and a sage child spoon carrying a small portion, no peel or membranes.",
+      "sourceParagraphs": [
+        516,
+        517
+      ],
+      "panel": 2
+    },
+    {
+      "id": "24-months",
+      "minMonths": 24,
+      "maxMonths": null,
+      "label": "24 мес.+",
+      "title": "Кусочки в привычных блюдах",
+      "summary": "Оставьте небольшие очищенные кусочки или тонкие ломтики; предложите добавить их в салат.",
+      "details": [
+        "В период избирательности приглашайте ребёнка перемешать салат или познакомиться с продуктом без уговоров съесть порцию."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Several small clean pomelo pulp pieces in shallow ivory bowl, sage spoon; no whole fruit or thick membranes.",
+      "sourceParagraphs": [
+        518,
+        519
+      ],
+      "panel": 3
+    }
+  ],
+  "image": "assets/serving/p62-serving-v2.png",
+  "imagePanels": 4,
+  "imageColumns": 2,
+  "imageRows": 2,
+  "editorialIssues": [],
+  "safetyOverrides": [],
+  "review": {
+    "translation": "source facts checked",
+    "image": "visually-reviewed",
+    "clinical": "not performed",
+    "imageNotes": [
+      "Помело без кожицы, косточек и плотных плёнок: крупные сегменты, маленькие части, разрыхлённая мякоть с ложкой."
+    ],
+    "imageHash": "72081a973874c9e7f3f7a997841835e4683cbdd5579c3e975aad8137f7e18d26",
+    "checked": "2026-12-06"
+  },
+  "imageWidth": 1024,
+  "imageHeight": 1536
+}

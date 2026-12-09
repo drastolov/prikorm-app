@@ -1,0 +1,111 @@
+{
+  "productId": "p170",
+  "productName": "Кокос",
+  "version": 2,
+  "status": "text-reviewed-image-pending",
+  "source": {
+    "file": "Копия Как подавать продукты.docx",
+    "key": "kokos.png",
+    "sha256": "ca509cf9ac365c1c68df0c8c8def6f362c43b773f0e91a18e718baf3da1cbc9a",
+    "paragraphs": [
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613,
+      1614,
+      1615,
+      1617
+    ],
+    "url": "https://solidstarts.com/",
+    "checked": "2026-12-06"
+  },
+  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "stages": [
+    {
+      "id": "6-months",
+      "minMonths": 6,
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "title": "Мелкая стружка в мягкой еде",
+      "summary": "Добавляйте мелкую кокосовую стружку в мягкие блюда.",
+      "details": [
+        "Кокосовое молоко, сливки или масло можно использовать при приготовлении каш, риса, соусов и супов.",
+        "Крупные сухие хлопья и жёсткие кусочки мякоти пока не подходят."
+      ],
+      "points": [],
+      "warning": "Не давайте жёсткие кокосовые чипсы или крупные хлопья.",
+      "imageSpec": "Small shallow ivory bowl of soft oatmeal with a little finely grated white coconut fully mixed in, sage child spoon beside bowl. No whole nuts, hard fragments, thick sticky paste or shell.",
+      "sourceParagraphs": [],
+      "panel": 0
+    },
+    {
+      "id": "9-months",
+      "minMonths": 9,
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "title": "Мягкая мякоть молодого кокоса",
+      "summary": "Предложите полоски нежной мякоти молодого кокоса примерно с мизинец взрослого.",
+      "details": [
+        "Мякоть должна легко сминаться при лёгком нажатии пальцами. Продолжайте использовать мелкую стружку, молоко и сливки в блюдах."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two soft flexible white young coconut flesh strips, adult little finger length and width. No brown husk, hard shell, dry chips or mature hard flesh.",
+      "sourceParagraphs": [],
+      "panel": 1
+    },
+    {
+      "id": "12-months",
+      "minMonths": 12,
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "title": "Полоски и блюда с кокосом",
+      "summary": "Продолжайте предлагать мягкую мякоть полосками и мелкую стружку в еде.",
+      "details": [
+        "Немного кокосового молока или воды можно изредка предложить из чашки для знакомства со вкусом. Это не замена грудному молоку, смеси или основному молочному рациону."
+      ],
+      "points": [],
+      "warning": "",
+      "imageSpec": "Two soft young coconut flesh strips adult little finger sized beside sage child fork. No hard chips or husk.",
+      "sourceParagraphs": [],
+      "panel": 2
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Мягкие кусочки и ложка",
+      "summary": "Нарежьте нежную мякоть молодого кокоса удобными мягкими кусочками или предложите вычерпывать её ложкой.",
+      "details": [
+        "Можно вместе добавить немного мелкой стружки в блюдо. Кокосовое масло, молоко и сливки продолжайте использовать при приготовлении еды.",
+        "Выбирайте мягкую молодую мякоть; появление коренных зубов само по себе не делает жёсткие чипсы подходящей едой."
+      ],
+      "points": [],
+      "warning": "Не переходите на твёрдую зрелую мякоть и жёсткие чипсы только по возрасту.",
+      "imageSpec": "Small shallow ivory bowl of small soft white pieces of tender young coconut flesh, each about fingertip width, sage child spoon beside bowl. No whole nuts, hard fragments, thick sticky paste or shell.",
+      "sourceParagraphs": [],
+      "panel": 3
+    }
+  ],
+  "image": null,
+  "imagePanels": 4,
+  "imageColumns": 4,
+  "imageRows": 1,
+  "editorialIssues": [],
+  "safetyOverrides": [
+    {
+      "reason": "В источнике с 18 месяцев допускаются твёрдая зрелая мякоть и чипсы по навыкам. Иллюстрация и основная рекомендация оставлены для мягкой молодой мякоти по общему принципу исключения твёрдых трудноразжёвываемых кусочков.",
+      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+    }
+  ],
+  "review": {
+    "translation": "source facts checked",
+    "image": "pending",
+    "clinical": "not performed"
+  }
+}
