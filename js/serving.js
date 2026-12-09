@@ -12842,8 +12842,8 @@ export const SERVING_GUIDES = {
   "p92": {
     "productId": "p92",
     "productName": "Тефф",
-    "version": 3,
-    "status": "image-reviewed",
+    "version": 4,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "teff.png",
@@ -12861,7 +12861,7 @@ export const SERVING_GUIDES = {
       "url": "https://solidstarts.com/foods/teff/",
       "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
         "id": "6-9-months",
@@ -12951,7 +12951,7 @@ export const SERVING_GUIDES = {
         "title": "Инджера с соусом",
         "summary": "Предложите мягкую инджеру или блин из тефа с соусом либо рагу. Покажите, как макать и откусывать, поев вместе с ребёнком.",
         "details": [
-          "Приготовленный теф также можно использовать как основу соуса, рагу или подходящего блюда с обжаренными ингредиентами. Текст источника описывает этот этап до 24 месяцев; отдельный следующий возраст не добавлен."
+          "Приготовленный теф также можно использовать как основу соуса, рагу или подходящего блюда с обжаренными ингредиентами."
         ],
         "points": [],
         "warning": "Соус и лепёшка должны быть подходящей для ребёнка мягкой консистенции.",
@@ -12999,19 +12999,32 @@ export const SERVING_GUIDES = {
       ],
       "imageHash": "8a9f68668aa7bcfab8f5b10e8b325c13e880a0e63472ba039d9c310b0f490c88",
       "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
-      "textHash": "225af4b3b36482734f1defd65535a9d9c0cfaca9319795e2ba33cf0869284e9d",
+      "textHash": "ed317fd0b0c8c6c9206a3cb80a756837248f5136962cc57887d4092de8022dea",
       "ui": {
-        "status": "mobile-stages-checked",
-        "date": "2026-12-09",
-        "width": 390,
-        "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
-        "slowNetwork": "not simulated",
-        "imageFailure": "not simulated"
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-9-months",
+          "9-12-months",
+          "12-24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Frame x39 y368.515625 w112 h168; width0 before and1774 after loading, unchanged geometry.",
+        "failedImage": "404 fallback visible, same geometry.",
+        "checked": "2026-12-09"
       },
-      "report": "content/serving/reviews/2026-12-09-grains-02.md"
+      "report": "content/serving/reviews/2026-12-09-grains-02.md",
+      "readerCopyPass": {
+        "date": "2026-12-09",
+        "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+      }
     },
     "rulesVersion": "1.0",
-    "releaseStatus": "ready-for-preview",
+    "releaseStatus": "ready-for-app",
     "visualReferenceReview": {
       "status": "approved-for-generation",
       "pageUrl": "https://solidstarts.com/foods/teff/",
@@ -13042,7 +13055,8 @@ export const SERVING_GUIDES = {
     "promptFiles": [
       "content/serving/prompts/p92.txt",
       "content/serving/prompts/p92-v4-texture-correction.txt"
-    ]
+    ],
+    "readerCopyVersion": 1
   },
   "p94": {
     "productId": "p94",
@@ -13265,8 +13279,8 @@ export const SERVING_GUIDES = {
   "p96": {
     "productId": "p96",
     "productName": "Булгур",
-    "version": 3,
-    "status": "image-reviewed",
+    "version": 4,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "bulgur.png",
@@ -13285,7 +13299,7 @@ export const SERVING_GUIDES = {
       "url": "https://solidstarts.com/foods/bulgur/",
       "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
         "id": "6-months",
@@ -13375,7 +13389,7 @@ export const SERVING_GUIDES = {
         "title": "Блюда с булгуром и ложка",
         "summary": "Предлагайте мягкие блины, котлетки, фрикадельки, кашу или зерновые блюда с булгуром. Крупой можно загустить суп, карри или рагу для практики с ложкой.",
         "details": [
-          "Ребёнок может чередовать приборы и руки. Не торопите: постоянное уверенное использование ложки часто приходит после двух лет. На фото показано одно из блюд с ложкой; остальные варианты остаются в тексте."
+          "Ребёнок может чередовать приборы и руки. Не торопите: постоянное уверенное использование ложки часто приходит после двух лет."
         ],
         "points": [],
         "warning": "Ребёнок берёт еду сам: не вкладывайте булгур ему в рот. Булгур — пшеничный продукт, содержит глютен.",
@@ -13424,19 +13438,32 @@ export const SERVING_GUIDES = {
       ],
       "imageHash": "5dd637bb2397770f6dbe9c1ac3ae38eb300bd3d8ea168c43662e40ee7f8ce713",
       "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
-      "textHash": "3bddccb00eae0ff7481650a29aeaa20b6225550579ea50b8812a91240406b6b1",
+      "textHash": "a7b96baefabe13e498fc90674919d6f65617b8e3de842521d4ccf777245e10c6",
       "ui": {
-        "status": "mobile-stages-checked",
-        "date": "2026-12-09",
-        "width": 390,
-        "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
-        "slowNetwork": "not simulated",
-        "imageFailure": "not simulated"
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "Frame x39 y368.515625 w112 h168; width0 before and1774 after loading, unchanged geometry.",
+        "failedImage": "404 fallback visible, same geometry.",
+        "checked": "2026-12-09"
       },
-      "report": "content/serving/reviews/2026-12-09-grains-02.md"
+      "report": "content/serving/reviews/2026-12-09-grains-02.md",
+      "readerCopyPass": {
+        "date": "2026-12-09",
+        "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+      }
     },
     "rulesVersion": "1.0",
-    "releaseStatus": "ready-for-preview",
+    "releaseStatus": "ready-for-app",
     "visualReferenceReview": {
       "status": "approved-for-generation",
       "pageUrl": "https://solidstarts.com/foods/bulgur/",
@@ -13474,13 +13501,14 @@ export const SERVING_GUIDES = {
     "imageHeight": 887,
     "promptFiles": [
       "content/serving/prompts/p96.txt"
-    ]
+    ],
+    "readerCopyVersion": 1
   },
   "p97": {
     "productId": "p97",
     "productName": "Полба",
-    "version": 3,
-    "status": "image-reviewed",
+    "version": 4,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "polba.png",
@@ -13500,7 +13528,7 @@ export const SERVING_GUIDES = {
       "url": "https://solidstarts.com/foods/spelt/",
       "checked": "2026-12-09"
     },
-    "note": "Источник этой карточки описывает спельту (spelt), названную в исходном файле полбой. Возраст — ориентир; учитывайте готовность к прикорму и навыки. Кормите сидя под наблюдением взрослого. Фото даёт примерный масштаб, мягкость проверяют перед подачей.",
+    "note": "Эти способы подходят для спельты. Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом.",
     "stages": [
       {
         "id": "6-months",
@@ -13511,11 +13539,11 @@ export const SERVING_GUIDES = {
         "summary": "Разварите спельту и разомните. Предложите кашу либо соедините приготовленную крупу с фаршем или овощным пюре для мягких шариков или оладий.",
         "details": [
           "Кашу можно готовить на пахте, кокосовом молоке или овощном бульоне; добавлять сливочное масло или гхи, корицу либо мелко перемолотые орехи с учётом переносимости.",
-          "Из муки спельты подходят мягкие полоски блинов и вафель, подходящая выпечка и паста. На фото показаны каша, шарик и полоска блина; состав конкретного блюда выбирайте с учётом уже знакомых ингредиентов.",
+          "Из муки спельты подходят мягкие полоски блинов и вафель, подходящая выпечка и паста. Состав блюда выбирайте с учётом уже знакомых ингредиентов.",
           "Если в рецепте есть фарш, яйцо или другие сырые ингредиенты, полностью приготовьте всё блюдо и остудите перед подачей."
         ],
         "points": [],
-        "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+        "warning": "Спельта содержит пшеницу и глютен. Крупу полностью приготовьте и разомните.",
         "imageSpec": "Small ivory bowl of creamy soft mashed spelt porridge, warm pale tan with tiny broken wheat fragments, NO intact wheat berries or rice grains. Above: one large soft irregular spelt-and-vegetable ball and ONE long rectangular soft pancake strip made with spelt flour. Tender pancake crumb, no hard crust. Sage-handled steel spoon. No dry whole kernels.",
         "sourceParagraphs": [
           847,
@@ -13556,7 +13584,7 @@ export const SERVING_GUIDES = {
           "Блины и вафли можно предлагать как полосками для откусывания, так и маленькими кусочками для захвата двумя пальцами."
         ],
         "points": [],
-        "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+        "warning": "Спельта содержит пшеницу и глютен. Крупу полностью приготовьте и разомните.",
         "imageSpec": "Three small irregular pieces of tender spelt pancake, roughly one adjacent fingertip width, no crust. Below a small ivory bowl of soft cooked spelt crushed thoroughly and blended with pale vegetable puree, tiny broken wheat flecks, no whole intact grains or dry kernels. No spoon.",
         "sourceParagraphs": [
           849,
@@ -13592,10 +13620,10 @@ export const SERVING_GUIDES = {
         "title": "Размятая спельта и блюда из муки",
         "summary": "Предлагайте приготовленную спельту, размятую и соединённую с мягкой едой для зачерпывания. Подходящие хлеб, блины и паста из муки спельты остаются вариантами.",
         "details": [
-          "Если крупу трудно захватить, прижмите её вилкой и увлажните. В исходнике также упомянуты отдельные варёные зёрна; этот вариант не включён в нашу подачу до отдельного разрешения расхождения источников."
+          "Если крупу трудно захватить, прижмите её вилкой и увлажните."
         ],
         "points": [],
-        "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+        "warning": "Спельта содержит пшеницу и глютен. Крупу полностью приготовьте и разомните.",
         "imageSpec": "Small shallow ivory bowl of fully cooked soft brownish whole-spelt pasta, short broad spirals, moist with a little pale smooth sauce. Pasta is tender cooked flour-based food, NOT raw wheat grains. Child steel fork with sage handle beside bowl. No crust, no garnishes.",
         "sourceParagraphs": [
           851,
@@ -13628,10 +13656,10 @@ export const SERVING_GUIDES = {
         "title": "Практика с ложкой и вилкой",
         "summary": "Мягкую размятую спельту можно зачерпывать ложкой; подходящие мягкие изделия из неё — пробовать накалывать вилкой. Есть руками по-прежнему можно.",
         "details": [
-          "Продолжайте предлагать подходящие хлеб, блины и пасту из муки спельты. На фото — каша с ложкой и кусочки блина с вилкой, а не отдельные целые зёрна."
+          "Продолжайте предлагать подходящие хлеб, блины и пасту из муки спельты."
         ],
         "points": [],
-        "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+        "warning": "Спельта содержит пшеницу и глютен. Крупу полностью приготовьте и разомните.",
         "imageSpec": "Small ivory bowl of creamy mashed spelt porridge with tiny wheat flecks and loaded sage-handled stainless steel spoon. Above bowl two small tender spelt pancake pieces and a child steel fork sage handle holding one pancake piece. No whole intact wheat berries, no rice, no hard crust. Keep all food and utensils within right half of cell.",
         "sourceParagraphs": [
           853,
@@ -13692,19 +13720,34 @@ export const SERVING_GUIDES = {
       ],
       "imageHash": "721948351251ee2a55b957b6191340488dc9616dea1cbd04a546913535e9b178",
       "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
-      "textHash": "61d7a32ad0826459234ba9ed3481999229bdd43e5c895535c2d561f4663c0f43",
+      "textHash": "dcb63f597c9f2134559a366a5f5a281bddcd94ecf3756072ad5d7f4ed7b55653",
       "ui": {
-        "status": "mobile-stages-checked",
-        "date": "2026-12-09",
-        "width": 390,
-        "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
-        "slowNetwork": "not simulated",
-        "imageFailure": "not simulated"
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "Frame x39 y418.2109375 w112 h168; width0 before and1024 after loading, unchanged geometry.",
+        "failedImage": "404 fallback visible, same geometry.",
+        "checked": "2026-12-09"
       },
-      "report": "content/serving/reviews/2026-12-09-grains-02.md"
+      "report": "content/serving/reviews/2026-12-09-grains-02.md",
+      "readerCopyPass": {
+        "date": "2026-12-09",
+        "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+      }
     },
     "rulesVersion": "1.0",
-    "releaseStatus": "ready-for-preview",
+    "releaseStatus": "ready-for-app",
     "identity": {
       "sourceFood": "Spelt",
       "russianScope": "Спельта; в пользовательском файле раздел назван «полба».",
@@ -13747,7 +13790,8 @@ export const SERVING_GUIDES = {
     "imageHeight": 1536,
     "promptFiles": [
       "content/serving/prompts/p97.txt"
-    ]
+    ],
+    "readerCopyVersion": 1
   },
   "p98": {
     "productId": "p98",

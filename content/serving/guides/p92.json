@@ -1,8 +1,8 @@
 {
   "productId": "p92",
   "productName": "Тефф",
-  "version": 3,
-  "status": "image-reviewed",
+  "version": 4,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "teff.png",
@@ -20,7 +20,7 @@
     "url": "https://solidstarts.com/foods/teff/",
     "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
       "id": "6-9-months",
@@ -110,7 +110,7 @@
       "title": "Инджера с соусом",
       "summary": "Предложите мягкую инджеру или блин из тефа с соусом либо рагу. Покажите, как макать и откусывать, поев вместе с ребёнком.",
       "details": [
-        "Приготовленный теф также можно использовать как основу соуса, рагу или подходящего блюда с обжаренными ингредиентами. Текст источника описывает этот этап до 24 месяцев; отдельный следующий возраст не добавлен."
+        "Приготовленный теф также можно использовать как основу соуса, рагу или подходящего блюда с обжаренными ингредиентами."
       ],
       "points": [],
       "warning": "Соус и лепёшка должны быть подходящей для ребёнка мягкой консистенции.",
@@ -158,19 +158,32 @@
     ],
     "imageHash": "8a9f68668aa7bcfab8f5b10e8b325c13e880a0e63472ba039d9c310b0f490c88",
     "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
-    "textHash": "225af4b3b36482734f1defd65535a9d9c0cfaca9319795e2ba33cf0869284e9d",
+    "textHash": "ed317fd0b0c8c6c9206a3cb80a756837248f5136962cc57887d4092de8022dea",
     "ui": {
-      "status": "mobile-stages-checked",
-      "date": "2026-12-09",
-      "width": 390,
-      "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
-      "slowNetwork": "not simulated",
-      "imageFailure": "not simulated"
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-9-months",
+        "9-12-months",
+        "12-24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "Frame x39 y368.515625 w112 h168; width0 before and1774 after loading, unchanged geometry.",
+      "failedImage": "404 fallback visible, same geometry.",
+      "checked": "2026-12-09"
     },
-    "report": "content/serving/reviews/2026-12-09-grains-02.md"
+    "report": "content/serving/reviews/2026-12-09-grains-02.md",
+    "readerCopyPass": {
+      "date": "2026-12-09",
+      "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+    }
   },
   "rulesVersion": "1.0",
-  "releaseStatus": "ready-for-preview",
+  "releaseStatus": "ready-for-app",
   "visualReferenceReview": {
     "status": "approved-for-generation",
     "pageUrl": "https://solidstarts.com/foods/teff/",
@@ -201,5 +214,6 @@
   "promptFiles": [
     "content/serving/prompts/p92.txt",
     "content/serving/prompts/p92-v4-texture-correction.txt"
-  ]
+  ],
+  "readerCopyVersion": 1
 }
