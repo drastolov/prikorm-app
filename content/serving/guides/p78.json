@@ -1,8 +1,8 @@
 {
   "productId": "p78",
   "productName": "Гранат",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "granat.png",
@@ -16,89 +16,166 @@
       648
     ],
     "url": "https://solidstarts.com/foods/pomegranate/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Тщательно раздавленные зёрна",
+      "summary": "Тщательно раздавите гранатовые зёрна или полностью расплющите их. Смешайте с кашей, соусом или натуральным йогуртом.",
+      "details": [
+        "Проверьте, чтобы в блюде не осталось целых плотных зёрен. Йогурт содержит молочный белок."
+      ],
+      "warning": "Целые зёрна маленькие, плотные и скользкие.",
+      "referenceServingForms": [
+        "полностью раздавленные или расплющенные зёрна в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "полностью раздавленные или расплющенные зёрна в мягком блюде"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Мелкая раздавленная масса, без целых зёрен.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Полностью измельчённые зёрна",
-      "summary": "Тщательно измельчите или разомните гранатовые зёрна и вмешайте в соус, кашу или йогурт.",
-      "details": [
-        "Целые зёрна маленькие, скользкие и плотные, поэтому для этой подачи они не подходят."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of yogurt with thoroughly crushed pomegranate pulp, sage spoon, absolutely no intact ruby arils.",
-      "sourceParagraphs": [
-        643,
-        644
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pomegranate/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Расплющенные зёрна по отдельности",
+      "summary": "Полностью расплющите или раздавите зёрна. Разложите подготовленные зёрна отдельно для захвата двумя пальцами.",
+      "details": [
+        "Если их трудно брать, смешайте раздавленный гранат с соусом или мягким блюдом."
+      ],
+      "warning": "Не оставляйте целую плотную форму.",
+      "referenceServingForms": [
+        "отдельные полностью расплющенные или раздавленные зёрна",
+        "раздавленные зёрна в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "отдельные полностью расплющенные или раздавленные зёрна"
+      ],
+      "omittedImageFormsWithReasons": [
+        "раздавленные зёрна в мягком блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Маленькие отдельные подготовленные зёрна, не общий круг пюре.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Размятые зёрна",
-      "summary": "Предлагайте полностью раздавленные зёрна отдельно либо в мягком блюде.",
-      "details": [
-        "Если маленькую скользкую мякоть трудно захватывать, добавляйте её в соус или еду для ложки."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small loose portion of finely crushed pomegranate pulp with visibly broken arils, no intact round arils, sage spoon.",
-      "sourceParagraphs": [
-        645,
-        646
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pomegranate/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Раздавленный гранат в блюде",
+      "summary": "Продолжайте добавлять тщательно раздавленный гранат в кашу, соусы и другие мягкие блюда.",
+      "details": [
+        "Распределяйте измельчённую мякоть равномерно, проверяя, чтобы целых зёрен не осталось."
+      ],
+      "warning": "Не прячьте целые плотные зёрна в мягкой еде.",
+      "referenceServingForms": [
+        "тщательно раздавленные зёрна в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "тщательно раздавленные зёрна в мягком блюде"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Продолжение подготовленной формы, без новой возрастной геометрии.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Сохраняйте измельчение",
-      "summary": "Продолжайте добавлять измельчённый гранат в мягкую еду.",
-      "details": [
-        "В базе целые зёрна разрешены лишь при зрелом жевании, отсутствии набивания рта и умении выплёвывать. Их предлагают по нескольку отдельно, а не скрывают в смешанном блюде: сочетать разные консистенции сложнее.",
-        "Для карточки сохранены раздавленные зёрна; возраст 12 или 18 месяцев не заменяет оценку навыков."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of soft porridge with crushed pomegranate pulp, sage spoon, no whole intact arils.",
-      "sourceParagraphs": [
-        647,
-        648
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/pomegranate/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p78-serving-v2.png",
+  "image": "assets/serving/p78-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [
-    {
-      "original": "Целые зёрна с 12 месяцев при развитых навыках, в смешанных блюдах ближе к 18.",
-      "decision": "Изображение и основная рекомендация сохраняют измельчённую форму; условия исходника отражены в деталях.",
-      "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-    }
-  ],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": "После исправления нет целых зёрен: измельчённая мякоть в йогурте, отдельно и в каше. Неоднородность справа относится к каше.",
-    "imageHash": "8f44898b07d1d5381f84a864085697c454b51873fce7a28399ea5d162a83c0b0",
-    "checked": "2026-12-06"
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три этапа 6/9/12. Исправлена средняя фотография: отдельные подготовленные зёрна для захвата вместо общего диска пюре.",
+    "report": "content/serving/reviews/2026-12-09-pomegranate.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "20-second delayed image: frame x39 y368.921875 112x168 before/after, complete true naturalWidth1774 after loading; all 3 age panels and expanded text viewed.",
+      "failedImage": "404 image: frame x39 y368.921875 112x168, readable fallback text, age text remains available.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "7633794d695ac72eece40ecff82b00a387c001b0e9ba859c3809c85679eeabad",
+    "imageNotes": "Три панели просмотрены. Первая — тщательно измельчённый гранат в йогурте, средняя — отдельные полностью раздавленные зёрна, последняя — измельчённый гранат в каше. Первая генерация с цветочками отклонена; пересоздано с фактическим референсом, затем уменьшены отдельные зёрна и дополнительно измельчена мякоть в йогурте. Размер отдельных подготовленных зёрен около половины ширины соседнего пальца, без целой объёмной оболочки. Это приблизительный масштаб, не сантиметры.",
+    "textHash": "20d87b49d67fc44ebd0566d0160bb2c6eab193469686c65e7fcc958557ce98b8"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/pomegranate/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/35e13cf8-86c9-4023-804d-c971d8ee4d86/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Схема просмотрена: 6 полностью раздавленные зёрна в мягком блюде, 9 отдельные расплющенные зёрна, целые Varies. Поздний текстовый этап 12 с упоминанием 18 для смешанных блюд."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 12,
+      "variant": "Целые зёрна отдельно с 12 и в смешанном блюде ближе к 18 по навыкам",
+      "reason": "CDC относит целые семена к риску; источник также описывает плотные скользкие зёрна. Сохранено тщательное раздавливание.",
+      "evidence": [
+        "https://solidstarts.com/foods/pomegranate/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p78-v3-pomegranate.txt",
+    "content/serving/prompts/p78-v3-pomegranate-source-reference.txt",
+    "content/serving/prompts/p78-v3-pomegranate-correction.txt"
+  ]
 }
