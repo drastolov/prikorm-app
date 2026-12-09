@@ -95,14 +95,15 @@ test("every referenced product image exists", () => {
 });
 
 import { SERVING_GUIDES, selectServingStage } from "../js/serving.js";
-test("pilot preserves source ages and complete detail text", () => {
+test("pilot preserves age stages with independently reviewed detail text", () => {
   const g = SERVING_GUIDES.p0;
   assert.deepEqual(
     g.stages.map((s) => s.minMonths),
     [6, 9, 12],
   );
   assert.ok(g.stages.every((s) => s.details.length && s.summary && s.warning));
-  assert.equal(g.stages[0].details.length, 5);
+  assert.equal(g.stages[0].recommendationStatus, "limited-to-soft-preparation");
+  assert.equal(g.blockedVariants[0].status, "blocked-source-conflict");
 });
 test("age selects a stage without inventing age boundaries", () => {
   const g = SERVING_GUIDES.p0;

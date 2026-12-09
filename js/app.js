@@ -21,6 +21,7 @@ import {
 } from "./core.js";
 import { ARTICLES } from "./materials.js";
 import { connectPlatform } from "./platform.js";
+import { getNativeBridge } from "./native.js";
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 const platform = connectPlatform();
@@ -128,6 +129,13 @@ function toast(msg) {
 function persist() {
   try {
     localStorage.setItem(KEY, JSON.stringify({ data: state, revision, dirty }));
+    const native = getNativeBridge();
+    if (native) {
+      syncText("Сохранение на телефоне…");
+      native.save({ data: state, revision, dirty }).catch(() => {
+        syncText("Не удалось сохранить файл дневника · сделайте копию");
+      });
+    }
     return true;
   } catch {
     toast(
@@ -152,6 +160,11 @@ function syncText(t) {
 async function sync() {
   if (syncing) return;
   if (!tg?.initData) {
+    const native = getNativeBridge();
+    if (native) {
+      try { await native.flush(); }
+      catch { syncText("Не удалось сохранить файл дневника · сделайте копию"); return; }
+    }
     syncText("Сохранено на этом устройстве");
     return;
   }
@@ -663,6 +676,12 @@ function importFoods() {
   );
 }
 function download(name, data, type = "application/json") {
+  const native = getNativeBridge();
+  if (native) {
+    native.shareFile(name, typeof data === "string" ? data : JSON.stringify(data, null, 2))
+      .catch(() => toast("Не удалось открыть меню сохранения копии. Попробуйте ещё раз."));
+    return;
+  }
   const url = URL.createObjectURL(
     new Blob(
       [typeof data === "string" ? data : JSON.stringify(data, null, 2)],
@@ -1112,8 +1131,15 @@ document.addEventListener("change", async (ev) => {
 document.addEventListener(
   "error",
   (ev) => {
-    if (ev.target instanceof HTMLImageElement)
+    if (ev.target instanceof HTMLImageElement) {
       ev.target.classList.add("failed");
+      const figure = ev.target.closest('.serving-photo');
+      if (figure && !figure.querySelector('figcaption')) {
+        const caption = document.createElement('figcaption');
+        caption.textContent = 'Фото не загрузилось. Используйте описание подачи.';
+        figure.append(caption);
+      }
+    }
   },
   true,
 );

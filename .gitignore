@@ -4,3 +4,8 @@
 node_modules/
 .DS_Store
 *.zip
+mobile/www/
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
