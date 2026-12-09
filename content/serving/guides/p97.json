@@ -1,8 +1,8 @@
 {
   "productId": "p97",
   "productName": "Полба",
-  "version": 3,
-  "status": "image-reviewed",
+  "version": 4,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "polba.png",
@@ -22,7 +22,7 @@
     "url": "https://solidstarts.com/foods/spelt/",
     "checked": "2026-12-09"
   },
-  "note": "Источник этой карточки описывает спельту (spelt), названную в исходном файле полбой. Возраст — ориентир; учитывайте готовность к прикорму и навыки. Кормите сидя под наблюдением взрослого. Фото даёт примерный масштаб, мягкость проверяют перед подачей.",
+  "note": "Эти способы подходят для спельты. Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом.",
   "stages": [
     {
       "id": "6-months",
@@ -33,11 +33,11 @@
       "summary": "Разварите спельту и разомните. Предложите кашу либо соедините приготовленную крупу с фаршем или овощным пюре для мягких шариков или оладий.",
       "details": [
         "Кашу можно готовить на пахте, кокосовом молоке или овощном бульоне; добавлять сливочное масло или гхи, корицу либо мелко перемолотые орехи с учётом переносимости.",
-        "Из муки спельты подходят мягкие полоски блинов и вафель, подходящая выпечка и паста. На фото показаны каша, шарик и полоска блина; состав конкретного блюда выбирайте с учётом уже знакомых ингредиентов.",
+        "Из муки спельты подходят мягкие полоски блинов и вафель, подходящая выпечка и паста. Состав блюда выбирайте с учётом уже знакомых ингредиентов.",
         "Если в рецепте есть фарш, яйцо или другие сырые ингредиенты, полностью приготовьте всё блюдо и остудите перед подачей."
       ],
       "points": [],
-      "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+      "warning": "Спельта содержит пшеницу и глютен. Крупу полностью приготовьте и разомните.",
       "imageSpec": "Small ivory bowl of creamy soft mashed spelt porridge, warm pale tan with tiny broken wheat fragments, NO intact wheat berries or rice grains. Above: one large soft irregular spelt-and-vegetable ball and ONE long rectangular soft pancake strip made with spelt flour. Tender pancake crumb, no hard crust. Sage-handled steel spoon. No dry whole kernels.",
       "sourceParagraphs": [
         847,
@@ -78,7 +78,7 @@
         "Блины и вафли можно предлагать как полосками для откусывания, так и маленькими кусочками для захвата двумя пальцами."
       ],
       "points": [],
-      "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+      "warning": "Спельта содержит пшеницу и глютен. Крупу полностью приготовьте и разомните.",
       "imageSpec": "Three small irregular pieces of tender spelt pancake, roughly one adjacent fingertip width, no crust. Below a small ivory bowl of soft cooked spelt crushed thoroughly and blended with pale vegetable puree, tiny broken wheat flecks, no whole intact grains or dry kernels. No spoon.",
       "sourceParagraphs": [
         849,
@@ -114,10 +114,10 @@
       "title": "Размятая спельта и блюда из муки",
       "summary": "Предлагайте приготовленную спельту, размятую и соединённую с мягкой едой для зачерпывания. Подходящие хлеб, блины и паста из муки спельты остаются вариантами.",
       "details": [
-        "Если крупу трудно захватить, прижмите её вилкой и увлажните. В исходнике также упомянуты отдельные варёные зёрна; этот вариант не включён в нашу подачу до отдельного разрешения расхождения источников."
+        "Если крупу трудно захватить, прижмите её вилкой и увлажните."
       ],
       "points": [],
-      "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+      "warning": "Спельта содержит пшеницу и глютен. Крупу полностью приготовьте и разомните.",
       "imageSpec": "Small shallow ivory bowl of fully cooked soft brownish whole-spelt pasta, short broad spirals, moist with a little pale smooth sauce. Pasta is tender cooked flour-based food, NOT raw wheat grains. Child steel fork with sage handle beside bowl. No crust, no garnishes.",
       "sourceParagraphs": [
         851,
@@ -150,10 +150,10 @@
       "title": "Практика с ложкой и вилкой",
       "summary": "Мягкую размятую спельту можно зачерпывать ложкой; подходящие мягкие изделия из неё — пробовать накалывать вилкой. Есть руками по-прежнему можно.",
       "details": [
-        "Продолжайте предлагать подходящие хлеб, блины и пасту из муки спельты. На фото — каша с ложкой и кусочки блина с вилкой, а не отдельные целые зёрна."
+        "Продолжайте предлагать подходящие хлеб, блины и пасту из муки спельты."
       ],
       "points": [],
-      "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+      "warning": "Спельта содержит пшеницу и глютен. Крупу полностью приготовьте и разомните.",
       "imageSpec": "Small ivory bowl of creamy mashed spelt porridge with tiny wheat flecks and loaded sage-handled stainless steel spoon. Above bowl two small tender spelt pancake pieces and a child steel fork sage handle holding one pancake piece. No whole intact wheat berries, no rice, no hard crust. Keep all food and utensils within right half of cell.",
       "sourceParagraphs": [
         853,
@@ -214,19 +214,34 @@
     ],
     "imageHash": "721948351251ee2a55b957b6191340488dc9616dea1cbd04a546913535e9b178",
     "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
-    "textHash": "61d7a32ad0826459234ba9ed3481999229bdd43e5c895535c2d561f4663c0f43",
+    "textHash": "dcb63f597c9f2134559a366a5f5a281bddcd94ecf3756072ad5d7f4ed7b55653",
     "ui": {
-      "status": "mobile-stages-checked",
-      "date": "2026-12-09",
-      "width": 390,
-      "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
-      "slowNetwork": "not simulated",
-      "imageFailure": "not simulated"
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "Frame x39 y418.2109375 w112 h168; width0 before and1024 after loading, unchanged geometry.",
+      "failedImage": "404 fallback visible, same geometry.",
+      "checked": "2026-12-09"
     },
-    "report": "content/serving/reviews/2026-12-09-grains-02.md"
+    "report": "content/serving/reviews/2026-12-09-grains-02.md",
+    "readerCopyPass": {
+      "date": "2026-12-09",
+      "scope": "Удалены редакционные обороты; способы, возрастные диапазоны, ограничения и изображения сохранены. Повторно просмотрены итоговые панели. Исходная проверка страниц и референсов остаётся в visualReferenceReview."
+    }
   },
   "rulesVersion": "1.0",
-  "releaseStatus": "ready-for-preview",
+  "releaseStatus": "ready-for-app",
   "identity": {
     "sourceFood": "Spelt",
     "russianScope": "Спельта; в пользовательском файле раздел назван «полба».",
@@ -269,5 +284,6 @@
   "imageHeight": 1536,
   "promptFiles": [
     "content/serving/prompts/p97.txt"
-  ]
+  ],
+  "readerCopyVersion": 1
 }

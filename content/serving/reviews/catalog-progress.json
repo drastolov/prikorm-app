@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T17:55:27.681Z",
+  "checkedAt": "2026-12-09T17:59:00.963Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
@@ -7,12 +7,12 @@
     "images": 83,
     "runtimeGuides": 153,
     "runtimeImages": 77,
-    "reviewedForPreview": 3,
-    "readyForApp": 42,
+    "reviewedForPreview": 0,
+    "readyForApp": 45,
     "missingGuides": 19,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 45,
-    "readerCopyFindings": 66
+    "readerCopyProducts": 44,
+    "readerCopyFindings": 65
   },
   "products": [
     {
@@ -1402,7 +1402,7 @@
     {
       "id": "p92",
       "name": "Тефф",
-      "status": "ready-for-preview",
+      "status": "ready-for-app",
       "ages": [
         "6–9 мес.",
         "9–12 мес.",
@@ -1455,7 +1455,7 @@
     {
       "id": "p96",
       "name": "Булгур",
-      "status": "ready-for-preview",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
@@ -1470,7 +1470,7 @@
     {
       "id": "p97",
       "name": "Полба",
-      "status": "ready-for-preview",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
@@ -1480,9 +1480,7 @@
       "image": "assets/serving/p97-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "12-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
