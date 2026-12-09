@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-09T17:59:00.963Z",
+  "checkedAt": "2026-12-09T18:17:08.797Z",
   "scope": "Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.",
   "counts": {
     "products": 189,
-    "guides": 170,
-    "images": 83,
-    "runtimeGuides": 153,
-    "runtimeImages": 77,
+    "guides": 171,
+    "images": 84,
+    "runtimeGuides": 154,
+    "runtimeImages": 78,
     "reviewedForPreview": 0,
-    "readyForApp": 45,
-    "missingGuides": 19,
+    "readyForApp": 50,
+    "missingGuides": 18,
     "technicalIssueProducts": 0,
-    "readerCopyProducts": 44,
-    "readerCopyFindings": 65
+    "readerCopyProducts": 40,
+    "readerCopyFindings": 57
   },
   "products": [
     {
@@ -548,19 +548,16 @@
     {
       "id": "p37",
       "name": "Шпинат",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p37-serving-v2.png",
+      "image": "assets/serving/p37-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "9-months.details.0",
-        "12-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -573,25 +570,31 @@
     {
       "id": "p39",
       "name": "Салат ромен",
-      "status": "missing-guide",
-      "runtime": false,
-      "technicalIssues": []
-    },
-    {
-      "id": "p40",
-      "name": "Руккола",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "12 мес.+"
       ],
-      "image": "assets/serving/p40-serving-v2.png",
+      "image": "assets/serving/p39-serving-v1.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "12-months.details.0"
+      "readerCopyIssues": [],
+      "technicalIssues": []
+    },
+    {
+      "id": "p40",
+      "name": "Руккола",
+      "status": "ready-for-app",
+      "ages": [
+        "6 мес.+",
+        "9 мес.+",
+        "12 мес.+"
       ],
+      "image": "assets/serving/p40-serving-v3.png",
+      "runtime": true,
+      "runtimeMatchesEditorial": true,
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -604,20 +607,16 @@
     {
       "id": "p42",
       "name": "Мангольд",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
         "24 мес.+"
       ],
-      "image": "assets/serving/p42-serving-v2.png",
+      "image": "assets/serving/p42-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "6-months.details.0",
-        "6-months.details.1",
-        "24-months.details.1"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {
@@ -676,7 +675,7 @@
     {
       "id": "p47",
       "name": "Оливки",
-      "status": "needs-source-and-image-review",
+      "status": "ready-for-app",
       "ages": [
         "6 мес.+",
         "9 мес.+",
@@ -684,13 +683,10 @@
         "24 мес.+",
         "36 мес.+"
       ],
-      "image": "assets/serving/p47-serving-v2.png",
+      "image": "assets/serving/p47-serving-v3.png",
       "runtime": true,
       "runtimeMatchesEditorial": true,
-      "readerCopyIssues": [
-        "12-months.details.0",
-        "24-months.details.0"
-      ],
+      "readerCopyIssues": [],
       "technicalIssues": []
     },
     {

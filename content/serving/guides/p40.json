@@ -1,8 +1,8 @@
 {
   "productId": "p40",
   "productName": "Руккола",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "rukkola.png",
@@ -15,88 +15,184 @@
       322,
       323
     ],
-    "url": "https://solidstarts.com/foods/arugula/",
-    "checked": "2026-12-06"
+    "url": "https://solidstarts.com/foods/arugula-rocket/",
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Руккола в омлете или соусе",
+      "summary": "Вымойте рукколу, мелко порубите и добавьте в мягкий омлет, нарезанный полосками.",
+      "details": [
+        "Другие варианты — мягкие мясные котлетки или овощные оладьи с мелко нарезанной зеленью. Рукколу также можно измельчить в соус и добавить к знакомой еде. Начинайте с небольшого количества: вкус пряный."
+      ],
+      "warning": "Омлет содержит яйцо.",
+      "referenceServingForms": [
+        "мелко нарезанная руккола в полосках омлета",
+        "руккола в мягких мясных котлетках или овощных оладьях",
+        "соус из рукколы на знакомой еде"
+      ],
+      "selectedImageForms": [
+        "мелко нарезанная руккола в полосках омлета"
+      ],
+      "omittedImageFormsWithReasons": [
+        "руккола в мягких мясных котлетках или овощных оладьях — текстовая альтернатива.",
+        "соус из рукколы на знакомой еде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Полоска для ладонного захвата; точный размер не задан.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Руккола в соусе",
-      "summary": "Мелко порубите или измельчите рукколу в соус и добавьте совсем немного к знакомой еде.",
-      "details": [
-        "Сырые листья трудно пережёвывать и перемещать во рту. Соус или песто из рукколы позволяет познакомиться с её перечным вкусом; начните с небольшого количества.",
-        "Мелко порубленные листья можно также добавить в полоски омлета, мясные котлетки или овощные оладьи."
-      ],
       "points": [],
-      "warning": "Учитывайте состав соуса и знакомство с его ингредиентами.",
-      "imageSpec": "Small shallow ivory bowl with smooth finely blended arugula sauce, sage spoon with tiny smear, no intact raw leaves.",
-      "sourceParagraphs": [
-        318,
-        319
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/arugula-rocket/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Мелко нарезанная зелень",
+      "summary": "Продолжайте добавлять соус из рукколы к еде или мелко рубить вымытые листья и вмешивать в блюда.",
+      "details": [
+        "Если предлагаете нарезанную зелень отдельно, слегка увлажните её оливковым маслом, заправкой или соусом."
+      ],
+      "warning": "Сухие листья могут прилипать во рту; ребёнок может их выплёвывать.",
+      "referenceServingForms": [
+        "соус из рукколы на еде",
+        "мелко нарезанные листья в блюде",
+        "мелко нарезанные листья с маслом или заправкой"
+      ],
+      "selectedImageForms": [
+        "мелко нарезанные листья с маслом или заправкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "соус из рукколы на еде — текстовая альтернатива.",
+        "мелко нарезанные листья в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Мелкая нарезка без придуманного порога в миллиметрах.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Измельчённые листья",
-      "summary": "Продолжайте соус или вмешивайте мелко нарезанную рукколу в блюда.",
-      "details": [
-        "Можно предложить и отдельные нарезанные листья, но ребёнок может их выплёвывать. Они иногда прилипают к языку и слизистой, вызывая рвотный рефлекс.",
-        "Немного оливкового масла, подходящей заправки или соуса помогает листьям меньше прилипать. При необходимости предложите немного питья из открытой чашки. Небольшое количество съеденного ожидаемо: ребёнок осваивает откусывание, отрывание и перемещение листовой текстуры."
-      ],
       "points": [],
-      "warning": "При трудностях вернитесь к мелко измельчённому соусу.",
-      "imageSpec": "Small portion of finely chopped tender arugula lightly coated in sauce, short leaf pieces, no large handful of whole leaves.",
-      "sourceParagraphs": [
-        320,
-        321
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/arugula-rocket/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Целые или крупно нарезанные листья",
+      "summary": "Предлагайте вымытую рукколу целыми листьями или крупно нарезанной. Молодые листья обычно нежнее и мягче на вкус.",
+      "details": [
+        "Дайте детскую вилку. Если захватывать листья сложно, заранее наколите их и положите прибор рядом."
+      ],
+      "warning": "Учитывайте навыки жевания и оставайтесь рядом.",
+      "referenceServingForms": [
+        "целые молодые листья",
+        "крупно нарезанные листья с вилкой"
+      ],
+      "selectedImageForms": [
+        "целые молодые листья",
+        "крупно нарезанные листья с вилкой"
+      ],
+      "omittedImageFormsWithReasons": [],
+      "sizeBasis": "Натуральный молодой лист, без точного размерного стандарта.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Нежные молодые листья",
-      "summary": "Молодую рукколу можно нарезать крупнее для практики откусывания и предложить с вилкой.",
-      "details": [
-        "Источник допускает крупно нарезанные и целые листья. Молодая руккола обычно нежнее и мягче по вкусу, чем крупные зрелые листья, поэтому с ней бывает проще.",
-        "Выплёвывание ещё возможно. По мере развития жевания и появления коренных зубов ребёнок может съедать больше. Для тренировки прибора заранее наберите немного рукколы на вилку и положите рядом."
-      ],
       "points": [],
-      "warning": "Нежные молодые листья не равны грубым зрелым стеблям.",
-      "imageSpec": "A few small tender young arugula leaves, some roughly chopped, small portion on sage child fork, no tough large mature stalks.",
-      "sourceParagraphs": [
-        322,
-        323
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/arugula-rocket/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p40-serving-v2.png",
+  "image": "assets/serving/p40-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "6/9/12: соус как добавка к еде, мелкая зелень и целые/крупные листья; омлет — подтверждённая текстовая альтернатива.",
+    "report": "content/serving/reviews/2026-12-09-arugula.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y350.0859375 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y350.0859375 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "2095f1fa25073634b569ead92587306c103f16dfe2fdb9d59f2d2cd08b74cf99",
     "imageNotes": [
-      "Соус, мелко нарезанные листья, затем небольшие нежные листочки. Крупных жёстких стеблей нет."
+      "Все панели просмотрены. Тёплый фон, правая ладонь слева, одинаковый масштаб, без подписей. Относительные размеры оценены визуально; фотография не подтверждает сантиметры или мягкость. Клиническая проверка не проводилась.",
+      "6: гладкие полоски омлета с мелкой рукколой вместо отдельной миски соуса; длина примерно сопоставима с пальцем. 9: мелкая увлажнённая зелень. 12: целые и нарезанные молодые лопастные листья, вилка."
     ],
-    "imageHash": "95cbe3f67a763c3a7b292a10c3820a92fca587de120c07720a70081672b763a0",
-    "checked": "2026-12-06"
+    "textHash": "f323a91a8c827b8ac88ba522a4faa1f360bd2cb65bbaeb2a8fdf35e1b0803626"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/arugula-rocket/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+    "observed": "Статической схемы нет; просмотрены видеопримеры соуса на еде. Омлет и листья по возрастам подтверждены текстом, не выдаются за показанные в этих видео.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/arugula-rocket/",
+        "caption": "Mikey, 7 months, eats arugula sauce on chicken",
+        "observedFrames": [
+          "00:00",
+          "01:33"
+        ],
+        "observed": "Просмотрены начальный и последний кадры: крупный кусок курицы в миске; соус на кадрах не позволяет оценить толщину слоя."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/arugula-rocket/",
+        "caption": "Arabelle, 9 months, eats arugula sauce on salmon.",
+        "observedFrames": [
+          "00:00",
+          "00:36"
+        ],
+        "observed": "Зелёный соус на частях рыбы на подносе."
+      }
+    ]
+  },
+  "blockedVariants": [],
+  "promptFiles": [
+    "content/serving/prompts/p40-v3-arugula.txt"
+  ]
 }

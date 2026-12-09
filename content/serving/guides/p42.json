@@ -1,8 +1,8 @@
 {
   "productId": "p42",
   "productName": "Мангольд",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "mangold.png",
@@ -16,89 +16,196 @@
       331
     ],
     "url": "https://solidstarts.com/foods/swiss-chard/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Мягкий приготовленный стебель",
+      "summary": "Вымойте мангольд. Отделите листовую часть и приготовьте целый стебель до мягкости, чтобы ребёнок мог держать его и пробовать жевать.",
+      "details": [
+        "Листья можно приготовить, очень мелко порубить и добавить в полоски омлета, овощное пюре, кашу или йогурт."
+      ],
+      "warning": "Стебель должен легко сминаться; жёсткий сырой стебель не подходит.",
+      "referenceServingForms": [
+        "целый приготовленный мягкий стебель без листа",
+        "приготовленные мелко нарезанные листья в омлете или мягкой еде"
+      ],
+      "selectedImageForms": [
+        "целый приготовленный мягкий стебель без листа"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленные мелко нарезанные листья в омлете или мягкой еде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Целый мягкий стебель для захвата ладонью; сантиметры не установлены.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Приготовленный мангольд",
-      "summary": "Мелко порубленный приготовленный мангольд вмешайте в мягкую еду; возможен крупный мягкий черешок без листьев.",
-      "details": [
-        "Добавьте приготовленный измельчённый мангольд в омлетные полоски, кашу, овощное пюре или йогурт. Другой вариант из источника — целый черешок, приготовленный до мягкости, с удалёнными листьями.",
-        "Если ребёнок отломил часть, но свободно дышит, спокойно наблюдайте и показывайте выплёвывание. Не пытайтесь вслепую извлекать еду пальцами. Описанный в исходнике приём наклона ребёнка для выплёвывания не является инструкцией по первой помощи при удушье."
-      ],
       "points": [],
-      "warning": "Черешок должен быть мягким; действия при удушье отличаются от помощи с выплёвыванием.",
-      "imageSpec": "One whole cooked soft Swiss chard stalk with all leafy parts removed, pale pink-white flat rib, no raw fibrous stalk.",
-      "sourceParagraphs": [
-        326,
-        327
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/swiss-chard/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Небольшие кусочки и ленты",
+      "summary": "При появлении пинцетного захвата нарежьте приготовленные до мягкости листья и стебли небольшими кусочками или короткими лентами.",
+      "details": [
+        "Можно продолжать вмешивать мелко нарезанный приготовленный мангольд в знакомую еду."
+      ],
+      "warning": "Листья могут прилипать к нёбу; следите, как ребёнок справляется с текстурой.",
+      "referenceServingForms": [
+        "небольшие приготовленные кусочки листа и стебля",
+        "короткие приготовленные ленты",
+        "мелко нарезанная приготовленная зелень в еде"
+      ],
+      "selectedImageForms": [
+        "небольшие приготовленные кусочки листа и стебля"
+      ],
+      "omittedImageFormsWithReasons": [
+        "короткие приготовленные ленты — текстовая альтернатива.",
+        "мелко нарезанная приготовленная зелень в еде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие части для пинцетного захвата, без точных миллиметров.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие короткие ленты",
-      "summary": "Приготовленные листья и черешки нарежьте мелкими частями или короткими тонкими полосками.",
-      "details": [
-        "Когда развивается захват двумя пальцами, можно предлагать нарезанные листья и черешки, приготовленные до мягкости.",
-        "Продолжайте вмешивать мелко порубленную приготовленную зелень в подходящие блюда. Отдельные листовые части могут прилипать во рту и вызывать рвотный рефлекс."
-      ],
       "points": [],
-      "warning": "Если отдельные листья мешают, добавьте их в мягкую смесь.",
-      "imageSpec": "Short thin cooked Swiss chard leaf ribbons and small soft pale pink stem pieces, no round or raw woody segments.",
-      "sourceParagraphs": [
-        328,
-        329
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/swiss-chard/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "24-months",
       "minMonths": 24,
+      "title": "Приготовленная зелень в блюдах",
+      "summary": "Подавайте нарезанный приготовленный мангольд отдельно или добавляйте в блюда.",
+      "details": [
+        "Когда ребёнок уверенно жуёт, перемещает еду во рту, глотает и умеет выплёвывать, можно предлагать более крупные приготовленные части. Крупные сырые листья также требуют этих навыков."
+      ],
+      "warning": "Жёсткие сырые стебли не предлагайте.",
+      "referenceServingForms": [
+        "приготовленный нарезанный мангольд отдельно или в блюде",
+        "более крупные приготовленные части при развитом жевании",
+        "крупные сырые листья при развитом жевании"
+      ],
+      "selectedImageForms": [
+        "приготовленный нарезанный мангольд отдельно или в блюде"
+      ],
+      "omittedImageFormsWithReasons": [
+        "более крупные приготовленные части при развитом жевании — текстовая альтернатива.",
+        "крупные сырые листья при развитом жевании — текстовая альтернатива."
+      ],
+      "sizeBasis": "Сохраняется небольшая приготовленная нарезка; увеличение размера не обязательно.",
+      "id": "24-months",
       "maxMonths": null,
       "label": "24 мес.+",
-      "title": "Зелень по навыкам жевания",
-      "summary": "Приготовленный нарезанный мангольд подходит отдельно и в блюдах. Более крупные части вводите постепенно.",
-      "details": [
-        "По мере согласованного жевания, перемещения пищи и умения выплёвывать можно пробовать более крупные листовые части.",
-        "Источник допускает и сырые листья с сырыми черешками, отдельно отмечая, что черешок опаснее листа. Для карточки выбран приготовленный нарезанный вариант. Первоначальное жевание с последующим выплёвыванием не означает неудачу."
-      ],
       "points": [],
-      "warning": "Сырые плотные черешки не добавляйте автоматически после двух лет.",
-      "imageSpec": "Cooked chopped Swiss chard leaves and soft split stalk pieces, one small portion on sage child fork; no raw stalk.",
-      "sourceParagraphs": [
-        330,
-        331
-      ],
-      "panel": 2
+      "sourceAgeHeading": "24 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/swiss-chard/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p42-serving-v2.png",
+  "image": "assets/serving/p42-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
-  "editorialIssues": [
-    "Приём наклона ребёнка из абзаца 327 не перенесён как инструкция первой помощи."
-  ],
-  "safetyOverrides": [],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "6/9/24, приготовленные мягкие стебли и листья; сырой жёсткий стебель выделен как спорный вариант.",
+    "report": "content/serving/reviews/2026-12-09-swiss-chard.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y379.765625 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y379.765625 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "36eed492154b00868909096f7a9ff6880607570882ca6c7c7115d0b3039aa5aa",
     "imageNotes": [
-      "Лист удалён с первого мягкого черешка; далее короткие приготовленные части листа и черешка, последняя порция на вилке."
+      "Все панели просмотрены. Тёплый фон, правая ладонь слева, одинаковый масштаб, без подписей. Относительные размеры оценены визуально; фотография не подтверждает сантиметры или мягкость. Клиническая проверка не проводилась.",
+      "6: цельный приготовленный стебель без листа, с естественным изгибом вместо жёсткого прямоугольника. 9: небольшие части листа/стебля, примерно меньше подушечки пальца. 24: приготовленная нарезка с вилкой. Розовая окраска допустима для этого вида, лист тёмно-зелёный."
     ],
-    "imageHash": "cfdb0586ff546875881d9ef4f5cb4d0236b5f05f8330a2d51dd136cc34071935",
-    "checked": "2026-12-06"
+    "textHash": "6844592475ed5e9b3e15c68f7fe1317d84212c14f63eed0dd50cde2152f9c205"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/swiss-chard/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+    "observed": "Просмотрены два видеопримера нарезанной приготовленной зелени. 6 и 24 месяца подтверждены полным текстом, не подменены возрастами видео. Кадр Callie 17 месяцев с сырым стеблем не используется как рекомендация еды.",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/swiss-chard/",
+        "caption": "Malden, 9 months, eats pieces of cooked, chopped Swiss chard",
+        "observedFrames": [
+          "00:00",
+          "около 00:20"
+        ],
+        "observed": "Тёмные приготовленные нарезанные листья на подносе, ребёнок держит часть зелени."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/swiss-chard/",
+        "caption": "Cooper, 11 months, eats pieces of cooked, chopped Swiss chard",
+        "observedFrames": [
+          "00:00",
+          "около 00:20"
+        ],
+        "observed": "Нарезанная приготовленная зелень в миске, ребёнок берёт её руками."
+      }
+    ]
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 24,
+      "variant": "Крупный сырой жёсткий стебель",
+      "reason": "Продуктовая страница признаёт повышенный риск; общие NHS/CDC рекомендуют размягчение твёрдых овощей. Сохранены приготовленные формы.",
+      "evidence": [
+        "https://solidstarts.com/foods/swiss-chard/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p42-v3-chard.txt"
+  ]
 }
