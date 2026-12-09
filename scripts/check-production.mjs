@@ -4,22 +4,13 @@ import state from "../api/state.js";
 import family from "../api/family.js";
 import { database } from "../server/auth.js";
 import { blank } from "../js/core.js";
+import { readTelegram } from "./telegram-read.mjs";
 
 function requireCheck(ok, message) {
   if (!ok) throw Error(message);
 }
 async function telegram(method) {
-  let response;
-  try {
-    response = await fetch(`https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/${method}`, {
-      signal: AbortSignal.timeout(15000),
-    });
-  } catch {
-    throw Error(`Telegram ${method}: connection failed`);
-  }
-  const result = await response.json();
-  requireCheck(response.ok && result.ok, `Telegram ${method}: authentication or API error`);
-  return result.result;
+  return readTelegram(method, { token: process.env.TELEGRAM_BOT_TOKEN });
 }
 function initData(id) {
   const params = new URLSearchParams({
