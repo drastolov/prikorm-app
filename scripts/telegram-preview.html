@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Локальная проверка Telegram WebView</title>
+<style>
+body{margin:0;padding:20px;background:#eee;font:14px system-ui;color:#222}header{max-width:900px;margin:0 auto 16px}button,select{font:inherit;padding:8px;margin:4px}#device{position:relative;margin:auto;background:#fff;box-shadow:0 10px 40px #0002}iframe{display:block;width:100%;height:100%;border:0}.chrome{position:absolute;inset:0 0 auto;pointer-events:none;background:#d8d1c9e8;padding:8px;text-align:center;box-sizing:border-box;font-size:12px}.keyboard{display:none;position:absolute;inset:auto 0 0;height:340px;background:#d5d8dd;padding:35px;box-sizing:border-box;text-align:center}#device.keyboard-open .keyboard{display:block}
+</style>
+<header><strong>Модель Telegram WebView — не реальный Telegram</strong><p>Проверка отступов, узкого экрана, клавиатуры и кнопки «Назад». Только локальные тестовые данные, без облака.</p>
+<label>Сценарий <select id="scenario"><option value="compact">Обычное окно · 390 × 700</option><option value="fullscreen">Полный экран · 390 × 844</option><option value="small">Узкий экран · 320 × 568</option><option value="landscape">Горизонтально · 740 × 390</option></select></label>
+<button id="back">Telegram: Назад</button><button id="keyboard">Показать / скрыть клавиатуру</button></header>
+<div id="device"><iframe id="app" title="Трекер в модели Telegram"></iframe><div class="chrome" id="chrome"></div><div class="keyboard">Область экранной клавиатуры</div></div>
+<script type="module">
+const local = ['127.0.0.1','localhost'].includes(location.hostname);
+if (!local) throw Error('This review fixture is local-only');
+const sizes={compact:[390,700,0,34,0,0],fullscreen:[390,844,44,34,56,0],small:[320,568,0,0,0,0],landscape:[740,390,0,21,0,44]};
+const device=document.querySelector('#device'),frame=document.querySelector('#app'),chrome=document.querySelector('#chrome');
+let state, keyboard=false, back;
+const index=await (await fetch('../index.html')).text();
+async function load(){
+  const [width,height,top,bottom,contentTop,left]=sizes[document.querySelector('#scenario').value];
+  state={width,height,top,bottom,contentTop,left};keyboard=false;device.classList.remove('keyboard-open');
+  device.style.width=width+'px';device.style.height=height+'px';frame.style.height=height+'px';
+  chrome.style.height=(top+contentTop)+'px';chrome.hidden=!top&&!contentTop;chrome.textContent='Панель Telegram + системная область';
+  const bridge=`<script>const callbacks={};window.Telegram={WebApp:{platform:'ios',initData:'',initDataUnsafe:{},viewportStableHeight:${height},safeAreaInset:{top:${top},bottom:${bottom},left:${left},right:${left}},contentSafeAreaInset:{top:${contentTop}},ready(){},expand(){},setHeaderColor(){},setBackgroundColor(){},onEvent(n,f){callbacks[n]=f},BackButton:{show(){},hide(){},onClick(f){window.parent.reviewBack=f}}}};document.addEventListener('click',e=>{const a=e.target.closest('a[href^=\"#\"]');if(a){e.preventDefault();location.hash=a.getAttribute('href')}});<\/script>`;
+  frame.srcdoc=index.replace('<head>',`<head><base href="${location.origin}/">${bridge}`).replace(/<script src="https:\/\/telegram.org[^>]*><\/script>/,'');
+}
+document.querySelector('#scenario').onchange=load;
+document.querySelector('#back').onclick=()=>window.reviewBack?.();
+document.querySelector('#keyboard').onclick=()=>{keyboard=!keyboard;device.classList.toggle('keyboard-open',keyboard);const height=keyboard?Math.max(220,state.height-340):state.height;frame.style.height=height+'px';document.querySelector('.keyboard').style.height=(state.height-height)+'px'};
+load();
+</script>
+</html>
