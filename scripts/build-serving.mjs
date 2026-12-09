@@ -13,7 +13,8 @@ export function validateGuide(g, readImage = (path) => readFileSync(new URL(path
   if (!PRODUCTS.some(p => p.id === g.productId)) fail('unknown product');
   if (g.rulesVersion !== '1.0' || !['ready-for-preview', 'ready-for-app'].includes(g.releaseStatus)) fail('editorial release not approved');
   const v = g.visualReferenceReview;
-  if (v?.status !== 'approved-for-generation' || !v.pageUrl || !v.imageUrls?.length || !v.viewedAt) fail('missing visual source review');
+  const hasVisual = v?.imageUrls?.length || v?.videos?.some(x => x.pageUrl && x.caption && x.observedFrames?.length);
+  if (v?.status !== 'approved-for-generation' || !v.pageUrl || !hasVisual || !v.viewedAt) fail('missing visual source review');
   if (g.review?.translation !== 'source-compared' || g.review?.image !== 'image-reviewed' || !Array.isArray(g.review.unresolved) || g.review.unresolved.length) fail('unfinished review');
   if (!g.review.reviewedBy || !g.review.checked || g.review.textHash !== textFingerprint(g)) fail('text changed since review');
   if (!g.stages?.length) fail('empty stages');

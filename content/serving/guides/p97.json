@@ -1,8 +1,8 @@
 {
   "productId": "p97",
   "productName": "Полба",
-  "version": 2,
-  "status": "text-reviewed-image-pending",
+  "version": 3,
+  "status": "image-reviewed",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "polba.png",
@@ -20,98 +20,254 @@
       854
     ],
     "url": "https://solidstarts.com/foods/spelt/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Источник этой карточки описывает спельту (spelt), названную в исходном файле полбой. Возраст — ориентир; учитывайте готовность к прикорму и навыки. Кормите сидя под наблюдением взрослого. Фото даёт примерный масштаб, мягкость проверяют перед подачей.",
   "stages": [
     {
       "id": "6-months",
       "minMonths": 6,
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Каша из полбы",
-      "summary": "Приготовьте мягкую кашу на подходящей жидкости, например пахте или овощном бульоне.",
+      "title": "Каша и мягкие формы для руки",
+      "summary": "Разварите спельту и разомните. Предложите кашу либо соедините приготовленную крупу с фаршем или овощным пюре для мягких шариков или оладий.",
       "details": [
-        "Можно использовать привычные приправы и очень мелко перемолотые орехи с учётом переносимости. Мягкое варёное зерно подходит для котлеток с фаршем или овощным пюре. Из муки полбы готовят полоски блинов и вафель, подходящую выпечку и пасту."
+        "Кашу можно готовить на пахте, кокосовом молоке или овощном бульоне; добавлять сливочное масло или гхи, корицу либо мелко перемолотые орехи с учётом переносимости.",
+        "Из муки спельты подходят мягкие полоски блинов и вафель, подходящая выпечка и паста. На фото показаны каша, шарик и полоска блина; состав конкретного блюда выбирайте с учётом уже знакомых ингредиентов.",
+        "Если в рецепте есть фарш, яйцо или другие сырые ингредиенты, полностью приготовьте всё блюдо и остудите перед подачей."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of moist fully cooked soft spelt porridge, sage child spoon, no dry raw grains or hard chunks.",
+      "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+      "imageSpec": "Small ivory bowl of creamy soft mashed spelt porridge, warm pale tan with tiny broken wheat fragments, NO intact wheat berries or rice grains. Above: one large soft irregular spelt-and-vegetable ball and ONE long rectangular soft pancake strip made with spelt flour. Tender pancake crumb, no hard crust. Sage-handled steel spoon. No dry whole kernels.",
       "sourceParagraphs": [
         847,
         848
       ],
-      "panel": 0
+      "panel": 0,
+      "sourceAgeHeading": "6 months old+:",
+      "referenceServingForms": [
+        "мягкая каша из спельты",
+        "мягкие шарики или оладьи из приготовленной спельты с фаршем либо овощным пюре",
+        "полоски мягких блинов или вафель из муки спельты",
+        "подходящая выпечка и паста из муки спельты"
+      ],
+      "selectedImageForms": [
+        "мягкая каша из спельты",
+        "мягкие шарики или оладьи из приготовленной спельты с фаршем либо овощным пюре",
+        "полоски мягких блинов или вафель из муки спельты"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Остальные блюда сохранены в тексте. Отдельные целые зёрна выделены в safetyOverrides; новые возраста не придуманы."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точные сантиметры не установлены; длинные полоски для удерживания и небольшие кусочки по тексту. Масштаб приблизительный.",
+      "evidence": [
+        "https://solidstarts.com/foods/spelt/"
+      ]
     },
     {
       "id": "9-months",
       "minMonths": 9,
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие зёрна и блюда",
-      "summary": "Предлагайте кашу, мягкие оладьи и фрикадельки с варёной полбой.",
+      "title": "Кусочки и связная мягкая крупа",
+      "summary": "При появлении захвата двумя пальцами предложите небольшие кусочки мягкого блина, оладушка или фрикадельки со спельтой. Кашу можно продолжать.",
       "details": [
-        "При появлении захвата двумя пальцами можно попробовать мягкие зерновые блюда. Прижмите зёрна вилкой или соедините с овощным пюре либо йогуртом. Блины и вафли режьте полосками для откусывания или небольшими кусочками."
+        "Разомните приготовленную крупу вилкой и соедините с овощным пюре либо йогуртом: связное блюдо проще брать самому.",
+        "Блины и вафли можно предлагать как полосками для откусывания, так и маленькими кусочками для захвата двумя пальцами."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of moist fully cooked soft soft spelt mashed into vegetable puree, sage child spoon, no dry raw grains or hard chunks.",
+      "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+      "imageSpec": "Three small irregular pieces of tender spelt pancake, roughly one adjacent fingertip width, no crust. Below a small ivory bowl of soft cooked spelt crushed thoroughly and blended with pale vegetable puree, tiny broken wheat flecks, no whole intact grains or dry kernels. No spoon.",
       "sourceParagraphs": [
         849,
         850
       ],
-      "panel": 1
+      "panel": 1,
+      "sourceAgeHeading": "9 months old+:",
+      "referenceServingForms": [
+        "каша из спельты",
+        "маленькие кусочки мягких блинов, вафель, оладий или фрикаделек",
+        "полоски мягких блинов или вафель",
+        "спельта, размятая вилкой и соединённая с мягкой пищей"
+      ],
+      "selectedImageForms": [
+        "маленькие кусочки мягких блинов, вафель, оладий или фрикаделек",
+        "спельта, размятая вилкой и соединённая с мягкой пищей"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Остальные блюда сохранены в тексте. Отдельные целые зёрна выделены в safetyOverrides; новые возраста не придуманы."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точные сантиметры не установлены; длинные полоски для удерживания и небольшие кусочки по тексту. Масштаб приблизительный.",
+      "evidence": [
+        "https://solidstarts.com/foods/spelt/"
+      ]
     },
     {
       "id": "12-months",
       "minMonths": 12,
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Полба в привычной еде",
-      "summary": "Давайте мягкую варёную полбу отдельно, в зерновом блюде или смешанной с мягкой пищей.",
+      "title": "Размятая спельта и блюда из муки",
+      "summary": "Предлагайте приготовленную спельту, размятую и соединённую с мягкой едой для зачерпывания. Подходящие хлеб, блины и паста из муки спельты остаются вариантами.",
       "details": [
-        "Если зёрна трудно брать, слегка разомните их вилкой для связности. Хлеб, блины, паста и другие подходящие продукты из муки полбы остаются вариантами."
+        "Если крупу трудно захватить, прижмите её вилкой и увлажните. В исходнике также упомянуты отдельные варёные зёрна; этот вариант не включён в нашу подачу до отдельного разрешения расхождения источников."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of moist fully cooked soft soft cooked spelt with sauce, sage child spoon, no dry raw grains or hard chunks.",
+      "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+      "imageSpec": "Small shallow ivory bowl of fully cooked soft brownish whole-spelt pasta, short broad spirals, moist with a little pale smooth sauce. Pasta is tender cooked flour-based food, NOT raw wheat grains. Child steel fork with sage handle beside bowl. No crust, no garnishes.",
       "sourceParagraphs": [
         851,
         852
       ],
-      "panel": 2
+      "panel": 2,
+      "sourceAgeHeading": "12 months old+:",
+      "referenceServingForms": [
+        "спельта, размятая вилкой и соединённая с мягкой пищей",
+        "подходящие хлеб, блины и паста из муки спельты"
+      ],
+      "selectedImageForms": [
+        "подходящие хлеб, блины и паста из муки спельты"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Остальные блюда сохранены в тексте. Отдельные целые зёрна выделены в safetyOverrides; новые возраста не придуманы."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точные сантиметры не установлены; длинные полоски для удерживания и небольшие кусочки по тексту. Масштаб приблизительный.",
+      "evidence": [
+        "https://solidstarts.com/foods/spelt/"
+      ]
     },
     {
       "id": "18-months",
       "minMonths": 18,
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Практика с приборами",
-      "summary": "Предлагайте мягкую полбу с ложкой, а подходящие мягкие изделия из неё — с вилкой.",
+      "title": "Практика с ложкой и вилкой",
+      "summary": "Мягкую размятую спельту можно зачерпывать ложкой; подходящие мягкие изделия из неё — пробовать накалывать вилкой. Есть руками по-прежнему можно.",
       "details": [
-        "Можно продолжать есть руками, а также пробовать хлеб, блины и пасту из полбы."
+        "Продолжайте предлагать подходящие хлеб, блины и пасту из муки спельты. На фото — каша с ложкой и кусочки блина с вилкой, а не отдельные целые зёрна."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of moist fully cooked soft soft spelt with spoon carrying a small portion, sage child spoon, no dry raw grains or hard chunks.",
+      "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+      "imageSpec": "Small ivory bowl of creamy mashed spelt porridge with tiny wheat flecks and loaded sage-handled stainless steel spoon. Above bowl two small tender spelt pancake pieces and a child steel fork sage handle holding one pancake piece. No whole intact wheat berries, no rice, no hard crust. Keep all food and utensils within right half of cell.",
       "sourceParagraphs": [
         853,
         854
       ],
-      "panel": 3
+      "panel": 3,
+      "sourceAgeHeading": "18 months old+:",
+      "referenceServingForms": [
+        "мягкая размятая спельта с ложкой",
+        "мягкие изделия из спельты с вилкой",
+        "подходящие хлеб, блины и паста из муки спельты"
+      ],
+      "selectedImageForms": [
+        "мягкая размятая спельта с ложкой",
+        "мягкие изделия из спельты с вилкой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Остальные блюда сохранены в тексте. Отдельные целые зёрна выделены в safetyOverrides; новые возраста не придуманы."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точные сантиметры не установлены; длинные полоски для удерживания и небольшие кусочки по тексту. Масштаб приблизительный.",
+      "evidence": [
+        "https://solidstarts.com/foods/spelt/"
+      ]
     }
   ],
-  "image": null,
+  "image": "assets/serving/p97-serving-v3.png",
   "imagePanels": 4,
-  "imageColumns": 4,
-  "imageRows": 1,
+  "imageColumns": 2,
+  "imageRows": 2,
   "editorialIssues": [
     "В параграфе 848 утрачены названия нескольких жидкостей и приправ."
   ],
-  "safetyOverrides": [],
+  "safetyOverrides": [
+    {
+      "scope": "loose-whole-spelt-kernels",
+      "status": "blocked-source-conflict",
+      "original": "Solid Starts предлагает отдельную варёную спельту с учётом навыков.",
+      "decision": "В этой версии крупу разминают и соединяют с мягкой пищей; изделия из муки рассматриваются отдельно.",
+      "reason": "CDC относит целые приготовленные пшеничные зёрна к возможным опасным продуктам. Не приравнивать их к размятой каше или пасте из муки.",
+      "sources": [
+        "https://solidstarts.com/foods/spelt/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
   "review": {
-    "translation": "source facts checked",
-    "image": "pending",
-    "clinical": "not performed"
-  }
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "sourceCorrections": [
+      "Восстановлены пропущенные кокосовое молоко, масло/гхи и корица. Возвращены шарики; они не заменены одной котлеткой.",
+      "Уточнено, что источник описывает spelt, а не все виды, называемые полбой."
+    ],
+    "imageHash": "721948351251ee2a55b957b6191340488dc9616dea1cbd04a546913535e9b178",
+    "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
+    "textHash": "61d7a32ad0826459234ba9ed3481999229bdd43e5c895535c2d561f4663c0f43",
+    "ui": {
+      "status": "mobile-stages-checked",
+      "date": "2026-12-09",
+      "width": 390,
+      "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
+      "slowNetwork": "not simulated",
+      "imageFailure": "not simulated"
+    },
+    "report": "content/serving/reviews/2026-12-09-grains-02.md"
+  },
+  "rulesVersion": "1.0",
+  "releaseStatus": "ready-for-preview",
+  "identity": {
+    "sourceFood": "Spelt",
+    "russianScope": "Спельта; в пользовательском файле раздел назван «полба».",
+    "scopeNote": "Эта карточка описывает именно spelt. Другие виды, продаваемые под названием полба, не проверены по этой странице."
+  },
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/spelt/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/spelt/",
+        "caption": "Wei Wei, 9 months, eats spelt on yogurt.",
+        "observedFrames": [
+          "00:00"
+        ],
+        "observed": "Приготовленная крупа в мягкой белой основе."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/spelt/",
+        "caption": "Cooper, 14 months, eats spelt pancakes.",
+        "observedFrames": [
+          "00:00"
+        ],
+        "observed": "Небольшие кусочки блина на тарелке, ребёнок берёт их рукой."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/spelt/",
+        "caption": "Maya, 15 months, eats spelt in soup.",
+        "observedFrames": [
+          "00:00"
+        ],
+        "observed": "Смешанное блюдо в миске с ложкой."
+      }
+    ],
+    "method": "All age text and DOCX read. Embedded videos played and initial frames inspected. Ball, flour pasta and age-18 fork practice are text-supported; no static age cutting diagram was present."
+  },
+  "imageWidth": 1024,
+  "imageHeight": 1536,
+  "promptFiles": [
+    "content/serving/prompts/p97.txt"
+  ]
 }

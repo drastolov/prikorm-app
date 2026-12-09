@@ -7955,8 +7955,8 @@ export const SERVING_GUIDES = {
   "p85": {
     "productId": "p85",
     "productName": "Гречка",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "image-reviewed",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "grechka.png",
@@ -7972,7 +7972,7 @@ export const SERVING_GUIDES = {
         729
       ],
       "url": "https://solidstarts.com/foods/buckwheat/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
     "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
     "stages": [
@@ -7981,60 +7981,123 @@ export const SERVING_GUIDES = {
         "minMonths": 6,
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Гречневая каша",
-        "summary": "Предложите мягкую гречневую кашу, при желании добавив специи, фруктовое или овощное пюре.",
+        "title": "Каша и полоски блина",
+        "summary": "Разварите гречку в мягкую кашу. Из гречневой муки можно приготовить мягкий блин и предложить полоску, которую удобно держать рукой.",
         "details": [
-          "Орехи для добавки используют только очень мелко перемолотыми и с учётом знакомства с аллергеном. Из гречневой муки подходят блины и хлеб. Лапшу соба можно укоротить и предложить в миске для самостоятельной еды."
+          "К каше подходят специи, размятые овощи или фрукты. Ореховую добавку измельчайте в мелкую муку, без кусочков, учитывая знакомство с аллергеном. Гречневую муку также используют для подходящего хлеба.",
+          "Ещё один вариант — сваренная лапша соба в миске для самостоятельной еды. На этом этапе её можно укоротить, чтобы облегчить захват; это не гарантия отсутствия поперхивания."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft buckwheat porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Блин должен оставаться мягким, без сухой жёсткой корочки. Орехи — только мелко перемолотые, без кусочков.",
+        "imageSpec": "A small shallow ivory bowl of thick cooked BUCKWHEAT porridge with recognizable soft brown triangular groat fragments, not rice or oats. Above it TWO long rectangular soft buckwheat pancake strips, warm taupe-brown tender crumb, no hard crust. Strips substantial for holding, approximately finger length, never tiny cubes. A small stainless-steel spoon with sage handle beside bowl. No whole raw groats.",
         "sourceParagraphs": [
           724,
           725
         ],
-        "panel": 0
+        "panel": 0,
+        "sourceAgeHeading": "6 months old +:",
+        "referenceServingForms": [
+          "мягкая гречневая каша",
+          "мягкие полоски гречневого блина",
+          "подходящий гречневый хлеб",
+          "укороченная приготовленная соба"
+        ],
+        "selectedImageForms": [
+          "мягкая гречневая каша",
+          "мягкие полоски гречневого блина"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Хлеб и короткая соба сохранены в тексте; отдельные форматы не помещаются в компактную панель вместе с кашей и блином."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры не заданы. Полоски для удерживания и небольшие кусочки по тексту и видео; масштаб руки приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/buckwheat/"
+        ]
       },
       {
         "id": "9-months",
         "minMonths": 9,
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Каша и мягкие кусочки",
-        "summary": "Продолжайте давать кашу, оладьи или мягкие котлетки с варёной гречкой; блюда для пальцев разделяйте на небольшие кусочки.",
+        "title": "Мягкие кусочки и размятая гречка",
+        "summary": "При появлении захвата большим и указательным пальцами предложите небольшие кусочки мягкого гречневого блина или котлетки. Варёные зёрна можно прижать вилкой.",
         "details": [
-          "Готовые гречневые хлопья могут улучшить захват скользких фруктов. Отдельные мягкие варёные зёрна или гречку в салате можно слегка размять вилкой, чтобы их было проще брать."
+          "Продолжайте давать кашу. Варёную гречку можно добавить во фрикадельки и котлетки, а готовое мягкое блюдо разделить на кусочки для захвата двумя пальцами.",
+          "Гречневые хлопья помогают брать скользкие подготовленные фрукты. Мягкую варёную гречку можно подать отдельно или в зерновом блюде. Если зёрна рассыпаются, прижмите их вилкой или соедините с бульоном, кокосовым молоком либо соусом."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft soft buckwheat mashed lightly with fork, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Небольшие кусочки предлагайте с учётом навыка захвата. Рассыпчатые зёрна при необходимости разомните и увлажните.",
+        "imageSpec": "Three SMALL bite-sized soft buckwheat pancake pieces with moist tender taupe crumb and NO hard crust, each roughly one adjacent adult fingertip wide, not palm-size. Below, a small loose moist mound of COOKED brown buckwheat groats visibly flattened and gently mashed with fork, not dry hard intact seeds. No bowl, no spoon, no uniform spheres.",
         "sourceParagraphs": [
           726,
           727
         ],
-        "panel": 1
+        "panel": 1,
+        "sourceAgeHeading": "9 months old +:",
+        "referenceServingForms": [
+          "мягкая гречневая каша",
+          "небольшие кусочки мягкого гречневого блина",
+          "небольшие кусочки мягких фрикаделек или котлеток с гречкой",
+          "подготовленные фрукты с гречневыми хлопьями",
+          "варёная гречка, прижатая вилкой"
+        ],
+        "selectedImageForms": [
+          "небольшие кусочки мягкого гречневого блина",
+          "варёная гречка, прижатая вилкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Каша показана на первом этапе; фрикадельки/котлетки и посыпка фруктов остаются самостоятельными текстовыми альтернативами."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры не заданы. Полоски для удерживания и небольшие кусочки по тексту и видео; масштаб руки приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/buckwheat/"
+        ]
       },
       {
         "id": "12-months",
         "minMonths": 12,
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Гречка в разных блюдах",
-        "summary": "Предлагайте кашу, хлеб и блины из гречневой муки, а также гречку в супах и рагу.",
+        "title": "Каша, соба и практика с приборами",
+        "summary": "Продолжайте мягкие блюда из гречки. Приготовленную лапшу соба можно предложить без укорачивания — руками или с подходящим прибором.",
         "details": [
-          "Собу можно есть руками или подходящими приборами. Предлагайте ложку без давления. Чередовать руки и приборы нормально; уверенное использование приборов часто приходит после двух лет."
+          "Гречку используют в кашах, супах и рагу; муку — в хлебе и блинах. Это сохраняет разнообразие текстур и блюд.",
+          "Предлагайте ложку или другой подходящий прибор без давления. Ребёнок может чередовать приборы и руки; уверенный навык нередко формируется после двух лет. «Без укорачивания» относится к длине лапши, а не к запрету соуса или других добавок."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft buckwheat in thick soft vegetable stew, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Лапшу полностью приготовьте до мягкости. Не требуйте постоянного использования прибора.",
+        "imageSpec": "Small shallow matte ivory bowl containing a modest portion of cooked soft BUCKWHEAT SOBA noodles: natural greyish taupe thin strands, long and gently coiled, moist, not yellow egg noodles, not hard raw pasta. Child-sized stainless steel fork with muted sage handle beside bowl, no knife. No garnish or unrelated ingredients.",
         "sourceParagraphs": [
           728,
           729
         ],
-        "panel": 2
+        "panel": 2,
+        "sourceAgeHeading": "12 months old +:",
+        "referenceServingForms": [
+          "гречневая каша",
+          "хлеб и блины из гречневой муки",
+          "гречка в супе или рагу",
+          "приготовленная соба без укорачивания с подходящим прибором"
+        ],
+        "selectedImageForms": [
+          "приготовленная соба без укорачивания с подходящим прибором"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Каша и блины представлены раньше; супы, рагу и хлеб сохранены в тексте как другие блюда."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры не заданы. Полоски для удерживания и небольшие кусочки по тексту и видео; масштаб руки приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/buckwheat/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p85-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
@@ -8043,10 +8106,75 @@ export const SERVING_GUIDES = {
     ],
     "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "sourceCorrections": [
+        "В DOCX «unmodified soba» ошибочно стало «лапша без добавок»: исправлено на отсутствие укорачивания.",
+        "В DOCX обещание «не подавится» заменено точным смыслом облегчения захвата без гарантии.",
+        "Finely ground nuts — мелко перемолотые орехи, не порубленные кусочки."
+      ],
+      "textHash": "b3a018651ce99c1ee31f70c487ece0b4bcc59da9a02ee83e965334e4b5a2b4b7",
+      "imageHash": "d53282e79a01c9710ec2759fbf8660404f040eb035f0b3921973527676776988",
+      "imageScope": "Approximate visual proportions only; physical texture and exact dimensions not measurable from generated image.",
+      "ui": {
+        "status": "mobile-stages-checked",
+        "date": "2026-12-09",
+        "width": 390,
+        "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
+        "slowNetwork": "not simulated",
+        "imageFailure": "not simulated"
+      },
+      "report": "content/serving/reviews/2026-12-09-grains-02.md"
+    },
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "rulesVersion": "1.0",
+    "releaseStatus": "ready-for-preview",
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/buckwheat/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Read all age text and DOCX paragraphs 724–729. Opened actual embedded videos in browser; inspected individual frames listed below, not continuous frame-by-frame review.",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/buckwheat/",
+          "caption": "Maya, 6 months, eats strips of buckwheat pancake.",
+          "observedFrames": [
+            "00:00",
+            "00:36"
+          ],
+          "observed": "Длинные прямоугольные полоски коричневого блина, ребёнок держит полоску рукой."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/buckwheat/",
+          "caption": "Callie, 11 months, eats buckwheat porridge.",
+          "observedFrames": [
+            "00:00",
+            "00:31"
+          ],
+          "observed": "Густая гречневая каша в миске и ложка."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/buckwheat/",
+          "caption": "Hannah, 15 months, eats buckwheat soba noodles.",
+          "observedFrames": [
+            "00:00",
+            "00:51",
+            "01:17"
+          ],
+          "observed": "Длинная приготовленная соба в миске, ребёнок берёт лапшу руками."
+        }
+      ],
+      "observed": "Отдельной статичной возрастной схемы на доступной странице нет. Разные варианты подтверждены текстом и тремя видеопримерами; маленькие кусочки 9+ подтверждены текстом, не выданы за отдельную увиденную схему."
+    },
+    "promptFiles": [
+      "content/serving/prompts/p85.txt"
+    ]
   },
   "p86": {
     "productId": "p86",
@@ -8700,8 +8828,8 @@ export const SERVING_GUIDES = {
   "p91": {
     "productId": "p91",
     "productName": "Сорго",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "image-reviewed",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "sorgo.png",
@@ -8720,7 +8848,7 @@ export const SERVING_GUIDES = {
         796
       ],
       "url": "https://solidstarts.com/foods/sorghum/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
     "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
     "stages": [
@@ -8729,60 +8857,124 @@ export const SERVING_GUIDES = {
         "minMonths": 6,
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Каша из сорго",
-        "summary": "Приготовьте мягкую кашу из сорго на подходящей жидкости, например пахте или овощном бульоне.",
+        "title": "Каша, шарик и мягкий оладушек",
+        "summary": "Разварите сорго до мягкости и разомните. Для еды руками соедините приготовленную крупу с овощным пюре или фаршем и полностью приготовьте мягкие шарики либо оладьи.",
         "details": [
-          "Можно добавить привычные специи. Варёное зерно также используют в мягких котлетках с фаршем или овощным пюре; из муки готовят блины, вафли, подходящую выпечку и пасту. Для еды руками выбирают удобные полоски."
+          "Другой вариант — каша на подходящей жидкости: пахте, кокосовом молоке или овощном бульоне. Можно добавить сливочное масло или гхи и привычные специи.",
+          "Из муки сорго готовят мягкие блины, вафли, подходящую выпечку и пасту. Блины или вафли предложите полосками. Молочные и другие добавки подбирайте с учётом переносимости.",
+          "Если в рецепте есть фарш, яйцо или другие сырые ингредиенты, полностью приготовьте всё блюдо и остудите перед подачей."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft sorghum porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Порции должны легко разминаться; не заменяйте их сухими твёрдыми зёрнами.",
+        "imageSpec": "A small ivory bowl of thick moist cream-beige sorghum porridge. Above it one large SOFT irregular ball and one SOFT flat patty of fully cooked mashed sorghum bound with pale vegetable puree. Tiny cooked sorghum fragments partly mashed, not smooth rice mochi, not raw hard spherical grains. Portions visibly substantial to hold, no crust. Sage-handled steel spoon. No popcorn.",
         "sourceParagraphs": [
           791,
           792
         ],
-        "panel": 0
+        "panel": 0,
+        "sourceAgeHeading": "6 months old +:",
+        "referenceServingForms": [
+          "каша из сорго",
+          "мягкие шарики из приготовленного сорго с овощным пюре или фаршем",
+          "мягкие оладьи с сорго",
+          "полоски блинов или вафель из муки сорго",
+          "подходящая выпечка и паста из муки сорго"
+        ],
+        "selectedImageForms": [
+          "каша из сорго",
+          "мягкие шарики из приготовленного сорго с овощным пюре или фаршем",
+          "мягкие оладьи с сорго"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Остальные подходящие блюда сохранены в тексте; отдельные целые и воздушные зёрна выделены в safetyOverrides."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точных сантиметров нет; формы для удерживания и кусочки для пинцетного захвата по тексту. Масштаб приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/sorghum/"
+        ]
       },
       {
         "id": "9-months",
         "minMonths": 9,
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие зёрна и кусочки",
-        "summary": "Предлагайте кашу, оладьи или мягкие фрикадельки с варёным сорго.",
+        "title": "Мягкие кусочки для захвата",
+        "summary": "Продолжайте кашу и мягкие блюда с сорго. Когда ребёнок берёт еду большим и указательным пальцами, можно предложить небольшие кусочки оладий или фрикаделек.",
         "details": [
-          "При захвате двумя пальцами можно попробовать мягкие зерновые блюда. Прижмите зёрна вилкой или свяжите их овощным пюре либо йогуртом. Блины и вафли режьте полосками для откусывания или маленькими кусочками для пальцев."
+          "Полоски блина или вафли помогают учиться откусывать; небольшие кусочки — брать двумя пальцами.",
+          "Для зернового блюда прижмите приготовленное сорго вилкой и соедините с овощным пюре либо йогуртом, чтобы оно легче удерживалось вместе."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft well cooked sorghum mashed into soft vegetable puree, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Не кладите в рот ребёнку рассыпчатые зёрна. В этой карточке показаны мягкие связные блюда.",
+        "imageSpec": "Three bite-sized torn soft sorghum patty pieces, irregular small crumb, approximately adjacent fingertip width, no crust; below them a small ivory bowl of moist cooked sorghum crushed and bound into pale vegetable puree. No isolated whole dry kernels, no balls this panel. Food pale beige, not purple. No popcorn.",
         "sourceParagraphs": [
           793,
           794
         ],
-        "panel": 1
+        "panel": 1,
+        "sourceAgeHeading": "9 months old +:",
+        "referenceServingForms": [
+          "каша из сорго",
+          "небольшие кусочки мягких оладий или фрикаделек с сорго",
+          "полоски блинов или вафель",
+          "маленькие кусочки блинов или вафель",
+          "приготовленное сорго, прижатое вилкой и соединённое с мягкой пищей"
+        ],
+        "selectedImageForms": [
+          "небольшие кусочки мягких оладий или фрикаделек с сорго",
+          "приготовленное сорго, прижатое вилкой и соединённое с мягкой пищей"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Остальные подходящие блюда сохранены в тексте; отдельные целые и воздушные зёрна выделены в safetyOverrides."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точных сантиметров нет; формы для удерживания и кусочки для пинцетного захвата по тексту. Масштаб приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/sorghum/"
+        ]
       },
       {
         "id": "12-months",
         "minMonths": 12,
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Влажные зерновые блюда",
-        "summary": "Подавайте мягкое варёное сорго в зерновом блюде или смешанным с едой для ложки.",
+        "title": "Размятое сорго в мягком блюде",
+        "summary": "Предлагайте приготовленное сорго, размятое вилкой и соединённое с мягкой едой, которую удобно зачерпывать руками или ложкой.",
         "details": [
-          "Если рассыпчатое зерно трудно брать, прижмите его вилкой. Продолжайте предлагать подходящие хлеб, блины и пасту из муки сорго."
+          "Хлеб, блины, паста и другие подходящие блюда из муки сорго остаются вариантами. Если крупу трудно захватить, разомните её сильнее и свяжите с пюре или соусом.",
+          "В исходной базе также упомянуты отдельные варёные зёрна и воздушное сорго с 12 месяцев. Эти варианты здесь не показаны и не предлагаются до отдельной проверки расхождений источников."
         ],
         "points": [],
-        "warning": "Сухие твёрдые зёрна и попкорн не используются для этой подачи.",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft soft sorghum in thick vegetable sauce, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Воздушное сорго и отдельные целые зёрна не относятся к показанной подаче.",
+        "imageSpec": "Small shallow ivory bowl of fully cooked sorghum visibly crushed and bound with soft pale vegetable puree into a moist scoopable mixture, with loaded stainless-steel spoon and muted sage handle. No loose intact kernels, no popcorn, no purple color, no garnish.",
         "sourceParagraphs": [
           795,
           796
         ],
-        "panel": 2
+        "panel": 2,
+        "sourceAgeHeading": "12 months old +:",
+        "referenceServingForms": [
+          "приготовленное сорго, прижатое вилкой и соединённое с мягкой пищей",
+          "подходящие хлеб, блины и паста из муки сорго"
+        ],
+        "selectedImageForms": [
+          "приготовленное сорго, прижатое вилкой и соединённое с мягкой пищей"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Остальные подходящие блюда сохранены в тексте; отдельные целые и воздушные зёрна выделены в safetyOverrides."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точных сантиметров нет; формы для удерживания и кусочки для пинцетного захвата по тексту. Масштаб приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/sorghum/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p91-serving-v5.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
@@ -8791,22 +8983,88 @@ export const SERVING_GUIDES = {
     ],
     "safetyOverrides": [
       {
-        "original": "Попкорн из сорго с 12 месяцев.",
-        "decision": "Не включён в подачу; выбран влажный полностью приготовленный продукт.",
-        "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        "scope": "loose-whole-and-popped-sorghum",
+        "status": "blocked-source-conflict",
+        "original": "Solid Starts предлагает отдельное варёное зерно с учётом навыков и воздушное сорго с 12 месяцев.",
+        "decision": "В этой версии оставлены мягкие связанные или размятые блюда. Отдельные целые и воздушные зёрна не включены до профильного уточнения.",
+        "reason": "CDC относит целые приготовленные зёрна и попкорн/похожие снеки к возможным опасным продуктам; различие попкорна и воздушного сорго требует предметного разбора.",
+        "sources": [
+          "https://solidstarts.com/foods/sorghum/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
       }
     ],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "sourceCorrections": [
+        "Восстановлены пропущенные кокосовое молоко, сливочное масло и гхи; balls/fritters не сведены к одной котлетке."
+      ],
+      "imageHash": "0333e56550e37bdcf6462cd95b843c14d3c2e900b77106281a132c39d3895edc",
+      "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
+      "textHash": "6a1c2e40c294b4908f2ab4c0650ca07cbfe727196191266279a436252b98e099",
+      "ui": {
+        "status": "mobile-stages-checked",
+        "date": "2026-12-09",
+        "width": 390,
+        "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
+        "slowNetwork": "not simulated",
+        "imageFailure": "not simulated"
+      },
+      "report": "content/serving/reviews/2026-12-09-grains-02.md"
+    },
+    "rulesVersion": "1.0",
+    "releaseStatus": "ready-for-preview",
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/sorghum/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/sorghum/",
+          "caption": "Maya, 7 months, eats a pancake made from sorghum flour.",
+          "observedFrames": [
+            "00:01"
+          ],
+          "observed": "Мягкий светлый блин/оладушек на столике, ребёнок берёт руками."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/sorghum/",
+          "caption": "Cooper, 10 months, eats sorghum curry.",
+          "observedFrames": [
+            "00:00"
+          ],
+          "observed": "Зерновое блюдо в миске, ребёнок берёт руками."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/sorghum/",
+          "caption": "Hawii, 15 months, tries sorghum porridge.",
+          "observedFrames": [
+            "00:00"
+          ],
+          "observed": "Густая каша с ложкой; пурпурный цвет блюда не переносится на нейтральное сорго без установленного состава."
+        }
+      ],
+      "method": "Age text and DOCX read; actual embedded videos played and listed frames viewed. Ball/fritter variants come from text; not falsely attributed to video."
+    },
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "promptFiles": [
+      "content/serving/prompts/p91.txt",
+      "content/serving/prompts/p91-v4-texture-correction.txt",
+      "content/serving/prompts/p91-v5-texture-correction.txt"
+    ]
   },
   "p92": {
     "productId": "p92",
     "productName": "Тефф",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "image-reviewed",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "teff.png",
@@ -8822,7 +9080,7 @@ export const SERVING_GUIDES = {
         807
       ],
       "url": "https://solidstarts.com/foods/teff/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
     "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
     "stages": [
@@ -8831,70 +9089,181 @@ export const SERVING_GUIDES = {
         "minMonths": 6,
         "maxMonths": 9,
         "label": "6–9 мес.",
-        "title": "Мягкая вязкая каша",
-        "summary": "Приготовьте кашу из тефа и остудите: густую кашу можно есть руками или с заранее наполненной ложки.",
+        "title": "Каша, мягкий шарик и инджера",
+        "summary": "Сварите кашу из тефа и остудите. Из густой части взрослый может сформовать мягкий шарик; другую часть предложите в миске для зачерпывания руками.",
         "details": [
-          "Приготовление на подходящем молоке, в том числе кокосовом, повышает вязкость. Муку тефа используют в котлетках, фрикадельках, блинах и хлебе инджера. Крупную мягкую полосу инджеры можно свернуть так, чтобы ребёнку было удобно держать."
+          "Можно заранее наполнить ложку и дать ребёнку самому её взять. Приготовление на подходящем молоке, включая кокосовое, помогает получить более связную кашу.",
+          "Мука тефа подходит как связующий компонент для овсяных шариков, оладий, фрикаделек и котлеток, а также для блинов и инджеры. Большой мягкий кусок инджеры сверните в удобную для удерживания полоску."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small shallow ivory bowl of moist fully cooked soft thick teff porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+        "warning": "Кашу остудите; сформованный шарик должен оставаться мягким. Ложку ребёнок берёт сам.",
+        "imageSpec": "At right: one soft roughly rounded large ball of thick cooked brown teff porridge at top, one loose rolled soft injera strip in middle, small ivory bowl of brown teff porridge at bottom with stainless steel spoon sage handle. Teff porridge is finely textured warm medium brown with minute grain speckles, NOT visible large oat flakes, rice, quinoa or seeds. Injera is a thin soft grey-brown porous spongy fermented flatbread with many tiny holes, loosely rolled, flexible tender edge, no hard crust, not a crisp wafer.",
         "sourceParagraphs": [
           802,
           803
         ],
-        "panel": 0
+        "panel": 0,
+        "sourceAgeHeading": "6 to 9 months old:",
+        "referenceServingForms": [
+          "каша из тефа в миске",
+          "мягкий шарик из остывшей вязкой каши",
+          "каша на наполненной ложке",
+          "мягкая инджера, свёрнутая в полоску",
+          "блюда с мукой тефа как связующим",
+          "блины из муки тефа"
+        ],
+        "selectedImageForms": [
+          "каша из тефа в миске",
+          "мягкий шарик из остывшей вязкой каши",
+          "мягкая инджера, свёрнутая в полоску"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Блюда с мукой тефа сохранены в тексте; на фото показаны основные разные формы: шарик, каша, инджера и её кусочки."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры не указаны. Большой кусок для удерживания и маленькие кусочки для пинцетного захвата; рука даёт только примерный масштаб.",
+        "evidence": [
+          "https://solidstarts.com/foods/teff/"
+        ]
       },
       {
         "id": "9-12-months",
         "minMonths": 9,
         "maxMonths": 12,
         "label": "9–12 мес.",
-        "title": "Небольшие мягкие кусочки",
-        "summary": "При появлении захвата двумя пальцами разделяйте оладьи, инджеру, блины или котлетки с тефом на маленькие части.",
+        "title": "Мягкие кусочки для двух пальцев",
+        "summary": "Когда ребёнок освоит захват большим и указательным пальцами, разделяйте мягкую инджеру, блины, оладьи или котлетки с тефом на небольшие кусочки.",
         "details": [
-          "Кашу можно продолжать подавать в прежнем виде."
+          "Каша из тефа остаётся вариантом; переходить только на кусочки не нужно."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Three small soft teff pancake pieces, fingertip size, no hard crust or dry whole grains.",
+        "warning": "Размер и форму выбирайте по навыкам ребёнка; корочка не должна быть жёсткой.",
+        "imageSpec": "Three small irregular torn pieces of soft grey-brown injera flatbread, each about one adjacent fingertip wide, visibly porous with small irregular fermentation holes, thin pliable spongy edges, no toasted hard crust, no thick toast cubes. No bowl or utensils in this panel.",
         "sourceParagraphs": [
           804,
           805
         ],
-        "panel": 1
+        "panel": 1,
+        "sourceAgeHeading": "9 to 12 months old:",
+        "referenceServingForms": [
+          "небольшие мягкие кусочки инджеры",
+          "небольшие кусочки блинов, оладий или котлеток с тефом",
+          "каша из тефа"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие кусочки инджеры"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Блюда с мукой тефа сохранены в тексте; на фото показаны основные разные формы: шарик, каша, инджера и её кусочки."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры не указаны. Большой кусок для удерживания и маленькие кусочки для пинцетного захвата; рука даёт только примерный масштаб.",
+        "evidence": [
+          "https://solidstarts.com/foods/teff/"
+        ]
       },
       {
         "id": "12-24-months",
         "minMonths": 12,
         "maxMonths": 24,
         "label": "12–24 мес.",
-        "title": "Макать и откусывать",
-        "summary": "Используйте приготовленный теф в блюдах с соусом, рагу или подходящем семейном блюде.",
+        "title": "Инджера с соусом",
+        "summary": "Предложите мягкую инджеру или блин из тефа с соусом либо рагу. Покажите, как макать и откусывать, поев вместе с ребёнком.",
         "details": [
-          "Мягкую инджеру или другую лепёшку из тефа предложите макать в соус и откусывать. Поешьте вместе, показывая движения своим примером."
+          "Приготовленный теф также можно использовать как основу соуса, рагу или подходящего блюда с обжаренными ингредиентами. Текст источника описывает этот этап до 24 месяцев; отдельный следующий возраст не добавлен."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "One soft teff injera strip beside small ivory bowl of smooth vegetable sauce, no hard crunchy bread.",
+        "warning": "Соус и лепёшка должны быть подходящей для ребёнка мягкой консистенции.",
+        "imageSpec": "One broad soft grey-brown injera strip folded loosely next to small shallow ivory bowl of smooth warm tan vegetable sauce for dipping. Thin porous spongy bread, soft flexible ragged edge, no crisp crust, no whole hard vegetables. No spoon, no garnish.",
         "sourceParagraphs": [
           806,
           807
         ],
-        "panel": 2
+        "panel": 2,
+        "sourceAgeHeading": "12 to 24 months old:",
+        "referenceServingForms": [
+          "мягкая инджера или блин из тефа для макания",
+          "теф как основа соуса, рагу или stir-fry"
+        ],
+        "selectedImageForms": [
+          "мягкая инджера или блин из тефа для макания"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Блюда с мукой тефа сохранены в тексте; на фото показаны основные разные формы: шарик, каша, инджера и её кусочки."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры не указаны. Большой кусок для удерживания и маленькие кусочки для пинцетного захвата; рука даёт только примерный масштаб.",
+        "evidence": [
+          "https://solidstarts.com/foods/teff/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p92-serving-v4.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
     "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "sourceCorrections": [
+        "Восстановлен шарик из вязкой каши; его формует взрослый, а не ребёнок. Сохранены два способа подачи, а не только каша.",
+        "Сохранён исходный последний диапазон 12–24 месяца."
+      ],
+      "imageHash": "8a9f68668aa7bcfab8f5b10e8b325c13e880a0e63472ba039d9c310b0f490c88",
+      "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
+      "textHash": "225af4b3b36482734f1defd65535a9d9c0cfaca9319795e2ba33cf0869284e9d",
+      "ui": {
+        "status": "mobile-stages-checked",
+        "date": "2026-12-09",
+        "width": 390,
+        "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
+        "slowNetwork": "not simulated",
+        "imageFailure": "not simulated"
+      },
+      "report": "content/serving/reviews/2026-12-09-grains-02.md"
+    },
+    "rulesVersion": "1.0",
+    "releaseStatus": "ready-for-preview",
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/teff/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/teff/",
+          "caption": "Maya, 6 months, eats teff in the form of injera",
+          "observedFrames": [
+            "00:00"
+          ],
+          "observed": "Ребёнок держит крупный свёрнутый мягкий пористый кусок инджеры."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/teff/",
+          "caption": "Hawii, 15 months, eats teff in the form of injera",
+          "observedFrames": [
+            "00:00"
+          ],
+          "observed": "Большой тонкий серо-коричневый пористый лист инджеры с мягкой пищей; отрывание и макание дополнительно описаны в тексте."
+        }
+      ],
+      "method": "Age sections and supplied DOCX compared. Embedded videos played and initial frames inspected; thumbnail of porridge with peaches also viewed, not treated as plain teff color reference. Ball and pincer pieces are text-supported forms."
+    },
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "promptFiles": [
+      "content/serving/prompts/p92.txt",
+      "content/serving/prompts/p92-v4-texture-correction.txt"
+    ]
   },
   "p94": {
     "productId": "p94",
@@ -9117,8 +9486,8 @@ export const SERVING_GUIDES = {
   "p96": {
     "productId": "p96",
     "productName": "Булгур",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "image-reviewed",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "bulgur.png",
@@ -9135,7 +9504,7 @@ export const SERVING_GUIDES = {
         841
       ],
       "url": "https://solidstarts.com/foods/bulgur/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
     "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
     "stages": [
@@ -9144,76 +9513,195 @@ export const SERVING_GUIDES = {
         "minMonths": 6,
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Мягкая каша",
-        "summary": "Приготовьте кашу из булгура, при желании добавьте специи, фруктовое или овощное пюре.",
+        "title": "Каша и крупные мягкие порции",
+        "summary": "Разварите булгур до мягкости. Предложите кашу либо приготовьте из крупы крупную мягкую фрикадельку, оладушек или блин, которые удобно удерживать рукой.",
         "details": [
-          "Орехи добавляйте только мелко перемолотыми с учётом переносимости. Крупный мягкий булгур можно связать в мягких мясных котлетках, оладьях или блинах, которые проще взять рукой."
+          "В кашу можно добавить привычные специи, размятые овощи или фрукты. Орехи для добавки перемалывают очень мелко, без кусочков, с учётом переносимости.",
+          "Для еды руками приготовленный крупный булгур смешивают с другими ингредиентами мягкого блюда; сухая рассыпчатая крупа не заменяет сформованную порцию.",
+          "Если в рецепте есть фарш, яйцо или другие сырые ингредиенты, полностью приготовьте всё блюдо и остудите перед подачей."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of moist fully cooked soft bulgur porridge, sage child spoon, no dry raw grains or hard chunks.",
+        "warning": "Ребёнок берёт еду сам: не вкладывайте булгур ему в рот. Булгур — пшеничный продукт, содержит глютен.",
+        "imageSpec": "Small shallow ivory bowl of soft moist pale golden bulgur porridge. Above it one large soft irregular meat-and-bulgur ball, pale tan with finely broken cooked cracked-wheat flecks; one soft flat bulgur fritter, no browned hard crust. Bulgur is small irregular ANGULAR broken wheat fragments, NOT elongated rice or round pearls. Child steel spoon sage handle beside bowl. No dry whole kernels.",
         "sourceParagraphs": [
           835,
           836
         ],
-        "panel": 0
+        "panel": 0,
+        "sourceAgeHeading": "6 months old +:",
+        "referenceServingForms": [
+          "мягкая каша из булгура",
+          "крупная мягкая фрикаделька с булгуром",
+          "крупный мягкий оладушек или блин с булгуром"
+        ],
+        "selectedImageForms": [
+          "мягкая каша из булгура",
+          "крупная мягкая фрикаделька с булгуром",
+          "крупный мягкий оладушек или блин с булгуром"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Для компактного кадра выбраны разные основные формы. Другие блюда сохранены в тексте; блюда с орехами или йогуртом не показаны из-за отдельного состава."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Крупные мягкие формы для удерживания и небольшие кусочки по тексту; точные сантиметры не установлены.",
+        "evidence": [
+          "https://solidstarts.com/foods/bulgur/"
+        ]
       },
       {
         "id": "9-months",
         "minMonths": 9,
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Каша и кусочки",
-        "summary": "Предлагайте кашу или маленькие кусочки мягких оладий, блинов и котлеток с булгуром.",
+        "title": "Небольшие кусочки и мягкий булгур",
+        "summary": "При появлении захвата двумя пальцами предложите небольшие кусочки мягких блинов, оладий или фрикаделек с булгуром. Кашу можно продолжать.",
         "details": [
-          "Мягкий булгур можно дать отдельно или в зерновом блюде. Если зёрна трудно брать, добавьте овощное пюре или йогурт либо прижмите вилкой. Не кладите булгур ребёнку в рот сами."
+          "Мягкую приготовленную крупу можно предложить отдельно или в зерновом блюде. Если её трудно брать, прижмите вилкой или соедините с овощным пюре либо йогуртом, чтобы она лучше удерживалась вместе."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of moist fully cooked soft bulgur bound with soft vegetable puree, sage child spoon, no dry raw grains or hard chunks.",
+        "warning": "Ребёнок берёт еду сам: не вкладывайте булгур ему в рот. Булгур — пшеничный продукт, содержит глютен.",
+        "imageSpec": "Three small irregular pieces of tender bulgur fritter, roughly adjacent fingertip width, no hard crust. Below, modest moist mound of cooked pale golden bulgur gently crushed with fork, tiny irregular angular cracked-wheat fragments bound with soft pale puree. No rice-shaped grains, raw kernels or spheres. No bowl or utensils.",
         "sourceParagraphs": [
           837,
           838
         ],
-        "panel": 1
+        "panel": 1,
+        "sourceAgeHeading": "9 months old +:",
+        "referenceServingForms": [
+          "каша из булгура",
+          "небольшие кусочки мягких блинов, оладий или фрикаделек с булгуром",
+          "мягкий булгур отдельно или в зерновом блюде",
+          "булгур, прижатый вилкой или соединённый с пюре"
+        ],
+        "selectedImageForms": [
+          "небольшие кусочки мягких блинов, оладий или фрикаделек с булгуром",
+          "булгур, прижатый вилкой или соединённый с пюре"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Для компактного кадра выбраны разные основные формы. Другие блюда сохранены в тексте; блюда с орехами или йогуртом не показаны из-за отдельного состава."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Крупные мягкие формы для удерживания и небольшие кусочки по тексту; точные сантиметры не установлены.",
+        "evidence": [
+          "https://solidstarts.com/foods/bulgur/"
+        ]
       },
       {
         "id": "12-months",
         "minMonths": 12,
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "В блюдах и с ложкой",
-        "summary": "Используйте булгур в каше, блинах, котлетках, зерновых блюдах, супах, карри и рагу.",
+        "title": "Блюда с булгуром и ложка",
+        "summary": "Предлагайте мягкие блины, котлетки, фрикадельки, кашу или зерновые блюда с булгуром. Крупой можно загустить суп, карри или рагу для практики с ложкой.",
         "details": [
-          "Он может загущать блюдо и облегчать зачерпывание. Чередовать руки и приборы нормально; не требуйте устойчивого навыка до того, как ребёнок будет готов, часто это происходит после двух лет."
+          "Ребёнок может чередовать приборы и руки. Не торопите: постоянное уверенное использование ложки часто приходит после двух лет. На фото показано одно из блюд с ложкой; остальные варианты остаются в тексте."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of moist fully cooked soft bulgur in thick vegetable stew, sage child spoon, no dry raw grains or hard chunks.",
+        "warning": "Ребёнок берёт еду сам: не вкладывайте булгур ему в рот. Булгур — пшеничный продукт, содержит глютен.",
+        "imageSpec": "Small ivory bowl of thick soft mild vegetable stew with cooked pale golden bulgur mixed through, no whole peas, no hard chunks, no garnishes. Loaded stainless steel child spoon with sage handle. Tiny angular cracked-wheat pieces, NOT rice or pearl barley. Warm natural tan color.",
         "sourceParagraphs": [
           839,
           840
         ],
-        "panel": 2
+        "panel": 2,
+        "sourceAgeHeading": "12 months old +:",
+        "referenceServingForms": [
+          "блины, котлетки и фрикадельки с булгуром",
+          "каша из булгура",
+          "мягкий булгур отдельно или в зерновом блюде",
+          "суп, карри или рагу, загущённые булгуром"
+        ],
+        "selectedImageForms": [
+          "суп, карри или рагу, загущённые булгуром"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Для компактного кадра выбраны разные основные формы. Другие блюда сохранены в тексте; блюда с орехами или йогуртом не показаны из-за отдельного состава."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Крупные мягкие формы для удерживания и небольшие кусочки по тексту; точные сантиметры не установлены.",
+        "evidence": [
+          "https://solidstarts.com/foods/bulgur/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p96-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
     "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "sourceCorrections": [
+        "Восстановлены крупные мягкие фрикадельки для первого этапа и фрикадельки в позднем этапе. Запрет вкладывать крупу в рот вынесен из раскрываемых деталей."
+      ],
+      "imageHash": "5dd637bb2397770f6dbe9c1ac3ae38eb300bd3d8ea168c43662e40ee7f8ce713",
+      "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
+      "textHash": "3bddccb00eae0ff7481650a29aeaa20b6225550579ea50b8812a91240406b6b1",
+      "ui": {
+        "status": "mobile-stages-checked",
+        "date": "2026-12-09",
+        "width": 390,
+        "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
+        "slowNetwork": "not simulated",
+        "imageFailure": "not simulated"
+      },
+      "report": "content/serving/reviews/2026-12-09-grains-02.md"
+    },
+    "rulesVersion": "1.0",
+    "releaseStatus": "ready-for-preview",
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/bulgur/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/bulgur/",
+          "caption": "Wei Wei, 7 months, eats bulgur porridge.",
+          "observedFrames": [
+            "00:00"
+          ],
+          "observed": "Светло-коричневый приготовленный булгур в миске, ребёнок ест руками."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/bulgur/",
+          "caption": "Malden, 9 months, eats bulgur",
+          "observedFrames": [
+            "00:00"
+          ],
+          "observed": "Светлое зерновое блюдо и ложка, ребёнок ест сам."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/bulgur/",
+          "caption": "Cooper, 12 months, eats bulgur with onions and peas",
+          "observedFrames": [
+            "00:00"
+          ],
+          "observed": "Смешанное зерновое блюдо; состав с горошком не перенесён в нашу иллюстрацию."
+        }
+      ],
+      "method": "Read all age text and DOCX. Played actual embedded videos and inspected listed initial frames. Ball/fritter variants supported by text, not claimed as visible in these videos."
+    },
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "promptFiles": [
+      "content/serving/prompts/p96.txt"
+    ]
   },
   "p97": {
     "productId": "p97",
     "productName": "Полба",
-    "version": 2,
-    "status": "text-reviewed-image-pending",
+    "version": 3,
+    "status": "image-reviewed",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "polba.png",
@@ -9231,100 +9719,256 @@ export const SERVING_GUIDES = {
         854
       ],
       "url": "https://solidstarts.com/foods/spelt/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Источник этой карточки описывает спельту (spelt), названную в исходном файле полбой. Возраст — ориентир; учитывайте готовность к прикорму и навыки. Кормите сидя под наблюдением взрослого. Фото даёт примерный масштаб, мягкость проверяют перед подачей.",
     "stages": [
       {
         "id": "6-months",
         "minMonths": 6,
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Каша из полбы",
-        "summary": "Приготовьте мягкую кашу на подходящей жидкости, например пахте или овощном бульоне.",
+        "title": "Каша и мягкие формы для руки",
+        "summary": "Разварите спельту и разомните. Предложите кашу либо соедините приготовленную крупу с фаршем или овощным пюре для мягких шариков или оладий.",
         "details": [
-          "Можно использовать привычные приправы и очень мелко перемолотые орехи с учётом переносимости. Мягкое варёное зерно подходит для котлеток с фаршем или овощным пюре. Из муки полбы готовят полоски блинов и вафель, подходящую выпечку и пасту."
+          "Кашу можно готовить на пахте, кокосовом молоке или овощном бульоне; добавлять сливочное масло или гхи, корицу либо мелко перемолотые орехи с учётом переносимости.",
+          "Из муки спельты подходят мягкие полоски блинов и вафель, подходящая выпечка и паста. На фото показаны каша, шарик и полоска блина; состав конкретного блюда выбирайте с учётом уже знакомых ингредиентов.",
+          "Если в рецепте есть фарш, яйцо или другие сырые ингредиенты, полностью приготовьте всё блюдо и остудите перед подачей."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of moist fully cooked soft spelt porridge, sage child spoon, no dry raw grains or hard chunks.",
+        "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+        "imageSpec": "Small ivory bowl of creamy soft mashed spelt porridge, warm pale tan with tiny broken wheat fragments, NO intact wheat berries or rice grains. Above: one large soft irregular spelt-and-vegetable ball and ONE long rectangular soft pancake strip made with spelt flour. Tender pancake crumb, no hard crust. Sage-handled steel spoon. No dry whole kernels.",
         "sourceParagraphs": [
           847,
           848
         ],
-        "panel": 0
+        "panel": 0,
+        "sourceAgeHeading": "6 months old+:",
+        "referenceServingForms": [
+          "мягкая каша из спельты",
+          "мягкие шарики или оладьи из приготовленной спельты с фаршем либо овощным пюре",
+          "полоски мягких блинов или вафель из муки спельты",
+          "подходящая выпечка и паста из муки спельты"
+        ],
+        "selectedImageForms": [
+          "мягкая каша из спельты",
+          "мягкие шарики или оладьи из приготовленной спельты с фаршем либо овощным пюре",
+          "полоски мягких блинов или вафель из муки спельты"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Остальные блюда сохранены в тексте. Отдельные целые зёрна выделены в safetyOverrides; новые возраста не придуманы."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры не установлены; длинные полоски для удерживания и небольшие кусочки по тексту. Масштаб приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/spelt/"
+        ]
       },
       {
         "id": "9-months",
         "minMonths": 9,
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие зёрна и блюда",
-        "summary": "Предлагайте кашу, мягкие оладьи и фрикадельки с варёной полбой.",
+        "title": "Кусочки и связная мягкая крупа",
+        "summary": "При появлении захвата двумя пальцами предложите небольшие кусочки мягкого блина, оладушка или фрикадельки со спельтой. Кашу можно продолжать.",
         "details": [
-          "При появлении захвата двумя пальцами можно попробовать мягкие зерновые блюда. Прижмите зёрна вилкой или соедините с овощным пюре либо йогуртом. Блины и вафли режьте полосками для откусывания или небольшими кусочками."
+          "Разомните приготовленную крупу вилкой и соедините с овощным пюре либо йогуртом: связное блюдо проще брать самому.",
+          "Блины и вафли можно предлагать как полосками для откусывания, так и маленькими кусочками для захвата двумя пальцами."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of moist fully cooked soft soft spelt mashed into vegetable puree, sage child spoon, no dry raw grains or hard chunks.",
+        "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+        "imageSpec": "Three small irregular pieces of tender spelt pancake, roughly one adjacent fingertip width, no crust. Below a small ivory bowl of soft cooked spelt crushed thoroughly and blended with pale vegetable puree, tiny broken wheat flecks, no whole intact grains or dry kernels. No spoon.",
         "sourceParagraphs": [
           849,
           850
         ],
-        "panel": 1
+        "panel": 1,
+        "sourceAgeHeading": "9 months old+:",
+        "referenceServingForms": [
+          "каша из спельты",
+          "маленькие кусочки мягких блинов, вафель, оладий или фрикаделек",
+          "полоски мягких блинов или вафель",
+          "спельта, размятая вилкой и соединённая с мягкой пищей"
+        ],
+        "selectedImageForms": [
+          "маленькие кусочки мягких блинов, вафель, оладий или фрикаделек",
+          "спельта, размятая вилкой и соединённая с мягкой пищей"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Остальные блюда сохранены в тексте. Отдельные целые зёрна выделены в safetyOverrides; новые возраста не придуманы."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры не установлены; длинные полоски для удерживания и небольшие кусочки по тексту. Масштаб приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/spelt/"
+        ]
       },
       {
         "id": "12-months",
         "minMonths": 12,
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Полба в привычной еде",
-        "summary": "Давайте мягкую варёную полбу отдельно, в зерновом блюде или смешанной с мягкой пищей.",
+        "title": "Размятая спельта и блюда из муки",
+        "summary": "Предлагайте приготовленную спельту, размятую и соединённую с мягкой едой для зачерпывания. Подходящие хлеб, блины и паста из муки спельты остаются вариантами.",
         "details": [
-          "Если зёрна трудно брать, слегка разомните их вилкой для связности. Хлеб, блины, паста и другие подходящие продукты из муки полбы остаются вариантами."
+          "Если крупу трудно захватить, прижмите её вилкой и увлажните. В исходнике также упомянуты отдельные варёные зёрна; этот вариант не включён в нашу подачу до отдельного разрешения расхождения источников."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of moist fully cooked soft soft cooked spelt with sauce, sage child spoon, no dry raw grains or hard chunks.",
+        "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+        "imageSpec": "Small shallow ivory bowl of fully cooked soft brownish whole-spelt pasta, short broad spirals, moist with a little pale smooth sauce. Pasta is tender cooked flour-based food, NOT raw wheat grains. Child steel fork with sage handle beside bowl. No crust, no garnishes.",
         "sourceParagraphs": [
           851,
           852
         ],
-        "panel": 2
+        "panel": 2,
+        "sourceAgeHeading": "12 months old+:",
+        "referenceServingForms": [
+          "спельта, размятая вилкой и соединённая с мягкой пищей",
+          "подходящие хлеб, блины и паста из муки спельты"
+        ],
+        "selectedImageForms": [
+          "подходящие хлеб, блины и паста из муки спельты"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Остальные блюда сохранены в тексте. Отдельные целые зёрна выделены в safetyOverrides; новые возраста не придуманы."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры не установлены; длинные полоски для удерживания и небольшие кусочки по тексту. Масштаб приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/spelt/"
+        ]
       },
       {
         "id": "18-months",
         "minMonths": 18,
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Практика с приборами",
-        "summary": "Предлагайте мягкую полбу с ложкой, а подходящие мягкие изделия из неё — с вилкой.",
+        "title": "Практика с ложкой и вилкой",
+        "summary": "Мягкую размятую спельту можно зачерпывать ложкой; подходящие мягкие изделия из неё — пробовать накалывать вилкой. Есть руками по-прежнему можно.",
         "details": [
-          "Можно продолжать есть руками, а также пробовать хлеб, блины и пасту из полбы."
+          "Продолжайте предлагать подходящие хлеб, блины и пасту из муки спельты. На фото — каша с ложкой и кусочки блина с вилкой, а не отдельные целые зёрна."
         ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of moist fully cooked soft soft spelt with spoon carrying a small portion, sage child spoon, no dry raw grains or hard chunks.",
+        "warning": "Спельта — пшеничный продукт с глютеном. Для этой подачи крупу разминают; отдельные целые зёрна на фото не показаны.",
+        "imageSpec": "Small ivory bowl of creamy mashed spelt porridge with tiny wheat flecks and loaded sage-handled stainless steel spoon. Above bowl two small tender spelt pancake pieces and a child steel fork sage handle holding one pancake piece. No whole intact wheat berries, no rice, no hard crust. Keep all food and utensils within right half of cell.",
         "sourceParagraphs": [
           853,
           854
         ],
-        "panel": 3
+        "panel": 3,
+        "sourceAgeHeading": "18 months old+:",
+        "referenceServingForms": [
+          "мягкая размятая спельта с ложкой",
+          "мягкие изделия из спельты с вилкой",
+          "подходящие хлеб, блины и паста из муки спельты"
+        ],
+        "selectedImageForms": [
+          "мягкая размятая спельта с ложкой",
+          "мягкие изделия из спельты с вилкой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "Остальные блюда сохранены в тексте. Отдельные целые зёрна выделены в safetyOverrides; новые возраста не придуманы."
+        ],
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "sizeBasis": "Точные сантиметры не установлены; длинные полоски для удерживания и небольшие кусочки по тексту. Масштаб приблизительный.",
+        "evidence": [
+          "https://solidstarts.com/foods/spelt/"
+        ]
       }
     ],
-    "image": null,
+    "image": "assets/serving/p97-serving-v3.png",
     "imagePanels": 4,
-    "imageColumns": 4,
-    "imageRows": 1,
+    "imageColumns": 2,
+    "imageRows": 2,
     "editorialIssues": [
       "В параграфе 848 утрачены названия нескольких жидкостей и приправ."
     ],
-    "safetyOverrides": [],
+    "safetyOverrides": [
+      {
+        "scope": "loose-whole-spelt-kernels",
+        "status": "blocked-source-conflict",
+        "original": "Solid Starts предлагает отдельную варёную спельту с учётом навыков.",
+        "decision": "В этой версии крупу разминают и соединяют с мягкой пищей; изделия из муки рассматриваются отдельно.",
+        "reason": "CDC относит целые приготовленные пшеничные зёрна к возможным опасным продуктам. Не приравнивать их к размятой каше или пасте из муки.",
+        "sources": [
+          "https://solidstarts.com/foods/spelt/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
     "review": {
-      "translation": "source facts checked",
-      "image": "pending",
-      "clinical": "not performed"
-    }
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "sourceCorrections": [
+        "Восстановлены пропущенные кокосовое молоко, масло/гхи и корица. Возвращены шарики; они не заменены одной котлеткой.",
+        "Уточнено, что источник описывает spelt, а не все виды, называемые полбой."
+      ],
+      "imageHash": "721948351251ee2a55b957b6191340488dc9616dea1cbd04a546913535e9b178",
+      "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
+      "textHash": "61d7a32ad0826459234ba9ed3481999229bdd43e5c895535c2d561f4663c0f43",
+      "ui": {
+        "status": "mobile-stages-checked",
+        "date": "2026-12-09",
+        "width": 390,
+        "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
+        "slowNetwork": "not simulated",
+        "imageFailure": "not simulated"
+      },
+      "report": "content/serving/reviews/2026-12-09-grains-02.md"
+    },
+    "rulesVersion": "1.0",
+    "releaseStatus": "ready-for-preview",
+    "identity": {
+      "sourceFood": "Spelt",
+      "russianScope": "Спельта; в пользовательском файле раздел назван «полба».",
+      "scopeNote": "Эта карточка описывает именно spelt. Другие виды, продаваемые под названием полба, не проверены по этой странице."
+    },
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/spelt/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "videos": [
+        {
+          "pageUrl": "https://solidstarts.com/foods/spelt/",
+          "caption": "Wei Wei, 9 months, eats spelt on yogurt.",
+          "observedFrames": [
+            "00:00"
+          ],
+          "observed": "Приготовленная крупа в мягкой белой основе."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/spelt/",
+          "caption": "Cooper, 14 months, eats spelt pancakes.",
+          "observedFrames": [
+            "00:00"
+          ],
+          "observed": "Небольшие кусочки блина на тарелке, ребёнок берёт их рукой."
+        },
+        {
+          "pageUrl": "https://solidstarts.com/foods/spelt/",
+          "caption": "Maya, 15 months, eats spelt in soup.",
+          "observedFrames": [
+            "00:00"
+          ],
+          "observed": "Смешанное блюдо в миске с ложкой."
+        }
+      ],
+      "method": "All age text and DOCX read. Embedded videos played and initial frames inspected. Ball, flour pasta and age-18 fork practice are text-supported; no static age cutting diagram was present."
+    },
+    "imageWidth": 1024,
+    "imageHeight": 1536,
+    "promptFiles": [
+      "content/serving/prompts/p97.txt"
+    ]
   },
   "p98": {
     "productId": "p98",
@@ -15646,6 +16290,7 @@ export const SERVING_GUIDES = {
 };
 
 export function selectServingStage(guide, months) {
- const eligible=guide.stages.filter(s=>s.recommendationStatus!=='withheld');
- return [...eligible].reverse().find(s=>months!==null&&s.minMonths<=months)||eligible[0]||guide.stages[0];
+ if (!guide?.stages?.length) return null;
+ if (months == null || !Number.isFinite(months)) return guide.stages[0];
+ return [...guide.stages].reverse().find(s => s.minMonths <= months && (s.maxMonths == null || months <= s.maxMonths)) || null;
 }

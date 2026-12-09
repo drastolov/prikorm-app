@@ -408,6 +408,7 @@ function servingHTML(id, selectedId) {
   const stage =
     guide.stages.find((s) => s.id === selectedId) ||
     selectServingStage(guide, ageMonths(state.child.birth));
+  if (!stage) return `<section class="serving-guide" aria-label="Как подать продукт"><h3>Как подать</h3><div class="notice">Для возраста из профиля в этой карточке нет отдельного подтверждённого этапа. Ниже можно просмотреть доступные возрастные рекомендации.</div><div class="serving-tabs" role="group" aria-label="Возраст подачи">${guide.stages.map((s) => `<button class="chip" aria-pressed="false" data-action="serving-stage" data-id="${id}:${s.id}">${e(s.label)}</button>`).join("")}</div><p class="small muted">${e(guide.note)}</p><a class="source" href="${e(guide.source.url)}" target="_blank" rel="noopener">Источник рекомендаций</a></section>`;
   const columns = guide.imageColumns || guide.imagePanels;
   const rows = guide.imageRows || 1;
   const photo = guide.image && stage.recommendationStatus !== 'withheld' ? `<figure class="serving-photo" style="aspect-ratio:${guide.imageWidth / columns}/${guide.imageHeight / rows}"><img src="${e(guide.image)}" alt="${e(guide.productName)}: ${e(stage.title)}. Рядом рука взрослого для примерного масштаба." width="${guide.imageWidth}" height="${guide.imageHeight}" style="width:${columns * 100}%;height:${rows * 100}%;left:-${(stage.panel % columns) * 100}%;top:-${Math.floor(stage.panel / columns) * 100}%" decoding="async"></figure>` : '';

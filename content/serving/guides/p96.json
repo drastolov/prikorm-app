@@ -1,8 +1,8 @@
 {
   "productId": "p96",
   "productName": "Булгур",
-  "version": 2,
-  "status": "text-reviewed-image-pending",
+  "version": 3,
+  "status": "image-reviewed",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "bulgur.png",
@@ -19,7 +19,7 @@
       841
     ],
     "url": "https://solidstarts.com/foods/bulgur/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
   "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
   "stages": [
@@ -28,68 +28,187 @@
       "minMonths": 6,
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Мягкая каша",
-      "summary": "Приготовьте кашу из булгура, при желании добавьте специи, фруктовое или овощное пюре.",
+      "title": "Каша и крупные мягкие порции",
+      "summary": "Разварите булгур до мягкости. Предложите кашу либо приготовьте из крупы крупную мягкую фрикадельку, оладушек или блин, которые удобно удерживать рукой.",
       "details": [
-        "Орехи добавляйте только мелко перемолотыми с учётом переносимости. Крупный мягкий булгур можно связать в мягких мясных котлетках, оладьях или блинах, которые проще взять рукой."
+        "В кашу можно добавить привычные специи, размятые овощи или фрукты. Орехи для добавки перемалывают очень мелко, без кусочков, с учётом переносимости.",
+        "Для еды руками приготовленный крупный булгур смешивают с другими ингредиентами мягкого блюда; сухая рассыпчатая крупа не заменяет сформованную порцию.",
+        "Если в рецепте есть фарш, яйцо или другие сырые ингредиенты, полностью приготовьте всё блюдо и остудите перед подачей."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of moist fully cooked soft bulgur porridge, sage child spoon, no dry raw grains or hard chunks.",
+      "warning": "Ребёнок берёт еду сам: не вкладывайте булгур ему в рот. Булгур — пшеничный продукт, содержит глютен.",
+      "imageSpec": "Small shallow ivory bowl of soft moist pale golden bulgur porridge. Above it one large soft irregular meat-and-bulgur ball, pale tan with finely broken cooked cracked-wheat flecks; one soft flat bulgur fritter, no browned hard crust. Bulgur is small irregular ANGULAR broken wheat fragments, NOT elongated rice or round pearls. Child steel spoon sage handle beside bowl. No dry whole kernels.",
       "sourceParagraphs": [
         835,
         836
       ],
-      "panel": 0
+      "panel": 0,
+      "sourceAgeHeading": "6 months old +:",
+      "referenceServingForms": [
+        "мягкая каша из булгура",
+        "крупная мягкая фрикаделька с булгуром",
+        "крупный мягкий оладушек или блин с булгуром"
+      ],
+      "selectedImageForms": [
+        "мягкая каша из булгура",
+        "крупная мягкая фрикаделька с булгуром",
+        "крупный мягкий оладушек или блин с булгуром"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Для компактного кадра выбраны разные основные формы. Другие блюда сохранены в тексте; блюда с орехами или йогуртом не показаны из-за отдельного состава."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Крупные мягкие формы для удерживания и небольшие кусочки по тексту; точные сантиметры не установлены.",
+      "evidence": [
+        "https://solidstarts.com/foods/bulgur/"
+      ]
     },
     {
       "id": "9-months",
       "minMonths": 9,
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Каша и кусочки",
-      "summary": "Предлагайте кашу или маленькие кусочки мягких оладий, блинов и котлеток с булгуром.",
+      "title": "Небольшие кусочки и мягкий булгур",
+      "summary": "При появлении захвата двумя пальцами предложите небольшие кусочки мягких блинов, оладий или фрикаделек с булгуром. Кашу можно продолжать.",
       "details": [
-        "Мягкий булгур можно дать отдельно или в зерновом блюде. Если зёрна трудно брать, добавьте овощное пюре или йогурт либо прижмите вилкой. Не кладите булгур ребёнку в рот сами."
+        "Мягкую приготовленную крупу можно предложить отдельно или в зерновом блюде. Если её трудно брать, прижмите вилкой или соедините с овощным пюре либо йогуртом, чтобы она лучше удерживалась вместе."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of moist fully cooked soft bulgur bound with soft vegetable puree, sage child spoon, no dry raw grains or hard chunks.",
+      "warning": "Ребёнок берёт еду сам: не вкладывайте булгур ему в рот. Булгур — пшеничный продукт, содержит глютен.",
+      "imageSpec": "Three small irregular pieces of tender bulgur fritter, roughly adjacent fingertip width, no hard crust. Below, modest moist mound of cooked pale golden bulgur gently crushed with fork, tiny irregular angular cracked-wheat fragments bound with soft pale puree. No rice-shaped grains, raw kernels or spheres. No bowl or utensils.",
       "sourceParagraphs": [
         837,
         838
       ],
-      "panel": 1
+      "panel": 1,
+      "sourceAgeHeading": "9 months old +:",
+      "referenceServingForms": [
+        "каша из булгура",
+        "небольшие кусочки мягких блинов, оладий или фрикаделек с булгуром",
+        "мягкий булгур отдельно или в зерновом блюде",
+        "булгур, прижатый вилкой или соединённый с пюре"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки мягких блинов, оладий или фрикаделек с булгуром",
+        "булгур, прижатый вилкой или соединённый с пюре"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Для компактного кадра выбраны разные основные формы. Другие блюда сохранены в тексте; блюда с орехами или йогуртом не показаны из-за отдельного состава."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Крупные мягкие формы для удерживания и небольшие кусочки по тексту; точные сантиметры не установлены.",
+      "evidence": [
+        "https://solidstarts.com/foods/bulgur/"
+      ]
     },
     {
       "id": "12-months",
       "minMonths": 12,
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "В блюдах и с ложкой",
-      "summary": "Используйте булгур в каше, блинах, котлетках, зерновых блюдах, супах, карри и рагу.",
+      "title": "Блюда с булгуром и ложка",
+      "summary": "Предлагайте мягкие блины, котлетки, фрикадельки, кашу или зерновые блюда с булгуром. Крупой можно загустить суп, карри или рагу для практики с ложкой.",
       "details": [
-        "Он может загущать блюдо и облегчать зачерпывание. Чередовать руки и приборы нормально; не требуйте устойчивого навыка до того, как ребёнок будет готов, часто это происходит после двух лет."
+        "Ребёнок может чередовать приборы и руки. Не торопите: постоянное уверенное использование ложки часто приходит после двух лет. На фото показано одно из блюд с ложкой; остальные варианты остаются в тексте."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small ivory bowl of moist fully cooked soft bulgur in thick vegetable stew, sage child spoon, no dry raw grains or hard chunks.",
+      "warning": "Ребёнок берёт еду сам: не вкладывайте булгур ему в рот. Булгур — пшеничный продукт, содержит глютен.",
+      "imageSpec": "Small ivory bowl of thick soft mild vegetable stew with cooked pale golden bulgur mixed through, no whole peas, no hard chunks, no garnishes. Loaded stainless steel child spoon with sage handle. Tiny angular cracked-wheat pieces, NOT rice or pearl barley. Warm natural tan color.",
       "sourceParagraphs": [
         839,
         840
       ],
-      "panel": 2
+      "panel": 2,
+      "sourceAgeHeading": "12 months old +:",
+      "referenceServingForms": [
+        "блины, котлетки и фрикадельки с булгуром",
+        "каша из булгура",
+        "мягкий булгур отдельно или в зерновом блюде",
+        "суп, карри или рагу, загущённые булгуром"
+      ],
+      "selectedImageForms": [
+        "суп, карри или рагу, загущённые булгуром"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Для компактного кадра выбраны разные основные формы. Другие блюда сохранены в тексте; блюда с орехами или йогуртом не показаны из-за отдельного состава."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Крупные мягкие формы для удерживания и небольшие кусочки по тексту; точные сантиметры не установлены.",
+      "evidence": [
+        "https://solidstarts.com/foods/bulgur/"
+      ]
     }
   ],
-  "image": null,
+  "image": "assets/serving/p96-serving-v3.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
   "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "pending",
-    "clinical": "not performed"
-  }
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "sourceCorrections": [
+      "Восстановлены крупные мягкие фрикадельки для первого этапа и фрикадельки в позднем этапе. Запрет вкладывать крупу в рот вынесен из раскрываемых деталей."
+    ],
+    "imageHash": "5dd637bb2397770f6dbe9c1ac3ae38eb300bd3d8ea168c43662e40ee7f8ce713",
+    "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
+    "textHash": "3bddccb00eae0ff7481650a29aeaa20b6225550579ea50b8812a91240406b6b1",
+    "ui": {
+      "status": "mobile-stages-checked",
+      "date": "2026-12-09",
+      "width": 390,
+      "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
+      "slowNetwork": "not simulated",
+      "imageFailure": "not simulated"
+    },
+    "report": "content/serving/reviews/2026-12-09-grains-02.md"
+  },
+  "rulesVersion": "1.0",
+  "releaseStatus": "ready-for-preview",
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/bulgur/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/bulgur/",
+        "caption": "Wei Wei, 7 months, eats bulgur porridge.",
+        "observedFrames": [
+          "00:00"
+        ],
+        "observed": "Светло-коричневый приготовленный булгур в миске, ребёнок ест руками."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/bulgur/",
+        "caption": "Malden, 9 months, eats bulgur",
+        "observedFrames": [
+          "00:00"
+        ],
+        "observed": "Светлое зерновое блюдо и ложка, ребёнок ест сам."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/bulgur/",
+        "caption": "Cooper, 12 months, eats bulgur with onions and peas",
+        "observedFrames": [
+          "00:00"
+        ],
+        "observed": "Смешанное зерновое блюдо; состав с горошком не перенесён в нашу иллюстрацию."
+      }
+    ],
+    "method": "Read all age text and DOCX. Played actual embedded videos and inspected listed initial frames. Ball/fritter variants supported by text, not claimed as visible in these videos."
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887,
+  "promptFiles": [
+    "content/serving/prompts/p96.txt"
+  ]
 }

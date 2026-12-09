@@ -8,7 +8,8 @@ guides={pid:json.loads((R/'content/serving/guides'/f'{pid}.json').read_text()) f
 errors=[]
 for pid,g in guides.items():
  review=g.get('visualReferenceReview',{})
- if review.get('status')!='approved-for-generation' or not review.get('pageUrl') or not review.get('imageUrls') or not review.get('viewedAt'):
+ has_visual=review.get('imageUrls') or any(v.get('pageUrl') and v.get('caption') and v.get('observedFrames') for v in review.get('videos',[]))
+ if review.get('status')!='approved-for-generation' or not review.get('pageUrl') or not has_visual or not review.get('viewedAt'):
   errors.append(f'{pid}: first inspect the actual serving reference image and its age-specific text; visualReferenceReview is incomplete')
  for s in g['stages']:
   if not s.get('referenceServingForms') or not s.get('selectedImageForms') or not set(s['selectedImageForms']).issubset(s['referenceServingForms']):

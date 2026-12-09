@@ -1,8 +1,8 @@
 {
   "productId": "p91",
   "productName": "Сорго",
-  "version": 2,
-  "status": "text-reviewed-image-pending",
+  "version": 3,
+  "status": "image-reviewed",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "sorgo.png",
@@ -21,7 +21,7 @@
       796
     ],
     "url": "https://solidstarts.com/foods/sorghum/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
   "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
   "stages": [
@@ -30,60 +30,124 @@
       "minMonths": 6,
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Каша из сорго",
-      "summary": "Приготовьте мягкую кашу из сорго на подходящей жидкости, например пахте или овощном бульоне.",
+      "title": "Каша, шарик и мягкий оладушек",
+      "summary": "Разварите сорго до мягкости и разомните. Для еды руками соедините приготовленную крупу с овощным пюре или фаршем и полностью приготовьте мягкие шарики либо оладьи.",
       "details": [
-        "Можно добавить привычные специи. Варёное зерно также используют в мягких котлетках с фаршем или овощным пюре; из муки готовят блины, вафли, подходящую выпечку и пасту. Для еды руками выбирают удобные полоски."
+        "Другой вариант — каша на подходящей жидкости: пахте, кокосовом молоке или овощном бульоне. Можно добавить сливочное масло или гхи и привычные специи.",
+        "Из муки сорго готовят мягкие блины, вафли, подходящую выпечку и пасту. Блины или вафли предложите полосками. Молочные и другие добавки подбирайте с учётом переносимости.",
+        "Если в рецепте есть фарш, яйцо или другие сырые ингредиенты, полностью приготовьте всё блюдо и остудите перед подачей."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft sorghum porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "warning": "Порции должны легко разминаться; не заменяйте их сухими твёрдыми зёрнами.",
+      "imageSpec": "A small ivory bowl of thick moist cream-beige sorghum porridge. Above it one large SOFT irregular ball and one SOFT flat patty of fully cooked mashed sorghum bound with pale vegetable puree. Tiny cooked sorghum fragments partly mashed, not smooth rice mochi, not raw hard spherical grains. Portions visibly substantial to hold, no crust. Sage-handled steel spoon. No popcorn.",
       "sourceParagraphs": [
         791,
         792
       ],
-      "panel": 0
+      "panel": 0,
+      "sourceAgeHeading": "6 months old +:",
+      "referenceServingForms": [
+        "каша из сорго",
+        "мягкие шарики из приготовленного сорго с овощным пюре или фаршем",
+        "мягкие оладьи с сорго",
+        "полоски блинов или вафель из муки сорго",
+        "подходящая выпечка и паста из муки сорго"
+      ],
+      "selectedImageForms": [
+        "каша из сорго",
+        "мягкие шарики из приготовленного сорго с овощным пюре или фаршем",
+        "мягкие оладьи с сорго"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Остальные подходящие блюда сохранены в тексте; отдельные целые и воздушные зёрна выделены в safetyOverrides."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точных сантиметров нет; формы для удерживания и кусочки для пинцетного захвата по тексту. Масштаб приблизительный.",
+      "evidence": [
+        "https://solidstarts.com/foods/sorghum/"
+      ]
     },
     {
       "id": "9-months",
       "minMonths": 9,
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие зёрна и кусочки",
-      "summary": "Предлагайте кашу, оладьи или мягкие фрикадельки с варёным сорго.",
+      "title": "Мягкие кусочки для захвата",
+      "summary": "Продолжайте кашу и мягкие блюда с сорго. Когда ребёнок берёт еду большим и указательным пальцами, можно предложить небольшие кусочки оладий или фрикаделек.",
       "details": [
-        "При захвате двумя пальцами можно попробовать мягкие зерновые блюда. Прижмите зёрна вилкой или свяжите их овощным пюре либо йогуртом. Блины и вафли режьте полосками для откусывания или маленькими кусочками для пальцев."
+        "Полоски блина или вафли помогают учиться откусывать; небольшие кусочки — брать двумя пальцами.",
+        "Для зернового блюда прижмите приготовленное сорго вилкой и соедините с овощным пюре либо йогуртом, чтобы оно легче удерживалось вместе."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft well cooked sorghum mashed into soft vegetable puree, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "warning": "Не кладите в рот ребёнку рассыпчатые зёрна. В этой карточке показаны мягкие связные блюда.",
+      "imageSpec": "Three bite-sized torn soft sorghum patty pieces, irregular small crumb, approximately adjacent fingertip width, no crust; below them a small ivory bowl of moist cooked sorghum crushed and bound into pale vegetable puree. No isolated whole dry kernels, no balls this panel. Food pale beige, not purple. No popcorn.",
       "sourceParagraphs": [
         793,
         794
       ],
-      "panel": 1
+      "panel": 1,
+      "sourceAgeHeading": "9 months old +:",
+      "referenceServingForms": [
+        "каша из сорго",
+        "небольшие кусочки мягких оладий или фрикаделек с сорго",
+        "полоски блинов или вафель",
+        "маленькие кусочки блинов или вафель",
+        "приготовленное сорго, прижатое вилкой и соединённое с мягкой пищей"
+      ],
+      "selectedImageForms": [
+        "небольшие кусочки мягких оладий или фрикаделек с сорго",
+        "приготовленное сорго, прижатое вилкой и соединённое с мягкой пищей"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Остальные подходящие блюда сохранены в тексте; отдельные целые и воздушные зёрна выделены в safetyOverrides."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точных сантиметров нет; формы для удерживания и кусочки для пинцетного захвата по тексту. Масштаб приблизительный.",
+      "evidence": [
+        "https://solidstarts.com/foods/sorghum/"
+      ]
     },
     {
       "id": "12-months",
       "minMonths": 12,
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Влажные зерновые блюда",
-      "summary": "Подавайте мягкое варёное сорго в зерновом блюде или смешанным с едой для ложки.",
+      "title": "Размятое сорго в мягком блюде",
+      "summary": "Предлагайте приготовленное сорго, размятое вилкой и соединённое с мягкой едой, которую удобно зачерпывать руками или ложкой.",
       "details": [
-        "Если рассыпчатое зерно трудно брать, прижмите его вилкой. Продолжайте предлагать подходящие хлеб, блины и пасту из муки сорго."
+        "Хлеб, блины, паста и другие подходящие блюда из муки сорго остаются вариантами. Если крупу трудно захватить, разомните её сильнее и свяжите с пюре или соусом.",
+        "В исходной базе также упомянуты отдельные варёные зёрна и воздушное сорго с 12 месяцев. Эти варианты здесь не показаны и не предлагаются до отдельной проверки расхождений источников."
       ],
       "points": [],
-      "warning": "Сухие твёрдые зёрна и попкорн не используются для этой подачи.",
-      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft soft sorghum in thick vegetable sauce, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "warning": "Воздушное сорго и отдельные целые зёрна не относятся к показанной подаче.",
+      "imageSpec": "Small shallow ivory bowl of fully cooked sorghum visibly crushed and bound with soft pale vegetable puree into a moist scoopable mixture, with loaded stainless-steel spoon and muted sage handle. No loose intact kernels, no popcorn, no purple color, no garnish.",
       "sourceParagraphs": [
         795,
         796
       ],
-      "panel": 2
+      "panel": 2,
+      "sourceAgeHeading": "12 months old +:",
+      "referenceServingForms": [
+        "приготовленное сорго, прижатое вилкой и соединённое с мягкой пищей",
+        "подходящие хлеб, блины и паста из муки сорго"
+      ],
+      "selectedImageForms": [
+        "приготовленное сорго, прижатое вилкой и соединённое с мягкой пищей"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Остальные подходящие блюда сохранены в тексте; отдельные целые и воздушные зёрна выделены в safetyOverrides."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точных сантиметров нет; формы для удерживания и кусочки для пинцетного захвата по тексту. Масштаб приблизительный.",
+      "evidence": [
+        "https://solidstarts.com/foods/sorghum/"
+      ]
     }
   ],
-  "image": null,
+  "image": "assets/serving/p91-serving-v5.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
@@ -92,14 +156,80 @@
   ],
   "safetyOverrides": [
     {
-      "original": "Попкорн из сорго с 12 месяцев.",
-      "decision": "Не включён в подачу; выбран влажный полностью приготовленный продукт.",
-      "source": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      "scope": "loose-whole-and-popped-sorghum",
+      "status": "blocked-source-conflict",
+      "original": "Solid Starts предлагает отдельное варёное зерно с учётом навыков и воздушное сорго с 12 месяцев.",
+      "decision": "В этой версии оставлены мягкие связанные или размятые блюда. Отдельные целые и воздушные зёрна не включены до профильного уточнения.",
+      "reason": "CDC относит целые приготовленные зёрна и попкорн/похожие снеки к возможным опасным продуктам; различие попкорна и воздушного сорго требует предметного разбора.",
+      "sources": [
+        "https://solidstarts.com/foods/sorghum/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
     }
   ],
   "review": {
-    "translation": "source facts checked",
-    "image": "pending",
-    "clinical": "not performed"
-  }
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "sourceCorrections": [
+      "Восстановлены пропущенные кокосовое молоко, сливочное масло и гхи; balls/fritters не сведены к одной котлетке."
+    ],
+    "imageHash": "0333e56550e37bdcf6462cd95b843c14d3c2e900b77106281a132c39d3895edc",
+    "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
+    "textHash": "6a1c2e40c294b4908f2ab4c0650ca07cbfe727196191266279a436252b98e099",
+    "ui": {
+      "status": "mobile-stages-checked",
+      "date": "2026-12-09",
+      "width": 390,
+      "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
+      "slowNetwork": "not simulated",
+      "imageFailure": "not simulated"
+    },
+    "report": "content/serving/reviews/2026-12-09-grains-02.md"
+  },
+  "rulesVersion": "1.0",
+  "releaseStatus": "ready-for-preview",
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/sorghum/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/sorghum/",
+        "caption": "Maya, 7 months, eats a pancake made from sorghum flour.",
+        "observedFrames": [
+          "00:01"
+        ],
+        "observed": "Мягкий светлый блин/оладушек на столике, ребёнок берёт руками."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/sorghum/",
+        "caption": "Cooper, 10 months, eats sorghum curry.",
+        "observedFrames": [
+          "00:00"
+        ],
+        "observed": "Зерновое блюдо в миске, ребёнок берёт руками."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/sorghum/",
+        "caption": "Hawii, 15 months, tries sorghum porridge.",
+        "observedFrames": [
+          "00:00"
+        ],
+        "observed": "Густая каша с ложкой; пурпурный цвет блюда не переносится на нейтральное сорго без установленного состава."
+      }
+    ],
+    "method": "Age text and DOCX read; actual embedded videos played and listed frames viewed. Ball/fritter variants come from text; not falsely attributed to video."
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887,
+  "promptFiles": [
+    "content/serving/prompts/p91.txt",
+    "content/serving/prompts/p91-v4-texture-correction.txt",
+    "content/serving/prompts/p91-v5-texture-correction.txt"
+  ]
 }

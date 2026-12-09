@@ -1,8 +1,8 @@
 {
   "productId": "p92",
   "productName": "Тефф",
-  "version": 2,
-  "status": "text-reviewed-image-pending",
+  "version": 3,
+  "status": "image-reviewed",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "teff.png",
@@ -18,7 +18,7 @@
       807
     ],
     "url": "https://solidstarts.com/foods/teff/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
   "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
   "stages": [
@@ -27,68 +27,179 @@
       "minMonths": 6,
       "maxMonths": 9,
       "label": "6–9 мес.",
-      "title": "Мягкая вязкая каша",
-      "summary": "Приготовьте кашу из тефа и остудите: густую кашу можно есть руками или с заранее наполненной ложки.",
+      "title": "Каша, мягкий шарик и инджера",
+      "summary": "Сварите кашу из тефа и остудите. Из густой части взрослый может сформовать мягкий шарик; другую часть предложите в миске для зачерпывания руками.",
       "details": [
-        "Приготовление на подходящем молоке, в том числе кокосовом, повышает вязкость. Муку тефа используют в котлетках, фрикадельках, блинах и хлебе инджера. Крупную мягкую полосу инджеры можно свернуть так, чтобы ребёнку было удобно держать."
+        "Можно заранее наполнить ложку и дать ребёнку самому её взять. Приготовление на подходящем молоке, включая кокосовое, помогает получить более связную кашу.",
+        "Мука тефа подходит как связующий компонент для овсяных шариков, оладий, фрикаделек и котлеток, а также для блинов и инджеры. Большой мягкий кусок инджеры сверните в удобную для удерживания полоску."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Small shallow ivory bowl of moist fully cooked soft thick teff porridge, sage child spoon, no dry uncooked grains or hard crunchy pieces.",
+      "warning": "Кашу остудите; сформованный шарик должен оставаться мягким. Ложку ребёнок берёт сам.",
+      "imageSpec": "At right: one soft roughly rounded large ball of thick cooked brown teff porridge at top, one loose rolled soft injera strip in middle, small ivory bowl of brown teff porridge at bottom with stainless steel spoon sage handle. Teff porridge is finely textured warm medium brown with minute grain speckles, NOT visible large oat flakes, rice, quinoa or seeds. Injera is a thin soft grey-brown porous spongy fermented flatbread with many tiny holes, loosely rolled, flexible tender edge, no hard crust, not a crisp wafer.",
       "sourceParagraphs": [
         802,
         803
       ],
-      "panel": 0
+      "panel": 0,
+      "sourceAgeHeading": "6 to 9 months old:",
+      "referenceServingForms": [
+        "каша из тефа в миске",
+        "мягкий шарик из остывшей вязкой каши",
+        "каша на наполненной ложке",
+        "мягкая инджера, свёрнутая в полоску",
+        "блюда с мукой тефа как связующим",
+        "блины из муки тефа"
+      ],
+      "selectedImageForms": [
+        "каша из тефа в миске",
+        "мягкий шарик из остывшей вязкой каши",
+        "мягкая инджера, свёрнутая в полоску"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Блюда с мукой тефа сохранены в тексте; на фото показаны основные разные формы: шарик, каша, инджера и её кусочки."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точные сантиметры не указаны. Большой кусок для удерживания и маленькие кусочки для пинцетного захвата; рука даёт только примерный масштаб.",
+      "evidence": [
+        "https://solidstarts.com/foods/teff/"
+      ]
     },
     {
       "id": "9-12-months",
       "minMonths": 9,
       "maxMonths": 12,
       "label": "9–12 мес.",
-      "title": "Небольшие мягкие кусочки",
-      "summary": "При появлении захвата двумя пальцами разделяйте оладьи, инджеру, блины или котлетки с тефом на маленькие части.",
+      "title": "Мягкие кусочки для двух пальцев",
+      "summary": "Когда ребёнок освоит захват большим и указательным пальцами, разделяйте мягкую инджеру, блины, оладьи или котлетки с тефом на небольшие кусочки.",
       "details": [
-        "Кашу можно продолжать подавать в прежнем виде."
+        "Каша из тефа остаётся вариантом; переходить только на кусочки не нужно."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Three small soft teff pancake pieces, fingertip size, no hard crust or dry whole grains.",
+      "warning": "Размер и форму выбирайте по навыкам ребёнка; корочка не должна быть жёсткой.",
+      "imageSpec": "Three small irregular torn pieces of soft grey-brown injera flatbread, each about one adjacent fingertip wide, visibly porous with small irregular fermentation holes, thin pliable spongy edges, no toasted hard crust, no thick toast cubes. No bowl or utensils in this panel.",
       "sourceParagraphs": [
         804,
         805
       ],
-      "panel": 1
+      "panel": 1,
+      "sourceAgeHeading": "9 to 12 months old:",
+      "referenceServingForms": [
+        "небольшие мягкие кусочки инджеры",
+        "небольшие кусочки блинов, оладий или котлеток с тефом",
+        "каша из тефа"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие кусочки инджеры"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Блюда с мукой тефа сохранены в тексте; на фото показаны основные разные формы: шарик, каша, инджера и её кусочки."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точные сантиметры не указаны. Большой кусок для удерживания и маленькие кусочки для пинцетного захвата; рука даёт только примерный масштаб.",
+      "evidence": [
+        "https://solidstarts.com/foods/teff/"
+      ]
     },
     {
       "id": "12-24-months",
       "minMonths": 12,
       "maxMonths": 24,
       "label": "12–24 мес.",
-      "title": "Макать и откусывать",
-      "summary": "Используйте приготовленный теф в блюдах с соусом, рагу или подходящем семейном блюде.",
+      "title": "Инджера с соусом",
+      "summary": "Предложите мягкую инджеру или блин из тефа с соусом либо рагу. Покажите, как макать и откусывать, поев вместе с ребёнком.",
       "details": [
-        "Мягкую инджеру или другую лепёшку из тефа предложите макать в соус и откусывать. Поешьте вместе, показывая движения своим примером."
+        "Приготовленный теф также можно использовать как основу соуса, рагу или подходящего блюда с обжаренными ингредиентами. Текст источника описывает этот этап до 24 месяцев; отдельный следующий возраст не добавлен."
       ],
       "points": [],
-      "warning": "",
-      "imageSpec": "One soft teff injera strip beside small ivory bowl of smooth vegetable sauce, no hard crunchy bread.",
+      "warning": "Соус и лепёшка должны быть подходящей для ребёнка мягкой консистенции.",
+      "imageSpec": "One broad soft grey-brown injera strip folded loosely next to small shallow ivory bowl of smooth warm tan vegetable sauce for dipping. Thin porous spongy bread, soft flexible ragged edge, no crisp crust, no whole hard vegetables. No spoon, no garnish.",
       "sourceParagraphs": [
         806,
         807
       ],
-      "panel": 2
+      "panel": 2,
+      "sourceAgeHeading": "12 to 24 months old:",
+      "referenceServingForms": [
+        "мягкая инджера или блин из тефа для макания",
+        "теф как основа соуса, рагу или stir-fry"
+      ],
+      "selectedImageForms": [
+        "мягкая инджера или блин из тефа для макания"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Блюда с мукой тефа сохранены в тексте; на фото показаны основные разные формы: шарик, каша, инджера и её кусочки."
+      ],
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "sizeBasis": "Точные сантиметры не указаны. Большой кусок для удерживания и маленькие кусочки для пинцетного захвата; рука даёт только примерный масштаб.",
+      "evidence": [
+        "https://solidstarts.com/foods/teff/"
+      ]
     }
   ],
-  "image": null,
+  "image": "assets/serving/p92-serving-v4.png",
   "imagePanels": 3,
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
   "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "pending",
-    "clinical": "not performed"
-  }
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "sourceCorrections": [
+      "Восстановлен шарик из вязкой каши; его формует взрослый, а не ребёнок. Сохранены два способа подачи, а не только каша.",
+      "Сохранён исходный последний диапазон 12–24 месяца."
+    ],
+    "imageHash": "8a9f68668aa7bcfab8f5b10e8b325c13e880a0e63472ba039d9c310b0f490c88",
+    "imageScope": "Approximate visual proportions only; physical texture and exact dimensions are not established by a generated image.",
+    "textHash": "225af4b3b36482734f1defd65535a9d9c0cfaca9319795e2ba33cf0869284e9d",
+    "ui": {
+      "status": "mobile-stages-checked",
+      "date": "2026-12-09",
+      "width": 390,
+      "method": "Every age selected in browser iframe; correct image URL, panel offsets, image load and rendered card checked.",
+      "slowNetwork": "not simulated",
+      "imageFailure": "not simulated"
+    },
+    "report": "content/serving/reviews/2026-12-09-grains-02.md"
+  },
+  "rulesVersion": "1.0",
+  "releaseStatus": "ready-for-preview",
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/teff/",
+    "imageUrls": [],
+    "viewedAt": "2026-12-09",
+    "videos": [
+      {
+        "pageUrl": "https://solidstarts.com/foods/teff/",
+        "caption": "Maya, 6 months, eats teff in the form of injera",
+        "observedFrames": [
+          "00:00"
+        ],
+        "observed": "Ребёнок держит крупный свёрнутый мягкий пористый кусок инджеры."
+      },
+      {
+        "pageUrl": "https://solidstarts.com/foods/teff/",
+        "caption": "Hawii, 15 months, eats teff in the form of injera",
+        "observedFrames": [
+          "00:00"
+        ],
+        "observed": "Большой тонкий серо-коричневый пористый лист инджеры с мягкой пищей; отрывание и макание дополнительно описаны в тексте."
+      }
+    ],
+    "method": "Age sections and supplied DOCX compared. Embedded videos played and initial frames inspected; thumbnail of porridge with peaches also viewed, not treated as plain teff color reference. Ball and pincer pieces are text-supported forms."
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887,
+  "promptFiles": [
+    "content/serving/prompts/p92.txt",
+    "content/serving/prompts/p92-v4-texture-correction.txt"
+  ]
 }
