@@ -1,8 +1,8 @@
 {
   "productId": "p3",
   "productName": "Белокочанная капуста",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "belokochannaya_kapusta.png",
@@ -13,83 +13,219 @@
       36
     ],
     "url": "https://solidstarts.com/foods/cabbage/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09",
+    "currentAgeText": "Current page, 6+, 9+, 12+, 18+; older document is retained only as provenance."
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Размер нарезки подбирайте по навыкам.",
   "stages": [
     {
       "id": "6-months",
       "minMonths": 6,
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Крупный приготовленный кусок",
-      "summary": "Сварите или запеките капусту. Предложите крупный кусок, который можно удерживать в кулаке.",
+      "title": "Мелкая капуста в мягкой смеси",
+      "summary": "Мелко натрите или порубите капусту и вмешайте в картофельное пюре или кашу.",
       "details": [
-        "Для первых попыток самостоятельной еды подойдёт крупная часть варёной или запечённой белокочанной капусты. Ребёнок должен суметь обхватить её ладонью и откусывать."
+        "Можно использовать сырую или приготовленную капусту. Частицы должны быть очень мелкими, а смесь — удобной для зачерпывания рукой или ложкой."
       ],
       "points": [],
-      "warning": "Жёсткую капусту сначала размягчите приготовлением.",
-      "imageSpec": "One large tender cooked cabbage wedge with visible layers, graspable in a baby fist.",
-      "sourceParagraphs": [
-        34
+      "warning": "Не предлагайте твёрдые сырые куски.",
+      "panel": 0,
+      "referenceServingForms": [
+        "мелкая приготовленная капуста в мягкой смеси",
+        "мелкая сырая капуста в мягкой смеси"
       ],
-      "panel": 0
+      "selectedImageForms": [
+        "мелкая приготовленная капуста в мягкой смеси"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Другие перечисленные формы сохранены в инструкции; на этапе показан один приготовленный вариант."
+      ],
+      "sizeBasis": "Точного размера в сантиметрах текущий возрастной текст не задаёт. Ладонь — приблизительное сравнение, не измерительный инструмент.",
+      "sourceAgeHeading": "6 months old +:",
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/cabbage/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
       "id": "9-months",
       "minMonths": 9,
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Кусочки поменьше",
-      "summary": "Варёную капусту нарежьте примерно с кончик большого пальца взрослого.",
+      "title": "Тонкие полоски",
+      "summary": "Предлагайте тонкую шинковку, когда ребёнок начинает брать еду большим и указательным пальцами.",
       "details": [
-        "Предложите варёную капусту небольшими частями — ориентировочно размером с кончик большого пальца. Их удобно подхватывать пальцами."
+        "Капуста может быть приготовленной или сырой; сырая труднее пережёвывается. Также подходят крупная мягкая приготовленная полоска и небольшие приготовленные кусочки.",
+        "Если листья прилипают во рту или их трудно пережёвывать, вернитесь к мелко измельчённой капусте в мягкой смеси."
       ],
       "points": [],
-      "warning": "Проверяйте мягкость каждой части.",
-      "imageSpec": "Three small cooked cabbage pieces, each about the adult thumb tip size.",
-      "sourceParagraphs": [
-        35
+      "warning": "Твёрдые сырые куски не подходят.",
+      "panel": 1,
+      "referenceServingForms": [
+        "тонкая приготовленная шинковка",
+        "тонкая сырая шинковка",
+        "крупная мягкая приготовленная полоска",
+        "небольшие приготовленные кусочки"
       ],
-      "panel": 1
+      "selectedImageForms": [
+        "тонкая приготовленная шинковка"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Другие перечисленные формы сохранены в инструкции; на этапе показан один приготовленный вариант."
+      ],
+      "sizeBasis": "Точного размера в сантиметрах текущий возрастной текст не задаёт. Ладонь — приблизительное сравнение, не измерительный инструмент.",
+      "sourceAgeHeading": "9 months old +:",
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/cabbage/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
       "id": "12-months",
       "minMonths": 12,
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Мелкие кусочки или шинковка",
-      "summary": "Подавайте мелко нарезанную приготовленную капусту или тонкую шинковку.",
+      "title": "Небольшие мягкие кусочки",
+      "summary": "Приготовьте капусту до мягкости и нарежьте небольшими плоскими кусочками.",
       "details": [
-        "Источник допускает небольшие кусочки или нашинкованную капусту, приготовленную либо сырую. Для сырой капусты выбирайте тонкую шинковку, учитывая навыки жевания."
+        "Можно продолжать подавать приготовленную шинковку, полоски или мягкий целый лист. Сырую капусту по-прежнему мелко шинкуйте или рубите."
       ],
       "points": [],
-      "warning": "Сырая капуста плотнее приготовленной; подбирайте текстуру по навыкам.",
-      "imageSpec": "Small loose pile of finely shredded tender cooked white cabbage.",
-      "sourceParagraphs": [
-        36
+      "warning": "Сырую капусту сложнее пережёвывать; учитывайте навыки ребёнка.",
+      "panel": 2,
+      "referenceServingForms": [
+        "небольшие приготовленные кусочки",
+        "приготовленные полоски и шинковка",
+        "целый приготовленный лист",
+        "мелкая сырая шинковка"
       ],
-      "panel": 2
+      "selectedImageForms": [
+        "небольшие приготовленные кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Другие перечисленные формы сохранены в инструкции; на этапе показан один приготовленный вариант."
+      ],
+      "sizeBasis": "Точного размера в сантиметрах текущий возрастной текст не задаёт. Ладонь — приблизительное сравнение, не измерительный инструмент.",
+      "sourceAgeHeading": "12 months old +:",
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/cabbage/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "id": "18-months",
+      "minMonths": 18,
+      "maxMonths": null,
+      "label": "18 мес.+",
+      "title": "Мягкий лист и семейные блюда",
+      "summary": "Подавайте мягкую приготовленную капусту листом, нарезанной или в составе блюда.",
+      "details": [
+        "Можно предложить голубцы: лист и начинка должны легко разжёвываться. Сырую капусту продолжайте мелко шинковать."
+      ],
+      "points": [],
+      "warning": "Не заменяйте приготовленный лист жёстким сырым клином.",
+      "panel": 3,
+      "referenceServingForms": [
+        "целый приготовленный лист",
+        "приготовленные кусочки и шинковка",
+        "голубцы с мягкими листом и начинкой"
+      ],
+      "selectedImageForms": [
+        "целый приготовленный лист"
+      ],
+      "omittedImageFormsWithReasons": [
+        "Другие перечисленные формы сохранены в инструкции; на этапе показан один приготовленный вариант."
+      ],
+      "sizeBasis": "Точного размера в сантиметрах текущий возрастной текст не задаёт. Ладонь — приблизительное сравнение, не измерительный инструмент.",
+      "sourceAgeHeading": "18 months old +:",
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/cabbage/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p3-serving-v2.png",
-  "imagePanels": 3,
-  "imageColumns": 3,
-  "imageRows": 1,
+  "image": "assets/serving/p3-serving-v3.png",
+  "imagePanels": 4,
+  "imageColumns": 2,
+  "imageRows": 2,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Четыре возраста; спорные твёрдые сырые формы отдельно заблокированы; квашеные формы требуют отдельной карточки.",
+    "report": "content/serving/reviews/2026-12-09-cabbage.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months",
+        "18-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "HTTP20s; complete false->true; naturalWidth0->1024; unchanged x39 y438.78125 width112 height168",
+      "failedImage": "HTTP404 with readable fallback in unchanged112x168 frame",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "5670c216d532a10e419346b4b02ed8bae95a36821906b977c372a894d6d349c6",
     "imageNotes": [
-      "Средние кусочки уменьшены до приблизительного размера кончика большого пальца.",
-      "Слева крупный приготовленный клин, справа тонкая шинковка.",
-      "Без лишних ингредиентов, текста и приборов."
+      "Сетка 2×2: смесь с мелкой капустой, приготовленная шинковка, небольшие плоские листовые фрагменты, мягкий целый лист. Все четыре кадра просмотрены.",
+      "Первые два результата отклонены: крупные фрагменты 12+, затем плохо различимые частицы капусты 6+. В финальном кадре 12+ ширина фрагментов приблизительно 1–1,5 ширины соседнего большого пальца; полоски 9+ заметно уже пальца. Это визуальное сравнение, не заданный размер порции или точная калибровка.",
+      "Пять пальцев в каждом кадре, одинаковый масштаб руки, тёплый фон, натуральная бледно-зелёная приготовленная капуста. Реальная мягкость по фото не установлена."
     ],
-    "imageHash": "69940c90e1e15983b2ce5ca7482a5f04bcaad7ca4f8232b2bd55ad486f541bf7",
-    "checked": "2026-12-06"
+    "textHash": "38ce533e1629879359282d351474bec16e97d97b18d6adf35e1759f8ce3abcaa"
   },
-  "imageWidth": 1774,
-  "imageHeight": 887
+  "imageWidth": 1024,
+  "imageHeight": 1536,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/cabbage/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/7e653a3e-b9ae-42f7-a6d5-a4df419ae3aa/original.png?crop=1080%2C1080&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "6+ мелко натёртая; 9+ тонкая шинковка; 12+ небольшие кусочки; целый приготовленный лист с возрастом по описанию. В тексте четыре возраста."
+  },
+  "blockedVariants": [
+    {
+      "stageId": "6-months",
+      "status": "blocked-source-conflict",
+      "variant": "Крупное сырое ребро капусты шириной с два пальца взрослого.",
+      "reason": "Твёрдая сырая форма требует профильного согласования с общими ограничениями NHS/CDC; исключена из основной инструкции."
+    },
+    {
+      "stageId": "18-months",
+      "status": "blocked-source-conflict",
+      "variant": "Крупный сырой клин и грубая сырая нарезка.",
+      "reason": "Конфликт с общей рекомендацией избегать твёрдых сырых кусков; оставлены приготовленные формы и мелкая сырая шинковка."
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p3-v3-cabbage.txt",
+    "content/serving/prompts/p3-v4-cabbage-correction.txt",
+    "content/serving/prompts/p3-v5-visible-cabbage.txt"
+  ]
 }
