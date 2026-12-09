@@ -1,0 +1,178 @@
+{
+  "productId": "p71",
+  "productName": "Красная смородина",
+  "version": 1,
+  "source": {
+    "url": "https://solidstarts.com/foods/currants/",
+    "checked": "2026-12-09"
+  },
+  "status": "ready-for-app",
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
+  "image": "assets/serving/p71-serving-v1.png",
+  "stages": [
+    {
+      "minMonths": 6,
+      "title": "Раздавленная смородина",
+      "summary": "Снимите ягоды с веточек. Раздавите свежую смородину или приготовьте до лопнувшей кожицы, затем смешайте с кашей или натуральным йогуртом.",
+      "details": [
+        "Проверьте, чтобы в блюде не осталось целых плотных ягод. Йогурт содержит молочный белок."
+      ],
+      "warning": "Удаляйте веточки и целую круглую форму.",
+      "referenceServingForms": [
+        "раздавленная смородина в мягком блюде",
+        "приготовленные лопнувшие ягоды в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "раздавленная смородина в мягком блюде"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленные лопнувшие ягоды в мягком блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Мелкие ягоды раздавлены; нет заданной граммовки.",
+      "id": "6-months",
+      "maxMonths": null,
+      "label": "6 мес.+",
+      "points": [],
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/currants/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "minMonths": 9,
+      "title": "Расплющенные ягоды",
+      "summary": "Расплющите свежую смородину до плоской формы и разложите отдельно на столике для захвата двумя пальцами.",
+      "details": [
+        "Можно продолжать приготовленные или раздавленные ягоды отдельно либо в мягкой еде."
+      ],
+      "warning": "Не оставляйте целые круглые ягоды.",
+      "referenceServingForms": [
+        "расплющенная смородина отдельно",
+        "приготовленные или раздавленные ягоды отдельно или в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "расплющенная смородина отдельно"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленные или раздавленные ягоды отдельно или в мягком блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Натуральные мелкие ягоды, примерно меньше подушечки пальца; точного размера в источнике нет.",
+      "id": "9-months",
+      "maxMonths": null,
+      "label": "9 мес.+",
+      "points": [],
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/currants/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    },
+    {
+      "minMonths": 12,
+      "title": "По одной подготовленной ягоде",
+      "summary": "Продолжайте раздавливать смородину. Раскладывайте подготовленные ягоды отдельно, чтобы ребёнок брал их по одной.",
+      "details": [
+        "Смородину можно готовить до лопнувшей кожицы и добавлять в мягкую еду. Для блюда с сушёными ягодами сначала полностью размочите их в тёплой воде и мелко нарежьте."
+      ],
+      "warning": "Целые круглые ягоды и плотные сухофрукты не предлагайте.",
+      "referenceServingForms": [
+        "раздавленная смородина отдельно",
+        "приготовленная или раздавленная смородина в мягком блюде",
+        "полностью размоченная мелко нарезанная сушёная смородина в блюде"
+      ],
+      "selectedImageForms": [
+        "раздавленная смородина отдельно"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленная или раздавленная смородина в мягком блюде — текстовая альтернатива.",
+        "полностью размоченная мелко нарезанная сушёная смородина в блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Продолжение подготовленных мелких форм; не целые ягоды.",
+      "id": "12-months",
+      "maxMonths": null,
+      "label": "12 мес.+",
+      "points": [],
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/currants/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
+    }
+  ],
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/currants/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/3f35abd6-224a-49f3-883a-746d4a577871/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Схема красной смородины просмотрена: 6 раздавленное/приготовленное, 9 расплющенное, 12 целые на ветке. Полный текст прямо охватывает разные цвета и чёрную смородину. Изюм zante currant исключён из этой записи."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 12,
+      "variant": "Целые свежие ягоды при развитых навыках",
+      "reason": "Solid Starts допускает, CDC относит неразрезанные ягоды к риску, NHS рекомендует четвертовать мелкие круглые плоды. Опубликовано раздавливание/приготовление до лопнувшей кожицы.",
+      "evidence": [
+        "https://solidstarts.com/foods/currants/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "editorialIssues": [],
+  "promptFiles": [
+    "content/serving/prompts/p71-v1-red-currant.txt",
+    "content/serving/prompts/p71-v1-red-currant-correction.txt"
+  ],
+  "review": {
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три этапа 6/9/12. Новая отсутствовавшая карточка существующего p71.",
+    "report": "content/serving/reviews/2026-12-09-red-currant.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "20-second delayed image: frame x39 y368.515625 112x168 before/after, complete true naturalWidth1774 after loading, all three age panels viewed.",
+      "failedImage": "404 image: frame x39 y368.515625 112x168, readable fallback text, age text remains available.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "bca96afcefc4fbf1faf9b088c504f1f98b86250da00d5a436e4f15132f14f4ca",
+    "imageNotes": "Три панели просмотрены: раздавленная красная смородина в йогурте, маленькие плоские ягоды, продолжение формы. Первая итерация отклонена за одинаковые звёздочки; исправленная имеет асимметричную раздавленную мякоть и смятую красную кожицу. Ширина примерно как соседний палец, не калибрована. Нет целых ягод, веток или подписей.",
+    "textHash": "8bc854c23e26000e83a7f7da04eab1a9c352d616ef1f7b922e1ecd53c6c21d57"
+  },
+  "imageWidth": 1774,
+  "imageHeight": 887,
+  "imagePanels": 3,
+  "imageColumns": 3,
+  "imageRows": 1
+}

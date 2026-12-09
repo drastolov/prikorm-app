@@ -1,8 +1,8 @@
 {
   "productId": "p73",
   "productName": "Киви",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "kivi.png",
@@ -16,68 +16,115 @@
       597
     ],
     "url": "https://solidstarts.com/foods/kiwi/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Крупный мягкий плод",
+      "summary": "Выберите спелый киви, который легко разминается при лёгком нажатии. Предложите крупный целый очищенный плод.",
+      "details": [
+        "Кожуру можно оставить полностью или частично как ручку; предварительно хорошо вымойте плод. Половинка подходит, если ребёнок не пытается поместить её в рот целиком.",
+        "Ещё вариант — размятая мякоть с натуральным йогуртом, рикоттой или кокосовыми сливками. Йогурт и рикотта содержат молочный белок."
+      ],
+      "warning": "Твёрдый незрелый киви не предлагайте.",
+      "referenceServingForms": [
+        "целый мягкий киви без кожуры или с кожурой",
+        "половинка мягкого плода при отсутствии попыток набить рот",
+        "размятая мякоть в мягком блюде"
+      ],
+      "selectedImageForms": [
+        "целый мягкий киви без кожуры или с кожурой"
+      ],
+      "omittedImageFormsWithReasons": [
+        "половинка мягкого плода при отсутствии попыток набить рот — текстовая альтернатива.",
+        "размятая мякоть в мягком блюде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Крупный плод для ладонного захвата; условие половинки относится к навыкам, не сантиметрам.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Крупный мягкий киви",
-      "summary": "Выберите спелый киви, который легко разминается при лёгком нажатии; предложите крупным целым очищенным плодом.",
-      "details": [
-        "Кожуру можно сохранить частично как ручку или оставить полностью, если она подходит ребёнку. Допустима половинка мягкого плода, но следите, чтобы ребёнок не пытался поместить её в рот целиком.",
-        "Ещё один вариант — размятая мякоть в йогурте, рикотте или кокосовых сливках."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "One whole large peeled ripe soft kiwi, oval green flesh, about three adult finger widths wide, no hard unripe chunks.",
-      "sourceParagraphs": [
-        592,
-        593
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/kiwi/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Тонкие ломтики и мягкие кусочки",
+      "summary": "Нарежьте спелый мягкий киви тонкими ломтиками или небольшими кусочками, которые легко раздавить пальцами.",
+      "details": [
+        "Кожуру можно убрать или оставить после мытья. Скользкую мякоть можно обвалять в мелко измельчённой кокосовой стружке, сухарях, измельчённых хлопьях или ореховой муке. Учитывайте аллергены в добавках.",
+        "Если маленькие кусочки пока трудно брать, продолжайте крупную подачу или размятую мякоть в мягком блюде."
+      ],
+      "warning": "Проверяйте мягкость, не оставляйте плотные кусочки.",
+      "referenceServingForms": [
+        "тонкие ломтики с кожурой или без",
+        "мелкие очень мягкие кусочки",
+        "мелкая обсыпка для менее скользкой поверхности",
+        "продолжение крупной подачи или размятой мякоти"
+      ],
+      "selectedImageForms": [
+        "тонкие ломтики с кожурой или без",
+        "мелкие очень мягкие кусочки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мелкая обсыпка для менее скользкой поверхности — текстовая альтернатива.",
+        "продолжение крупной подачи или размятой мякоти — текстовая альтернатива."
+      ],
+      "sizeBasis": "Тонкие ломтики и маленькие мягкие кусочки; нет численного норматива.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Тонкие ломтики или мягкие кусочки",
-      "summary": "Нарежьте мягкий спелый киви тонко или на небольшие кусочки, которые легко раздавить.",
-      "details": [
-        "Кожуру можно убрать или оставить. Скользкую мякоть при необходимости обваляйте в мелкой кокосовой стружке, панировочных сухарях, измельчённых хлопьях, семенах конопли или очень мелко перемолотых орехах. Аллергенные добавки должны подходить ребёнку.",
-        "Если маленькие кусочки пока трудно брать, сохраняйте крупную подачу или добавляйте размятый киви в мягкую еду."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Three thin peeled kiwi semicircular slices and two very soft small irregular pieces, no thick round coins.",
-      "sourceParagraphs": [
-        594,
-        595
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/kiwi/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "12-months",
       "minMonths": 12,
+      "title": "Кусочки для пальцев или вилки",
+      "summary": "Предлагайте мягкий спелый киви небольшими кусочками или тонкими ломтиками. Кусочки можно брать пальцами или подцеплять вилкой.",
+      "details": [
+        "Кожуру можно снять или оставить после мытья. По мере развития захвата уменьшайте кусочки. Киви можно добавить к каше, киноа, рису, йогурту, рыбе или курице."
+      ],
+      "warning": "Мякоть должна легко раздавливаться.",
+      "referenceServingForms": [
+        "небольшие мягкие кусочки для пальцев или вилки",
+        "тонкие ломтики",
+        "киви как дополнение к блюду"
+      ],
+      "selectedImageForms": [
+        "небольшие мягкие кусочки для пальцев или вилки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "тонкие ломтики — текстовая альтернатива.",
+        "киви как дополнение к блюду — текстовая альтернатива."
+      ],
+      "sizeBasis": "Небольшие кусочки по навыкам захвата, без обязательной вилки в определённый день.",
+      "id": "12-months",
       "maxMonths": null,
       "label": "12 мес.+",
-      "title": "Кусочки для пальцев или вилки",
-      "summary": "Предлагайте спелую мякоть небольшими кусочками или тонкими ломтиками, с кожурой либо без неё.",
-      "details": [
-        "По мере развития захвата кусочки могут становиться меньше. Вилка помогает знакомиться со столовыми приборами. Киви можно добавлять к овсянке, киноа, рису, йогурту, рыбе или курице."
-      ],
       "points": [],
-      "warning": "",
-      "imageSpec": "Four small peeled soft kiwi pieces, one on sage child fork, no thick discs or whole small fruit.",
-      "sourceParagraphs": [
-        596,
-        597
-      ],
-      "panel": 2
+      "sourceAgeHeading": "12 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/kiwi/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
   "image": "assets/serving/p73-serving-v2.png",
@@ -85,17 +132,62 @@
   "imageColumns": 3,
   "imageRows": 1,
   "editorialIssues": [],
-  "safetyOverrides": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
-    "imageNotes": [
-      "Крупный очищенный киви; затем тонкие полукруглые срезы и мягкие части; последняя стадия — небольшие кусочки с вилкой."
-    ],
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "Три этапа 6/9/12, сохранены целый мягкий плод, тонкие ломтики и кусочки; действующая фотография повторно просмотрена.",
+    "report": "content/serving/reviews/2026-12-09-kiwi.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "12-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2
+      ],
+      "slowImage": "20-second delayed image: frame x39 y357.671875 112x168 before/after, complete true naturalWidth1774 after loading, all three age panels viewed.",
+      "failedImage": "404 image: frame x39 y357.671875 112x168, readable fallback text, age text remains available.",
+      "checked": "2026-12-09"
+    },
     "imageHash": "0d12dc9ee1b6d79daa376cfd462576a21b044ec71b79941d1f9b28d30768981d",
-    "checked": "2026-12-06"
+    "imageNotes": "Существующие три панели повторно просмотрены и сохранены. Целый очищенный киви примерно три ширины пальца; тонкие полукруглые ломтики и маленькие мягкие кусочки; кусочки с вилкой. Вторая панель включает обе текстовые формы. Мелкие кусочки примерно одну ширину соседнего пальца. Мягкость проверяется перед подачей, не по иллюстрации.",
+    "textHash": "ec4e8a3ed93c58911b8fa13519ed02f4eb25e4cfce8645c982f0a23272a1cf81"
   },
   "imageWidth": 1774,
-  "imageHeight": 887
+  "imageHeight": 887,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/kiwi/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/8544e338-c6bc-4077-96e8-f586300e9b6e/original.jpg?crop=1024%2C1024&format=webp&quality=75&upscaling=off&width=2048"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Просмотрена схема: 6 целый очищенный киви и половинка с кожурой, 9 тонкие круглые ломтики, 12 мелкие кусочки с вилкой. Полный текст допускает также мелкие мягкие кусочки с 9 месяцев."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 9,
+      "variant": "Целые семена конопли как обсыпка",
+      "reason": "CDC относит целые или рубленые семена к риску. Сохранены мелкодисперсные варианты обсыпки.",
+      "evidence": [
+        "https://solidstarts.com/foods/kiwi/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": []
 }

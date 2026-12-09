@@ -12409,8 +12409,8 @@ export const SERVING_GUIDES = {
   "p69": {
     "productId": "p69",
     "productName": "Крыжовник",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "kryzhevnik.png",
@@ -12424,101 +12424,186 @@ export const SERVING_GUIDES = {
         571
       ],
       "url": "https://solidstarts.com/foods/gooseberry/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Приготовленная мягкая мякоть",
+        "summary": "Готовьте крыжовник до размягчения и лопнувшей кожицы, затем разомните. Смешайте с кашей, рикоттой или натуральным йогуртом.",
+        "details": [
+          "Можно готовить ягоды сразу в каше. Ещё вариант — потушить с небольшим количеством воды до мягкого ягодного соуса и предложить отдельно. Мелкие съедобные семена обычного крыжовника удалять не нужно."
+        ],
+        "warning": "Не оставляйте твёрдые целые ягоды.",
+        "referenceServingForms": [
+          "размятая приготовленная мякоть в мягком блюде",
+          "лопнувшие мягкие ягоды в каше",
+          "мягкий приготовленный ягодный соус отдельно или в блюде"
+        ],
+        "selectedImageForms": [
+          "мягкий приготовленный ягодный соус отдельно или в блюде"
+        ],
+        "omittedImageFormsWithReasons": [
+          "размятая приготовленная мякоть в мягком блюде — текстовая альтернатива.",
+          "лопнувшие мягкие ягоды в каше — текстовая альтернатива."
+        ],
+        "sizeBasis": "Размятая масса; точные размеры не нужны.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Приготовленные ягоды",
-        "summary": "Готовьте крыжовник в каше до растрескивания либо отдельно до мягкости и затем разминайте.",
-        "details": [
-          "Мякоть можно смешивать с кашей, рикоттой или йогуртом. Другой вариант — потушить с небольшим количеством воды до мягкого ягодного соуса и предложить отдельно или в блюде. Мелкие съедобные семена обычных сортов удалять не требуется."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl with cooked burst mashed pale green gooseberries, sage spoon, no whole firm berries.",
-        "sourceParagraphs": [
-          566,
-          567
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/gooseberry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Расплющенные спелые ягоды",
+        "summary": "Расплющите мягкие спелые ягоды до плоской формы с раскрывшейся кожицей. Разложите на столике для самостоятельного захвата пальцами.",
+        "details": [
+          "Можно продолжать приготовленные лопнувшие ягоды в соусах и других мягких блюдах."
+        ],
+        "warning": "Плотный крыжовник сначала приготовьте до мягкости.",
+        "referenceServingForms": [
+          "расплющенный спелый крыжовник",
+          "приготовленные лопнувшие ягоды в соусах и блюдах"
+        ],
+        "selectedImageForms": [
+          "расплющенный спелый крыжовник"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные лопнувшие ягоды в соусах и блюдах — текстовая альтернатива."
+        ],
+        "sizeBasis": "Натуральный размер расплющенной ягоды, без чисел в сантиметрах.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Расплющенные спелые ягоды",
-        "summary": "Мягкие спелые ягоды раздавите пальцами до плоской формы и разложите отдельно.",
-        "details": [
-          "Можно продолжать подавать приготовленные лопнувшие ягоды в соусах и других блюдах."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four flattened soft ripe gooseberries with broken skins and flat profiles, each no wider than adult fingertip, no intact ovals.",
-        "sourceParagraphs": [
-          568,
-          569
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/gooseberry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Сохраняем плоскую форму",
+        "summary": "Продолжайте расплющивать спелый мягкий крыжовник или готовить его до мягкости в составе блюда.",
+        "details": [
+          "Ягодный соус остаётся подходящим вариантом."
+        ],
+        "warning": "Не оставляйте целую круглую форму и плотную мякоть.",
+        "referenceServingForms": [
+          "расплющенный спелый крыжовник",
+          "мягкий ягодный соус",
+          "приготовленные мягкие ягоды в блюде"
+        ],
+        "selectedImageForms": [
+          "расплющенный спелый крыжовник"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мягкий ягодный соус — текстовая альтернатива.",
+          "приготовленные мягкие ягоды в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжение освоенной формы; целая ягода не обязательна.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Плоская форма или мягкий соус",
-        "summary": "Продолжайте расплющивать крыжовник либо готовить его в составе блюда.",
-        "details": [
-          "Развитие навыков оценивайте по жеванию и отсутствию привычки набивать рот, а не только по возрасту. Взрослый показывает, как пережёвывать еду, и остаётся рядом."
-        ],
         "points": [],
-        "warning": "Целый плотный крыжовник сохраняет риск удушья.",
-        "imageSpec": "Small ivory bowl of cooked crushed gooseberry sauce, sage spoon, no whole raw berries.",
-        "sourceParagraphs": [
-          570,
-          571
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/gooseberry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p69-serving-v2.png",
+    "image": "assets/serving/p69-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "Параграф 571 содержит утраченную ссылку."
-    ],
-    "safetyOverrides": [
-      {
-        "stage": "12+",
-        "original": "В исходнике разрешается пробовать целые ягоды после оценки навыков.",
-        "decision": "В приложении сохранена раздавленная или продольно разрезанная форма: возраст сам по себе не устраняет риск круглой ягоды.",
-        "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-      }
-    ],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Крыжовник показан разваренным, затем плоско раздавленным, затем мягким соусом. Твёрдых целых ягод нет; масштаб приблизительный."
-      ],
-      "imageHash": "00c9a51f877f6fca3a1e7f7851095f2b6476aa72dbb4a9302b997528447fe5c2",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/12, размягчение и мелкие съедобные семена сохранены. Целые ягоды выделены отдельно.",
+      "report": "content/serving/reviews/2026-12-09-gooseberry.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20-second delayed image: frame x39 y357.671875 112x168 before/after, complete true naturalWidth1774 after loading, all three age panels viewed.",
+        "failedImage": "404 image: frame x39 y357.671875 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "fb419ee90d4f141762f42540f6228f6d6f8c7380754fa855bdcb8f1f1fe5aff7",
+      "imageNotes": "Три панели просмотрены. Красный крыжовник: приготовленная размятая масса; расплющенные ягоды с раскрывшейся и смятой кожицей, видимой мякотью; продолжение той же формы. Первые две зелёные генерации отклонены за неверную структуру и масштаб. Следующая красная уменьшена, сухие хвостики убраны. Размер примерно полторы-две ширины соседнего пальца с выступающей мякотью; абсолютный размер и мягкость не измерены.",
+      "textHash": "77688fbf66535570c56daa63298120345b72beee0197aef68f3b8c4e706dc275"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/gooseberry/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/f93328c3-5d09-4b6c-839b-eb8d0a3048ff/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Схема просмотрена: красный крыжовник приготовленный/раздавленный 6, раскрытые расплющенные ягоды 9 и целые Varies. Итоговая генерация использует красный сорт, как на просмотренной схеме; не индийский крыжовник и не физалис."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 12,
+        "variant": "Целый спелый крыжовник по навыкам",
+        "reason": "Solid Starts допускает, CDC относит неразрезанные ягоды к риску, NHS рекомендует четвертовать мелкие круглые плоды. Опубликованы формы с устранением целой круглой ягоды.",
+        "evidence": [
+          "https://solidstarts.com/foods/gooseberry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p69-v3-gooseberry.txt",
+      "content/serving/prompts/p69-v3-gooseberry-correction.txt",
+      "content/serving/prompts/p69-v3-gooseberry-source-reference.txt",
+      "content/serving/prompts/p69-v3-gooseberry-scale.txt"
+    ]
   },
   "p70": {
     "productId": "p70",
     "productName": "Чёрная смородина",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "chern_smorodina.png",
@@ -12531,102 +12616,360 @@ export const SERVING_GUIDES = {
         578,
         579
       ],
-      "url": "https://solidstarts.com/foods/currant/",
-      "checked": "2026-12-06"
+      "url": "https://solidstarts.com/foods/currants/",
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Раздавленная смородина",
+        "summary": "Снимите ягоды с веточек. Раздавите свежую смородину или приготовьте до лопнувшей кожицы, затем смешайте с кашей или натуральным йогуртом.",
+        "details": [
+          "Проверьте, чтобы в блюде не осталось целых плотных ягод. Йогурт содержит молочный белок."
+        ],
+        "warning": "Удаляйте веточки и целую круглую форму.",
+        "referenceServingForms": [
+          "раздавленная смородина в мягком блюде",
+          "приготовленные лопнувшие ягоды в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "раздавленная смородина в мягком блюде"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные лопнувшие ягоды в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Мелкие ягоды раздавлены; нет заданной граммовки.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Раздавленная смородина",
-        "summary": "Раздавите свежие ягоды или приготовьте до растрескивания и смешайте с кашей или йогуртом.",
-        "details": [
-          "Перед подачей удалите веточки и проверьте, что целых плотных ягод не осталось."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of yogurt with thoroughly crushed black currants, dark purple streaks, sage spoon; no intact round berries.",
-        "sourceParagraphs": [
-          574,
-          575
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/currants/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Расплющенные ягоды",
+        "summary": "Расплющите свежую смородину до плоской формы и разложите отдельно на столике для захвата двумя пальцами.",
+        "details": [
+          "Можно продолжать приготовленные или раздавленные ягоды отдельно либо в мягкой еде."
+        ],
+        "warning": "Не оставляйте целые круглые ягоды.",
+        "referenceServingForms": [
+          "расплющенная смородина отдельно",
+          "приготовленные или раздавленные ягоды отдельно или в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "расплющенная смородина отдельно"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные или раздавленные ягоды отдельно или в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Натуральные мелкие ягоды, примерно меньше подушечки пальца; точного размера в источнике нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Плоские маленькие ягоды",
-        "summary": "Расплющите свежую смородину и разложите отдельно для захвата пальцами.",
-        "details": [
-          "Приготовленные или раздавленные ягоды можно давать отдельно либо добавлять в мягкую еду."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Six tiny flattened black currants with crushed purple edges, each less than half adult fingertip width, no stems or round spheres.",
-        "sourceParagraphs": [
-          576,
-          577
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/currants/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "По одной подготовленной ягоде",
+        "summary": "Продолжайте раздавливать смородину. Раскладывайте подготовленные ягоды отдельно, чтобы ребёнок брал их по одной.",
+        "details": [
+          "Смородину можно готовить до лопнувшей кожицы и добавлять в мягкую еду. Для блюда с сушёными ягодами сначала полностью размочите их в тёплой воде и мелко нарежьте."
+        ],
+        "warning": "Целые круглые ягоды и плотные сухофрукты не предлагайте.",
+        "referenceServingForms": [
+          "раздавленная смородина отдельно",
+          "приготовленная или раздавленная смородина в мягком блюде",
+          "полностью размоченная мелко нарезанная сушёная смородина в блюде"
+        ],
+        "selectedImageForms": [
+          "раздавленная смородина отдельно"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленная или раздавленная смородина в мягком блюде — текстовая альтернатива.",
+          "полностью размоченная мелко нарезанная сушёная смородина в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжение подготовленных мелких форм; не целые ягоды.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Небольшими порциями",
-        "summary": "Продолжайте раздавливать ягоды и раскладывать их по одной, чтобы ребёнок не брал целые горсти.",
-        "details": [
-          "Наблюдайте за жеванием, показывайте его своим примером и оставайтесь на расстоянии вытянутой руки. Увеличивать порцию стоит по мере того, как ребёнок спокойно справляется с едой и понимает подсказки взрослого."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "A few tiny flattened black currants spaced apart, sage child spoon with a little crushed currant pulp, no whole berries.",
-        "sourceParagraphs": [
-          578,
-          579
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/currants/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p70-serving-v2.png",
+    "image": "assets/serving/p70-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "Параграф 579 содержит пропущенную ссылку."
-    ],
-    "safetyOverrides": [
-      {
-        "stage": "12+",
-        "original": "В исходнике разрешается пробовать целые ягоды после оценки навыков.",
-        "decision": "В приложении сохранена раздавленная или продольно разрезанная форма: возраст сам по себе не устраняет риск круглой ягоды.",
-        "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-      }
-    ],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Смородина измельчена в йогурте, затем отдельные маленькие раздавленные ягоды и мякоть на ложке. Масштаб ягод меньше подушечки пальца."
-      ],
-      "imageHash": "d82a9af3b16a2d63e958d2ef134cca2b992491978b7682c344c86109087955fb",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/12. Исправлен адрес currant → currants, сохранены подтверждённые формы.",
+      "report": "content/serving/reviews/2026-12-09-black-currant.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20-second delayed image: frame x39 y368.515625 112x168 before/after, complete true naturalWidth1774 after loading, all three age panels viewed.",
+        "failedImage": "404 image: frame x39 y368.515625 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "ded0649a509da2a73cb8d55e3de3ec559b935a259af797bcc6afd7486863fcb5",
+      "imageNotes": "Три панели просмотрены: раздавленная чёрная смородина в йогурте, мелкие расплющенные ягоды, продолжение той же формы. Одинаковые звёздочки исправлены на неравномерно смятую тёмную кожицу с пурпурной мякотью. Поздняя ложка убрана, не вводится новый возрастной навык. Ягоды примерно одну-полторы ширины соседнего пальца после расплющивания; не измерение сантиметров.",
+      "textHash": "fe5ecfe0d1e2d5dab428f89c4e3625c81c51b8cbaff04368caafe4549a277779"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/currants/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/3f35abd6-224a-49f3-883a-746d4a577871/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Схема красной смородины просмотрена: 6 раздавленное/приготовленное, 9 расплющенное, 12 целые на ветке. Полный текст прямо охватывает разные цвета и чёрную смородину. Изюм zante currant исключён из этой записи."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 12,
+        "variant": "Целые свежие ягоды при развитых навыках",
+        "reason": "Solid Starts допускает, CDC относит неразрезанные ягоды к риску, NHS рекомендует четвертовать мелкие круглые плоды. Опубликовано раздавливание/приготовление до лопнувшей кожицы.",
+        "evidence": [
+          "https://solidstarts.com/foods/currants/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p70-v3-black-currant.txt"
+    ]
+  },
+  "p71": {
+    "productId": "p71",
+    "productName": "Красная смородина",
+    "version": 1,
+    "source": {
+      "url": "https://solidstarts.com/foods/currants/",
+      "checked": "2026-12-09"
+    },
+    "status": "ready-for-app",
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
+    "image": "assets/serving/p71-serving-v1.png",
+    "stages": [
+      {
+        "minMonths": 6,
+        "title": "Раздавленная смородина",
+        "summary": "Снимите ягоды с веточек. Раздавите свежую смородину или приготовьте до лопнувшей кожицы, затем смешайте с кашей или натуральным йогуртом.",
+        "details": [
+          "Проверьте, чтобы в блюде не осталось целых плотных ягод. Йогурт содержит молочный белок."
+        ],
+        "warning": "Удаляйте веточки и целую круглую форму.",
+        "referenceServingForms": [
+          "раздавленная смородина в мягком блюде",
+          "приготовленные лопнувшие ягоды в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "раздавленная смородина в мягком блюде"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные лопнувшие ягоды в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Мелкие ягоды раздавлены; нет заданной граммовки.",
+        "id": "6-months",
+        "maxMonths": null,
+        "label": "6 мес.+",
+        "points": [],
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/currants/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "minMonths": 9,
+        "title": "Расплющенные ягоды",
+        "summary": "Расплющите свежую смородину до плоской формы и разложите отдельно на столике для захвата двумя пальцами.",
+        "details": [
+          "Можно продолжать приготовленные или раздавленные ягоды отдельно либо в мягкой еде."
+        ],
+        "warning": "Не оставляйте целые круглые ягоды.",
+        "referenceServingForms": [
+          "расплющенная смородина отдельно",
+          "приготовленные или раздавленные ягоды отдельно или в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "расплющенная смородина отдельно"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные или раздавленные ягоды отдельно или в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Натуральные мелкие ягоды, примерно меньше подушечки пальца; точного размера в источнике нет.",
+        "id": "9-months",
+        "maxMonths": null,
+        "label": "9 мес.+",
+        "points": [],
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/currants/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      },
+      {
+        "minMonths": 12,
+        "title": "По одной подготовленной ягоде",
+        "summary": "Продолжайте раздавливать смородину. Раскладывайте подготовленные ягоды отдельно, чтобы ребёнок брал их по одной.",
+        "details": [
+          "Смородину можно готовить до лопнувшей кожицы и добавлять в мягкую еду. Для блюда с сушёными ягодами сначала полностью размочите их в тёплой воде и мелко нарежьте."
+        ],
+        "warning": "Целые круглые ягоды и плотные сухофрукты не предлагайте.",
+        "referenceServingForms": [
+          "раздавленная смородина отдельно",
+          "приготовленная или раздавленная смородина в мягком блюде",
+          "полностью размоченная мелко нарезанная сушёная смородина в блюде"
+        ],
+        "selectedImageForms": [
+          "раздавленная смородина отдельно"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленная или раздавленная смородина в мягком блюде — текстовая альтернатива.",
+          "полностью размоченная мелко нарезанная сушёная смородина в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжение подготовленных мелких форм; не целые ягоды.",
+        "id": "12-months",
+        "maxMonths": null,
+        "label": "12 мес.+",
+        "points": [],
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/currants/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      }
+    ],
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/currants/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/3f35abd6-224a-49f3-883a-746d4a577871/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Схема красной смородины просмотрена: 6 раздавленное/приготовленное, 9 расплющенное, 12 целые на ветке. Полный текст прямо охватывает разные цвета и чёрную смородину. Изюм zante currant исключён из этой записи."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 12,
+        "variant": "Целые свежие ягоды при развитых навыках",
+        "reason": "Solid Starts допускает, CDC относит неразрезанные ягоды к риску, NHS рекомендует четвертовать мелкие круглые плоды. Опубликовано раздавливание/приготовление до лопнувшей кожицы.",
+        "evidence": [
+          "https://solidstarts.com/foods/currants/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "editorialIssues": [],
+    "promptFiles": [
+      "content/serving/prompts/p71-v1-red-currant.txt",
+      "content/serving/prompts/p71-v1-red-currant-correction.txt"
+    ],
+    "review": {
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/12. Новая отсутствовавшая карточка существующего p71.",
+      "report": "content/serving/reviews/2026-12-09-red-currant.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20-second delayed image: frame x39 y368.515625 112x168 before/after, complete true naturalWidth1774 after loading, all three age panels viewed.",
+        "failedImage": "404 image: frame x39 y368.515625 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "bca96afcefc4fbf1faf9b088c504f1f98b86250da00d5a436e4f15132f14f4ca",
+      "imageNotes": "Три панели просмотрены: раздавленная красная смородина в йогурте, маленькие плоские ягоды, продолжение формы. Первая итерация отклонена за одинаковые звёздочки; исправленная имеет асимметричную раздавленную мякоть и смятую красную кожицу. Ширина примерно как соседний палец, не калибрована. Нет целых ягод, веток или подписей.",
+      "textHash": "8bc854c23e26000e83a7f7da04eab1a9c352d616ef1f7b922e1ecd53c6c21d57"
+    },
+    "imageWidth": 1774,
+    "imageHeight": 887,
+    "imagePanels": 3,
+    "imageColumns": 3,
+    "imageRows": 1
   },
   "p72": {
     "productId": "p72",
     "productName": "Клюква",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "klyukva.png",
@@ -12640,102 +12983,218 @@ export const SERVING_GUIDES = {
         588
       ],
       "url": "https://solidstarts.com/foods/cranberry/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мягкая измельчённая клюква",
+        "summary": "Готовьте свежую или замороженную клюкву до мягкости и лопнувшей кожицы. Разомните и смешайте с кашей, рикоттой или натуральным йогуртом.",
+        "details": [
+          "Свежую клюкву можно очень мелко порубить или измельчить блендером перед добавлением в блюдо. В мягкой выпечке ягоды должны полностью размягчиться и лопнуть во время приготовления. Рикотта и йогурт содержат молочный белок."
+        ],
+        "warning": "Не оставляйте плотные целые ягоды.",
+        "referenceServingForms": [
+          "приготовленные лопнувшие ягоды в мягком блюде",
+          "мелко измельчённая свежая клюква в блюде",
+          "полностью размягчённая лопнувшая клюква в мягкой выпечке"
+        ],
+        "selectedImageForms": [
+          "приготовленные лопнувшие ягоды в мягком блюде"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко измельчённая свежая клюква в блюде — текстовая альтернатива.",
+          "полностью размягчённая лопнувшая клюква в мягкой выпечке — текстовая альтернатива."
+        ],
+        "sizeBasis": "Размятая мягкая масса, без заданного размера.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Приготовленная или измельчённая клюква",
-        "summary": "Свежую или замороженную клюкву готовьте до растрескивания; свежую можно очень мелко порубить или измельчить блендером.",
-        "details": [
-          "Смешайте ягоды с кашей, рикоттой или йогуртом. В подходящих ребёнку оладьях, вафлях и другой выпечке ягоды могут оставаться целыми до приготовления, если затем они лопнут и станут мягкими."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Small ivory bowl of soft porridge with cooked burst mashed red cranberries, sage spoon, no whole hard berries.",
-        "sourceParagraphs": [
-          583,
-          584
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/cranberry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Приготовленные плоские ягоды",
+        "summary": "Приготовьте клюкву до мягкости, полностью расплющите и разложите отдельно для захвата пальцами.",
+        "details": [
+          "Можно продолжать лопнувшие приготовленные ягоды в каше, соусах и мягкой выпечке. Сырая клюква остаётся плотной даже после созревания."
+        ],
+        "warning": "Плотную мякоть предварительно размягчайте приготовлением.",
+        "referenceServingForms": [
+          "мягкая приготовленная расплющенная клюква отдельно",
+          "приготовленные ягоды в мягком блюде",
+          "ягоды в мягкой выпечке"
+        ],
+        "selectedImageForms": [
+          "мягкая приготовленная расплющенная клюква отдельно"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные ягоды в мягком блюде — текстовая альтернатива.",
+          "ягоды в мягкой выпечке — текстовая альтернатива."
+        ],
+        "sizeBasis": "Расплющенная натуральная ягода; сантиметры не заданы.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие плоские ягоды",
-        "summary": "Подавайте приготовленную до мягкости лопнувшую клюкву отдельно или в мягких блюдах.",
-        "details": [
-          "Для знакомства с кислым вкусом можно полностью расплющить ягоды и разложить их отдельно. Сырая клюква остаётся плотной даже после созревания: её особенно тщательно раздавливают. Ребёнок может чаще выплёвывать такую мякоть, потому что её сложнее жевать.",
-          "Выпечка с хорошо приготовленными ягодами остаётся вариантом. Для фотографии выбраны приготовленные расплющенные ягоды."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four cooked softened flattened cranberries with burst skins, about half fingertip wide, no intact hard berries.",
-        "sourceParagraphs": [
-          585,
-          586
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/cranberry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "24-months",
         "minMonths": 24,
+        "title": "Соусы и мягкие ягоды",
+        "summary": "Подавайте мягкий клюквенный соус, приготовленные расплющенные ягоды или добавляйте их в мягкую выпечку.",
+        "details": [
+          "Сушёную клюкву полностью размочите в горячей воде, остудите и мелко нарежьте перед добавлением в блюдо."
+        ],
+        "warning": "Целые плотные ягоды и сухофрукты не предлагайте.",
+        "referenceServingForms": [
+          "приготовленный ягодный соус",
+          "приготовленные расплющенные ягоды",
+          "мягкая выпечка с приготовленными ягодами",
+          "размоченная мелко нарезанная сушёная клюква"
+        ],
+        "selectedImageForms": [
+          "приготовленный ягодный соус"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные расплющенные ягоды — текстовая альтернатива.",
+          "мягкая выпечка с приготовленными ягодами — текстовая альтернатива.",
+          "размоченная мелко нарезанная сушёная клюква — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжение мягких подготовленных форм, без перехода к целой ягоде.",
+        "id": "24-months",
         "maxMonths": null,
         "label": "24 мес.+",
-        "title": "Соусы и приготовленные ягоды",
-        "summary": "Продолжайте подавать мягкую клюкву, ягодные соусы и подходящую выпечку; отдельные ягоды расплющивайте.",
-        "details": [
-          "Жевание и отсутствие привычки набивать рот важнее даты рождения. Целая сырая клюква остаётся плотной и повышает риск удушья. Показывайте жевание и оставайтесь рядом."
-        ],
         "points": [],
-        "warning": "Не показываем целую сырую клюкву как возрастную норму.",
-        "imageSpec": "Small ivory bowl of cooked crushed cranberry sauce, sage spoon, no whole raw cranberries.",
-        "sourceParagraphs": [
-          587,
-          588
-        ],
-        "panel": 2
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/cranberry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p72-serving-v2.png",
+    "image": "assets/serving/p72-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
-    "editorialIssues": [
-      "Параграф 588 содержит пропущенную ссылку."
-    ],
-    "safetyOverrides": [
-      {
-        "stage": "24+",
-        "original": "В исходнике разрешается пробовать целые ягоды после оценки навыков.",
-        "decision": "В приложении сохранена раздавленная или продольно разрезанная форма: возраст сам по себе не устраняет риск круглой ягоды.",
-        "source": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-      }
-    ],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "В первой и последней стадиях приготовленная измельчённая клюква; в средней — плоские ягоды с разорванной кожицей, без целой круглой формы."
-      ],
-      "imageHash": "aa0cdf6b66777ba95386e24772e160996f2579a9e71c81e4a06051a3e3ee6710",
-      "checked": "2026-12-06"
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/24; сохранены способы приготовления и измельчения, исправлен редакционный текст.",
+      "report": "content/serving/reviews/2026-12-09-cranberry.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20-second delayed image: frame x39 y379.765625 112x168 before/after, complete true naturalWidth1774 after loading, all three age panels viewed.",
+        "failedImage": "404 image: frame x39 y379.765625 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "c60a57f4215af00d170ba7037e1501c459f896b8482ab941f90edd84112f35c6",
+      "imageNotes": "Три панели просмотрены. Из первой каши убраны похожие на целые ягоды: раздавленная приготовленная клюква в йогурте. Средняя панель — мягкие приготовленные расплющенные ягоды с красной мякотью и смятой кожицей, последняя — измельчённый соус. Промежуточные варианты с одинаковыми цветками, полосками кожи и круглыми контурами в соусе отклонены. Средние ягоды после расплющивания примерно полторы-две ширины соседнего пальца; фото не измеряет мягкость или сантиметры.",
+      "textHash": "0b178bd07789aebba1ab6d856b99e9e5b8bc6fc352271623d2b80f974d3028f4"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/cranberry/",
+      "imageUrls": [],
+      "viewedAt": "2026-12-09",
+      "method": "Просмотрены указанные кадры встроенных видео на странице продукта.",
+      "observed": "Статической возрастной схемы нет. Просмотрены реальные кадры двух видео. Расплющивание подтверждено полным текстом возрастного раздела, не приписано видео.",
+      "videos": [
+        {
+          "caption": "Amelia, 8 months, eats homemade cranberry sauce",
+          "observedFrames": [
+            "00:00",
+            "00:33.58"
+          ],
+          "observed": "Красная размятая масса на столике, ребёнок берёт руками; позже видна миска с ягодной массой.",
+          "pageUrl": "https://solidstarts.com/foods/cranberry/"
+        },
+        {
+          "caption": "Adie, 16 months, eats cranberry sauce with ricotta",
+          "observedFrames": [
+            "00:00",
+            "00:28.93"
+          ],
+          "observed": "В миске белая рикотта с красной ягодной массой, ребёнок использует ложку.",
+          "pageUrl": "https://solidstarts.com/foods/cranberry/"
+        }
+      ]
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 24,
+        "variant": "Целая свежая клюква и неизменённая сушёная ягода",
+        "reason": "Целые ягоды и плотные сухофрукты расходятся с NHS/CDC; оставлены размягчение, расплющивание и мелкая нарезка.",
+        "evidence": [
+          "https://solidstarts.com/foods/cranberry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "status": "blocked-source-conflict",
+        "age": 9,
+        "variant": "Плотная сырая клюква, даже расплющенная",
+        "reason": "Текст разрешает полностью расплющенную сырую ягоду, отмечая трудное жевание; выбрана приготовленная мягкая форма по рекомендации размягчать плотные плоды.",
+        "evidence": [
+          "https://solidstarts.com/foods/cranberry/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p72-v3-cranberry.txt",
+      "content/serving/prompts/p72-v3-cranberry-correction.txt",
+      "content/serving/prompts/p72-v3-cranberry-correction-2.txt"
+    ]
   },
   "p73": {
     "productId": "p73",
     "productName": "Киви",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "kivi.png",
@@ -12749,68 +13208,115 @@ export const SERVING_GUIDES = {
         597
       ],
       "url": "https://solidstarts.com/foods/kiwi/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупный мягкий плод",
+        "summary": "Выберите спелый киви, который легко разминается при лёгком нажатии. Предложите крупный целый очищенный плод.",
+        "details": [
+          "Кожуру можно оставить полностью или частично как ручку; предварительно хорошо вымойте плод. Половинка подходит, если ребёнок не пытается поместить её в рот целиком.",
+          "Ещё вариант — размятая мякоть с натуральным йогуртом, рикоттой или кокосовыми сливками. Йогурт и рикотта содержат молочный белок."
+        ],
+        "warning": "Твёрдый незрелый киви не предлагайте.",
+        "referenceServingForms": [
+          "целый мягкий киви без кожуры или с кожурой",
+          "половинка мягкого плода при отсутствии попыток набить рот",
+          "размятая мякоть в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "целый мягкий киви без кожуры или с кожурой"
+        ],
+        "omittedImageFormsWithReasons": [
+          "половинка мягкого плода при отсутствии попыток набить рот — текстовая альтернатива.",
+          "размятая мякоть в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупный плод для ладонного захвата; условие половинки относится к навыкам, не сантиметрам.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Крупный мягкий киви",
-        "summary": "Выберите спелый киви, который легко разминается при лёгком нажатии; предложите крупным целым очищенным плодом.",
-        "details": [
-          "Кожуру можно сохранить частично как ручку или оставить полностью, если она подходит ребёнку. Допустима половинка мягкого плода, но следите, чтобы ребёнок не пытался поместить её в рот целиком.",
-          "Ещё один вариант — размятая мякоть в йогурте, рикотте или кокосовых сливках."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "One whole large peeled ripe soft kiwi, oval green flesh, about three adult finger widths wide, no hard unripe chunks.",
-        "sourceParagraphs": [
-          592,
-          593
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/kiwi/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Тонкие ломтики и мягкие кусочки",
+        "summary": "Нарежьте спелый мягкий киви тонкими ломтиками или небольшими кусочками, которые легко раздавить пальцами.",
+        "details": [
+          "Кожуру можно убрать или оставить после мытья. Скользкую мякоть можно обвалять в мелко измельчённой кокосовой стружке, сухарях, измельчённых хлопьях или ореховой муке. Учитывайте аллергены в добавках.",
+          "Если маленькие кусочки пока трудно брать, продолжайте крупную подачу или размятую мякоть в мягком блюде."
+        ],
+        "warning": "Проверяйте мягкость, не оставляйте плотные кусочки.",
+        "referenceServingForms": [
+          "тонкие ломтики с кожурой или без",
+          "мелкие очень мягкие кусочки",
+          "мелкая обсыпка для менее скользкой поверхности",
+          "продолжение крупной подачи или размятой мякоти"
+        ],
+        "selectedImageForms": [
+          "тонкие ломтики с кожурой или без",
+          "мелкие очень мягкие кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелкая обсыпка для менее скользкой поверхности — текстовая альтернатива.",
+          "продолжение крупной подачи или размятой мякоти — текстовая альтернатива."
+        ],
+        "sizeBasis": "Тонкие ломтики и маленькие мягкие кусочки; нет численного норматива.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Тонкие ломтики или мягкие кусочки",
-        "summary": "Нарежьте мягкий спелый киви тонко или на небольшие кусочки, которые легко раздавить.",
-        "details": [
-          "Кожуру можно убрать или оставить. Скользкую мякоть при необходимости обваляйте в мелкой кокосовой стружке, панировочных сухарях, измельчённых хлопьях, семенах конопли или очень мелко перемолотых орехах. Аллергенные добавки должны подходить ребёнку.",
-          "Если маленькие кусочки пока трудно брать, сохраняйте крупную подачу или добавляйте размятый киви в мягкую еду."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Three thin peeled kiwi semicircular slices and two very soft small irregular pieces, no thick round coins.",
-        "sourceParagraphs": [
-          594,
-          595
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/kiwi/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Кусочки для пальцев или вилки",
+        "summary": "Предлагайте мягкий спелый киви небольшими кусочками или тонкими ломтиками. Кусочки можно брать пальцами или подцеплять вилкой.",
+        "details": [
+          "Кожуру можно снять или оставить после мытья. По мере развития захвата уменьшайте кусочки. Киви можно добавить к каше, киноа, рису, йогурту, рыбе или курице."
+        ],
+        "warning": "Мякоть должна легко раздавливаться.",
+        "referenceServingForms": [
+          "небольшие мягкие кусочки для пальцев или вилки",
+          "тонкие ломтики",
+          "киви как дополнение к блюду"
+        ],
+        "selectedImageForms": [
+          "небольшие мягкие кусочки для пальцев или вилки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "тонкие ломтики — текстовая альтернатива.",
+          "киви как дополнение к блюду — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие кусочки по навыкам захвата, без обязательной вилки в определённый день.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Кусочки для пальцев или вилки",
-        "summary": "Предлагайте спелую мякоть небольшими кусочками или тонкими ломтиками, с кожурой либо без неё.",
-        "details": [
-          "По мере развития захвата кусочки могут становиться меньше. Вилка помогает знакомиться со столовыми приборами. Киви можно добавлять к овсянке, киноа, рису, йогурту, рыбе или курице."
-        ],
         "points": [],
-        "warning": "",
-        "imageSpec": "Four small peeled soft kiwi pieces, one on sage child fork, no thick discs or whole small fruit.",
-        "sourceParagraphs": [
-          596,
-          597
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/kiwi/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
     "image": "assets/serving/p73-serving-v2.png",
@@ -12818,19 +13324,64 @@ export const SERVING_GUIDES = {
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Крупный очищенный киви; затем тонкие полукруглые срезы и мягкие части; последняя стадия — небольшие кусочки с вилкой."
-      ],
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Три этапа 6/9/12, сохранены целый мягкий плод, тонкие ломтики и кусочки; действующая фотография повторно просмотрена.",
+      "report": "content/serving/reviews/2026-12-09-kiwi.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "20-second delayed image: frame x39 y357.671875 112x168 before/after, complete true naturalWidth1774 after loading, all three age panels viewed.",
+        "failedImage": "404 image: frame x39 y357.671875 112x168, readable fallback text, age text remains available.",
+        "checked": "2026-12-09"
+      },
       "imageHash": "0d12dc9ee1b6d79daa376cfd462576a21b044ec71b79941d1f9b28d30768981d",
-      "checked": "2026-12-06"
+      "imageNotes": "Существующие три панели повторно просмотрены и сохранены. Целый очищенный киви примерно три ширины пальца; тонкие полукруглые ломтики и маленькие мягкие кусочки; кусочки с вилкой. Вторая панель включает обе текстовые формы. Мелкие кусочки примерно одну ширину соседнего пальца. Мягкость проверяется перед подачей, не по иллюстрации.",
+      "textHash": "ec4e8a3ed93c58911b8fa13519ed02f4eb25e4cfce8645c982f0a23272a1cf81"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/kiwi/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/8544e338-c6bc-4077-96e8-f586300e9b6e/original.jpg?crop=1024%2C1024&format=webp&quality=75&upscaling=off&width=2048"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Просмотрена схема: 6 целый очищенный киви и половинка с кожурой, 9 тонкие круглые ломтики, 12 мелкие кусочки с вилкой. Полный текст допускает также мелкие мягкие кусочки с 9 месяцев."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 9,
+        "variant": "Целые семена конопли как обсыпка",
+        "reason": "CDC относит целые или рубленые семена к риску. Сохранены мелкодисперсные варианты обсыпки.",
+        "evidence": [
+          "https://solidstarts.com/foods/kiwi/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": []
   },
   "p74": {
     "productId": "p74",
