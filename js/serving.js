@@ -8200,8 +8200,8 @@ export const SERVING_GUIDES = {
   "p48": {
     "productId": "p48",
     "productName": "Яблоко",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "yabloko.png",
@@ -8217,128 +8217,240 @@ export const SERVING_GUIDES = {
         371
       ],
       "url": "https://solidstarts.com/foods/apple/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мягкая приготовленная половинка",
+        "summary": "Снимите кожицу, удалите сердцевину и семена. Сварите или запеките половинку яблока: мякоть должна легко прокалываться вилкой.",
+        "details": [
+          "Можно размять приготовленное яблоко. Сырое — только мелко натереть и вмешать в мягкую еду, например йогурт. Йогурт и сливочное масло содержат молоко; корица, имбирь или кардамон помогут разнообразить вкус."
+        ],
+        "warning": "Твёрдая сырая половинка не подходит.",
+        "referenceServingForms": [
+          "мягкая приготовленная половинка",
+          "пюре из приготовленного яблока",
+          "мелко тёртое сырое яблоко в мягкой еде"
+        ],
+        "selectedImageForms": [
+          "мягкая приготовленная половинка"
+        ],
+        "omittedImageFormsWithReasons": [
+          "пюре из приготовленного яблока — текстовая альтернатива.",
+          "мелко тёртое сырое яблоко в мягкой еде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Половинка без сердцевины; точный размер плода не указан.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Мягкая половинка или пюре",
-        "summary": "Удалите кожицу, сердцевину и семена. Половинки яблока сварите или запеките до мягкости.",
-        "details": [
-          "Приготовленная половинка должна легко прокалываться вилкой. Её можно дать в руку либо размять в пюре. Для разнообразия источник упоминает имбирь, кардамон и добавки жира; часть названий в документе потеряна.",
-          "Если яблоко сырое, на этом этапе используйте тёрку и подавайте стружку для зачерпывания."
-        ],
         "points": [],
-        "warning": "Твёрдое сырое яблоко не заменяет приготовленную половинку.",
-        "imageSpec": "One peeled cooked soft apple half with core and seeds fully removed, no raw crunchy half, a small hollow where core was.",
-        "sourceParagraphs": [
-          364,
-          365
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/apple/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Мелко натёртое яблоко",
+        "summary": "Удалите семена и сердцевину. Сырое яблоко мелко натрите; приготовленное до мягкости можно продолжать подавать частями.",
+        "details": [
+          "Мелкую стружку удобно вмешивать в мягкую еду."
+        ],
+        "warning": "Не заменяйте мелкую стружку твёрдыми сырыми кубиками или толстыми дольками.",
+        "referenceServingForms": [
+          "мелко тёртое яблоко",
+          "приготовленные мягкие части"
+        ],
+        "selectedImageForms": [
+          "мелко тёртое яблоко"
+        ],
+        "omittedImageFormsWithReasons": [
+          "приготовленные мягкие части — текстовая альтернатива."
+        ],
+        "sizeBasis": "Мелкая тёрка; нормы 1 см в текущем тексте нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие части или тёртое яблоко",
-        "summary": "Продолжайте приготовленные части. Сырое яблоко для осторожной подачи мелко натирайте.",
-        "details": [
-          "В базе помимо приготовленного и тёртого яблока описаны сырые кружки и полукружья около 1 см толщиной, с кожицей или без. Кожица удерживает форму, а ребёнок может её жевать и выплёвывать.",
-          "Сырые плотные части яблока остаются риском удушья, поэтому вариант толщиной 1 см не выбран для этой карточки. На фото показано мелко натёртое яблоко. Не пытайтесь вслепую извлекать пищу пальцами изо рта; обучение выплёвыванию не заменяет первую помощь при удушье."
-        ],
         "points": [],
-        "warning": "Сырые плотные ломтики толщиной около 1 см не включены в рекомендацию.",
-        "imageSpec": "Small loose pile of finely grated peeled raw apple, delicate pale shreds, no thick raw slices or chunks.",
-        "sourceParagraphs": [
-          366,
-          367
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/apple/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Мягкие кусочки",
+        "summary": "Продолжайте подавать мягкое приготовленное яблоко или мелко натёртую мякоть без семян и сердцевины.",
+        "details": [
+          "Подбирайте кусочки по навыкам жевания. Ешьте сидя за столом, без коляски или автокресла."
+        ],
+        "warning": "Возраст не делает твёрдое сырое яблоко подходящим для любого ребёнка.",
+        "referenceServingForms": [
+          "приготовленные мягкие части",
+          "мелко тёртая мякоть"
+        ],
+        "selectedImageForms": [
+          "приготовленные мягкие части"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко тёртая мякоть — текстовая альтернатива."
+        ],
+        "sizeBasis": "Продолжение приготовленной подачи, без нового размера.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Подбираем текстуру по навыкам",
-        "summary": "Сохраняйте мягкое приготовленное яблоко или мелкую стружку. Возраст сам по себе не означает готовность к твёрдым кускам.",
-        "details": [
-          "Источник рассматривает целое яблоко при тщательном жевании и готовности спокойно сидеть за едой. Он предпочитает менее хрустящие сорта, удаление сердцевины, плодоножки и семян заранее; кожицу допускает снять полностью или полосками.",
-          "Там же целое яблоко сравнивается с крупной сырой долькой: от дольки может отломиться заострённый кусок. Этот сравнительный довод не означает отсутствия риска. Для родительской карточки выбран приготовленный мягкий вариант; не предлагайте яблоко в коляске или автокресле."
-        ],
         "points": [],
-        "warning": "Твёрдые сырые дольки и четвертинки не становятся безопасными только из-за возраста.",
-        "imageSpec": "Three small soft cooked peeled apple pieces with no seeds or core, one on sage child fork.",
-        "sourceParagraphs": [
-          368,
-          369
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/apple/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "24-months",
         "minMonths": 24,
+        "title": "Приготовленные дольки",
+        "summary": "Готовьте очищенные дольки без сердцевины и семян до мягкости. Мелко натёртое яблоко тоже остаётся подходящим вариантом.",
+        "details": [
+          "Ребёнок должен спокойно сидеть во время еды; взрослый остаётся рядом."
+        ],
+        "warning": "Проверьте мягкость мякоти перед подачей.",
+        "referenceServingForms": [
+          "приготовленные мягкие дольки",
+          "мелко тёртая мякоть"
+        ],
+        "selectedImageForms": [
+          "приготовленные мягкие дольки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мелко тёртая мякоть — текстовая альтернатива."
+        ],
+        "sizeBasis": "Приготовленные дольки вместо спорных сырых четвертинок.",
+        "id": "24-months",
         "maxMonths": null,
         "label": "24 мес.+",
-        "title": "Мягкая подача остаётся подходящей",
-        "summary": "Продолжайте приготовленные кусочки либо мелко натёртое яблоко.",
-        "details": [
-          "В исходнике после двух лет допускаются сырые четвертинки и дольки при зрелых навыках: точные небольшие укусы, перемещение пищи к боковым зубам, тщательное жевание и спокойное сидение.",
-          "Как универсальную рекомендацию для всех двухлетних детей этот переход не используем. Более осторожный вариант — мягкие приготовленные части или мелкая стружка. Взрослый остаётся рядом; еда не предлагается в движущейся коляске или автокресле."
-        ],
         "points": [],
-        "warning": "Наблюдение не заменяет подготовку безопасной текстуры.",
-        "imageSpec": "Soft cooked peeled apple wedges with core and seeds removed, no whole raw apple or thick raw crunchy wedge.",
-        "sourceParagraphs": [
-          370,
-          371
-        ],
-        "panel": 3
+        "sourceAgeHeading": "24 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/apple/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p48-serving-v2.png",
+    "image": "assets/serving/p48-serving-v3.png",
     "imagePanels": 4,
     "imageColumns": 2,
     "imageRows": 2,
-    "editorialIssues": [
-      "В абзаце 365 отсутствуют несколько названий добавок."
-    ],
-    "safetyOverrides": [
-      {
-        "paragraphs": [
-          367,
-          369,
-          371
-        ],
-        "sourceMeaning": "raw thick slices at 9 months and whole apples/wedges at later stages with conditions",
-        "appChoice": "show cooked soft apple or fine grating; preserve source conditions in editorial explanation",
-        "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-      }
-    ],
+    "editorialIssues": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "6/9/18/24; убрана неподтверждённая текущей страницей толщина 1 см; приготовленные/тёртые формы сохранены, сырые твёрдые варианты отделены.",
+      "report": "content/serving/reviews/2026-12-09-apple.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months",
+          "24-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1024; рамка x39 y418.6171875 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y418.6171875 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "37b9e6ee722ddb40fea6ae9d928364628e3fec184361866f6e13f1b02785a22e",
       "imageNotes": [
-        "Все четыре панели соответствуют выбранным стадиям: приготовленная половина без сердцевины, тёртая мякоть, мягкие кусочки, приготовленные дольки. Сырых твёрдых кусков нет."
+        "Все панели просмотрены после источника: тёплый фон, правая ладонь слева, собственное изображение без подписей. Масштаб приблизительный, мягкость проверяют перед едой, клиническая проверка не проводилась.",
+        "v3: очищенная приготовленная половинка без сердцевины; действительно мелкая влажная стружка вместо прежних толстых полосок; мягкие приготовленные кусочки и дольки. Сырые целые яблоки и крупные сырые четвертинки не показаны."
       ],
-      "imageHash": "c1aa7fc9e2f1bce85a2bd84a19e861effedfdeea62de7ce19771b7c6ac91800a",
-      "checked": "2026-12-06"
+      "textHash": "5553ca705252acc7ebc7338af402666e63e150c82213175a62691198d1631f81"
     },
     "imageWidth": 1024,
-    "imageHeight": 1536
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/apple/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/278a26f0-0308-4904-bac0-54dc620b111a/original.jpg?crop=1275%2C1275&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Схема фактически открыта: приготовленные половинки 6+, тонкие сырые ломтики 9+, целое 18+, дольки Varies. Последний возраст 24 подтверждён текстом, не подписью картинки."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 9,
+        "variant": "Сырые круглые и полукруглые ломтики",
+        "reason": "NHS допускает тонкие ломтики вообще, но CDC указывает твёрдые сырые куски яблока как риск. Продуктовый текст не задаёт точной толщины. До профильного решения оставлены приготовленное и мелко тёртое яблоко.",
+        "evidence": [
+          "https://solidstarts.com/foods/apple/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "status": "blocked-source-conflict",
+        "age": 18,
+        "variant": "Целое сырое яблоко для откусывания",
+        "reason": "Условия продуктовой страницы не устраняют общий риск твёрдой сырой мякоти; сохраняется приготовленная форма.",
+        "evidence": [
+          "https://solidstarts.com/foods/apple/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      },
+      {
+        "status": "blocked-source-conflict",
+        "age": 24,
+        "variant": "Сырые четвертинки и крупные дольки",
+        "reason": "Переход не опубликован как универсальный; сохранены приготовленные части.",
+        "evidence": [
+          "https://solidstarts.com/foods/apple/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": [
+      "content/serving/prompts/p48-v3-apple.txt"
+    ]
   },
   "p49": {
     "productId": "p49",
     "productName": "Груша",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "grusha.png",
@@ -8352,94 +8464,178 @@ export const SERVING_GUIDES = {
         380
       ],
       "url": "https://solidstarts.com/foods/pear/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Мягкая половинка",
+        "summary": "Удалите сердцевину и семена. Приготовьте половинку груши до мягкости; кожицу можно оставить или снять.",
+        "details": [
+          "Очень спелую грушу можно не готовить, если мякоть легко сминается между пальцами при лёгком нажатии. Подойдут также крупные тонкие ломтики мягкой груши или тёртая/размятая мякоть в каше либо йогурте."
+        ],
+        "warning": "Твёрдую грушу сначала приготовьте.",
+        "referenceServingForms": [
+          "приготовленная мягкая половинка",
+          "очень спелая мягкая половинка",
+          "крупные тонкие ломтики мягкой груши",
+          "тёртая или размятая груша в мягкой еде"
+        ],
+        "selectedImageForms": [
+          "приготовленная мягкая половинка"
+        ],
+        "omittedImageFormsWithReasons": [
+          "очень спелая мягкая половинка — текстовая альтернатива.",
+          "крупные тонкие ломтики мягкой груши — текстовая альтернатива.",
+          "тёртая или размятая груша в мягкой еде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Половинка для ладонного захвата; число сантиметров не задано.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Очень мягкая половинка",
-        "summary": "Удалите сердцевину. Плотную грушу приготовьте; очень спелую мягкую можно предложить без приготовления.",
-        "details": [
-          "Половинку груши без сердцевины сварите или иначе приготовьте до мягкости и предложите взять из вашей руки. Кожицу можно оставить или снять.",
-          "Если груша очень спелая и легко поддаётся лёгкому нажатию пальцев, её можно не готовить: подойдут половинка или крупные тонкие ломтики. Другой вариант — натереть или размять мякоть и вмешать в кашу либо йогурт."
-        ],
         "points": [],
-        "warning": "Проверьте мягкость лёгким нажатием пальцев.",
-        "imageSpec": "One very ripe soft pear half with core and seeds removed, peeled, visibly tender not a hard green pear.",
-        "sourceParagraphs": [
-          375,
-          376
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pear/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие плоские кусочки",
+        "summary": "При пинцетном захвате предлагайте мягкую спелую грушу небольшими плоскими кусочками, с кожицей или без.",
+        "details": [
+          "Можно продолжать мягкие тонкие ломтики, половинки без сердцевины или приготовленные половинки."
+        ],
+        "warning": "Мякоть должна легко сминаться; избегайте твёрдых кубиков.",
+        "referenceServingForms": [
+          "небольшие плоские кусочки мягкой груши",
+          "мягкие тонкие ломтики или половинки",
+          "приготовленные половинки"
+        ],
+        "selectedImageForms": [
+          "небольшие плоские кусочки мягкой груши"
+        ],
+        "omittedImageFormsWithReasons": [
+          "мягкие тонкие ломтики или половинки — текстовая альтернатива.",
+          "приготовленные половинки — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие плоские кусочки, не кубики; точных миллиметров нет.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Небольшие плоские кусочки",
-        "summary": "Спелую мягкую грушу нарежьте небольшими плоскими частями, а не кубиками.",
-        "details": [
-          "При пинцетном захвате подойдут небольшие мягкие плоские кусочки с кожицей или без. Тонкие ломтики, половинки без сердцевины и приготовленные половинки остаются альтернативами."
-        ],
         "points": [],
-        "warning": "Выбирайте плоскую нарезку; твёрдую грушу предварительно размягчайте.",
-        "imageSpec": "Three small thin flat soft pear pieces, no skin seeds or core, not chunky cubes.",
-        "sourceParagraphs": [
-          377,
-          378
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pear/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Четвертинки и кусочки",
+        "summary": "Предлагайте мягкую спелую грушу четвертинками без сердцевины и семян либо небольшими кусочками.",
+        "details": [
+          "Когда ребёнок готов к откусыванию, можно дать целую очень мягкую спелую грушу. Твёрдые семена и сердцевину удалите заранее. Кожицу ребёнок может сначала жевать и выплёвывать."
+        ],
+        "warning": "Мягкость проверяйте у каждой груши.",
+        "referenceServingForms": [
+          "четвертинки мягкой спелой груши",
+          "небольшие кусочки мягкой груши",
+          "целая очень мягкая спелая груша при готовности к откусыванию"
+        ],
+        "selectedImageForms": [
+          "четвертинки мягкой спелой груши"
+        ],
+        "omittedImageFormsWithReasons": [
+          "небольшие кусочки мягкой груши — текстовая альтернатива.",
+          "целая очень мягкая спелая груша при готовности к откусыванию — текстовая альтернатива."
+        ],
+        "sizeBasis": "Четвертинки по естественной форме плода, без заданного числа сантиметров.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Мягкие дольки и кусочки",
-        "summary": "Подойдут четвертинки мягкой спелой груши без сердцевины и семян или маленькие плоские кусочки.",
-        "details": [
-          "Источник допускает также целую мягкую спелую грушу с кожицей при готовности ребёнка. Для фото выбрана четвертинка без сердцевины.",
-          "Кожицу ребёнок может выплёвывать. Перетирать её коренными зубами обычно становится легче ближе к 18–24 месяцам."
-        ],
         "points": [],
-        "warning": "Мягкость обязательна для всех перечисленных форм.",
-        "imageSpec": "Two soft ripe pear quarter wedges, core and seeds removed, no hard unripe flesh; one small piece beside sage child fork.",
-        "sourceParagraphs": [
-          379,
-          380
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/pear/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
-    "image": "assets/serving/p49-serving-v2.png",
+    "image": "assets/serving/p49-serving-v3.png",
     "imagePanels": 3,
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "6/9/12: мягкость, приготовление твёрдой груши, плоские небольшие части вместо кубиков; четвертинки и целый мягкий плод по навыкам.",
+      "report": "content/serving/reviews/2026-12-09-pear.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y350.0859375 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y350.0859375 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
+      "imageHash": "0af1e1209b6c147df9e4677b0b81afec76772b04d63320015ef00548079709a5",
       "imageNotes": [
-        "Крупная мягкая половина без сердцевины; затем тонкие плоские части; справа мягкие дольки и вилка."
+        "Все панели просмотрены после источника: тёплый фон, правая ладонь слева, собственное изображение без подписей. Масштаб приблизительный, мягкость проверяют перед едой, клиническая проверка не проводилась.",
+        "v3: приготовленная половинка; небольшие плоские части мягкой спелой груши вместо длинных приготовленных полосок; свежие очищенные четвертинки. Уменьшена средняя нарезка относительно руки: большая часть кусочков около ширины подушечки пальца, без кубиков. Светлая мякоть, семян/сердцевины нет."
       ],
-      "imageHash": "4900aac38d8424514a663bc881d860c76d57d8a44e301d88cf01542e3a73011b",
-      "checked": "2026-12-06"
+      "textHash": "0695d06cf7127741fee3de28044ae1bc37facadbe542f1f073cc38e6c45dfc06"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/pear/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/4e3aab60-3b9c-4de0-be05-9a555223d66e/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Открыта схема: приготовленная половинка 6+, небольшие части 9+, целая спелая мягкая груша 12+. Четвертинки 12 подтверждены полным текстом."
+    },
+    "blockedVariants": [],
+    "promptFiles": [
+      "content/serving/prompts/p49-v3-pear.txt"
+    ]
   },
   "p50": {
     "productId": "p50",
     "productName": "Банан",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "banan.png",
@@ -8455,87 +8651,140 @@ export const SERVING_GUIDES = {
         391
       ],
       "url": "https://solidstarts.com/foods/banana/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Продольные трети",
+        "summary": "Очистите банан. Надавите пальцем на торец мякоти и разделите её вдоль по естественным линиям на три части.",
+        "details": [
+          "Можно предложить половину очищенного банана или размять мякоть и наполнить ею ложку, которую ребёнок возьмёт сам. Если банан сильно прилипает к нёбу, попробуйте продольные части."
+        ],
+        "warning": "Предлагайте еду сидя и оставайтесь рядом.",
+        "referenceServingForms": [
+          "банан, разделённый вдоль на трети",
+          "половина очищенного банана",
+          "размятый банан на наполненной ложке"
+        ],
+        "selectedImageForms": [
+          "банан, разделённый вдоль на трети"
+        ],
+        "omittedImageFormsWithReasons": [
+          "половина очищенного банана — текстовая альтернатива.",
+          "размятый банан на наполненной ложке — текстовая альтернатива."
+        ],
+        "sizeBasis": "Естественные продольные трети, без заданного числа сантиметров.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Продольные части",
-        "summary": "Очищенный банан можно разделить вдоль на три части или размять для ложки.",
-        "details": [
-          "Источник допускает половину очищенного банана, продольные трети или пюре на заранее наполненной ложке. Чтобы разделить вдоль, надавите пальцем в торец очищенного плода: он расходится на три естественные части.",
-          "Банан мягкий и липкий, поэтому может прилипать к нёбу и вызывать выраженный рвотный рефлекс. В таком случае продольные трети могут быть удобнее толстого целого куска; мягкий банан не даёт того же ощущения формы, что более плотная крупная пища."
-        ],
         "points": [],
-        "warning": "При прилипании к нёбу выбирайте продольные части вместо толстого круглого куска.",
-        "imageSpec": "Three longitudinal thirds from a peeled ripe banana, flat ridged natural split faces, no thick round banana coins or peel.",
-        "sourceParagraphs": [
-          384,
-          385
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/banana/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие части",
+        "summary": "Продолжайте продольные трети. Если ребёнок набивает рот, отламывайте от них небольшие кусочки: неровная поверхность облегчает захват.",
+        "details": [
+          "Для пинцетного захвата подходят и ломтики банана. Их можно добавить в йогурт, овсянку или другую кашу."
+        ],
+        "warning": "Предлагайте размер, с которым ребёнок справляется.",
+        "referenceServingForms": [
+          "продольные трети",
+          "небольшие отломленные части продольных третей",
+          "ломтики банана отдельно или в мягком блюде"
+        ],
+        "selectedImageForms": [
+          "небольшие отломленные части продольных третей"
+        ],
+        "omittedImageFormsWithReasons": [
+          "продольные трети — текстовая альтернатива.",
+          "ломтики банана отдельно или в мягком блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие кусочки, не фиксированные кубики.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Кусочки продольных долек",
-        "summary": "Продолжайте продольные трети. При набивании рта разделите их на небольшие кусочки.",
-        "details": [
-          "Небольшие части, отломленные от продольной трети, обычно менее скользкие и их проще подхватить. Они подходят, если ребёнок пытается затолкнуть много еды сразу.",
-          "Источник также допускает ломтики для пинцетного захвата и добавления в йогурт, овсянку или кашу. На фото показаны небольшие части продольных долек."
-        ],
         "points": [],
-        "warning": "Не выкладывайте большой липкий комок банана.",
-        "imageSpec": "Four small irregular pieces broken from longitudinal banana thirds, ridged flat faces, not intact round coin slices.",
-        "sourceParagraphs": [
-          386,
-          387
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/banana/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Кусочки или продольные части",
+        "summary": "Предлагайте небольшие кусочки банана. По навыкам можно продолжать продольные части или дать целый очищенный банан.",
+        "details": [
+          "Размер подбирайте так, чтобы ребёнок уверенно откусывал и жевал."
+        ],
+        "warning": "Наблюдайте за размером укусов.",
+        "referenceServingForms": [
+          "небольшие кусочки",
+          "продольные части",
+          "целый очищенный банан по навыкам"
+        ],
+        "selectedImageForms": [
+          "небольшие кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "продольные части — текстовая альтернатива.",
+          "целый очищенный банан по навыкам — текстовая альтернатива."
+        ],
+        "sizeBasis": "Размер по навыкам, числовой нормы нет.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Кусочки по навыкам",
-        "summary": "Предлагайте маленькие части, продольные дольки или более крупную форму, с которой ребёнок уверенно справляется.",
-        "details": [
-          "Источник оставляет выбор между кусочками на один укус, продольными дольками и целым очищенным бананом. Удобный размер зависит от навыков и влияет на то, сколько ребёнок сможет съесть."
-        ],
         "points": [],
-        "warning": "Следите за захватом, откусыванием и склонностью набивать рот.",
-        "imageSpec": "Small ripe banana pieces from split thirds, one on sage child fork, no peel or thick round coin.",
-        "sourceParagraphs": [
-          388,
-          389
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/banana/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Учимся снимать кожуру",
+        "summary": "Предложите целый банан и покажите, как раскрывать кожуру и откусывать мякоть.",
+        "details": [
+          "Помогайте с кожурой по мере необходимости."
+        ],
+        "warning": "Кожуру не едят.",
+        "referenceServingForms": [
+          "целый банан с обучением очищению"
+        ],
+        "selectedImageForms": [
+          "целый банан с обучением очищению"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Целый плод, кожура раскрывается для еды.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Учимся чистить банан",
-        "summary": "По навыкам можно предложить банан более крупной формой и показать, как снимать кожуру.",
-        "details": [
-          "Источник предлагает вернуться к целому банану, если ребёнок справляется, и учить его очищать плод. Это также упражнение для рук; кожура не предназначена для еды."
-        ],
         "points": [],
-        "warning": "Помогайте с кожурой и показывайте небольшие укусы.",
-        "imageSpec": "One whole ripe banana partly peeled with peel folded fully away from edible end, suitable for learning to peel, no loose peel pieces.",
-        "sourceParagraphs": [
-          390,
-          391
-        ],
-        "panel": 3
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 3,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/banana/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
     "image": "assets/serving/p50-serving-v2.png",
@@ -8543,25 +8792,64 @@ export const SERVING_GUIDES = {
     "imageColumns": 2,
     "imageRows": 2,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Продольные трети; маленькие части из третей; небольшие кусочки с вилкой; банан для обучения очищению. Круглых шайб нет."
-      ],
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "Четыре этапа 6/9/12/18, продольные трети, размятая мякоть на ложке, небольшие части, обучение снятию кожуры.",
+      "report": "content/serving/reviews/2026-12-09-banana.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1024; рамка x39 y399.78125 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y399.78125 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
       "imageHash": "7ea4218a61e712643add25a49876dd6847fcab3cfa837a242d94bbfe0b56811b",
-      "checked": "2026-12-06"
+      "imageNotes": [
+        "Все панели просмотрены после источника: тёплый фон, правая ладонь слева, собственное изображение без подписей. Масштаб приблизительный, мягкость проверяют перед едой, клиническая проверка не проводилась.",
+        "v2 повторно просмотрена и сохранена: три естественные продольные части; отломленные небольшие части; кусочки с вилкой; целый банан с раскрываемой кожурой. 12 месяцев не потеряны из-за отсутствия отдельной панели исходной схемы. Примерная длина начальных частей около длины взрослого пальца или чуть больше; точного норматива источник не задаёт."
+      ],
+      "textHash": "911d8f07cc17934b8142c8ea3e49d14f98492de534110182471ddee0308649dd"
     },
     "imageWidth": 1024,
-    "imageHeight": 1536
+    "imageHeight": 1536,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/banana/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/3fb1e7c6-6dd3-40ad-bafa-f5220f03b585/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактически просмотрена схема: очищенная половина 6+, кружочки и небольшие части 9+, обучение очищению 18+. Этап 12 и продольные трети — из текста."
+    },
+    "blockedVariants": [],
+    "promptFiles": []
   },
   "p51": {
     "productId": "p51",
     "productName": "Авокадо",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "avokado.png",
@@ -8575,68 +8863,115 @@ export const SERVING_GUIDES = {
         400
       ],
       "url": "https://solidstarts.com/foods/avocado/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Крупные мягкие дольки",
+        "summary": "У спелого мягкого авокадо удалите косточку и кожуру. Предлагайте крупную половинку или толстые продольные дольки.",
+        "details": [
+          "Можно размять мякоть и подать на наполненной ложке либо намазать на полоску тоста. Если долька скользит в руке, немного мелкой кокосовой стружки улучшит захват."
+        ],
+        "warning": "Используйте мягкую спелую мякоть.",
+        "referenceServingForms": [
+          "крупная очищенная половинка",
+          "толстые очищенные дольки",
+          "размятая мякоть на ложке или тосте",
+          "дольки с мелкой кокосовой стружкой"
+        ],
+        "selectedImageForms": [
+          "толстые очищенные дольки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупная очищенная половинка — текстовая альтернатива.",
+          "размятая мякоть на ложке или тосте — текстовая альтернатива.",
+          "дольки с мелкой кокосовой стружкой — текстовая альтернатива."
+        ],
+        "sizeBasis": "Крупные дольки для ладонного захвата; точные сантиметры не установлены.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Мягкие крупные дольки",
-        "summary": "Удалите кожуру и косточку. Подойдут крупные половинки или толстые дольки спелого мягкого авокадо.",
-        "details": [
-          "Авокадо можно также размять и предложить с ложки или тонко намазать на другую еду, например тост.",
-          "Если мякоть скользит в руке, источник предлагает немного очищенных семян конопли или мелкой кокосовой стружки для сцепления. Учитывайте знакомство ребёнка с добавкой."
-        ],
         "points": [],
-        "warning": "Косточку и кожуру удалите до подачи.",
-        "imageSpec": "Two thick ripe soft avocado wedges, all peel and pit removed, pale green flesh, no intact pit.",
-        "sourceParagraphs": [
-          395,
-          396
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/avocado/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие кусочки",
+        "summary": "При появлении пинцетного захвата нарежьте мягкую мякоть без косточки и кожуры небольшими кусочками.",
+        "details": [
+          "Если маленькие кусочки пока трудно брать, продолжайте крупные дольки или размятое авокадо."
+        ],
+        "warning": "Проверяйте мягкость мякоти.",
+        "referenceServingForms": [
+          "небольшие очищенные кусочки",
+          "крупные дольки",
+          "размятая мякоть"
+        ],
+        "selectedImageForms": [
+          "небольшие очищенные кусочки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "крупные дольки — текстовая альтернатива.",
+          "размятая мякоть — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части по захвату, без миллиметровой нормы.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Маленькие мягкие кусочки",
-        "summary": "При пинцетном захвате попробуйте небольшие части спелого авокадо.",
-        "details": [
-          "Маленькие мягкие кусочки удобно поднимать большим и указательным пальцами. Если захват пока труден, продолжайте крупные дольки либо пюре."
-        ],
         "points": [],
-        "warning": "Слишком скользкие мелкие кусочки можно заменить крупной долькой или пюре.",
-        "imageSpec": "Three small ripe soft avocado pieces, no skin or pit, fingertip size.",
-        "sourceParagraphs": [
-          397,
-          398
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/avocado/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "18-months",
         "minMonths": 18,
+        "title": "Половинка для ложки",
+        "summary": "Удалите косточку и предложите половинку спелого авокадо в кожуре, чтобы ребёнок учился зачерпывать мякоть ложкой.",
+        "details": [
+          "Дольки, небольшие кусочки и размятое авокадо также остаются подходящими вариантами."
+        ],
+        "warning": "Кожура служит оболочкой; её не едят.",
+        "referenceServingForms": [
+          "половинка в кожуре без косточки для зачерпывания",
+          "дольки",
+          "небольшие кусочки",
+          "размятая мякоть"
+        ],
+        "selectedImageForms": [
+          "половинка в кожуре без косточки для зачерпывания"
+        ],
+        "omittedImageFormsWithReasons": [
+          "дольки — текстовая альтернатива.",
+          "небольшие кусочки — текстовая альтернатива.",
+          "размятая мякоть — текстовая альтернатива."
+        ],
+        "sizeBasis": "Половинка натурального плода.",
+        "id": "18-months",
         "maxMonths": null,
         "label": "18 мес.+",
-        "title": "Пробуем вычерпывать",
-        "summary": "Подойдут удобные кусочки, пюре или спелая половинка в кожуре без косточки для работы ложкой.",
-        "details": [
-          "Для практики прибора можно предложить спелый авокадо, разрезанный пополам и оставленный в кожуре. Косточку обязательно удалите; ребёнок вычерпывает мягкую мякоть.",
-          "Кусочки и пюре остаются равно подходящими вариантами."
-        ],
         "points": [],
-        "warning": "Кожура служит оболочкой, а не частью для еды.",
-        "imageSpec": "One ripe avocado half IN skin with pit completely removed and hollow visible, sage child spoon beside soft flesh; no loose pit.",
-        "sourceParagraphs": [
-          399,
-          400
-        ],
-        "panel": 2
+        "sourceAgeHeading": "18 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/avocado/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
     "image": "assets/serving/p51-serving-v2.png",
@@ -8644,25 +8979,74 @@ export const SERVING_GUIDES = {
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Первые две стадии без кожуры и косточки; последняя — половина в кожуре для вычерпывания ложкой, косточки нет."
-      ],
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "6/9/18, мягкая зрелость, удаление косточки, кожура только как оболочка для зачерпывания в 18.",
+      "report": "content/serving/reviews/2026-12-09-avocado.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "18-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y357.671875 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y357.671875 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
       "imageHash": "9cdf3a3110d86079bba11106098f1faf9150829b4e1d813237de9c2c1503fbf4",
-      "checked": "2026-12-06"
+      "imageNotes": [
+        "Все панели просмотрены после источника: тёплый фон, правая ладонь слева, собственное изображение без подписей. Масштаб приблизительный, мягкость проверяют перед едой, клиническая проверка не проводилась.",
+        "v2 повторно просмотрена: крупные очищенные дольки без тёмной кожуры; небольшие очищенные части; половина в кожуре без косточки, ложка. Последняя панель именно 18, а не стандартные 12 месяцев."
+      ],
+      "textHash": "b37dca2d7409ab7be21e2ba05adad1eaddde724bcad67a5553f39689b2c7a036"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/avocado/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/1a3e948e-7381-411e-bacc-3e67333064df/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактически просмотрены крупные очищенные дольки 6+, маленькие части 9+, половина в кожуре с ложкой 18+."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": 6,
+        "variant": "Обваливание в целых/рубленых семенах, включая описанные конопляные семена",
+        "reason": "CDC отдельно относит whole or chopped nuts and seeds к рискам. Не подменяем это утверждением о проверенной безопасности любых семян; в родительской альтернативе оставлена мелкая кокосовая стружка.",
+        "evidence": [
+          "https://solidstarts.com/foods/avocado/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
+      }
+    ],
+    "promptFiles": []
   },
   "p52": {
     "productId": "p52",
     "productName": "Манго",
-    "version": 2,
-    "status": "editorial-reviewed",
+    "version": 3,
+    "status": "ready-for-app",
     "source": {
       "file": "Копия Как подавать продукты.docx",
       "key": "mango.png",
@@ -8676,68 +9060,104 @@ export const SERVING_GUIDES = {
         410
       ],
       "url": "https://solidstarts.com/foods/mango/",
-      "checked": "2026-12-06"
+      "checked": "2026-12-09"
     },
-    "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+    "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
     "stages": [
       {
-        "id": "6-months",
         "minMonths": 6,
+        "title": "Длинные мягкие дольки",
+        "summary": "Выберите спелое манго: мякоть должна легко сминаться при лёгком нажатии между пальцами. Удалите кожуру и косточку, нарежьте длинными дольками.",
+        "details": [
+          "Можно размять мякоть и вмешать в мягкую еду, например йогурт или рикотту. Эти молочные продукты содержат молоко."
+        ],
+        "warning": "Жёсткая неспелая мякоть и косточка не подходят.",
+        "referenceServingForms": [
+          "длинные очищенные дольки спелого мягкого манго",
+          "размятая мякоть в мягкой еде"
+        ],
+        "selectedImageForms": [
+          "длинные очищенные дольки спелого мягкого манго"
+        ],
+        "omittedImageFormsWithReasons": [
+          "размятая мякоть в мягкой еде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Длинная долька для ладонного захвата; точный размер не задан.",
+        "id": "6-months",
         "maxMonths": null,
         "label": "6 мес.+",
-        "title": "Спелые мягкие дольки",
-        "summary": "Предлагайте длинные дольки очищенного манго или пюре. Мякоть должна легко разминаться пальцами.",
-        "details": [
-          "Проверьте спелость лёгким сжатием большого и указательного пальцев. Очищенные длинные дольки можно держать рукой, а пюре — смешивать с йогуртом, рикоттой или другой подходящей мягкой едой.",
-          "Исходник первым вариантом называет очищенную крупную косточку с большей частью мякоти, снятой для грызения, и предлагает насечки или обсыпку кокосом, конопляными сердцевинами либо детскими хлопьями для сцепления. Этот вариант не перенесён в родительский сценарий: фото показывает мякоть без косточки."
-        ],
         "points": [],
-        "warning": "Косточка не показана как предмет для самостоятельного грызения.",
-        "imageSpec": "Two long very ripe soft peeled mango wedges, yellow-orange flesh, NO pit or skin anywhere.",
-        "sourceParagraphs": [
-          405,
-          406
-        ],
-        "panel": 0
+        "sourceAgeHeading": "6 months old +:",
+        "panel": 0,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/mango/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "9-months",
         "minMonths": 9,
+        "title": "Небольшие кусочки",
+        "summary": "Когда ребёнок освоит пинцетный захват, предлагайте небольшие кусочки спелого мягкого манго без кожуры и косточки.",
+        "details": [
+          "Можно дать заранее наполненную вилку или продолжать длинные мягкие дольки и размятую мякоть в знакомом блюде."
+        ],
+        "warning": "Каждый кусочек должен легко сминаться между пальцами.",
+        "referenceServingForms": [
+          "небольшие кусочки для рук или наполненной вилки",
+          "длинные мягкие дольки",
+          "размятая мякоть в блюде"
+        ],
+        "selectedImageForms": [
+          "небольшие кусочки для рук или наполненной вилки"
+        ],
+        "omittedImageFormsWithReasons": [
+          "длинные мягкие дольки — текстовая альтернатива.",
+          "размятая мякоть в блюде — текстовая альтернатива."
+        ],
+        "sizeBasis": "Небольшие части по навыкам, без фиксированной сантиметровой нормы.",
+        "id": "9-months",
         "maxMonths": null,
         "label": "9 мес.+",
-        "title": "Мягкие кусочки",
-        "summary": "При захвате двумя пальцами можно предлагать небольшие части мягкого манго, руками или на подготовленной вилке.",
-        "details": [
-          "Крупные очищенные дольки остаются вариантом. Манго по-прежнему должно легко разминаться лёгким нажатием пальцев.",
-          "Пюре в йогурте, рикотте или другой мягкой пище подходит и дальше. Упомянутая в исходнике косточка как предмет для грызения не используется в этой карточке."
-        ],
         "points": [],
-        "warning": "Удалите кожуру и косточку; проверьте мягкость.",
-        "imageSpec": "Three small very ripe soft mango pieces, peeled and pit-free, not hard unripe cubes.",
-        "sourceParagraphs": [
-          407,
-          408
-        ],
-        "panel": 1
+        "sourceAgeHeading": "9 months old +:",
+        "panel": 1,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/mango/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       },
       {
-        "id": "12-months",
         "minMonths": 12,
+        "title": "Практика с вилкой",
+        "summary": "Предлагайте небольшие кусочки спелого манго и детскую вилку. Кожуру и косточку удалите заранее.",
+        "details": [
+          "Если ребёнку трудно наколоть мякоть, наполните вилку и положите рядом с фруктом, чтобы он взял её сам."
+        ],
+        "warning": "Манго должно оставаться мягким.",
+        "referenceServingForms": [
+          "небольшие кусочки с вилкой"
+        ],
+        "selectedImageForms": [
+          "небольшие кусочки с вилкой"
+        ],
+        "omittedImageFormsWithReasons": [],
+        "sizeBasis": "Небольшие части без придуманного размера.",
+        "id": "12-months",
         "maxMonths": null,
         "label": "12 мес.+",
-        "title": "Кусочек на вилке",
-        "summary": "Наколите небольшой мягкий кусочек манго и положите вилку рядом, чтобы ребёнок взял её сам.",
-        "details": [
-          "Небольшие части спелого манго подходят для знакомства с вилкой. Когда навык только развивается, взрослый может заранее наколоть мякоть и положить прибор возле еды."
-        ],
         "points": [],
-        "warning": "Манго должно легко раздавливаться, а не быть плотным.",
-        "imageSpec": "Small soft ripe mango pieces, one on sage child fork, no pit or peel.",
-        "sourceParagraphs": [
-          409,
-          410
-        ],
-        "panel": 2
+        "sourceAgeHeading": "12 months old +:",
+        "panel": 2,
+        "textReview": "source-compared",
+        "imageReview": "image-reviewed",
+        "evidence": [
+          "https://solidstarts.com/foods/mango/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+        ]
       }
     ],
     "image": "assets/serving/p52-serving-v2.png",
@@ -8745,29 +9165,71 @@ export const SERVING_GUIDES = {
     "imageColumns": 3,
     "imageRows": 1,
     "editorialIssues": [],
-    "safetyOverrides": [
-      {
-        "paragraphs": [
-          406,
-          408
-        ],
-        "sourceMeaning": "whole mango pit with most flesh removed as teether",
-        "appChoice": "use peeled soft flesh; withhold pit-teether image",
-        "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-      }
-    ],
     "review": {
-      "translation": "source facts checked",
-      "image": "visually-reviewed",
-      "clinical": "not performed",
-      "imageNotes": [
-        "Манго очищено: крупные мягкие дольки, затем маленькие кусочки, последняя стадия с вилкой. Косточки и кожуры нет."
-      ],
+      "translation": "source-compared",
+      "image": "image-reviewed",
+      "clinical": "not-performed",
+      "reviewedBy": "Codex",
+      "checked": "2026-12-09",
+      "unresolved": [],
+      "scope": "6/9/12: мягкие очищенные дольки, затем маленькие кусочки при пинцетном захвате, вилка; косточка отделена как конфликт.",
+      "report": "content/serving/reviews/2026-12-09-mango.md",
+      "ui": {
+        "status": "passed",
+        "viewport": "390x844 browser; not physical iPhone",
+        "ages": [
+          "6-months",
+          "9-months",
+          "12-months"
+        ],
+        "panels": [
+          0,
+          1,
+          2
+        ],
+        "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1774; рамка x39 y368.515625 112×168 осталась прежней.",
+        "failedImage": "4175: 404, рамка x39 y368.515625 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+        "checked": "2026-12-09"
+      },
       "imageHash": "a7c95effa788d98b82cd18f9e7cb3a60dbda4c35b35294a7c17d6fa96be9306b",
-      "checked": "2026-12-06"
+      "imageNotes": [
+        "Все панели просмотрены после источника: тёплый фон, правая ладонь слева, собственное изображение без подписей. Масштаб приблизительный, мягкость проверяют перед едой, клиническая проверка не проводилась.",
+        "v2 повторно просмотрена: длинные очищенные дольки, маленькие кусочки, кусочки и вилка. Натуральная жёлто-оранжевая мякоть, косточек/кожуры нет. Косточка-прорезыватель не изображена."
+      ],
+      "textHash": "de9c589e7c5ac672bfea3e876e713d4c0a920d61e12d1ef6f42c9ade7794d2bb"
     },
     "imageWidth": 1774,
-    "imageHeight": 887
+    "imageHeight": 887,
+    "releaseStatus": "ready-for-app",
+    "rulesVersion": "1.0",
+    "readerCopyVersion": 1,
+    "visualReferenceReview": {
+      "status": "approved-for-generation",
+      "pageUrl": "https://solidstarts.com/foods/mango/",
+      "imageUrls": [
+        "https://cdn.solidstarts.com/images/production/132b0985-4d2a-49d7-aa69-b9ed9c14fab2/original.jpg?crop=2550%2C2550&format=webp&quality=75&upscaling=off&width=3840"
+      ],
+      "viewedAt": "2026-12-09",
+      "method": "Фактическая схема открыта и просмотрена в браузере.",
+      "observed": "Фактически просмотрены 6+ косточка с минимумом мякоти и длинная долька, 9+ небольшие кусочки и долька, 12+ кусочки и вилка. Косточка не выбрана для приложения."
+    },
+    "blockedVariants": [
+      {
+        "status": "blocked-source-conflict",
+        "age": [
+          6,
+          9
+        ],
+        "variant": "Целая косточка с остатком мякоти для жевания",
+        "reason": "NHS требует удалять твёрдые косточки до подачи. Доступны подтверждённые мягкие дольки и пюре. Риск реакций на семя у чувствительных к кешью/фисташке дополнительно не позволяет универсальную рекомендацию.",
+        "evidence": [
+          "https://solidstarts.com/foods/mango/",
+          "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+          "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+        ]
+      }
+    ],
+    "promptFiles": []
   },
   "p53": {
     "productId": "p53",

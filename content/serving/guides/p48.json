@@ -1,8 +1,8 @@
 {
   "productId": "p48",
   "productName": "Яблоко",
-  "version": 2,
-  "status": "editorial-reviewed",
+  "version": 3,
+  "status": "ready-for-app",
   "source": {
     "file": "Копия Как подавать продукты.docx",
     "key": "yabloko.png",
@@ -18,120 +18,232 @@
       371
     ],
     "url": "https://solidstarts.com/foods/apple/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-09"
   },
-  "note": "Возраст — ориентир: учитывайте готовность к прикорму и навыки ребёнка. Кормите сидя, под постоянным наблюдением взрослого. Изображение показывает примерный масштаб; мягкость еды проверьте перед подачей.",
+  "note": "Перед подачей проверьте мягкость еды. Кормите ребёнка сидя и оставайтесь рядом. Нарезку подбирайте по навыкам.",
   "stages": [
     {
-      "id": "6-months",
       "minMonths": 6,
+      "title": "Мягкая приготовленная половинка",
+      "summary": "Снимите кожицу, удалите сердцевину и семена. Сварите или запеките половинку яблока: мякоть должна легко прокалываться вилкой.",
+      "details": [
+        "Можно размять приготовленное яблоко. Сырое — только мелко натереть и вмешать в мягкую еду, например йогурт. Йогурт и сливочное масло содержат молоко; корица, имбирь или кардамон помогут разнообразить вкус."
+      ],
+      "warning": "Твёрдая сырая половинка не подходит.",
+      "referenceServingForms": [
+        "мягкая приготовленная половинка",
+        "пюре из приготовленного яблока",
+        "мелко тёртое сырое яблоко в мягкой еде"
+      ],
+      "selectedImageForms": [
+        "мягкая приготовленная половинка"
+      ],
+      "omittedImageFormsWithReasons": [
+        "пюре из приготовленного яблока — текстовая альтернатива.",
+        "мелко тёртое сырое яблоко в мягкой еде — текстовая альтернатива."
+      ],
+      "sizeBasis": "Половинка без сердцевины; точный размер плода не указан.",
+      "id": "6-months",
       "maxMonths": null,
       "label": "6 мес.+",
-      "title": "Мягкая половинка или пюре",
-      "summary": "Удалите кожицу, сердцевину и семена. Половинки яблока сварите или запеките до мягкости.",
-      "details": [
-        "Приготовленная половинка должна легко прокалываться вилкой. Её можно дать в руку либо размять в пюре. Для разнообразия источник упоминает имбирь, кардамон и добавки жира; часть названий в документе потеряна.",
-        "Если яблоко сырое, на этом этапе используйте тёрку и подавайте стружку для зачерпывания."
-      ],
       "points": [],
-      "warning": "Твёрдое сырое яблоко не заменяет приготовленную половинку.",
-      "imageSpec": "One peeled cooked soft apple half with core and seeds fully removed, no raw crunchy half, a small hollow where core was.",
-      "sourceParagraphs": [
-        364,
-        365
-      ],
-      "panel": 0
+      "sourceAgeHeading": "6 months old +:",
+      "panel": 0,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/apple/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "9-months",
       "minMonths": 9,
+      "title": "Мелко натёртое яблоко",
+      "summary": "Удалите семена и сердцевину. Сырое яблоко мелко натрите; приготовленное до мягкости можно продолжать подавать частями.",
+      "details": [
+        "Мелкую стружку удобно вмешивать в мягкую еду."
+      ],
+      "warning": "Не заменяйте мелкую стружку твёрдыми сырыми кубиками или толстыми дольками.",
+      "referenceServingForms": [
+        "мелко тёртое яблоко",
+        "приготовленные мягкие части"
+      ],
+      "selectedImageForms": [
+        "мелко тёртое яблоко"
+      ],
+      "omittedImageFormsWithReasons": [
+        "приготовленные мягкие части — текстовая альтернатива."
+      ],
+      "sizeBasis": "Мелкая тёрка; нормы 1 см в текущем тексте нет.",
+      "id": "9-months",
       "maxMonths": null,
       "label": "9 мес.+",
-      "title": "Мягкие части или тёртое яблоко",
-      "summary": "Продолжайте приготовленные части. Сырое яблоко для осторожной подачи мелко натирайте.",
-      "details": [
-        "В базе помимо приготовленного и тёртого яблока описаны сырые кружки и полукружья около 1 см толщиной, с кожицей или без. Кожица удерживает форму, а ребёнок может её жевать и выплёвывать.",
-        "Сырые плотные части яблока остаются риском удушья, поэтому вариант толщиной 1 см не выбран для этой карточки. На фото показано мелко натёртое яблоко. Не пытайтесь вслепую извлекать пищу пальцами изо рта; обучение выплёвыванию не заменяет первую помощь при удушье."
-      ],
       "points": [],
-      "warning": "Сырые плотные ломтики толщиной около 1 см не включены в рекомендацию.",
-      "imageSpec": "Small loose pile of finely grated peeled raw apple, delicate pale shreds, no thick raw slices or chunks.",
-      "sourceParagraphs": [
-        366,
-        367
-      ],
-      "panel": 1
+      "sourceAgeHeading": "9 months old +:",
+      "panel": 1,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/apple/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "18-months",
       "minMonths": 18,
+      "title": "Мягкие кусочки",
+      "summary": "Продолжайте подавать мягкое приготовленное яблоко или мелко натёртую мякоть без семян и сердцевины.",
+      "details": [
+        "Подбирайте кусочки по навыкам жевания. Ешьте сидя за столом, без коляски или автокресла."
+      ],
+      "warning": "Возраст не делает твёрдое сырое яблоко подходящим для любого ребёнка.",
+      "referenceServingForms": [
+        "приготовленные мягкие части",
+        "мелко тёртая мякоть"
+      ],
+      "selectedImageForms": [
+        "приготовленные мягкие части"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мелко тёртая мякоть — текстовая альтернатива."
+      ],
+      "sizeBasis": "Продолжение приготовленной подачи, без нового размера.",
+      "id": "18-months",
       "maxMonths": null,
       "label": "18 мес.+",
-      "title": "Подбираем текстуру по навыкам",
-      "summary": "Сохраняйте мягкое приготовленное яблоко или мелкую стружку. Возраст сам по себе не означает готовность к твёрдым кускам.",
-      "details": [
-        "Источник рассматривает целое яблоко при тщательном жевании и готовности спокойно сидеть за едой. Он предпочитает менее хрустящие сорта, удаление сердцевины, плодоножки и семян заранее; кожицу допускает снять полностью или полосками.",
-        "Там же целое яблоко сравнивается с крупной сырой долькой: от дольки может отломиться заострённый кусок. Этот сравнительный довод не означает отсутствия риска. Для родительской карточки выбран приготовленный мягкий вариант; не предлагайте яблоко в коляске или автокресле."
-      ],
       "points": [],
-      "warning": "Твёрдые сырые дольки и четвертинки не становятся безопасными только из-за возраста.",
-      "imageSpec": "Three small soft cooked peeled apple pieces with no seeds or core, one on sage child fork.",
-      "sourceParagraphs": [
-        368,
-        369
-      ],
-      "panel": 2
+      "sourceAgeHeading": "18 months old +:",
+      "panel": 2,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/apple/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     },
     {
-      "id": "24-months",
       "minMonths": 24,
+      "title": "Приготовленные дольки",
+      "summary": "Готовьте очищенные дольки без сердцевины и семян до мягкости. Мелко натёртое яблоко тоже остаётся подходящим вариантом.",
+      "details": [
+        "Ребёнок должен спокойно сидеть во время еды; взрослый остаётся рядом."
+      ],
+      "warning": "Проверьте мягкость мякоти перед подачей.",
+      "referenceServingForms": [
+        "приготовленные мягкие дольки",
+        "мелко тёртая мякоть"
+      ],
+      "selectedImageForms": [
+        "приготовленные мягкие дольки"
+      ],
+      "omittedImageFormsWithReasons": [
+        "мелко тёртая мякоть — текстовая альтернатива."
+      ],
+      "sizeBasis": "Приготовленные дольки вместо спорных сырых четвертинок.",
+      "id": "24-months",
       "maxMonths": null,
       "label": "24 мес.+",
-      "title": "Мягкая подача остаётся подходящей",
-      "summary": "Продолжайте приготовленные кусочки либо мелко натёртое яблоко.",
-      "details": [
-        "В исходнике после двух лет допускаются сырые четвертинки и дольки при зрелых навыках: точные небольшие укусы, перемещение пищи к боковым зубам, тщательное жевание и спокойное сидение.",
-        "Как универсальную рекомендацию для всех двухлетних детей этот переход не используем. Более осторожный вариант — мягкие приготовленные части или мелкая стружка. Взрослый остаётся рядом; еда не предлагается в движущейся коляске или автокресле."
-      ],
       "points": [],
-      "warning": "Наблюдение не заменяет подготовку безопасной текстуры.",
-      "imageSpec": "Soft cooked peeled apple wedges with core and seeds removed, no whole raw apple or thick raw crunchy wedge.",
-      "sourceParagraphs": [
-        370,
-        371
-      ],
-      "panel": 3
+      "sourceAgeHeading": "24 months old +:",
+      "panel": 3,
+      "textReview": "source-compared",
+      "imageReview": "image-reviewed",
+      "evidence": [
+        "https://solidstarts.com/foods/apple/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
+      ]
     }
   ],
-  "image": "assets/serving/p48-serving-v2.png",
+  "image": "assets/serving/p48-serving-v3.png",
   "imagePanels": 4,
   "imageColumns": 2,
   "imageRows": 2,
-  "editorialIssues": [
-    "В абзаце 365 отсутствуют несколько названий добавок."
-  ],
-  "safetyOverrides": [
-    {
-      "paragraphs": [
-        367,
-        369,
-        371
-      ],
-      "sourceMeaning": "raw thick slices at 9 months and whole apples/wedges at later stages with conditions",
-      "appChoice": "show cooked soft apple or fine grating; preserve source conditions in editorial explanation",
-      "basis": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/"
-    }
-  ],
+  "editorialIssues": [],
   "review": {
-    "translation": "source facts checked",
-    "image": "visually-reviewed",
-    "clinical": "not performed",
+    "translation": "source-compared",
+    "image": "image-reviewed",
+    "clinical": "not-performed",
+    "reviewedBy": "Codex",
+    "checked": "2026-12-09",
+    "unresolved": [],
+    "scope": "6/9/18/24; убрана неподтверждённая текущей страницей толщина 1 см; приготовленные/тёртые формы сохранены, сырые твёрдые варианты отделены.",
+    "report": "content/serving/reviews/2026-12-09-apple.md",
+    "ui": {
+      "status": "passed",
+      "viewport": "390x844 browser; not physical iPhone",
+      "ages": [
+        "6-months",
+        "9-months",
+        "18-months",
+        "24-months"
+      ],
+      "panels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "slowImage": "4174: задержка 20 секунд, complete=false/naturalWidth=0 затем complete=true/naturalWidth=1024; рамка x39 y418.6171875 112×168 осталась прежней.",
+      "failedImage": "4175: 404, рамка x39 y418.6171875 112×168, текст «Фото не загрузилось. Используйте описание подачи.»; описание доступно.",
+      "checked": "2026-12-09"
+    },
+    "imageHash": "37b9e6ee722ddb40fea6ae9d928364628e3fec184361866f6e13f1b02785a22e",
     "imageNotes": [
-      "Все четыре панели соответствуют выбранным стадиям: приготовленная половина без сердцевины, тёртая мякоть, мягкие кусочки, приготовленные дольки. Сырых твёрдых кусков нет."
+      "Все панели просмотрены после источника: тёплый фон, правая ладонь слева, собственное изображение без подписей. Масштаб приблизительный, мягкость проверяют перед едой, клиническая проверка не проводилась.",
+      "v3: очищенная приготовленная половинка без сердцевины; действительно мелкая влажная стружка вместо прежних толстых полосок; мягкие приготовленные кусочки и дольки. Сырые целые яблоки и крупные сырые четвертинки не показаны."
     ],
-    "imageHash": "c1aa7fc9e2f1bce85a2bd84a19e861effedfdeea62de7ce19771b7c6ac91800a",
-    "checked": "2026-12-06"
+    "textHash": "5553ca705252acc7ebc7338af402666e63e150c82213175a62691198d1631f81"
   },
   "imageWidth": 1024,
-  "imageHeight": 1536
+  "imageHeight": 1536,
+  "releaseStatus": "ready-for-app",
+  "rulesVersion": "1.0",
+  "readerCopyVersion": 1,
+  "visualReferenceReview": {
+    "status": "approved-for-generation",
+    "pageUrl": "https://solidstarts.com/foods/apple/",
+    "imageUrls": [
+      "https://cdn.solidstarts.com/images/production/278a26f0-0308-4904-bac0-54dc620b111a/original.jpg?crop=1275%2C1275&format=webp&quality=75&upscaling=off&width=3840"
+    ],
+    "viewedAt": "2026-12-09",
+    "method": "Фактическая схема открыта и просмотрена в браузере.",
+    "observed": "Схема фактически открыта: приготовленные половинки 6+, тонкие сырые ломтики 9+, целое 18+, дольки Varies. Последний возраст 24 подтверждён текстом, не подписью картинки."
+  },
+  "blockedVariants": [
+    {
+      "status": "blocked-source-conflict",
+      "age": 9,
+      "variant": "Сырые круглые и полукруглые ломтики",
+      "reason": "NHS допускает тонкие ломтики вообще, но CDC указывает твёрдые сырые куски яблока как риск. Продуктовый текст не задаёт точной толщины. До профильного решения оставлены приготовленное и мелко тёртое яблоко.",
+      "evidence": [
+        "https://solidstarts.com/foods/apple/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    },
+    {
+      "status": "blocked-source-conflict",
+      "age": 18,
+      "variant": "Целое сырое яблоко для откусывания",
+      "reason": "Условия продуктовой страницы не устраняют общий риск твёрдой сырой мякоти; сохраняется приготовленная форма.",
+      "evidence": [
+        "https://solidstarts.com/foods/apple/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    },
+    {
+      "status": "blocked-source-conflict",
+      "age": 24,
+      "variant": "Сырые четвертинки и крупные дольки",
+      "reason": "Переход не опубликован как универсальный; сохранены приготовленные части.",
+      "evidence": [
+        "https://solidstarts.com/foods/apple/",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+        "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      ]
+    }
+  ],
+  "promptFiles": [
+    "content/serving/prompts/p48-v3-apple.txt"
+  ]
 }
