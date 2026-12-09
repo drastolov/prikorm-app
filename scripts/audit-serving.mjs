@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { PRODUCTS } from '../js/data.js';
 import { SERVING_GUIDES } from '../js/serving.js';
 import { validateGuide } from './build-serving.mjs';
+import { readerCopyIssues } from './reader-copy.mjs';
 
 const root = new URL('../', import.meta.url);
 const rows = PRODUCTS.map(p => {
@@ -37,9 +38,11 @@ const rows = PRODUCTS.map(p => {
   if (['ready-for-preview','ready-for-app'].includes(g.releaseStatus)) {
     try {validateGuide(g);status=g.releaseStatus;} catch(e) {issues.push(e.message);status='review-invalidated';}
   }
-  return {id:p.id,name:p.name,status,ages:g.stages.map(s=>s.label),image:g.image||null,runtime:Boolean(SERVING_GUIDES[p.id]),runtimeMatchesEditorial:JSON.stringify(SERVING_GUIDES[p.id])===JSON.stringify(g),technicalIssues:issues};
+  return {id:p.id,name:p.name,status,ages:g.stages.map(s=>s.label),image:g.image||null,runtime:Boolean(SERVING_GUIDES[p.id]),runtimeMatchesEditorial:JSON.stringify(SERVING_GUIDES[p.id])===JSON.stringify(g),readerCopyIssues:readerCopyIssues(g),technicalIssues:issues};
 });
 const report={checkedAt:new Date().toISOString(),scope:'Technical inventory only. This script cannot verify medical meaning, actual source viewing or visual correctness.',counts:{products:rows.length,guides:rows.filter(r=>r.status!=='missing-guide').length,images:rows.filter(r=>r.image).length,runtimeGuides:Object.keys(SERVING_GUIDES).length,runtimeImages:Object.values(SERVING_GUIDES).filter(g=>g.image).length,reviewedForPreview:rows.filter(r=>r.status==='ready-for-preview').length,readyForApp:rows.filter(r=>r.status==='ready-for-app').length,missingGuides:rows.filter(r=>r.status==='missing-guide').length,technicalIssueProducts:rows.filter(r=>r.technicalIssues.length).length},products:rows};
+report.counts.readerCopyProducts=rows.filter(r=>r.readerCopyIssues?.length).length;
+report.counts.readerCopyFindings=rows.reduce((n,r)=>n+(r.readerCopyIssues?.length||0),0);
 writeFileSync(new URL('content/serving/reviews/catalog-progress.json',root),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report.counts,null,2));
 for(const r of rows.filter(r=>r.technicalIssues.length)) console.log(r.id+': '+r.technicalIssues.join(', '));
