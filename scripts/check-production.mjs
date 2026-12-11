@@ -53,9 +53,11 @@ async function verify() {
     const data = blank();
     data.child.name = marker;
     // Verify the new planner/shopping payload through the real API, using only this synthetic diary.
-    data.journey = { id: marker, startDate: '2026-12-11', paused: false, shopping: { 'pip-hemp': 'have' } };
+    data.journey = { id: marker, startDate: '2026-12-11', paused: false, shopping: { 'pip-hemp': 'have', 'w3-pip-rice': 'bought' } };
     data.plans = [{ id: `${marker}-plan`, journeyId: marker, day: 1, recipeId: 'pip-broccoli',
-      title: 'Release check', date: '2026-12-11', time: '12:00', pids: ['p0', 'p157'], status: 'planned', logId: '' }];
+      title: 'Release check', date: '2026-12-11', time: '12:00', pids: ['p0', 'p157'], status: 'planned', logId: '' },
+      {id:`${marker}-day21`,journeyId:marker,day:21,recipeId:'pip-breakfast-tacos',title:'Release day 21',date:'2026-12-31',time:'',pids:['p124','p7','p171','p51'],status:'planned',logId:''},
+      {id:`${marker}-family`,journeyId:marker,day:19,extra:true,recipeId:'pip-antipasto',title:'Release family meal',date:'2026-12-29',time:'',pids:['p7','p171','p44','p131','p9'],status:'planned',logId:''}];
     touched = true;
     const saved = await call(state, raw, "PUT", { data, revision: 0 });
     requireCheck(saved.code === 200 && saved.body.revision === 1, "Cloud write failed");
@@ -63,6 +65,8 @@ async function verify() {
     requireCheck(restored.code === 200 && restored.body.revision === 1 &&
       restored.body.data?.child?.name === marker && restored.body.data?.journey?.id === marker &&
       restored.body.data?.journey?.shopping?.['pip-hemp'] === 'have' &&
+      restored.body.data?.journey?.shopping?.['w3-pip-rice'] === 'bought' &&
+      restored.body.data?.plans?.[1]?.day === 21 && restored.body.data?.plans?.[2]?.extra === true &&
       restored.body.data?.plans?.[0]?.recipeId === 'pip-broccoli' &&
       restored.body.data?.plans?.[0]?.pids?.join(',') === 'p0,p157', "Cloud read-back failed");
     const conflict = await call(state, raw, "PUT", { data, revision: 0 });

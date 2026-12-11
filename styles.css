@@ -1374,6 +1374,12 @@ dialog::backdrop {
 .shopping-actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
 .shopping-actions .chip { min-height:44px; }
 .starter-shelf { margin-bottom:32px; }
+.journey-week-tabs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin:18px 0 24px; }
+.journey-week-tabs .chip { display:flex; flex-direction:column; gap:4px; min-height:62px; padding:10px 6px; border-radius:16px; }
+.journey-week-tabs small { font-size:11px; font-weight:400; }
+.week-intro { margin:0 0 20px; padding:18px 20px; border-radius:18px; background:#f4f4eb; }
+.week-intro h3 { margin:6px 0; }
+.week-intro p { margin:0; }
 .starter-recipes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
 .starter-recipe-tile { display:flex; flex-direction:column; align-items:flex-start; text-align:left; border:1px solid #e8dfd8; background:#fffaf0; border-radius:22px; padding:20px; min-width:0; }
 .starter-recipe-tile:nth-child(2) { background:#edf3e6; border-color:#dfe8d7; }

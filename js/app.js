@@ -128,7 +128,7 @@ const fmt = (d) =>
     : "Дата не указана";
 const btn = (text, action, id = "", cls = "button") =>
   `<button type="button" class="${cls}" data-action="${action}" data-id="${e(id)}" ${["shopping-have","shopping-bought","filter","nutrient-filter","recipe-filter"].includes(action) ? `aria-pressed="${cls.split(" ").includes("active")}"` : ""} ${action === "edit-log" ? 'aria-label="Изменить запись"' : action === "repeat-log" ? 'aria-label="Повторить приём пищи"' : ""}>${text}</button>`;
-const journeyUI = createJourneyUI({ btn, modal, save, close, toast, fmt, products, getState: () => state, nutritionBadges,
+const journeyUI = createJourneyUI({ btn, modal, save, close, toast, fmt, products, getState: () => state, nutritionBadges, refresh: render,
   home: date => { plannerDate = date; route = 'home'; location.hash = 'home'; render(); }, planForm, logForm });
 function nutritionBadges(keys, id = '', interactive = true) {
   return `<div class="nutrient-badges">${keys.filter(k=>NUTRIENTS[k]).map(k => {

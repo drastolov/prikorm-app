@@ -13,12 +13,12 @@ export function validPlans(plans) {
       typeof p.id === 'string' && p.id.length > 0 && p.id.length <= 100 && /^[a-zA-Z0-9_-]+$/.test(p.id) && validDay(p.date) && validTime(p.time) &&
       typeof p.title === 'string' && p.title.length > 0 && p.title.length <= 100 &&
       Array.isArray(p.pids) && p.pids.length > 0 && p.pids.length <= 100 && p.pids.every(id => typeof id === 'string' && id.length <= 100) &&
-      ['planned', 'skipped', 'done'].includes(p.status) && (p.journeyId === undefined || (typeof p.journeyId === 'string' && /^[\w-]{1,100}$/.test(p.journeyId) && Number.isInteger(p.day) && p.day >= 1 && p.day <= 7 && typeof p.recipeId === 'string' && p.recipeId.length <= 100)) && typeof (p.logId ?? '') === 'string' && (p.logId || '').length <= 100);
+      ['planned', 'skipped', 'done'].includes(p.status) && (p.journeyId === undefined || (typeof p.journeyId === 'string' && /^[\w-]{1,100}$/.test(p.journeyId) && Number.isInteger(p.day) && p.day >= 1 && p.day <= 21 && (p.extra === undefined || typeof p.extra === 'boolean') && typeof p.recipeId === 'string' && p.recipeId.length <= 100)) && typeof (p.logId ?? '') === 'string' && (p.logId || '').length <= 100);
 }
 export function completePlan(state, id, reaction, now = new Date()) {
   const plan = state.plans.find(p => p.id === id);
   if (!plan || plan.status !== 'planned' || plan.date > today(now) || !['calm', 'loved', 'refused', 'explored'].includes(reaction)) return null;
-  if (plan.journeyId && (state.journey?.paused || state.plans.some(p => p.journeyId === plan.journeyId && p.status === 'planned' && p.day < plan.day))) return null;
+  if (plan.journeyId && (state.journey?.paused || state.plans.some(p => p.journeyId === plan.journeyId && p.status === 'planned' && (p.day < plan.day || (p.day === plan.day && !p.extra && plan.extra))))) return null;
   const log = { id: uuid(), pids: [...plan.pids], date: plan.date,
     time: plan.time || (plan.date === today(now) ? now.toTimeString().slice(0, 5) : ''),
     reaction, symptoms: [], note: '', observationChecked: false, planId: plan.id };

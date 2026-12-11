@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { blank, migrate, validBackup, status, today, removeLog } from '../js/core.js';
 import { PRODUCTS } from '../js/data.js';
 import { shiftDate, completePlan } from '../js/planner.js';
-import { startJourney, journeyPlans, nextJourneyPlan, moveJourney, shoppingList, starterEligibility, validJourney, starterRecipe, recipePids, recipeNutrition, WEEK } from '../js/journey.js';
+import { startJourney, journeyPlans, nextJourneyPlan, moveJourney, shoppingList, starterEligibility, validJourney, starterRecipe, recipePids, recipeNutrition, WEEK, WEEKS, STARTER_RECIPES, addJourneyWeek, addFamilyMeal, weekStartDate, weekPlans, newRecipeAllergens } from '../js/journey.js';
 import { nutrientKeys, NUTRIENTS } from '../js/nutrition.js';
 import { createJourneyUI } from '../js/journey-ui.js';
 const ready = () => { const s=blank();s.child.birth='2020-01-01';s.settings.ready=true;return s; };
@@ -68,7 +68,7 @@ test('shopping sums separate fruit and optional ingredients while sharing pantry
   ps[5].pids=recipePids(starterRecipe(ps[5].recipeId),['p86']);
   list=shoppingList(s,PRODUCTS);
   assert.equal(list.find(x=>x.id==='pip-hemp').quantity,6);
-  assert.equal(list.find(x=>x.id==='pip-oil').quantity,1);
+  assert.equal(list.find(x=>x.id==='pip-oil').quantity,5);
   assert.equal(list.find(x=>x.id==='pip-oats').quantity,1);
   assert.equal(list.find(x=>x.id==='pip-broccoli').status,'bought');
   ps[5].recipeId='pip-banana';ps[5].pids=['p50'];
@@ -101,4 +101,68 @@ test('recipe additions affect the selected day only, even when two days share a 
   assert.deepEqual(ps[6].pids,['p0','p157']);
   ui.actions['recipe-option'](`${r.id}:p171:missing-plan`);
   assert.deepEqual(ps[0].pids,['p0']);
+});
+
+test('weeks two and three append without changing existing plans, diary or shopping',()=>{
+  const s=create();const first=nextJourneyPlan(s);completePlan(s,first.id,'calm');s.journey.shopping['pip-oats']='have';
+  const existing=structuredClone(s.plans),logs=structuredClone(s.logs),journeyId=s.journey.id;
+  assert.ok(addJourneyWeek(s,PRODUCTS,2,weekStartDate(s),'12:15'));
+  assert.ok(addJourneyWeek(s,PRODUCTS,3,weekStartDate(s),'12:15'));
+  assert.deepEqual(s.plans.slice(0,7),existing);assert.deepEqual(s.logs,logs);assert.equal(s.journey.id,journeyId);
+  assert.deepEqual(journeyPlans(s).map(p=>p.day),Array.from({length:21},(_,i)=>i+1));
+  assert.equal(weekPlans(s,2)[0].date,shiftDate(today(),7));assert.equal(weekPlans(s,3)[6].date,shiftDate(today(),20));
+  assert.equal(addJourneyWeek(s,PRODUCTS,2),false);assert.equal(addJourneyWeek(s,PRODUCTS,4),false);
+  const copy=migrate(JSON.parse(JSON.stringify(s)));assert.ok(validBackup(copy));assert.deepEqual(copy.plans,s.plans);
+});
+test('a later week may start independently but cannot overlap or be inserted behind a later week',()=>{
+  const s=ready();assert.ok(addJourneyWeek(s,PRODUCTS,2,today()));
+  assert.equal(nextJourneyPlan(s).day,8);assert.equal(addJourneyWeek(s,PRODUCTS,3,today()),false);
+  assert.equal(addJourneyWeek(s,PRODUCTS,1,weekStartDate(s)),false);
+  assert.equal(addJourneyWeek(s,PRODUCTS,3,weekStartDate(s),'25:00'),false);
+  assert.ok(addJourneyWeek(s,PRODUCTS,3));
+  const dates=journeyPlans(s).map(p=>p.date);assert.ok(moveJourney(s,nextJourneyPlan(s).id,shiftDate(today(),3)));
+  assert.deepEqual(journeyPlans(s).map(p=>p.date),dates.map(d=>shiftDate(d,3)));
+});
+test('weekly shopping is isolated and includes actual optional ingredients and fresh preparations',()=>{
+  const s=create();s.journey.shopping['pip-oats']='have';addJourneyWeek(s,PRODUCTS,2);addJourneyWeek(s,PRODUCTS,3);
+  let second=shoppingList(s,PRODUCTS,2),third=shoppingList(s,PRODUCTS,3);
+  assert.equal(second.find(i=>i.id==='w2-pip-oats').status,'');assert.equal(second.find(i=>i.id==='w2-pip-eggs').quantity,9);
+  assert.ok(!second.some(i=>i.id.includes('rice')));assert.ok(third.some(i=>i.id==='w3-pip-rice'));
+  s.journey.shopping['w2-pip-oats']='bought';assert.equal(shoppingList(s,PRODUCTS,3).find(i=>i.id==='w3-pip-oats').status,'');
+  const hummus=weekPlans(s,2).find(p=>p.recipeId==='pip-cauliflower-hummus');hummus.pids.push('p175');
+  assert.equal(shoppingList(s,PRODUCTS,2).find(i=>i.id==='w2-pip-cumin').quantity,2);
+  assert.ok(!shoppingList(s,PRODUCTS,3).some(i=>i.id.includes('cumin')));
+});
+test('planned, refused and explored allergens remain new; actual eaten ingredients count by group',()=>{
+  const s=ready();addJourneyWeek(s,PRODUCTS,3);const ids=starterRecipe('pip-cauliflower-omelet-pear').pids;
+  assert.deepEqual(newRecipeAllergens(s,PRODUCTS,ids),['egg','peanut']);
+  s.logs.push({pids:['p124'],reaction:'explored'},{pids:['p160'],reaction:'refused'});
+  assert.deepEqual(newRecipeAllergens(s,PRODUCTS,ids),['egg','peanut']);
+  s.logs.push({pids:['p124'],reaction:'calm'});assert.deepEqual(newRecipeAllergens(s,PRODUCTS,ids),['peanut']);
+});
+test('optional family lunch is a separate day-19 entry; adult food is never logged for baby',()=>{
+  const s=ready();addJourneyWeek(s,PRODUCTS,3);const before=shoppingList(s,PRODUCTS,3).find(i=>i.id==='w3-pip-pepper').quantity;
+  assert.ok(addFamilyMeal(s,PRODUCTS));assert.equal(addFamilyMeal(s,PRODUCTS),false);
+  const lunches=weekPlans(s,3).filter(p=>p.day===19);assert.equal(lunches.length,2);assert.equal(lunches[1].extra,true);
+  assert.ok(validBackup(migrate(JSON.parse(JSON.stringify(s)))));
+  assert.equal(shoppingList(s,PRODUCTS,3).find(i=>i.id==='w3-pip-pepper').quantity,before+2);
+  assert.ok(!lunches[1].pids.includes('p147'));assert.ok(!lunches[1].pids.includes('p47'));
+  for(const p of s.plans)p.date=today();assert.equal(completePlan(s,lunches[1].id,'calm'),null);
+  for(const p of journeyPlans(s).filter(p=>p.day<=19&&!p.extra))assert.ok(completePlan(s,p.id,'calm'));
+  const log=completePlan(s,lunches[1].id,'calm');assert.deepEqual(log.pids,starterRecipe('pip-antipasto').pids);
+});
+test('all three weeks have complete recipes with real product IDs and distinct day menus',()=>{
+  assert.equal(WEEKS.length,3);assert.equal(new Set(STARTER_RECIPES.map(r=>r.id)).size,24);
+  for(const w of WEEKS){assert.equal(w.days.length,7);for(const [id,hint] of w.days){const r=starterRecipe(id);assert.ok(r&&hint);assert.ok(r.steps.length>=3);}}
+  for(const r of STARTER_RECIPES){for(const id of recipePids(r,r.options.map(o=>o.pid)))assert.ok(PRODUCTS.some(p=>p.id===id),r.id+':'+id);}
+  assert.ok(!starterRecipe('pip-cauliflower-hummus').pids.includes('p159'));
+  assert.match(starterRecipe('pip-pear-rice-peanut').storage,/24 часов/);
+});
+test('week navigation renders source-free parent screens and rice/allergen conditions',()=>{
+  const s=ready();let html='';const ui=createJourneyUI({getState:()=>s,products:()=>PRODUCTS,btn:(label,action,id)=>`<button data-action="${action}" data-id="${id}">${label}</button>`,modal:(_title,body)=>{html=body;},save:()=>true,close:()=>{},toast:()=>{},fmt:x=>x,nutritionBadges:()=>''});
+  for(const w of WEEKS){ui.actions['journey-preview'](String(w.number));assert.doesNotMatch(html,/Solid Starts|First 100 Days|из книги/i);assert.match(html,new RegExp(w.title));}
+  ui.actions['starter-recipe']('pip-cauliflower-omelet-pear');assert.match(html,/Два новых аллергена/);
+  ui.actions['starter-recipe']('pip-pear-rice-peanut');assert.match(html,/не дольше 24 часов/);
+  ui.actions['recipe-week']('2');assert.match(ui.recipeShelf(),/Омлет с брокколи/);assert.doesNotMatch(ui.recipeShelf(),/Груша с рисовой кашей/);
+  for(const r of STARTER_RECIPES){ui.actions['starter-recipe'](r.id);assert.doesNotMatch(html,/Solid Starts|First 100 Days|из книги/i);}
 });

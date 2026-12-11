@@ -1,4 +1,5 @@
-import { ageMonths, blocked, today, uuid } from './core.js';
+import { ageMonths, blocked, today, uuid, tasted } from './core.js';
+import { LATER_RECIPES, LATER_WEEKS } from './journey-recipes.js';
 import { shiftDate, validDay, validTime } from './planner.js';
 
 // Russian recipe translation from the user's First 100 Days PDF, pp. 18–24.
@@ -41,7 +42,7 @@ export const STARTER_RECIPES = [
       'Если выбрали семена конопли, добавьте их к размятой мякоти.',
     ],
     serving:'Предложите мягкую длинную дольку и ложку с размятым манго. Дайте ребёнку самому взять еду. Мелкие кубики не заменяют крупные мягкие дольки на старте.',
-    note:'Здесь выбран вариант с мякотью без косточки. В книге также есть замена манго бананом; её можно выбрать в плане.', nutrition:['fiber'], shopping:[mango], sources:sources('mango') },
+    note:'Здесь выбран вариант с мякотью без косточки. Манго можно заменить бананом; выберите замену в плане.', nutrition:['fiber'], shopping:[mango], sources:sources('mango') },
   { id:'pip-cauliflower', name:'Цветная капуста двумя способами', subtitle:'Мягкое соцветие + капуста на ложке', emoji:'🥬', pids:['p1'], timing:'15 минут', page:20, originalTitle:'Cauliflower Two Ways',
     ingredients:['1 кочан цветной капусты; для приготовления сегодня — 1 мерный стакан (240 мл) соцветий.'], options:[seeds,olive], steps:cauliflowerSteps,
     serving:'Дайте ребёнку крупное мягкое соцветие для захвата и наполненную ложку с размятой капустой. Не вкладывайте ложку в рот: малыш берёт её сам.',
@@ -66,7 +67,7 @@ export const STARTER_RECIPES = [
       'Поставьте самое крупное мягкое соцветие в размятую фасоль, чтобы ребёнку было удобно за него взяться.',
     ],
     serving:'Предложите соцветие и фасоль для самостоятельной еды. Можно наполнить ложку размятой фасолью и дать ребёнку взять её из вашей руки.',
-    note:'В книге брокколи можно заменить цветной капустой. Готовую брокколи первого дня не храните до пятого в холодильнике: приготовьте свежую или заранее заморозьте отдельную порцию.', nutrition:['iron','fiber'], shopping:[broccoli,buy('pip-beans','Белая фасоль каннеллини',56,'г готовой','Готовая или консервированная; промыть. В рецепте — ¼ стакана.'),oil], sources:[...sources('cannellini-beans'),...sources('broccoli')] },
+    note:'Брокколи можно заменить цветной капустой. Готовую брокколи первого дня не храните до пятого в холодильнике: приготовьте свежую или заранее заморозьте отдельную порцию.', nutrition:['iron','fiber'], shopping:[broccoli,buy('pip-beans','Белая фасоль каннеллини',56,'г готовой','Готовая или консервированная; промыть. В рецепте — ¼ стакана.'),oil], sources:[...sources('cannellini-beans'),...sources('broccoli')] },
   { id:'pip-mango-repeat', name:'Манго снова — можно с овсянкой', subtitle:'Знакомый вкус, новые движения', emoji:'🥭', pids:['p52'], timing:'5 минут', page:23, originalTitle:'Mango Two Ways',
     ingredients:['1 спелое манго.'], options:[seeds,porridge],
     steps:[
@@ -75,7 +76,7 @@ export const STARTER_RECIPES = [
       'Если выбрали овсянку, добавьте ¼ стакана (60 мл) готовой каши в размятое манго. Используйте свежую кашу или заготовку с соблюдением срока хранения.',
     ],
     serving:'Предложите мягкую дольку и размятое манго, отдельно или с выбранной овсянкой. Дайте ребёнку самостоятельно брать еду рукой и ложкой.',
-    note:'Повтор манго — знакомое блюдо из плана книги, а не обязательная пауза перед следующим новым продуктом. Выбран вариант с мякотью без косточки.', nutrition:['fiber'], shopping:[mango], sources:sources('mango') },
+    note:'Манго снова появляется в меню. Обязательной паузы перед следующим новым продуктом нет. Выбран вариант с мякотью без косточки.', nutrition:['fiber'], shopping:[mango], sources:sources('mango') },
   { id:'pip-apple', name:'Тушёное яблоко двумя способами', subtitle:'Мягкая половинка + яблоко на ложке', emoji:'🍎', pids:['p48'], timing:'20 минут', page:24, originalTitle:'Stewed Apple Two Ways',
     ingredients:['1 яблоко любого сорта.','1 стакан воды (240 мл).'], options:[seeds,porridge],
     steps:[
@@ -92,9 +93,9 @@ export const STARTER_RECIPES = [
 STARTER_RECIPES.push({ ...STARTER_RECIPES[4], id:'pip-beans-cauliflower', name:'Цветная капуста с белой фасолью', pids:['p1','p130','p171'],
   ingredients:STARTER_RECIPES[4].ingredients.map(t=>t.replace('брокколи','цветной капусты')),
   steps:STARTER_RECIPES[4].steps.map(t=>t.replace('брокколи','цветной капусты').replace('первом рецепте','рецепте третьего дня')),
-  note:'Вариант пятого дня с цветной капустой из книги. Используйте свежеприготовленные соцветия или заготовку с соблюдением срока хранения.',
+  note:'Вариант пятого дня с цветной капустой. Используйте свежеприготовленные соцветия или заготовку с соблюдением срока хранения.',
   shopping:[cauliflower,...STARTER_RECIPES[4].shopping.slice(1)], sources:[...sources('cannellini-beans'),...sources('cauliflower')] });
-STARTER_RECIPES.push({ id:'pip-banana', name:'Банан двумя способами', subtitle:'Замена манго из книги', emoji:'🍌', pids:['p50'], timing:'5 минут', page:19, originalTitle:'Mango or Banana Two Ways · banana substitution',
+STARTER_RECIPES.push({ id:'pip-banana', name:'Банан двумя способами', subtitle:'Мягкая замена манго', emoji:'🍌', pids:['p50'], timing:'5 минут', page:19, originalTitle:'Mango or Banana Two Ways · banana substitution',
   ingredients:['1 спелый мягкий банан.'], options:[], steps:['Очистите банан. Оставьте крупную половинку для захвата рукой.','Другую половинку разомните вилкой и положите на ложку.'],
   serving:'Предложите мягкую половинку и наполненную ложку: малыш берёт еду сам.', note:'Это замена манго, предложенная в рецепте второго дня.', nutrition:['fiber'], shopping:[buy('pip-banana','Банан',1,'шт.','Спелый и мягкий.',false)], sources:sources('banana') });
 export const WEEK = [
@@ -106,6 +107,16 @@ export const WEEK = [
   ['pip-mango-repeat', 'Манго вернулось. Хорошим гостям мы рады.'],
   ['pip-apple', 'Неделя открытий. Яблоко — на бис.'],
 ];
+STARTER_RECIPES.push(...LATER_RECIPES);
+export const WEEKS=[{number:1,title:'Маленькие руки, большие открытия',description:'Семь первых дней: мягкие овощи, фрукты и овсянка. Руками и самостоятельно с ложки.',days:WEEK},...LATER_WEEKS];
+export const weekNumber=day=>Math.ceil(day/7);
+export const weekPlans=(state,week)=>journeyPlans(state).filter(p=>weekNumber(p.day)===week);
+export const nextWeekNumber=state=>Math.max(0,...journeyPlans(state).map(p=>weekNumber(p.day)))+1;
+export const weekStartDate=state=>journeyPlans(state).reduce((date,p)=>p.date>=date?shiftDate(p.date,1):date,today());
+export function newRecipeAllergens(state, products, pids) {
+  const known=new Set(state.logs.filter(tasted).flatMap(l=>l.pids).map(id=>products.find(p=>p.id===id)?.alg).filter(Boolean));
+  return [...new Set(pids.map(id=>products.find(p=>p.id===id)?.alg).filter(Boolean))].filter(alg=>!known.has(alg));
+}
 export function recipePids(recipe, selected = []) {
   return [...new Set([...recipe.pids, ...recipe.options.filter(o=>selected.includes(o.pid)).map(o=>o.pid)])];
 }
@@ -119,22 +130,33 @@ export function validJourney(j) {
     j.shopping && typeof j.shopping === 'object' && !Array.isArray(j.shopping) && Object.keys(j.shopping).length <= 1000 &&
     Object.entries(j.shopping).every(([key, value]) => /^[\w-]{1,100}$/.test(key) && ['have', 'bought'].includes(value)));
 }
-export function starterEligibility(state, products) {
+export function starterEligibility(state, products, week=1) {
   if ((ageMonths(state.child.birth) ?? 0) < 6 || !state.settings.ready) return 'Укажите дату рождения и проверьте признаки готовности в профиле. Этот маршрут — для начала прикорма примерно с 6 месяцев.';
-  if (WEEK.map(([id])=>starterRecipe(id)).some(r => r.pids.some(id => { const p = products.find(p => p.id === id); return !p || blocked(state, p, products); }))) return 'В маршруте есть продукт с отмеченным ограничением. Выберите свой план с учётом рекомендаций специалиста.';
+  if (!(WEEKS.find(w=>w.number===week))) return 'Неделя недоступна.';
+  if (WEEKS.find(w=>w.number===week).days.map(([id])=>starterRecipe(id)).some(r => r.pids.some(id => { const p = products.find(p => p.id === id); return !p || blocked(state, p, products); }))) return 'В маршруте есть продукт с отмеченным ограничением. Выберите свой план с учётом рекомендаций специалиста.';
   return '';
 }
 export function startJourney(state, products, date = today(), time = '') {
-  if (state.journey || starterEligibility(state, products) || !validDay(date) || date < today() || !validTime(time) || state.plans.length > 4993) return false;
-  const id = uuid();
-  state.journey = { id, startDate: date, paused: false, shopping: {} };
-  WEEK.forEach(([recipeId], index) => {
-    const r = starterRecipe(recipeId);
-    state.plans.push({id:uuid(), journeyId:id, day:index+1, recipeId, title:r.name, date:shiftDate(date,index), time, pids:[...r.pids], status:'planned', logId:''});
+  if(state.journey)return false;
+  return addJourneyWeek(state,products,1,date,time);
+}
+export function addJourneyWeek(state,products,week,date=weekStartDate(state),time='') {
+  const config=WEEKS.find(w=>w.number===week);
+  if(!config || starterEligibility(state,products,week) || !validDay(date) || date<weekStartDate(state) || !validTime(time) || state.plans.length>4993 || (state.journey && week<nextWeekNumber(state)))return false;
+  if(!state.journey) state.journey={id:uuid(),startDate:date,paused:false,shopping:{}};
+  config.days.forEach(([recipeId],index)=>{
+    const r=starterRecipe(recipeId);
+    state.plans.push({id:uuid(),journeyId:state.journey.id,day:(week-1)*7+index+1,recipeId,title:r.name,date:shiftDate(date,index),time,pids:[...r.pids],status:'planned',logId:''});
   });
   return true;
 }
-export const journeyPlans = state => state.journey ? state.plans.filter(p => p.journeyId === state.journey.id).sort((a,b) => a.day - b.day) : [];
+export function addFamilyMeal(state,products) {
+  const day=weekPlans(state,3).find(p=>p.day===19&&!p.extra),r=starterRecipe('pip-antipasto');
+  if(!day || day.date<today() || state.plans.length>=5000 || journeyPlans(state).some(p=>p.recipeId===r.id) || r.pids.some(id=>blocked(state,products.find(p=>p.id===id),products))) return false;
+  state.plans.push({id:uuid(),journeyId:state.journey.id,day:19,extra:true,recipeId:r.id,title:r.name,date:day.date,time:'',pids:[...r.pids],status:'planned',logId:''});
+  return true;
+}
+export const journeyPlans = state => state.journey ? state.plans.filter(p => p.journeyId === state.journey.id).sort((a,b) => a.day - b.day || Number(!!a.extra)-Number(!!b.extra)) : [];
 export const nextJourneyPlan = state => journeyPlans(state).find(p => p.status === 'planned');
 export function moveJourney(state, id, date) {
   const plan = journeyPlans(state).find(p => p.id === id && p.status === 'planned');
@@ -143,13 +165,14 @@ export function moveJourney(state, id, date) {
   for (const p of journeyPlans(state)) if (p.day >= plan.day && p.status === 'planned') p.date = shiftDate(p.date,delta);
   return true;
 }
-export function shoppingList(state, products) {
+export function shoppingList(state, products, week=1) {
   const list = new Map();
   const add = item => {
+    if(item.id==='pip-oil' && item.unit==='ч. л.') item={...item,quantity:item.quantity*5,unit:'мл'};
     const old = list.get(item.id);
     list.set(item.id, {...item, quantity:old ? (item.shared ? Math.max(old.quantity,item.quantity) : old.quantity+item.quantity) : item.quantity});
   };
-  for (const p of journeyPlans(state).filter(p => p.status !== 'skipped')) {
+  for (const p of weekPlans(state,week).filter(p => p.status !== 'skipped')) {
     const r = starterRecipe(p.recipeId);
     if (r) {
       r.shopping.forEach(add);
@@ -159,5 +182,5 @@ export function shoppingList(state, products) {
       if (product) add({id,name:product.name,quantity:1,unit:'',shared:true,detail:'Количество — по вашему рецепту.'});
     }
   }
-  return [...list.values()].map(item => ({...item, amount:item.unit ? `${new Intl.NumberFormat('ru-RU').format(item.quantity)} ${item.unit}` : 'По вашему рецепту', status:state.journey?.shopping[item.id] || ''}));
+  return [...list.values()].map(item => ({...item, id:week===1?item.id:`w${week}-${item.id}`, amount:item.unit ? `${new Intl.NumberFormat('ru-RU').format(item.quantity)} ${item.unit}` : 'По вашему рецепту', status:state.journey?.shopping[week===1?item.id:`w${week}-${item.id}`] || ''}));
 }
