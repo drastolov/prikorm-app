@@ -1,3 +1,5 @@
+import { validJourney } from "./journey.js";
+import { validPlans } from "./planner.js";
 export const uuid = () =>
   globalThis.crypto?.randomUUID?.() ||
   `id-${Date.now()}-${Math.random().toString(36).slice(2)}`;
@@ -29,6 +31,8 @@ export const blank = () => ({
   logs: [],
   custom: [],
   recipes: [],
+  plans: [],
+  journey: null,
   resolved: [],
   onboarded: false,
 });
@@ -39,6 +43,8 @@ export function migrate(raw = {}) {
   s.onboarded = !!raw.onboarded;
   s.custom = Array.isArray(raw.custom) ? raw.custom : [];
   s.recipes = Array.isArray(raw.recipes) ? raw.recipes : [];
+  s.plans = validPlans(raw.plans) ? raw.plans : [];
+  s.journey = validJourney(raw.journey) ? raw.journey : null;
   s.resolved = Array.isArray(raw.resolved) ? raw.resolved : [];
   s.logs = (Array.isArray(raw.logs) ? raw.logs : []).map((l, i) => ({
     ...l,
@@ -68,6 +74,8 @@ export function validBackup(x) {
       x.child &&
       text(x.child.name, 100) &&
       text(x.child.birth, 10) &&
+      (x.plans === undefined || validPlans(x.plans)) &&
+      (x.journey === undefined || validJourney(x.journey)) &&
       x.settings &&
       ids(x.settings.excluded) &&
       ids(x.resolved) &&
@@ -129,13 +137,14 @@ export function reacted(s, id) {
     !s.resolved.includes(id) && logsFor(s, id).some((l) => l.symptoms.length)
   );
 }
+export const tasted = log => !["refused", "explored"].includes(log.reaction);
 export function status(s, id) {
   const ls = logsFor(s, id);
   return reacted(s, id)
     ? "reaction"
     : !ls.length
       ? "new"
-      : ls.some((l) => l.reaction !== "refused")
+      : ls.some(tasted)
         ? "tried"
         : "learning";
 }
@@ -212,7 +221,8 @@ export function repeats(s, products) {
     .sort((a, b) => (b.days ?? 999) - (a.days ?? 999));
 }
 export function removeLog(s, id) {
-  return { ...s, logs: s.logs.filter((l) => l.id !== id) };
+  return { ...s, logs: s.logs.filter((l) => l.id !== id),
+    plans: (s.plans || []).map(p => p.logId === id ? { ...p, status: "planned", logId: "" } : p) };
 }
 export function resolveReaction(s, id) {
   return { ...s, resolved: [...new Set([...s.resolved, id])] };
