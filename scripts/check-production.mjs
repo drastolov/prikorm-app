@@ -53,17 +53,18 @@ async function verify() {
     const data = blank();
     data.child.name = marker;
     // Verify the new planner/shopping payload through the real API, using only this synthetic diary.
-    data.journey = { id: marker, startDate: '2026-12-11', paused: false, shopping: { 'pip-oats': 'have' } };
-    data.plans = [{ id: `${marker}-plan`, journeyId: marker, day: 1, recipeId: 'pip-oats',
-      title: 'Release check', date: '2026-12-11', time: '12:00', pids: ['p86'], status: 'planned', logId: '' }];
+    data.journey = { id: marker, startDate: '2026-12-11', paused: false, shopping: { 'pip-hemp': 'have' } };
+    data.plans = [{ id: `${marker}-plan`, journeyId: marker, day: 1, recipeId: 'pip-broccoli',
+      title: 'Release check', date: '2026-12-11', time: '12:00', pids: ['p0', 'p157'], status: 'planned', logId: '' }];
     touched = true;
     const saved = await call(state, raw, "PUT", { data, revision: 0 });
     requireCheck(saved.code === 200 && saved.body.revision === 1, "Cloud write failed");
     const restored = await call(state, raw);
     requireCheck(restored.code === 200 && restored.body.revision === 1 &&
       restored.body.data?.child?.name === marker && restored.body.data?.journey?.id === marker &&
-      restored.body.data?.journey?.shopping?.['pip-oats'] === 'have' &&
-      restored.body.data?.plans?.[0]?.recipeId === 'pip-oats', "Cloud read-back failed");
+      restored.body.data?.journey?.shopping?.['pip-hemp'] === 'have' &&
+      restored.body.data?.plans?.[0]?.recipeId === 'pip-broccoli' &&
+      restored.body.data?.plans?.[0]?.pids?.join(',') === 'p0,p157', "Cloud read-back failed");
     const conflict = await call(state, raw, "PUT", { data, revision: 0 });
     requireCheck(conflict.code === 409, "Cloud revision conflict protection failed");
     const group = await call(family, raw);

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { blank, migrate, validBackup, status, today, removeLog } from '../js/core.js';
 import { PRODUCTS } from '../js/data.js';
 import { shiftDate, completePlan } from '../js/planner.js';
-import { startJourney, journeyPlans, nextJourneyPlan, moveJourney, shoppingList, starterEligibility, validJourney } from '../js/journey.js';
+import { startJourney, journeyPlans, nextJourneyPlan, moveJourney, shoppingList, starterEligibility, validJourney, starterRecipe, recipePids, recipeNutrition, WEEK } from '../js/journey.js';
 import { nutrientKeys, NUTRIENTS } from '../js/nutrition.js';
 const ready = () => { const s=blank();s.child.birth='2020-01-01';s.settings.ready=true;return s; };
 const create = () => {const s=ready();assert.ok(startJourney(s,PRODUCTS));return s;};
@@ -46,14 +46,43 @@ test('paused or out-of-order stage cannot create a diary entry; deleting a resul
   s=removeLog(s,row.id);assert.equal(nextJourneyPlan(s).id,ps[0].id);
 });
 test('sensory exploration is recorded but not counted as eaten; old meh records retain their meaning',()=>{
-  const s=create();completePlan(s,nextJourneyPlan(s).id,'explored');assert.equal(status(s,'p86'),'learning');
+  const s=create();completePlan(s,nextJourneyPlan(s).id,'explored');assert.equal(status(s,'p0'),'learning');
   s.logs.push({id:'legacy',pids:['p1'],date:null,reaction:'meh',symptoms:[]});assert.equal(status(s,'p1'),'tried');
 });
-test('shopping deduplicates repetitions and updates after substitutions without losing checked items',()=>{
-  const s=create();assert.equal(shoppingList(s,PRODUCTS).length,3);s.journey.shopping['pip-broccoli']='bought';
-  const last=journeyPlans(s)[6];last.recipeId='pip-broccoli';last.pids=['p0'];
-  const list=shoppingList(s,PRODUCTS);assert.equal(list.length,2);assert.equal(list.find(x=>x.id==='pip-broccoli').status,'bought');
-  last.recipeId='';last.pids=['p1'];assert.ok(shoppingList(s,PRODUCTS).some(x=>x.id==='p1'));
+test('book menu has daily variety, optional repeats, and no mandatory three-day blocks',()=>{
+  const s=create();
+  assert.deepEqual(journeyPlans(s).map(p=>p.pids),[['p0'],['p52'],['p1'],['p86'],['p0','p130','p171'],['p52'],['p48']]);
+  assert.deepEqual(WEEK.map(([id])=>starterRecipe(id).page),[18,19,20,21,22,23,24]);
+  assert.equal(new Set(journeyPlans(s).slice(0,5).map(p=>p.recipeId)).size,5);
+});
+test('shopping sums separate fruit and optional ingredients while sharing pantry purchases',()=>{
+  const s=create();let list=shoppingList(s,PRODUCTS);
+  assert.equal(list.length,7);assert.equal(list.find(x=>x.id==='pip-mango').quantity,2);
+  assert.equal(list.find(x=>x.id==='pip-broccoli').quantity,1);
+  assert.ok(!list.some(x=>x.id==='pip-hemp'));
+  s.journey.shopping['pip-broccoli']='bought';
+  const ps=journeyPlans(s);
+  ps[0].pids=recipePids(starterRecipe(ps[0].recipeId),['p157','p171']);
+  ps[2].pids=recipePids(starterRecipe(ps[2].recipeId),['p157']);
+  ps[5].pids=recipePids(starterRecipe(ps[5].recipeId),['p86']);
+  list=shoppingList(s,PRODUCTS);
+  assert.equal(list.find(x=>x.id==='pip-hemp').quantity,6);
+  assert.equal(list.find(x=>x.id==='pip-oil').quantity,1);
+  assert.equal(list.find(x=>x.id==='pip-oats').quantity,1);
+  assert.equal(list.find(x=>x.id==='pip-broccoli').status,'bought');
+  ps[5].recipeId='pip-banana';ps[5].pids=['p50'];
+  list=shoppingList(s,PRODUCTS);assert.equal(list.find(x=>x.id==='pip-mango').quantity,1);
+  ps[5].recipeId='';ps[5].pids=['p12'];assert.ok(shoppingList(s,PRODUCTS).some(x=>x.id==='p12'));
+});
+test('optional ingredients are recorded only when selected and survive backup',()=>{
+  const s=create(),p=nextJourneyPlan(s),r=starterRecipe(p.recipeId);
+  p.pids=recipePids(r,['p157','unknown']);
+  assert.deepEqual(p.pids,['p0','p157']);
+  assert.ok(recipeNutrition(r,p.pids).includes('omega3'));
+  assert.ok(!recipeNutrition(r,r.pids).includes('iron'));
+  const copy=migrate(JSON.parse(JSON.stringify(s)));assert.ok(validBackup(copy));
+  const log=completePlan(copy,p.id,'calm');assert.deepEqual(log.pids,['p0','p157']);
+  assert.equal(status(copy,'p171'),'new');
 });
 test('nutrition tags use known products, retain omega forms and do not call plain oats iron-fortified',()=>{
   assert.deepEqual(nutrientKeys('custom'),[]);assert.ok(!nutrientKeys('p86').includes('iron'));

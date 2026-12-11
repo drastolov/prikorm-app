@@ -7,10 +7,10 @@ export const NUTRIENTS = {
   fiber: { label:'Клетчатка', icon:'↟', description:'Пищевые волокна содержатся в овощах, бобовых и цельных злаках. Их количество зависит от продукта и обработки. Метка не заменяет разнообразный рацион.', source:'https://www.dietaryguidelines.gov/sites/default/files/2024-08/Food-Sources-Fiber-Standard-508C.pdf', sourceName:'Dietary Guidelines · пищевые источники клетчатки' },
 };
 const GROUPS = {
-  iron: ['p105','p107','p108','p126','p130','p131','p132','p135','p37'],
-  omega3: ['p114','p115','p116','p117','p118','p153','p156','p162'],
-  omega6: ['p161','p162','p164'],
-  fiber: ['p0','p2','p14','p23','p33','p44','p126','p127','p130','p131','p132','p133'],
+  iron: ['p105','p107','p108','p126','p130','p131','p132','p135','p37','p157'],
+  omega3: ['p114','p115','p116','p117','p118','p153','p156','p157','p162'],
+  omega6: ['p157','p161','p162','p164'],
+  fiber: ['p1','p48','p50','p52','p86','p157','p0','p2','p14','p23','p33','p44','p126','p127','p130','p131','p132','p133'],
 };
 export const nutrientKeys = id => Object.keys(GROUPS).filter(key => GROUPS[key].includes(id));
-export const omegaForm = id => ['p153','p156','p162'].includes(id) ? 'ALA · растительная форма' : 'EPA и DHA · из рыбы';
+export const omegaForm = id => ['p153','p156','p157','p162'].includes(id) ? 'ALA · растительная форма' : 'EPA и DHA · из рыбы';
