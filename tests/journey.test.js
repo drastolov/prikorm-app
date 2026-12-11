@@ -5,6 +5,7 @@ import { PRODUCTS } from '../js/data.js';
 import { shiftDate, completePlan } from '../js/planner.js';
 import { startJourney, journeyPlans, nextJourneyPlan, moveJourney, shoppingList, starterEligibility, validJourney, starterRecipe, recipePids, recipeNutrition, WEEK } from '../js/journey.js';
 import { nutrientKeys, NUTRIENTS } from '../js/nutrition.js';
+import { createJourneyUI } from '../js/journey-ui.js';
 const ready = () => { const s=blank();s.child.birth='2020-01-01';s.settings.ready=true;return s; };
 const create = () => {const s=ready();assert.ok(startJourney(s,PRODUCTS));return s;};
 test('starting the week is explicit and idempotent; existing diary and manual plans survive',()=>{
@@ -88,4 +89,16 @@ test('nutrition tags use known products, retain omega forms and do not call plai
   assert.deepEqual(nutrientKeys('custom'),[]);assert.ok(!nutrientKeys('p86').includes('iron'));
   assert.ok(nutrientKeys('p114').includes('omega3'));assert.ok(nutrientKeys('p162').includes('omega6'));
   for(const p of PRODUCTS)for(const key of nutrientKeys(p.id))assert.ok(NUTRIENTS[key].source.startsWith('https://'));
+});
+test('recipe additions affect the selected day only, even when two days share a recipe',()=>{
+  const s=create(),ps=journeyPlans(s),r=starterRecipe('pip-broccoli');
+  ps[6].recipeId=r.id;ps[6].pids=[...r.pids];ps[6].title=r.name;
+  const ui=createJourneyUI({getState:()=>s,products:()=>PRODUCTS,btn:()=>'',modal:()=>{},save:()=>true,close:()=>{},toast:()=>{},fmt:x=>x,nutritionBadges:()=>''});
+  ui.actions['recipe-option'](`${r.id}:p157:${ps[6].id}`);
+  assert.deepEqual(ps[0].pids,['p0']);assert.deepEqual(ps[6].pids,['p0','p157']);
+  ps[6].status='done';
+  ui.actions['recipe-option'](`${r.id}:p171:${ps[6].id}`);
+  assert.deepEqual(ps[6].pids,['p0','p157']);
+  ui.actions['recipe-option'](`${r.id}:p171:missing-plan`);
+  assert.deepEqual(ps[0].pids,['p0']);
 });
