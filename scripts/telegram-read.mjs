@@ -9,7 +9,9 @@ export async function readTelegram(method, { token, fetcher = fetch, wait = dela
     let failure = 'connection failed';
     try {
       response = await fetcher(`https://api.telegram.org/bot${token}/${method}`, {
-        signal: AbortSignal.timeout(15000),
+        signal: AbortSignal.timeout(15000),cache:'no-store',
+        // Telegram accepts POST for read-only methods; bypass stale GET intermediaries after menu updates.
+        ...(method==='getChatMenuButton'?{method:'POST',headers:{'Content-Type':'application/json','Cache-Control':'no-cache'},body:'{}'}:{}),
       });
     } catch { /* Never expose a request URL, error cause or token. */ }
     if (response) {

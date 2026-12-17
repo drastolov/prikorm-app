@@ -15,8 +15,8 @@ test('release check recovers from a transient connection failure', async () => {
 
 test('release check retries server failures but never writes to Telegram', async () => {
   let calls = 0;
-  await readTelegram('getChatMenuButton', {token:'test-only', wait:async()=>{}, fetcher:async url=>{
-    assert.ok(url.endsWith('/getChatMenuButton'));
+  await readTelegram('getChatMenuButton', {token:'test-only', wait:async()=>{}, fetcher:async (url,options)=>{
+    assert.ok(url.endsWith('/getChatMenuButton'));assert.equal(options.method,'POST');assert.equal(options.cache,'no-store');
     return ++calls === 1 ? new Response('unavailable',{status:503}) : ok();
   }});
   assert.equal(calls, 2);
