@@ -88,7 +88,7 @@ const routes = [
   ["diary", "▤", "Дневник"],
   ["catalog", "◉", "Продукты"],
   ["recipes", "♧", "Рецепты"],
-  ["library", "♡", "Полезное"],
+  ["library", "♡", "Статьи"],
 ];
 const reactions = {
   loved: "😍 Понравилось",
@@ -570,10 +570,21 @@ function customForm() {
 function articleCard(a) {
   return `<button class="article-card" data-action="article" data-id="${a.id}"><span class="art-symbol">${a.icon}</span><h3>${a.title}</h3><p>${a.subtitle}</p></button>`;
 }
+let articleFeed = null;
+let articleFeedRequested = false;
 function renderLibrary() {
+  const native = !!window.Capacitor?.isNativePlatform?.();
+  const website = native ? 'https://prikorm-app.vercel.app' : '';
   $("#main").innerHTML =
-    title("Полезно знать", "Небольшие материалы для спокойного старта") +
-    `<div class="notice urgent"><b>Нужна срочная помощь?</b> При проблемах с дыханием — 112 или 103 в России. ${btn("Безопасность", "article", "safety", "text-button")}</div><div class="article-grid">${ARTICLES.map(articleCard).join("")}</div><div class="notice">Материалы опираются на NHS и CDC. Источники проверены 5 декабря 2026 года. Это общая информация; индивидуальную тактику определяет специалист.</div>${btn("Разнообразие и наблюдения", "progress", "", "button ghost")}`;
+    title("Библиотека Пипа", "Понятно о прикорме и питании детей") +
+    `<div class="library-site-link"><p>Темы, поиск и ссылки на источники — в библиотеке на сайте.</p><a class="button ghost" href="${website}/articles">Все статьи</a></div><div class="article-grid">${articleFeed?.length ? articleFeed.map(a=>`<a class="article-card" href="${website}/articles/${e(a.slug)}"><span class="art-symbol">${e(a.icon||'🌱')}</span><h3>${e(a.title)}</h3><p>${e(a.summary)}</p></a>`).join('') : ARTICLES.map(articleCard).join("")}</div><div class="notice">Общая информация; индивидуальную тактику определяет специалист.</div>`;
+  if (!native && !articleFeedRequested) {
+    articleFeedRequested = true;
+    fetch('/articles/index.json').then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();}).then(items=>{
+      if(Array.isArray(items))articleFeed=items.filter(a=>a&&/^[a-z0-9-]+$/.test(a.slug)&&typeof a.title==='string'&&typeof a.summary==='string');
+      if(route==='library'&&articleFeed?.length)renderLibrary();
+    }).catch(()=>{}); // The bundled library remains available offline.
+  }
 }
 function article(id) {
   const a = ARTICLES.find((a) => a.id === id);

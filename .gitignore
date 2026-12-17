@@ -9,3 +9,7 @@ mobile/www/
 *.keystore
 *.p12
 *.mobileprovision
+dist/
+editorial/drafts/
+editorial/review/
+editorial/approvals/
