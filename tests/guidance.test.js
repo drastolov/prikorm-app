@@ -4,6 +4,7 @@ import {blank,migrate,validBackup,removeLog,daysSince} from '../js/core.js';
 import {PRODUCTS} from '../js/data.js';
 import {shiftDate} from '../js/planner.js';
 import {beginGuidance,nextGuidance,recordGuidance,guideProgress,allergenRepeats,newAllergenKeys,guideForecast,guideShopping,guideAlternatives} from '../js/guidance.js';
+import {createGuidanceUI} from '../js/guidance-ui.js';
 const date='2026-12-17', now=new Date(date+'T12:00:00');
 const ready=()=>{const s=blank();s.child.birth='2026-05-01';s.settings.ready=true;beginGuidance(s,date);return s;};
 const log=(s,pids,d=date,reaction='calm',symptoms=[])=>s.logs.push({id:'log-'+s.logs.length,pids,date:d,time:'12:00',reaction,symptoms,note:''});
@@ -97,4 +98,12 @@ test('a repeat entered directly in the diary advances the route without needing 
   const s=ready();log(s,['p0','p52','p1','p86','p130'],shiftDate(date,-2));
   assert.equal(next(s).meal.step,6);log(s,['p52'],date);
   assert.equal(next(s).status,'recorded');assert.equal(next(s,shiftDate(date,1)).meal.step,7);
+});
+test('replacing an explicit meal updates that plan, and removing it is reversible',()=>{
+  const s=ready();s.plans=[{id:'manual',pids:['p52'],recipeId:'pip-mango',date,time:'',title:'Манго',status:'planned',logId:''}];
+  const ui=createGuidanceUI({getState:()=>s,products:()=>PRODUCTS,btn:()=>'',modal:()=>{},save:()=>true,close:()=>{},toast:()=>{},fmt:x=>x,nutritionBadges:()=>'',planCard:()=>''});
+  ui.actions['guide-change'](date+':manual');ui.actions['guide-choose']('pip-banana');
+  assert.equal(s.plans[0].recipeId,'pip-banana');assert.deepEqual(s.plans[0].pids,['p50']);assert.equal(s.guidance.choices[date],undefined);
+  ui.actions['guide-remove-plan']('manual');assert.equal(s.plans[0].status,'skipped');assert.equal(s.logs.length,0);
+  ui.actions['guide-restore-plan']('manual');assert.equal(s.plans[0].status,'planned');assert.ok(validBackup(s));
 });

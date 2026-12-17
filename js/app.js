@@ -382,7 +382,7 @@ function planCard(p) {
 }
 function planForm(id = '', selected = [], recipe = null) {
   const p = state.plans.find(p => p.id === id) || {date: today(), time:'', title:recipe?.name || '', pids:selected};
-  modal('Планер', `<h2>${id ? 'Поправим план' : 'Что запланируем?'}</h2><p class="muted">Вы выбираете еду. Подачу можно посмотреть в карточке продукта.</p><form id="plan-form" data-recipe="${e(recipe?.id || p.recipeId || '')}" data-id="${e(id)}"><label for="plan-title">Название (необязательно)</label><input id="plan-title" name="title" maxlength="100" value="${e(p.title)}" placeholder="Например, завтрак"><div class="form-grid"><div><label for="plan-date">День</label><input type="date" id="plan-date" name="date" required ${p.journeyId ? "readonly" : ""} value="${e(p.date)}"></div><div><label for="plan-time">Время (необязательно)</label><input type="time" id="plan-time" name="time" value="${e(p.time)}"></div></div><fieldset><legend>Продукты</legend>${picker(p.pids)}</fieldset><p class="small muted">${p.journeyId ? "Для переноса дня вместе с оставшейся неделей используйте «Перенести» на главной. " : ""}План не считается съеденной едой. После кормления отметьте результат.</p><div class="form-actions"><button class="button">Сохранить план</button>${id ? btn('Удалить пункт', 'plan-delete', id, 'button ghost') : ''}</div></form>`);
+  modal('Планер', `<h2>${id ? 'Поправим план' : 'Что запланируем?'}</h2><p class="muted">Вы выбираете еду. Подачу можно посмотреть в карточке продукта.</p><form id="plan-form" data-recipe="${e(recipe?.id || p.recipeId || '')}" data-id="${e(id)}"><label for="plan-title">Название (необязательно)</label><input id="plan-title" name="title" maxlength="100" value="${e(p.title)}" placeholder="Например, завтрак"><div class="form-grid"><div><label for="plan-date">День</label><input type="date" id="plan-date" name="date" required ${p.journeyId ? "readonly" : ""} value="${e(p.date)}"></div><div><label for="plan-time">Время (необязательно)</label><input type="time" id="plan-time" name="time" value="${e(p.time)}"></div></div><fieldset><legend>Продукты</legend>${p.pids.length?`<div class="food-chips">${p.pids.map(pid=>`<span class="food-chip">${e(product(pid)?.name || pid)}</span>`).join('')}</div><details class="guide-details"><summary>Изменить состав</summary>${picker(p.pids)}</details>`:picker(p.pids)}</fieldset><p class="small muted">${p.journeyId ? "Для переноса дня вместе с оставшейся неделей используйте «Перенести» на главной. " : ""}План не считается съеденной едой. После кормления отметьте результат.</p><div class="form-actions"><button class="button">Сохранить план</button>${id ? btn('Удалить пункт', 'plan-delete', id, 'button ghost') : ''}</div></form>`);
 }
 function planResult(id) {
   const p = state.plans.find(p => p.id === id);
@@ -649,7 +649,7 @@ function openRecipe(id) {
   );
 }
 function welcome() {
-  modal('Рады знакомству', `<div class="welcome-intro"><img class="welcome-pip" src="assets/pip-v1.webp" width="112" height="112" alt="Пип"><span class="eyebrow">МАЛЕНЬКИЕ ОТКРЫТИЯ</span><h2>Прикорм без лишней суеты</h2><p class="muted">План, знакомые вкусы и дневник — всё на одной странице.</p></div><form id="welcome-form"><label for="welcome-name">Как зовут малыша? <small>Необязательно</small></label><input id="welcome-name" name="name" maxlength="40" placeholder="Имя или домашнее прозвище"><label for="welcome-birth">Дата рождения <small>Можно позже</small></label><input id="welcome-birth" name="birth" type="date" max="${today()}"><div class="welcome-note">Начните с удобного вам места. Подготовка к прикорму и настройки доступны на главной.</div><button class="button welcome-submit">Открыть мой план →</button></form>`);
+  modal('Рады знакомству', `<div class="welcome-intro"><img class="welcome-pip" src="assets/pip-v1.webp" width="112" height="112" alt="Пип"><span class="eyebrow">МАЛЕНЬКИЕ ОТКРЫТИЯ</span><h2>Прикорм без лишней суеты</h2><p class="muted">План, знакомые вкусы и дневник — всё на одной странице.</p></div><form id="welcome-form"><label for="welcome-name">Как зовут малыша? <small>Необязательно</small></label><input id="welcome-name" name="name" maxlength="40" placeholder="Имя или домашнее прозвище"><label for="welcome-birth">Дата рождения <small>Можно позже</small></label><input id="welcome-birth" name="birth" type="date" max="${today()}"><label class="check"><input type="checkbox" name="ready"><span>Мы проверили признаки готовности к прикорму</span></label><p class="small muted">Можно отметить позже в профиле. Маршрут предлагается примерно с 6 месяцев при готовности ребёнка.</p><button class="button welcome-submit">Открыть мой план →</button></form>`);
 }
 function profile(onboard = false) {
   const c = state.child;
@@ -658,7 +658,7 @@ function profile(onboard = false) {
     `${onboard ? '<img class="onboard-art" src="assets/plate.svg" width="180" height="145" alt=""><span class="eyebrow">РАДЫ ЗНАКОМСТВУ</span>' : ""}<h2>${onboard ? "У каждого малыша свой вкус" : "Ваш маленький мир"}</h2><p class="muted">${onboard ? "Настроим дневник. Все поля можно изменить позже." : "Настройки помогают выбирать удобные идеи."}</p><form id="profile-form"><div class="form-grid"><div><label for="child-name">Имя или домашнее прозвище</label><input id="child-name" name="name" value="${e(c.name)}" maxlength="40" placeholder="Малыш"></div><div><label for="child-birth">Дата рождения</label><input type="date" id="child-birth" name="birth" value="${e(c.birth)}" max="${today()}"></div></div><label for="avatar">Символ профиля</label><select id="avatar" name="avatar">${["🍓", "🥑", "🌻", "🐻", "🍑", "🫐"].map((v) => `<option ${c.avatar === v ? "selected" : ""}>${v}</option>`).join("")}</select><label for="method">Как предлагаете еду?</label><select name="method" id="method">${[
       ["mixed", "Пюре и кусочки"],
       ["puree", "Преимущественно пюре"],
-      ["pieces", "Мягкие кусочки"],
+      ["pieces", "Самоприкорм: руками и ложкой"],
     ]
       .map(
         ([k, v]) =>
@@ -961,7 +961,7 @@ document.addEventListener("submit", (ev) => {
   if (guidanceUI.submit(form, f) || journeyUI.submit(form, f)) return;
   if (form.id === 'welcome-form') {
     if (get('birth') && (!validDay(get('birth')) || get('birth') > today())) return toast('Проверьте дату рождения.');
-    state.child.name = get('name'); state.child.birth = get('birth'); state.onboarded = true;
+    state.child.name = get('name'); state.child.birth = get('birth'); state.settings.ready=f.has('ready'); state.onboarded = true;
     if (save()) { close(); toast('Устроились. Теперь всё под рукой.'); }
   }
   if (form.id === "reminder-form") {

@@ -27,7 +27,7 @@ export const ageMonths = (birth, now = new Date()) => {
 };
 export const blank = () => ({
   version: 2,
-  child: { name: "", birth: "", method: "mixed", avatar: "🍓" },
+  child: { name: "", birth: "", method: "pieces", avatar: "🍓" },
   settings: { theme: "berry", excluded: [], reminder: "", ready: false },
   logs: [],
   custom: [],
