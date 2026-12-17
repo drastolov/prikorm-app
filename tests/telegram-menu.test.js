@@ -11,6 +11,16 @@ test('Telegram entry points directly at the versioned diary and verifies the sav
 test('Telegram menu is not rewritten when already current',async()=>{
   const result=await ensureTelegramMenu({current:{type:'web_app',web_app:{url:APP_URL}},fetcher:()=>assert.fail('Unexpected write')});assert.equal(result.updated,false);
 });
+test('an older UI query still opens the current no-store diary without a bot settings rewrite',async()=>{
+  for(const url of ['https://prikorm-app.vercel.app/app?ui=20261217-mobile','https://prikorm-app.vercel.app/app']){
+    assert.deepEqual(await ensureTelegramMenu({current:{type:'web_app',web_app:{url}},fetcher:()=>assert.fail('Unexpected write')}),{updated:false,url});
+  }
+});
+test('a landing page, another origin or embedded URL credentials cannot pass as the diary entry',async()=>{
+  for(const url of ['https://prikorm-app.vercel.app/','https://example.org/app','https://someone@prikorm-app.vercel.app/app']){
+    await assert.rejects(ensureTelegramMenu({token:'synthetic',current:{type:'web_app',web_app:{url}},fetcher:async()=>({ok:true,json:async()=>({ok:true})}),read:async()=>({type:'web_app',web_app:{url}}),wait:async()=>{}}),/read-back mismatch/);
+  }
+});
 test('Telegram errors do not expose credentials and mismatched read-back cannot pass',async()=>{
   for(const fetcher of [async()=>{throw Error('secret-bearing URL');},async()=>({ok:false}),async()=>({ok:true,json:async()=>({ok:false})})]){
     await assert.rejects(ensureTelegramMenu({token:'synthetic',current:{},fetcher}),e=>e.message==='Telegram menu update failed');
