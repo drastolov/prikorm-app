@@ -1,3 +1,4 @@
+import { APP_PATH } from '../js/release.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile,readdir,mkdtemp,rm } from 'node:fs/promises';
@@ -47,13 +48,13 @@ test('old diary links and Telegram launches keep route and launch parameters; we
     let target=null;
     const context={location:{pathname,search,hash,replace:value=>{target=value;}},window:{Telegram:{WebApp:{initData}},addEventListener(){}},document:{querySelector:()=>null,querySelectorAll:()=>[]}};
     // Routing is evaluated without the unrelated browser theme import.
-    vm.runInNewContext(script.replace(/^import .*;$/m,''),{...context,applyTheme(){}});return target;
+    vm.runInNewContext(script.replace(/^import .*;$/gm,''),{...context,APP_PATH,applyTheme(){}});return target;
   }
-  assert.equal(redirect({hash:'#recipes'}),'/app#recipes');
-  assert.equal(redirect({hash:'#plan'}),'/app#plan');
-  assert.equal(redirect({hash:'#more'}),'/app#more');
-  assert.equal(redirect({search:'?tgWebAppPlatform=ios',hash:'#tgWebAppData=synthetic-test&tgWebAppVersion=8.0'}),'/app?tgWebAppPlatform=ios#tgWebAppData=synthetic-test&tgWebAppVersion=8.0');
-  assert.equal(redirect({initData:'synthetic-test'}),'/app');
+  assert.equal(redirect({hash:'#recipes'}),APP_PATH+'#recipes');
+  assert.equal(redirect({hash:'#plan'}),APP_PATH+'#plan');
+  assert.equal(redirect({hash:'#more'}),APP_PATH+'#more');
+  assert.equal(redirect({search:'?tgWebAppPlatform=ios',hash:'#tgWebAppData=synthetic-test&tgWebAppVersion=8.0'}),APP_PATH+'&tgWebAppPlatform=ios#tgWebAppData=synthetic-test&tgWebAppVersion=8.0');
+  assert.equal(redirect({initData:'synthetic-test'}),APP_PATH);
   assert.equal(redirect({hash:'#how-it-works'}),null);
   assert.equal(redirect({pathname:'/app',hash:'#home'}),null);
 });
@@ -64,7 +65,7 @@ test('public build includes real article HTML and assets but excludes drafts, ed
     const entries=await readdir(temp);
     for(const forbidden of ['editorial','server','scripts','tests','content','.env','.git'])assert.ok(!entries.includes(forbidden),forbidden);
     const home=await readFile(path.join(temp,'index.html'),'utf8');
-    assert.ok(home.includes('Маленькие шаги.'));assert.ok(home.includes('href="/app#home"'));
+    assert.ok(home.includes('Маленькие шаги.'));assert.ok(home.includes(`href="${APP_PATH}#home"`));
     const app=await readFile(path.join(temp,'app.html'),'utf8');assert.ok(app.includes('js/app.js'));
     const first=await readFile(path.join(temp,'articles/start.html'),'utf8');assert.ok(first.includes(legacyArticles[0].sections[0].paragraphs[0]));assert.ok(first.includes('application/ld+json'));
     const sitemap=await readFile(path.join(temp,'sitemap.xml'),'utf8');assert.ok(sitemap.includes('/articles/start'));assert.ok(!sitemap.includes('/app'));assert.ok(!sitemap.includes('novoe-i-znakomoe'));

@@ -1,11 +1,12 @@
 // Public pages never read or write diary data.
+import {APP_PATH} from './release.js';
 import {applyTheme} from './preferences.js';
 try {applyTheme(localStorage.getItem('prikorm-site-theme'));}catch{}
 function routeExistingLinks() {
   if (location.pathname !== '/' && location.pathname !== '/index.html') return;
   const oldRoute = /^#(?:home|diary|plan|catalog|recipes|library|more)(?:$|[?&])/.test(location.hash);
   const telegram = /(?:^|[?#&])tgWebAppData=/.test(location.hash + location.search) || !!window.Telegram?.WebApp?.initData;
-  if (oldRoute || telegram) location.replace('/app' + location.search + location.hash);
+  if (oldRoute || telegram) location.replace(APP_PATH + (location.search?'&'+location.search.slice(1):'') + location.hash);
 }
 routeExistingLinks();
 window.addEventListener('DOMContentLoaded', routeExistingLinks);

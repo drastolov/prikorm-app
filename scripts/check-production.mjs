@@ -5,6 +5,7 @@ import family from "../api/family.js";
 import { database } from "../server/auth.js";
 import { blank } from "../js/core.js";
 import { readTelegram } from "./telegram-read.mjs";
+import { ensureTelegramMenu } from "./telegram-menu.mjs";
 
 function requireCheck(ok, message) {
   if (!ok) throw Error(message);
@@ -38,6 +39,7 @@ async function verify() {
   const bot = await telegram("getMe");
   requireCheck(bot.username === "prikormtreker_bot", "Token belongs to a different bot");
   console.log("Production check: Telegram token verified for @prikormtreker_bot");
+  console.log("Production check: separate Main Mini App",bot.has_main_web_app===true?"configured":"not configured");
   const menu = await telegram("getChatMenuButton");
   const menuUrl = menu.web_app?.url ? new URL(menu.web_app.url) : null;
   console.log("Production check: bot menu", menu.type, menuUrl ? menuUrl.origin + menuUrl.pathname : "");
@@ -98,6 +100,8 @@ async function verify() {
       console.log("Production check: temporary test diary removed");
     }
   }
+  const entry=await ensureTelegramMenu({token:process.env.TELEGRAM_BOT_TOKEN,current:menu});
+  console.log("Production check: Telegram direct entry verified",entry.url,entry.updated?"updated":"unchanged");
 }
 if (process.env.VERCEL_ENV === "production") {
   try { await verify(); }
