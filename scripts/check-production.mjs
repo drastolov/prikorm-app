@@ -52,6 +52,10 @@ async function verify() {
       empty.body.data === null && empty.body.revision === 0, "Initial cloud read failed");
     const data = blank();
     data.child.name = marker;
+    data.guidance = { started:true, startDate:'2026-12-17', paused:false, skipDate:'',
+      choices:{'2026-12-18':'pip-banana'}, deferred:{'3':'2026-12-19'}, shopping:{'pip-banana':'bought'} };
+    data.logs = [{id:`${marker}-partial`,pids:['p1'],offeredPids:['p1','p124'],date:'2026-12-17',time:'12:00',
+      reaction:'calm',symptoms:[],note:'',guided:true,guideStep:8,guideKind:'new',recipeId:'pip-cauliflower-egg'}];
     // Verify the new planner/shopping payload through the real API, using only this synthetic diary.
     data.journey = { id: marker, startDate: '2026-12-11', paused: false, shopping: { 'pip-hemp': 'have', 'w3-pip-rice': 'bought' } };
     data.plans = [{ id: `${marker}-plan`, journeyId: marker, day: 1, recipeId: 'pip-broccoli',
@@ -64,6 +68,10 @@ async function verify() {
     const restored = await call(state, raw);
     requireCheck(restored.code === 200 && restored.body.revision === 1 &&
       restored.body.data?.child?.name === marker && restored.body.data?.journey?.id === marker &&
+      restored.body.data?.guidance?.choices?.['2026-12-18'] === 'pip-banana' &&
+      restored.body.data?.guidance?.shopping?.['pip-banana'] === 'bought' &&
+      restored.body.data?.logs?.[0]?.pids?.join(',') === 'p1' &&
+      restored.body.data?.logs?.[0]?.offeredPids?.join(',') === 'p1,p124' &&
       restored.body.data?.journey?.shopping?.['pip-hemp'] === 'have' &&
       restored.body.data?.journey?.shopping?.['w3-pip-rice'] === 'bought' &&
       restored.body.data?.plans?.[1]?.day === 21 && restored.body.data?.plans?.[2]?.extra === true &&

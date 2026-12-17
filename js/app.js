@@ -1,4 +1,6 @@
 import { createJourneyUI } from "./journey-ui.js";
+import { createGuidanceUI } from "./guidance-ui.js";
+import { guideSettings, isUserPlan } from "./guidance.js";
 import { starterRecipe, journeyPlans, nextJourneyPlan } from "./journey.js";
 import { NUTRIENTS, nutrientKeys, omegaForm } from "./nutrition.js";
 import { shiftDate, validDay, validTime, completePlan, planCalendar } from "./planner.js";
@@ -130,6 +132,8 @@ const btn = (text, action, id = "", cls = "button") =>
   `<button type="button" class="${cls}" data-action="${action}" data-id="${e(id)}" ${["shopping-have","shopping-bought","filter","nutrient-filter","recipe-filter"].includes(action) ? `aria-pressed="${cls.split(" ").includes("active")}"` : ""} ${action === "edit-log" ? 'aria-label="Изменить запись"' : action === "repeat-log" ? 'aria-label="Повторить приём пищи"' : ""}>${text}</button>`;
 const journeyUI = createJourneyUI({ btn, modal, save, close, toast, fmt, products, getState: () => state, nutritionBadges, refresh: render,
   home: date => { plannerDate = date; route = 'home'; location.hash = 'home'; render(); }, planForm, logForm });
+const guidanceUI = createGuidanceUI({ btn, modal, save, close, toast, fmt, products, getState: () => state, nutritionBadges,
+  home:()=>{route='home';location.hash='home';render();}, planCard, recipe: value => journeyUI.actions['starter-recipe'](value), logDetail: meal => logForm('',meal.pids,null,meal) });
 function nutritionBadges(keys, id = '', interactive = true) {
   return `<div class="nutrient-badges">${keys.filter(k=>NUTRIENTS[k]).map(k => {
     const n=NUTRIENTS[k], text=`<span aria-hidden="true">${n.icon}</span> ${n.label}`;
@@ -351,62 +355,42 @@ function logHTML(l) {
   return `<div class="log entry-log"><div class="log-icon">${e(product(l.pids[0])?.em || "🥣")}</div><div class="log-body"><b>${e(names)}</b><p>${e(l.time || "")}${l.author ? " · " + e(l.author) : ""} ${e(reactions[l.reaction] || "Отмечено")}${l.texture && l.texture !== "Не указана" ? " · " + e(l.texture) : ""}</p>${l.symptoms.length ? `<span class="badge rose">${e(l.symptoms.map((k) => symptoms[k] || k).join(", "))}</span>${l.symptomAt ? `<p>Заметили: ${e(l.symptomAt.replace("T", " "))}</p>` : ""}` : ""}${l.note ? `<p>${e(l.note)}</p>` : ""}</div><div class="log-actions">${btn("↻", "repeat-log", l.id, "icon-button")}${btn("✎", "edit-log", l.id, "icon-button")}</div></div>`;
 }
 function renderHome() {
-  const ps = products(),
-    familiar = ps.filter(p => state.logs.some(l => l.pids.includes(p.id) && tasted(l))),
-    observed = ps.filter(p => reacted(state, p.id)),
-    logs = state.logs.filter(l => l.date === today()).sort((a,b) => (b.time || '').localeCompare(a.time || '')),
-    plans = state.plans.filter(p => p.date === plannerDate).sort((a,b) => (a.time || '99').localeCompare(b.time || '99')),
-    age = ageMonths(state.child.birth);
-  const start = shiftDate(plannerDate, -((new Date(plannerDate + 'T12:00:00').getDay() + 6) % 7));
-  const week = Array.from({length:7}, (_,i) => shiftDate(start,i));
-  const due = state.settings.reminder && new Date().toTimeString().slice(0,5) >= state.settings.reminder && !logs.length;
-  $('#main').innerHTML = `<div class="dashboard">
-    <div class="dash-heading"><div><span class="eyebrow">ВАШ МАЛЕНЬКИЙ МИР</span><h1>Всё под рукой<span class="heading-dot">.</span></h1><p>${state.child.name ? e(state.child.name) + ' · ' : ''}${age === null ? 'Знакомимся с едой в своём темпе' : age + ' мес. · маленькие открытия каждый день'}</p></div><img class="dash-pip" src="assets/pip-v1.webp" width="96" height="96" alt="Пип"></div>
-    <div class="dash-shortcuts">
-      <button data-action="add-log"><span class="shortcut-icon rose">＋</span><b>Записать еду</b><small>Пара нажатий</small></button>
-      <button data-action="${state.journey ? "journey-shopping" : "plan-add"}"><span class="shortcut-icon sage">${state.journey ? "✓" : "▦"}</span><b>${state.journey ? "Покупки" : "В план"}</b><small>Без суеты</small></button>
-      <button data-action="known-foods"><span class="shortcut-icon butter">${familiar.length}</span><b>Уже пробовали</b><small>Все открытия</small></button>
-      <button data-action="reminders"><span class="shortcut-icon lilac">◷</span><b>Напоминания</b><small>${state.settings.reminder ? e(state.settings.reminder) : 'Настроить'}</small></button>
-    </div>
-    <div class="dash-layout"><div class="dash-primary">
-    ${journeyUI.card()}
-    <section class="dash-panel planner-panel" aria-label="План питания"><div class="panel-heading"><div><span class="eyebrow">МЕНЬШЕ ДЕРЖАТЬ В ГОЛОВЕ</span><h2>Ваш план</h2></div>${btn('＋ Добавить', 'plan-add', '', 'button compact')}</div>
-      <div class="week-heading">${btn('‹', 'plan-week', '-7', 'icon-button')}<label class="planner-date-label">${fmt(plannerDate)}<input type="date" id="planner-date" aria-label="Дата плана" value="${plannerDate}"></label>${btn('›', 'plan-week', '7', 'icon-button')}</div>
-      <div class="week-strip">${week.map(d => `<button class="week-day ${d === plannerDate ? 'selected' : ''} ${d === today() ? 'is-today' : ''}" data-action="plan-day" data-id="${d}" aria-pressed="${d === plannerDate}" aria-label="${fmt(d)}"><span>${new Date(d+'T12:00:00').toLocaleDateString('ru-RU',{weekday:'short'})}</span><strong>${Number(d.slice(-2))}</strong><i class="${state.plans.some(p => p.date === d && p.status === 'planned') ? 'has-plan' : ''}"></i></button>`).join('')}</div>
-      <div class="plan-day-title"><b>${plannerDate === today() ? 'Сегодня' : fmt(plannerDate)}</b>${plannerDate !== today() ? btn('К сегодняшнему дню', 'plan-day', today(), 'text-button') : '<span>Планы можно менять</span>'}</div>
-      ${plans.length ? plans.map(p => planCard(p)).join('') : `<div class="planner-empty"><span aria-hidden="true">🥣</span><h3>Оставим место для вкусного</h3><p>Выберите, что хотите предложить. Мы сохраним план, а вы сможете поменять его в любой момент.</p>${btn('Добавить первый пункт', 'plan-add', '', 'button secondary')}</div>`}
-      <div class="planner-bottom"><span>Ваш выбор еды, не медицинское меню.</span>${btn('В календарь ↗', 'plan-calendar', '', 'text-button')}</div>
+  const logs=state.logs.filter(l=>l.date===today()).sort((a,b)=>(b.time||'').localeCompare(a.time||''));
+  const observed=products().filter(p=>reacted(state,p.id));
+  const age=ageMonths(state.child.birth), g=guideSettings(state);
+  $('#main').innerHTML=`<div class="guide-dashboard">
+    <header class="guide-heading"><div><p class="date-caption">${fmt(today())}${state.child.name?' · '+e(state.child.name):''}${age!==null?' · '+age+' мес.':''}</p><h1>Сегодня с Пипом<span class="heading-dot">.</span></h1></div></header>
+    ${guidanceUI.progressCard()}
+    <div class="guide-layout"><div class="guide-primary">${guidanceUI.card()}${guidanceUI.repeatStrip()}</div>
+    <aside class="guide-secondary"><section class="dash-panel guide-diary"><div class="panel-heading"><h2>Как прошёл день</h2><a class="text-button" href="#diary">Дневник →</a></div>
+      ${logs.length?logs.map(logHTML).join(''):'<p class="muted">Пока без записей. После еды отметьте результат в карточке — Пип запомнит.</p>'}
+      ${btn('＋ Записать другую еду','add-log','','button secondary')}
     </section>
-    <section class="dash-panel"><div class="panel-heading"><div><span class="eyebrow">МАЛЕНЬКИЕ ОТКРЫТИЯ</span><h2>Уже пробовали <span class="count-pill">${familiar.length}</span></h2></div>${btn('Все →', 'known-foods', '', 'text-button')}</div>
-    ${familiar.length ? `<div class="known-grid">${familiar.slice(0,8).map(p => `<button data-action="product" data-id="${e(p.id)}"><span>${e(p.em)}</span><b>${e(p.name)}</b>${reacted(state,p.id) ? '<small class="observation-label">Есть наблюдение</small>' : '<small>Есть в истории</small>'}</button>`).join('')}</div>` : `<p class="muted">У каждого вкуса будет своя история. Уже начали прикорм? Добавьте знакомые продукты сразу.</p><div class="form-actions">${btn('Отметить знакомые', 'import-foods', '', 'button secondary')}<a class="text-button" href="#catalog">Открыть продукты →</a></div>`}
-    </section>
-    <section class="dash-panel"><div class="panel-heading"><div><span class="eyebrow">ЧТО БЫЛО НА ТАРЕЛКЕ</span><h2>Дневник сегодня</h2></div><a href="#diary" class="text-button">История →</a></div>${logs.length ? logs.slice(0,3).map(logHTML).join('') : `<p class="muted">Пока без записей. После еды можно отметить результат прямо из плана.</p>`}${logs.length ? btn('＋ Ещё запись', 'add-log', '', 'text-button') : ''}</section>
-    </div><aside class="dash-secondary">
-    ${journeyUI.shoppingCard()}
-    ${!state.journey ? `<section class="dash-panel journey-card"><span class="eyebrow">ВАШ СЛЕДУЮЩИЙ ШАГ</span><h2>${!state.settings.ready ? 'Начнём спокойно' : familiar.length ? 'Продолжим знакомства' : 'Первая маленькая проба'}</h2><p>${!state.settings.ready ? 'Разберитесь с подготовкой и настройте профиль. Всё остальное подождёт.' : 'Сначала выберите еду, посмотрите подачу и добавьте её в свой план.'}</p><div class="journey-steps"><span><i>1</i>Выбираем</span><span><i>2</i>Предлагаем</span><span><i>3</i>Запоминаем</span></div>${!state.settings.ready ? btn('Подготовиться →', 'article', ARTICLES[0].id, 'button secondary') : '<a href="#catalog" class="button secondary">Выбрать продукт →</a>'}${!state.child.birth ? btn('Настроить профиль', 'profile', '', 'text-button') : ''}</section>` : ""}
-    <section class="dash-panel reminder-card"><div class="panel-heading"><h2>Не забыть <span aria-hidden="true">◷</span></h2>${btn('Настроить', 'reminders', '', 'text-button')}</div><p>${state.settings.reminder ? `<strong>${e(state.settings.reminder)}</strong> · время для дневника` : 'Пусть о дневнике напоминает календарь, а не список дел в голове.'}</p>${due ? '<div class="notice">Ваше время для записи. Если сегодня не до неё — ничего страшного.</div>' : ''}<small>Уведомления приходят после добавления события в календарь телефона.</small></section>
-    ${observed.length ? `<section class="dash-panel observations-card"><span class="eyebrow">ВАЖНОЕ РЯДОМ</span><h2>Наблюдения · ${observed.length}</h2><p>Сохранённые отметки не являются диагнозом.</p><div class="food-chips">${observed.slice(0,4).map(p => btn(e(p.em)+' '+e(p.name), 'product', p.id, 'food-chip')).join('')}</div>${btn('Вся история наблюдений →', 'observed-foods', '', 'text-button')}</section>` : ''}
-    <section class="dash-panel"><span class="eyebrow">ПОДСКАЗКА РЯДОМ</span>${articleCard(ARTICLES[0])}<a href="#library" class="text-button">Все материалы →</a></section>
-    <div class="dash-kind-note">🌿 Догонять ничего не нужно.<br>Вы здесь — и мы продолжаем.</div>
+    <nav class="guide-tools" aria-label="План и покупки">
+      <button data-action="guide-plan"><span>▦</span><b>План</b><small>Следующие шаги</small></button>
+      <button data-action="guide-shopping"><span>✓</span><b>Покупки</b><small>На 7 дней</small></button>
+      <button data-action="reminders"><span>◷</span><b>Напомнить</b><small>${state.settings.reminder?e(state.settings.reminder):'Через календарь'}</small></button>
+    </nav>
+    ${observed.length?`<section class="guide-observation"><b>Есть наблюдения · ${observed.length}</b><p>Эти продукты не попадают в автоматические предложения.</p>${btn('Посмотреть','observed-foods','','text-button')}</section>`:''}
+    <div class="guide-footnote"><p>Идеи знакомств, а не полное меню дня. Грудное молоко или смесь остаются важной частью питания.</p><a class="text-button" href="#library">Подсказки по прикорму →</a></div>
     </aside></div></div>`;
 }
 function planCard(p) {
   const missing = p.pids.some(id => !product(id));
   const warning = p.pids.some(id => product(id) && blocked(state, product(id), products()));
-  return `<article class="plan-item ${p.status}"><div class="plan-item-top"><span class="plan-time">${p.time || 'В удобное время'}</span><span class="badge ${warning ? 'rose' : ''}">${p.status === 'done' ? 'В дневнике' : p.status === 'skipped' ? 'Пропустили' : 'Запланировано'}</span></div><h3>${e(p.title)}</h3><div class="food-chips">${p.pids.map(id => product(id) ? btn(e(product(id).em)+' '+e(product(id).name), 'product', id, 'food-chip') : '<span>Продукт недоступен</span>').join('')}</div>${warning ? '<p class="observation-label">В составе есть продукт с отмеченным ограничением. Проверьте план.</p>' : ''}<div class="plan-actions">${starterRecipe(p.recipeId) ? btn("Рецепт", "starter-recipe", p.recipeId+":"+p.id, "button secondary compact") : ""}${p.status === 'planned' ? `${p.date <= today() && !missing ? btn('Отметить результат', 'plan-result', p.id, 'button compact') : ''}${btn('Изменить', p.journeyId ? 'journey-edit' : 'plan-edit', p.id, 'text-button')}${btn(p.journeyId ? 'Перенести' : 'Пропустить', p.journeyId ? 'journey-move' : 'plan-skip', p.id, 'text-button')}` : p.status === 'done' ? btn('Открыть запись →', 'edit-log', p.logId, 'text-button') : btn('Вернуть в план', 'plan-restore', p.id, 'text-button')}</div></article>`;
+  return `<article class="plan-item ${p.status}"><div class="plan-item-top"><span class="plan-time">${p.time || 'В удобное время'}</span><span class="badge ${warning ? 'rose' : ''}">${p.status === 'done' ? 'В дневнике' : p.status === 'skipped' ? 'Пропустили' : 'Запланировано'}</span></div><h3>${e(p.title)}</h3><div class="food-chips">${p.pids.map(id => product(id) ? btn(e(product(id).em)+' '+e(product(id).name), 'product', id, 'food-chip') : '<span>Продукт недоступен</span>').join('')}</div>${warning ? '<p class="observation-label">В составе есть продукт с отмеченным ограничением. Проверьте план.</p>' : ''}<div class="plan-actions">${starterRecipe(p.recipeId) ? btn("Рецепт", "starter-recipe", p.recipeId+":"+p.id, "button secondary compact") : ""}${p.status === 'planned' ? `${p.date <= today() && !missing ? btn('Отметить результат', 'plan-result', p.id, 'button compact') : ''}${btn('Изменить', p.journeyId ? 'journey-edit' : 'plan-edit', p.id, 'text-button')}${isUserPlan(p)?btn('Убрать','guide-remove-plan',p.id,'text-button'):''}${btn(p.journeyId ? 'Перенести' : 'Пропустить', p.journeyId ? 'journey-move' : 'plan-skip', p.id, 'text-button')}` : p.status === 'done' ? btn('Открыть запись →', 'edit-log', p.logId, 'text-button') : btn('Вернуть в план', 'plan-restore', p.id, 'text-button')}</div></article>`;
 }
-function planForm(id = '', selected = []) {
-  const p = state.plans.find(p => p.id === id) || {date: plannerDate, time:'', title:'', pids:selected};
-  modal('Планер', `<h2>${id ? 'Поправим план' : 'Что запланируем?'}</h2><p class="muted">Вы выбираете еду. Подачу можно посмотреть в карточке продукта.</p><form id="plan-form" data-id="${e(id)}"><label for="plan-title">Название (необязательно)</label><input id="plan-title" name="title" maxlength="100" value="${e(p.title)}" placeholder="Например, завтрак"><div class="form-grid"><div><label for="plan-date">День</label><input type="date" id="plan-date" name="date" required ${p.journeyId ? "readonly" : ""} value="${e(p.date)}"></div><div><label for="plan-time">Время (необязательно)</label><input type="time" id="plan-time" name="time" value="${e(p.time)}"></div></div><fieldset><legend>Продукты</legend>${picker(p.pids)}</fieldset><p class="small muted">${p.journeyId ? "Для переноса дня вместе с оставшейся неделей используйте «Перенести» на главной. " : ""}План не считается съеденной едой. После кормления отметьте результат.</p><div class="form-actions"><button class="button">Сохранить план</button>${id ? btn('Удалить пункт', 'plan-delete', id, 'button ghost') : ''}</div></form>`);
+function planForm(id = '', selected = [], recipe = null) {
+  const p = state.plans.find(p => p.id === id) || {date: today(), time:'', title:recipe?.name || '', pids:selected};
+  modal('Планер', `<h2>${id ? 'Поправим план' : 'Что запланируем?'}</h2><p class="muted">Вы выбираете еду. Подачу можно посмотреть в карточке продукта.</p><form id="plan-form" data-recipe="${e(recipe?.id || p.recipeId || '')}" data-id="${e(id)}"><label for="plan-title">Название (необязательно)</label><input id="plan-title" name="title" maxlength="100" value="${e(p.title)}" placeholder="Например, завтрак"><div class="form-grid"><div><label for="plan-date">День</label><input type="date" id="plan-date" name="date" required ${p.journeyId ? "readonly" : ""} value="${e(p.date)}"></div><div><label for="plan-time">Время (необязательно)</label><input type="time" id="plan-time" name="time" value="${e(p.time)}"></div></div><fieldset><legend>Продукты</legend>${picker(p.pids)}</fieldset><p class="small muted">${p.journeyId ? "Для переноса дня вместе с оставшейся неделей используйте «Перенести» на главной. " : ""}План не считается съеденной едой. После кормления отметьте результат.</p><div class="form-actions"><button class="button">Сохранить план</button>${id ? btn('Удалить пункт', 'plan-delete', id, 'button ghost') : ''}</div></form>`);
 }
 function planResult(id) {
   const p = state.plans.find(p => p.id === id);
   if (!p || p.status !== 'planned' || p.date > today()) return;
-  if (p.journeyId && (state.journey?.paused || nextJourneyPlan(state)?.id !== p.id)) return toast('Продолжите с текущего дня маршрута на главной.');
   modal('Как прошло?', `<h2>${e(p.title)}</h2><p class="muted">${p.pids.map(id => e(product(id)?.name || '')).join(', ')}</p><div class="quick-results">${btn('🙂 Поел', 'plan-complete', id+':calm', 'result-button')}${btn('👐 Только познакомился', 'plan-complete', id+':explored', 'result-button')}${btn('🙅 Не захотел', 'plan-complete', id+':refused', 'result-button')}${btn(p.journeyId ? 'Перенесём на другой день' : 'Сегодня не предлагали', p.journeyId ? 'journey-move' : 'plan-skip', id, 'result-button')}</div><p class="small muted">Быстрая отметка не подтверждает отсутствие реакции. Наблюдения можно добавить в подробной записи.</p>${btn('Добавить подробности или наблюдение →', 'plan-detail', id, 'text-button')}`);
 }
 function remindersForm() {
-  modal('Напоминания', `<h2>Одной заботой меньше</h2><p class="muted">Выберите время для дневника. Чтобы получать уведомления с закрытым приложением, добавьте событие в календарь телефона.</p><form id="reminder-form"><label for="reminder-time">Время для дневника</label><input id="reminder-time" type="time" name="time" value="${e(state.settings.reminder)}"><div class="form-actions"><button class="button">Сохранить время</button>${btn('Убрать время', 'reminder-clear', '', 'button ghost')}</div></form><div class="divider"></div><h3>Напоминания в календаре</h3><p class="small muted">После скачивания откройте файл и подтвердите добавление. При изменении или отмене плана исправьте события в календаре отдельно: синхронизации с ним нет. Время — местное время календаря.</p><div class="form-actions">${btn('Ежедневно о дневнике ↗', 'calendar', '', 'button secondary')}${btn('О пунктах плана ↗', 'plan-calendar', '', 'button secondary')}</div><p class="small muted">Сообщения от Telegram-бота пока не подключены.</p>`);
+  modal('Напоминания', `<h2>Одной заботой меньше</h2><p class="muted">Выберите время открыть сегодняшний шаг. Для уведомления с закрытым приложением добавьте ежедневное событие в календарь телефона.</p><form id="reminder-form"><label for="reminder-time">Когда напоминать</label><input id="reminder-time" type="time" name="time" value="${e(state.settings.reminder)}"><div class="form-actions"><button class="button">Сохранить время</button>${btn('Убрать время', 'reminder-clear', '', 'button ghost')}</div></form><div class="divider"></div><h3>Напоминания в календаре</h3><p class="small muted">После скачивания откройте файл и подтвердите добавление. Событие напомнит открыть приложение; актуальное блюдо и повторы будут на главной. Синхронизации с календарём нет. Время — местное время календаря.</p><div class="form-actions">${btn('Ежедневно о дневнике ↗', 'calendar', '', 'button secondary')}</div><p class="small muted">Сообщения от Telegram-бота пока не подключены.</p>`);
 }
 function showKnownFoods(observedOnly = false) {
   const ps = products().filter(p => observedOnly ? reacted(state,p.id) : state.logs.some(l => l.pids.includes(p.id) && tasted(l)));
@@ -529,7 +513,7 @@ function picker(selected = [], name = "foods") {
     )
     .join("")}</div>`;
 }
-function logForm(id = "", pids = [], plan = null) {
+function logForm(id = "", pids = [], plan = null, guideMeal = null) {
   const old = state.logs.find((l) => l.id === id),
     l = old || {
       pids,
@@ -540,7 +524,7 @@ function logForm(id = "", pids = [], plan = null) {
     };
   modal(
     old ? "Изменить запись" : "Приём пищи",
-    `<h2>${old ? "Уточним детали" : "Что было на тарелке?"}</h2><form id="log-form" data-id="${e(id)}" data-plan="${e(plan?.id || old?.planId || '')}"><fieldset><legend>Продукты</legend>${l.pids.length ? `<div class="food-chips">${l.pids.map(pid => `<span class="food-chip">${e(product(pid)?.name || pid)}</span>`).join('')}</div><details><summary>Изменить состав</summary>${picker(l.pids)}</details>` : picker(l.pids)}</fieldset><div class="form-grid"><div><label for="log-date">Дата</label><input required type="date" id="log-date" name="date" value="${l.date || today()}" max="${today()}"></div><div><label for="log-time">Время</label><input type="time" id="log-time" name="time" value="${e(l.time)}"></div></div><fieldset><legend>Как прошло знакомство?</legend><div class="inline-options">${Object.entries(
+    `<h2>${old ? "Уточним детали" : "Что было на тарелке?"}</h2><form id="log-form" data-guide="${guideMeal?e(JSON.stringify(guideMeal)):''}" data-id="${e(id)}" data-plan="${e(plan?.id || old?.planId || '')}"><fieldset><legend>Продукты</legend>${l.pids.length ? `<div class="food-chips">${l.pids.map(pid => `<span class="food-chip">${e(product(pid)?.name || pid)}</span>`).join('')}</div><details><summary>Изменить состав</summary>${picker(l.pids)}</details>` : picker(l.pids)}</fieldset><div class="form-grid"><div><label for="log-date">Дата</label><input required type="date" id="log-date" name="date" value="${l.date || today()}" max="${today()}"></div><div><label for="log-time">Время</label><input type="time" id="log-time" name="time" value="${e(l.time)}"></div></div><fieldset><legend>Как прошло знакомство?</legend><div class="inline-options">${Object.entries(
       reactions,
     )
       .map(
@@ -784,6 +768,7 @@ document.addEventListener("click", async (ev) => {
     a = el.dataset.action;
   const handlers = {
     ...Object.fromEntries(Object.entries(journeyUI.actions).map(([key,fn])=>[key,()=>fn(id)])),
+    ...Object.fromEntries(Object.entries(guidanceUI.actions).map(([key,fn])=>[key,()=>fn(id)])),
     "nutrient-info": () => openNutrient(id),
     "nutrient-filter": () => { nutrientFilter = NUTRIENTS[id] ? id : "all"; renderCatalog(); },
     "serving-stage": () => {
@@ -973,7 +958,7 @@ document.addEventListener("submit", (ev) => {
   const form = ev.target,
     f = new FormData(form);
   const get = (k) => String(f.get(k) || "").trim();
-  if (journeyUI.submit(form, f)) return;
+  if (guidanceUI.submit(form, f) || journeyUI.submit(form, f)) return;
   if (form.id === 'welcome-form') {
     if (get('birth') && (!validDay(get('birth')) || get('birth') > today())) return toast('Проверьте дату рождения.');
     state.child.name = get('name'); state.child.birth = get('birth'); state.onboarded = true;
@@ -992,9 +977,9 @@ document.addEventListener("submit", (ev) => {
     if (idx >= 0 && state.plans[idx].status !== 'planned') return toast('Этот пункт уже завершён.');
     if (idx < 0 && state.plans.length >= 5000) return toast('План заполнен. Удалите ненужные пункты.');
     const previous = idx >= 0 ? state.plans[idx] : null;
-    const row = { ...(previous || {}), id: form.dataset.id || uuid(), date:get('date'), time:get('time'),
-      title: (get('title') || pids.map(id => product(id)?.name).join(', ')).slice(0,100), pids, status:'planned', logId:'' };
-    if (previous?.recipeId && JSON.stringify(previous.pids) !== JSON.stringify(pids)) row.recipeId = '';
+    const row = { ...(previous || {}), userEdited: true, id: form.dataset.id || uuid(), date:get('date'), time:get('time'),
+      recipeId: form.dataset.recipe || previous?.recipeId || '', title: (get('title') || pids.map(id => product(id)?.name).join(', ')).slice(0,100), pids, status:'planned', logId:'' };
+    if (row.recipeId && !starterRecipe(row.recipeId)?.pids.every(id=>pids.includes(id))) row.recipeId = '';
     if (idx < 0) state.plans.push(row); else state.plans[idx] = row;
     plannerDate = row.date;
     if (save()) { close(); toast('План сохранён. Его всегда можно поменять.'); }
@@ -1038,9 +1023,12 @@ document.addEventListener("submit", (ev) => {
       return toast("Выберите дату не позже сегодняшней.");
     const id = form.dataset.id || uuid(),
       sym = f.getAll("symptoms");
+    const guideMeal = form.dataset.guide ? JSON.parse(form.dataset.guide) : null;
     const row = {
+      ...(state.logs.find(l=>l.id===id) || {}),
+      ...(guideMeal ? { guided:true, guideStep:guideMeal.step, guideKind:guideMeal.kind, recipeId:guideMeal.recipeId, offeredPids:guideMeal.pids } : {}),
       id,
-      planId: form.dataset.plan || "",
+      planId: form.dataset.plan || guideMeal?.planId || "",
       author: tg?.initDataUnsafe?.user?.first_name || "Родитель",
       pids,
       date: get("date"),
@@ -1152,6 +1140,7 @@ document.addEventListener("input", (ev) => {
 });
 document.addEventListener("change", async (ev) => {
   const el = ev.target;
+  if (guidanceUI.change(el)) return;
   if (el.id === 'planner-date' && validDay(el.value)) { plannerDate = el.value; renderHome(); }
   if (el.id === "category") {
     category = el.value;

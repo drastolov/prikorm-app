@@ -8,7 +8,8 @@ await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 let html = await readFile(path.join(root, 'index.html'), 'utf8');
 html = html.replace(/\s*<script src="https:\/\/telegram\.org[^>]*><\/script>/, '')
-  .replace('src="js/app.js"', 'src="app.js"');
+  .replace(/src="js\/app\.js(?:\?[^\"]*)?"/, 'src="app.js"');
+if (!html.includes('src="app.js"')) throw Error('Mobile entry point was not rewritten');
 await writeFile(path.join(out, 'index.html'), html);
 await cp(path.join(root, 'styles.css'), path.join(out, 'styles.css'));
 const sources = ['index.html', 'styles.css', ...(await readdir(path.join(root, 'js'))).filter(x=>x.endsWith('.js')).map(x=>'js/'+x)];

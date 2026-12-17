@@ -1450,3 +1450,72 @@ button.nutrient-badge { min-height:36px; }
 .recipe-option span { flex:0 0 22px; color:var(--accent); font-weight:700; }
 .recipe-serving { padding:16px; border-left:3px solid var(--accent); background:var(--accent-light); border-radius:0 14px 14px 0; }
 .recipe-serving p { margin-bottom:0; }
+
+/* Guided home: one next step, actual progress, and a short diary. */
+.guide-dashboard { max-width: 1120px; margin: 0 auto; }
+.guide-heading { margin: 4px 0 22px; }
+.guide-heading h1 { font-size: clamp(28px, 3.3vw, 40px); letter-spacing: -1.1px; margin: 4px 0; }
+.guide-progress { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); border-radius: 20px; background: #fff; margin-bottom: 22px; overflow: hidden; }
+.guide-progress button { display: flex; align-items: center; gap: 12px; text-align: left; padding: 18px 22px; background: none; border: 0; color: var(--ink); cursor: pointer; }
+.guide-progress button + button { border-left: 1px solid var(--line); }
+.guide-progress strong { font-size: 30px; font-weight: 750; color: var(--accent); }
+.guide-progress span { max-width: 105px; font-size: 13px; line-height: 1.35; }
+.guide-layout { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.guide-primary, .guide-secondary { min-width: 0; }
+.guide-next { padding: 28px; border: 1px solid #eadbd6; background: linear-gradient(140deg, #fff 45%, #fff7ed); }
+.guide-next h2 { font-size: 27px; line-height: 1.18; letter-spacing: -.7px; margin: 15px 0 10px; }
+.guide-next > p { font-size: 15px; line-height: 1.55; }
+.guide-next .panel-heading { margin-bottom: 18px; flex-wrap: wrap; gap: 8px; }
+.guide-next .eyebrow { font-size: 10px; letter-spacing: 1.2px; }
+.guide-week { color: var(--muted); font-size: 12px; }
+.guide-meal-title { display: flex; gap: 16px; align-items: center; }
+.guide-meal-title > span { display: grid; place-items: center; width: 70px; height: 70px; flex: 0 0 70px; background: #f3f1df; border-radius: 24px; font-size: 38px; }
+.guide-meal-title h2 { margin: 0; }
+.guide-reason { color: var(--muted); }
+.guide-foods { display: flex; flex-wrap: wrap; gap: 7px; margin: 15px 0; }
+.guide-foods .food-chip { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; border-radius: 12px; padding: 7px 12px; background: #fff; }
+.guide-foods small { font-weight: 400; color: var(--muted); font-size: 11px; }
+.guide-main-actions { display: grid; gap: 9px; margin-top: 22px; }
+.guide-main-actions .button { justify-content: center; width: 100%; min-height: 48px; }
+.guide-edit-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin: 8px 0; }
+.guide-edit-actions .text-button { min-height: 44px; }
+.guide-pip { display: flex; align-items: center; gap: 10px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.guide-pip img { width: 52px; height: 52px; object-fit: contain; flex-shrink: 0; }
+.guide-pip p { font-size: 13px; line-height: 1.45; margin: 0; color: var(--muted); }
+.guide-allergen-note { background: #fff0da; padding: 12px; border-radius: 12px; font-size: 13px !important; }
+.guide-repeat-strip { display: flex; width: 100%; align-items: center; gap: 13px; text-align: left; padding: 16px 18px; border: 1px solid #dce4d5; border-radius: 18px; background: #f2f6ec; color: #315342; margin-top: 16px; cursor: pointer; }
+.guide-repeat-strip > span:first-child { font-size: 28px; }
+.guide-repeat-strip > span:nth-child(2) { flex: 1; min-width: 0; }
+.guide-repeat-strip b, .guide-repeat-strip small { display: block; }
+.guide-repeat-strip b { font-size: 14px; }.guide-repeat-strip small { font-size: 12px; margin-top: 4px; }
+.guide-diary { padding: 22px; }
+.guide-diary h2 { font-size: 20px; }
+.guide-diary .entry-log { padding: 14px 0; }
+.guide-diary > .button { width: 100%; margin-top: 10px; justify-content: center; }
+.guide-tools { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; margin-top: 14px; }
+.guide-tools button { display: flex; flex-direction: column; align-items: center; min-height: 104px; padding: 12px 6px; border: 1px solid var(--line); border-radius: 16px; background: #fff; color: var(--ink); cursor: pointer; }
+.guide-tools button > span { font-size: 24px; color: var(--accent); }
+.guide-tools b { font-size: 13px; margin: 4px 0; }.guide-tools small { font-size: 10px; color: var(--muted); }
+.guide-footnote { color: var(--muted); font-size: 12px; line-height: 1.5; padding: 8px 4px; }
+.guide-observation { background: var(--accent-light); padding: 16px; border-radius: 16px; font-size: 13px; margin-top: 14px; }
+.guide-observation p { margin: 7px 0; }
+.guide-plan-list article { display: flex; align-items: center; gap: 12px; padding: 15px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.guide-plan-list article > div { flex: 1; min-width: 135px; }.guide-plan-list b, .guide-plan-list small { display: block; }
+.guide-plan-list small { color: var(--muted); font-size: 12px; margin: 5px 0; }.guide-plan-list article span { font-size: 13px; }
+.guide-details { margin: 20px 0; border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+.guide-details summary { cursor: pointer; font-weight: 650; }
+.guide-step-mark { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #f4f1ee; }.guide-step-mark.done { background: #e3efdf; color: var(--green); }
+.guide-eaten { display: grid; gap: 8px; margin: 12px 0 20px; }.guide-eaten .check { background: #f7f4f1; border-radius: 12px; padding: 12px; margin: 0; }
+.guide-full { width: 100%; justify-content: center; }
+.guide-choices { display: grid; gap: 9px; }.guide-choices button { display: flex; gap: 12px; align-items: center; text-align: left; background: #fff; border: 1px solid var(--line); padding: 15px; border-radius: 14px; color: var(--ink); cursor: pointer; }
+.guide-choices button > span:first-child { font-size: 30px; }.guide-choices button div { flex: 1; }.guide-choices b,.guide-choices small { display: block; }.guide-choices small { color: var(--muted); margin-top: 5px; }
+.guide-shopping-row { display: flex; align-items: center; gap: 13px; margin: 0; padding: 15px 0; border-bottom: 1px solid var(--line); cursor: pointer; }.guide-shopping-row input { width: 22px; height: 22px; flex-shrink: 0; }.guide-shopping-row b,.guide-shopping-row small { display: block; }.guide-shopping-row small { color: var(--muted); margin-top: 4px; }.guide-shopping-row.checked b { text-decoration: line-through; color: var(--muted); }
+@media (max-width: 1000px) { .guide-layout { grid-template-columns: 1fr; gap: 18px; }.guide-progress button { padding: 16px; }.guide-secondary { display: grid; gap: 0; }.guide-tools { order: -1; margin: 0 0 18px; } }
+@media (max-width: 540px) {
+  .guide-heading { margin: 0 0 16px; }.guide-heading h1 { font-size: 28px; }.guide-heading .date-caption { font-size: 12px; margin-bottom: 5px; }
+  .guide-progress { border-radius: 16px; margin-bottom: 16px; }.guide-progress button { padding: 12px 9px; flex-direction: column; align-items: flex-start; gap: 3px; }.guide-progress strong { font-size: 25px; }.guide-progress span { font-size: 11px; max-width: 90px; }
+  .guide-next { border-radius: 20px; padding: 20px; }.guide-next h2 { font-size: 24px; }.guide-next .panel-heading { margin-bottom: 16px; }.guide-meal-title { gap: 12px; }.guide-meal-title > span { width: 56px; height: 56px; flex-basis: 56px; font-size: 32px; border-radius: 18px; }.guide-next > p { font-size: 14px; }
+  .guide-main-actions { margin-top: 18px; }.guide-main-actions .button { font-size: 14px; padding: 12px 10px; }.guide-edit-actions .text-button { font-size: 13px; }.guide-pip { margin-top: 6px; }
+  .guide-diary { padding: 18px; }.guide-diary .panel-heading { flex-wrap: wrap; gap: 6px; }.guide-diary .log-icon { display: none; }.guide-diary .log-actions { flex-direction: column; }
+  .guide-plan-list article { gap: 8px; }.guide-plan-list article .text-button { font-size: 12px; }.guide-details { padding: 12px; }
+}

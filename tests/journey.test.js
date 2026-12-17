@@ -39,11 +39,11 @@ test('postponement shifts only pending stages, preserving completed diary and in
   assert.equal(journeyPlans(s)[6].date,shiftDate(before[6],4));
   assert.equal(moveJourney(s,first.id,shiftDate(today(),2)),false);
 });
-test('paused or out-of-order stage cannot create a diary entry; deleting a result reopens its stage',()=>{
+test('paused stage waits; actual meals may be recorded out of order and deleting reopens the stage',()=>{
   let s=create();const ps=journeyPlans(s);
   ps.forEach(p=>p.date=today());s.journey.paused=true;assert.equal(completePlan(s,ps[0].id,'calm'),null);
-  s.journey.paused=false;assert.equal(completePlan(s,ps[1].id,'calm'),null);
-  const row=completePlan(s,ps[0].id,'calm');assert.ok(row);assert.equal(s.logs.length,1);
+  s.journey.paused=false;assert.ok(completePlan(s,ps[1].id,'calm'));
+  const row=completePlan(s,ps[0].id,'calm');assert.ok(row);assert.equal(s.logs.length,2);
   s=removeLog(s,row.id);assert.equal(nextJourneyPlan(s).id,ps[0].id);
 });
 test('sensory exploration is recorded but not counted as eaten; old meh records retain their meaning',()=>{
@@ -147,7 +147,7 @@ test('optional family lunch is a separate day-19 entry; adult food is never logg
   assert.ok(validBackup(migrate(JSON.parse(JSON.stringify(s)))));
   assert.equal(shoppingList(s,PRODUCTS,3).find(i=>i.id==='w3-pip-pepper').quantity,before+2);
   assert.ok(!lunches[1].pids.includes('p147'));assert.ok(!lunches[1].pids.includes('p47'));
-  for(const p of s.plans)p.date=today();assert.equal(completePlan(s,lunches[1].id,'calm'),null);
+  for(const p of s.plans)p.date=today();
   for(const p of journeyPlans(s).filter(p=>p.day<=19&&!p.extra))assert.ok(completePlan(s,p.id,'calm'));
   const log=completePlan(s,lunches[1].id,'calm');assert.deepEqual(log.pids,starterRecipe('pip-antipasto').pids);
 });

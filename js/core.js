@@ -1,5 +1,6 @@
 import { validJourney } from "./journey.js";
 import { validPlans } from "./planner.js";
+import { validGuidance } from "./guidance.js";
 export const uuid = () =>
   globalThis.crypto?.randomUUID?.() ||
   `id-${Date.now()}-${Math.random().toString(36).slice(2)}`;
@@ -33,6 +34,7 @@ export const blank = () => ({
   recipes: [],
   plans: [],
   journey: null,
+  guidance: null,
   resolved: [],
   onboarded: false,
 });
@@ -45,6 +47,7 @@ export function migrate(raw = {}) {
   s.recipes = Array.isArray(raw.recipes) ? raw.recipes : [];
   s.plans = validPlans(raw.plans) ? raw.plans : [];
   s.journey = validJourney(raw.journey) ? raw.journey : null;
+  s.guidance = validGuidance(raw.guidance) ? raw.guidance : null;
   s.resolved = Array.isArray(raw.resolved) ? raw.resolved : [];
   s.logs = (Array.isArray(raw.logs) ? raw.logs : []).map((l, i) => ({
     ...l,
@@ -76,6 +79,7 @@ export function validBackup(x) {
       text(x.child.birth, 10) &&
       (x.plans === undefined || validPlans(x.plans)) &&
       (x.journey === undefined || validJourney(x.journey)) &&
+      (x.guidance == null || validGuidance(x.guidance)) &&
       x.settings &&
       ids(x.settings.excluded) &&
       ids(x.resolved) &&
@@ -85,6 +89,10 @@ export function validBackup(x) {
         (l) =>
           text(l.id, 100) &&
           ids(l.pids) &&
+          (l.offeredPids === undefined || ids(l.offeredPids)) &&
+          (l.guided === undefined || typeof l.guided === 'boolean') &&
+          (l.guideStep === undefined || (Number.isInteger(l.guideStep) && l.guideStep >= 0 && l.guideStep <= 21)) &&
+          (l.guideKind === undefined || ['new','familiar','repeat','dependency','choice','manual'].includes(l.guideKind)) &&
           date(l.date) &&
           ids(l.symptoms) &&
           text(l.note || "", 2000),
@@ -149,7 +157,7 @@ export function status(s, id) {
         : "learning";
 }
 export function daysSince(s, id, now = new Date()) {
-  const l = logsFor(s, id).find((l) => l.date);
+  const l = logsFor(s, id).find((l) => l.date && l.date <= today(now) && tasted(l));
   if (!l) return null;
   return Math.floor(
     (Date.parse(today(now) + "T12:00:00Z") -
@@ -215,7 +223,7 @@ export function suggestions(s, products) {
 }
 export function repeats(s, products) {
   return products
-    .filter((p) => !blocked(s, p, products) && status(s, p.id) !== "new")
+    .filter((p) => !blocked(s, p, products) && status(s, p.id) === "tried")
     .map((p) => ({ p, days: daysSince(s, p.id) }))
     .filter((x) => x.days === null || x.days >= (allergens(x.p).length ? 3 : 7))
     .sort((a, b) => (b.days ?? 999) - (a.days ?? 999));

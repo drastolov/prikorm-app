@@ -18,7 +18,7 @@ export function validPlans(plans) {
 export function completePlan(state, id, reaction, now = new Date()) {
   const plan = state.plans.find(p => p.id === id);
   if (!plan || plan.status !== 'planned' || plan.date > today(now) || !['calm', 'loved', 'refused', 'explored'].includes(reaction)) return null;
-  if (plan.journeyId && (state.journey?.paused || state.plans.some(p => p.journeyId === plan.journeyId && p.status === 'planned' && (p.day < plan.day || (p.day === plan.day && !p.extra && plan.extra))))) return null;
+  if (plan.journeyId && state.journey?.paused) return null;
   const log = { id: uuid(), pids: [...plan.pids], date: plan.date,
     time: plan.time || (plan.date === today(now) ? now.toTimeString().slice(0, 5) : ''),
     reaction, symptoms: [], note: '', observationChecked: false, planId: plan.id };
