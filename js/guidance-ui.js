@@ -13,7 +13,7 @@ export function createGuidanceUI(ctx) {
   const pip=`<img src="assets/pip-v1.webp" width="56" height="56" alt="Пип">`;
   function progressCard() {
     const p=guideProgress(getState(),products());
-    return `<section class="guide-progress" aria-label="Прогресс прикорма"><button data-action="known-foods"><strong>${p.known.length}</strong><span>${plural(p.known.length,'продукт попробовали','продукта попробовали','продуктов попробовали')}</span></button><button data-action="new-foods"><strong>+${p.newThisWeek}</strong><span>${plural(p.newThisWeek,'новый','новых','новых')} за 7 дней</span></button></section>`;
+    return `<section class="guide-progress" aria-label="Прогресс прикорма"><button data-action="known-foods"><strong>${p.known.length} ${plural(p.known.length,'продукт','продукта','продуктов')} <span aria-hidden="true">›</span></strong><span>Уже попробовали</span></button><button data-action="new-foods"><strong>+${p.newThisWeek} за 7 дней <span aria-hidden="true">›</span></strong><span>Новые вкусы</span></button></section>`;
   }
   function card() {
     const s=getState(), n=nextGuidance(s,products()), g=guideSettings(s);

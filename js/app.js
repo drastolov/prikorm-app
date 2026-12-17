@@ -1,3 +1,4 @@
+import { icon } from './icons.js';
 import { createInterfaceUI } from './interface-ui.js';
 import { createFormGuard } from './form-guard.js';
 import { applyTheme } from './preferences.js';
@@ -88,11 +89,11 @@ let route = "home",
   recipePhoto = "",
   generation = 0;
 const routes = [
-  ["home", "⌂", "Сегодня"],
-  ["diary", "▤", "Дневник"],
-  ["catalog", "◉", "Продукты"],
-  ["recipes", "♧", "Рецепты"],
-  ["more", "⋯", "Ещё"],
+  ["home", "home", "Сегодня"],
+  ["diary", "diary", "Дневник"],
+  ["catalog", "catalog", "Продукты"],
+  ["recipes", "recipes", "Рецепты"],
+  ["more", "more", "Полезное"],
 ];
 const reactions = {
   loved: "😍 Понравилось",
@@ -315,12 +316,12 @@ function setTheme() { applyTheme(state.settings.theme); }
 function render() {
   setTheme();
   $('#profile-button').innerHTML=`<span class="child-avatar">${interfaceUI.avatar()}</span><span><b>${e(state.child.name||'Малыш')}</b><small>${ageMonths(state.child.birth)!==null?ageMonths(state.child.birth)+' мес.':'Профиль'} ›</small></span>`;
-  $('#page-label').textContent=({home:'Сегодня',diary:'Дневник',plan:'Дневник',catalog:'Продукты',recipes:'Рецепты',more:'Ещё',library:'Материалы'})[route]||'Сегодня';
+  $('#page-label').textContent=({home:'Сегодня',diary:'Дневник',plan:'Дневник',catalog:'Продукты',recipes:'Рецепты',more:'Полезное',library:'Материалы'})[route]||'Сегодня';
   const activeRoute=route==='plan'?'diary':route==='library'?'more':route;
   const nav = routes
     .map(
-      ([id, icon, label]) =>
-        `<a href="#${id}" class="nav-button ${activeRoute === id ? "active" : ""}" ${activeRoute === id ? 'aria-current="page"' : ""}><span class="nav-icon" aria-hidden="true">${icon}</span>${label}</a>`,
+      ([id, iconName, label]) =>
+        `<a href="#${id}" class="nav-button ${activeRoute === id ? "active" : ""}" ${activeRoute === id ? 'aria-current="page"' : ""}><span class="nav-icon" aria-hidden="true">${icon(iconName)}</span><span class="nav-label">${label}</span></a>`,
     )
     .join("");
   $("#desktop-nav").innerHTML = nav;
@@ -367,7 +368,7 @@ function renderHome() {
   const logs=state.logs.filter(l=>l.date===today()).sort((a,b)=>(b.time||'').localeCompare(a.time||''));
   const observed=products().filter(p=>reacted(state,p.id)),next=nextGuidance(state,products()),meal=next.meal;
   const nearest=state.plans.filter(p=>p.status==='planned'&&p.date>=today()).sort((a,b)=>a.date.localeCompare(b.date))[0];
-  $('#main').innerHTML=`<div class="guide-dashboard design-dashboard"><h1>Сегодня</h1><p class="date-caption">${new Date(today()+'T12:00').toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'})}</p>${guidanceUI.progressCard()}<div class="home-columns"><section class="home-main"><div class="home-tiles"><section class="home-tile suggestion"><span class="eyebrow">ПРЕДЛОЖЕНИЕ</span><h2>${e(meal?.title||({start:'Начнём знакомство',readiness:'Готовность малыша',paused:'Пока на паузе',recorded:'Сегодня записали',scheduled:'Начинаем '+fmt(next.date),complete:'Продолжаем в своём темпе',restricted:'Подберём замену'})[next.status]||'Следующий шаг')}</h2>${meal?.emoji?`<span class="tile-emoji" aria-hidden="true">${e(meal.emoji)}</span>`:'<img class="tile-pip" src="assets/pip-v1.webp" alt="" width="60" height="70">'}${btn(meal?'Подача ›':'Открыть ›',meal?.recipeId?'guide-recipe':'guide-next',meal?.recipeId||'','text-button')}${meal?.restricted?'<p class="small">Есть ограничение — проверьте предложение.</p>':''}</section><section class="home-tile"><span class="eyebrow">ДНЕВНИК</span><h2>${logs.length} ${logs.length===1?'запись':logs.length>1&&logs.length<5?'записи':'записей'}</h2>${btn('＋ Записать',meal?'guide-result':'add-log')}${meal?btn('Другую еду','add-log','','text-button'):''}</section></div>${interfaceUI.row('Ближайший план',nearest?fmt(nearest.date)+(nearest.time?' · '+nearest.time:''):'Идеи на следующие дни','open-plan-date',nearest?.date||today(),'▦')}<div class="section-title"><h2>Сегодня в дневнике</h2><a class="text-button" href="#diary">Все ›</a></div>${logs.length?logs.slice(0,2).map(logHTML).join(''):'<p class="empty-inline">Пока без записей. После еды сохраните, как всё прошло.</p>'}</section><aside class="home-aside"><h2>Повторы аллергенов</h2>${interfaceUI.repeats(true)}${btn('Как считаем повторы','guide-allergens','','text-button')}<h2 class="section-space">Под рукой</h2>${interfaceUI.row('Список покупок','На ближайшие 7 дней','guide-shopping','','✓')}${interfaceUI.row('Следующий шаг','Посмотреть предложение и пояснения','guide-next','','◌')}${observed.length?interfaceUI.row('Сохранённые наблюдения',observed.length+' продуктов','observed-foods','','♡'):''}<p class="small muted">Идеи знакомств, а не полное меню дня. Грудное молоко или смесь остаются важной частью питания.</p></aside></div></div>`;
+  $('#main').innerHTML=`<div class="guide-dashboard design-dashboard"><h1>Сегодня</h1><p class="date-caption">${new Date(today()+'T12:00').toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'})}</p>${guidanceUI.progressCard()}<div class="home-columns"><section class="home-main"><div class="home-tiles"><section class="home-tile suggestion"><span class="eyebrow">ПРЕДЛОЖЕНИЕ</span><h2>${e(meal?.title||({start:'Начнём знакомство',readiness:'Готовность малыша',paused:'Пока на паузе',recorded:'Сегодня записали',scheduled:'Начинаем '+fmt(next.date),complete:'Продолжаем в своём темпе',restricted:'Подберём замену'})[next.status]||'Следующий шаг')}</h2>${meal?.emoji?`<span class="tile-emoji" aria-hidden="true">${e(meal.emoji)}</span>`:'<img class="tile-pip" src="assets/pip-v1.webp" alt="" width="60" height="70">'}${btn(meal?'Подача ›':'Открыть ›',meal?.recipeId?'guide-recipe':'guide-next',meal?.recipeId||'','text-button')}${meal?.restricted?'<p class="small">Есть ограничение — проверьте предложение.</p>':''}</section><section class="home-tile"><span class="eyebrow">ДНЕВНИК</span><h2>${logs.length} ${logs.length===1?'запись':logs.length>1&&logs.length<5?'записи':'записей'}</h2>${btn('＋ Записать',meal?'guide-result':'add-log')}${meal?btn('Другую еду','add-log','','text-button'):''}</section></div>${interfaceUI.planShortcut(nearest)}<div class="section-title"><h2>Сегодня в дневнике</h2><a class="text-button" href="#diary">Все ›</a></div>${logs.length?logs.slice(0,2).map(logHTML).join(''):'<p class="empty-inline">Пока без записей. После еды сохраните, как всё прошло.</p>'}</section><aside class="home-aside"><section class="allergen-panel" aria-labelledby="home-allergens-title"><div class="section-title"><h2 id="home-allergens-title">Повторы аллергенов</h2>${btn('Все ›','guide-allergens','','text-button')}</div><p class="repeat-period">За последние <strong>7 дней</strong></p>${interfaceUI.repeats(true)}${btn('Как считаем повторы','guide-allergens','','text-button repeat-help')}</section><section class="home-shortcuts"><h2>Под рукой</h2>${interfaceUI.row('Список покупок','На ближайшие 7 дней','guide-shopping','','✓')}${interfaceUI.row('Следующий шаг','Посмотреть предложение и пояснения','guide-next','','◌')}${observed.length?interfaceUI.row('Сохранённые наблюдения',observed.length+' продуктов','observed-foods','','♡'):''}<p class="small muted">Идеи знакомств, а не полное меню дня. Грудное молоко или смесь остаются важной частью питания.</p></section></aside></div></div>`;
 }
 
 function planCard(p) {
