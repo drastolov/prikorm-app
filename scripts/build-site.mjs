@@ -16,13 +16,13 @@ export async function buildSite(out=path.join(root,'dist')) {
   // Recreate the deployment directory from an allowlist; private drafts never enter it.
   await rm(out,{recursive:true,force:true});
   await mkdir(path.join(out,'articles'),{recursive:true});
-  for(const file of ['styles.css','site.css']) await copyFile(path.join(root,file),path.join(out,file));
+  for(const file of ['styles.css','ui.css','site.css']) await copyFile(path.join(root,file),path.join(out,file));
   await copyFile(path.join(root,'index.html'),path.join(out,'app.html'));
   await mkdir(path.join(out,'js'),{recursive:true});
   const modules=(await readdir(path.join(root,'js'))).filter(f=>f.endsWith('.js'));
   for(const f of modules) await copyFile(path.join(root,'js',f),path.join(out,'js',f));
   // Only assets referenced by the shipped app/modules/site are copied, not editorial source material.
-  const sources=['index.html','styles.css','site.css','server/site-pages.js',...modules.map(f=>'js/'+f)];
+  const sources=['index.html','styles.css','ui.css','site.css','server/site-pages.js',...modules.map(f=>'js/'+f)];
   const assets=new Set();
   for(const f of sources) for(const m of (await readFile(path.join(root,f),'utf8')).matchAll(/assets\/[\w./-]+\.(?:png|webp|jpg|jpeg|svg|woff2?)/g)) assets.add(m[0]);
   for(const asset of assets) {await mkdir(path.dirname(path.join(out,asset)),{recursive:true});await copyFile(path.join(root,asset),path.join(out,asset));}

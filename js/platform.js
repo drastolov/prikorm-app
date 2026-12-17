@@ -30,7 +30,7 @@ export function connectPlatform(win = window, doc = document) {
   }
   function back() {
     const dialog = doc.querySelector("#modal");
-    if (dialog?.open) dialog.close();
+    if (dialog?.open) doc.dispatchEvent(new Event('prikorm-close-request'));
     else if (win.location.hash !== "#home") win.location.hash = "home";
   }
   function syncBackButton() {

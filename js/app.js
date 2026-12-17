@@ -1,6 +1,10 @@
+import { createInterfaceUI } from './interface-ui.js';
+import { createFormGuard } from './form-guard.js';
+import { applyTheme } from './preferences.js';
+import { newFoodIds, repeatPlan } from './interface-data.js';
 import { createJourneyUI } from "./journey-ui.js";
 import { createGuidanceUI } from "./guidance-ui.js";
-import { guideSettings, isUserPlan } from "./guidance.js";
+import { guideSettings, isUserPlan, nextGuidance, guideForecast } from "./guidance.js";
 import { starterRecipe, journeyPlans, nextJourneyPlan } from "./journey.js";
 import { NUTRIENTS, nutrientKeys, omegaForm } from "./nutrition.js";
 import { shiftDate, validDay, validTime, completePlan, planCalendar } from "./planner.js";
@@ -88,7 +92,7 @@ const routes = [
   ["diary", "▤", "Дневник"],
   ["catalog", "◉", "Продукты"],
   ["recipes", "♧", "Рецепты"],
-  ["library", "♡", "Статьи"],
+  ["more", "⋯", "Ещё"],
 ];
 const reactions = {
   loved: "😍 Понравилось",
@@ -133,7 +137,10 @@ const btn = (text, action, id = "", cls = "button") =>
 const journeyUI = createJourneyUI({ btn, modal, save, close, toast, fmt, products, getState: () => state, nutritionBadges, refresh: render,
   home: date => { plannerDate = date; route = 'home'; location.hash = 'home'; render(); }, planForm, logForm });
 const guidanceUI = createGuidanceUI({ btn, modal, save, close, toast, fmt, products, getState: () => state, nutritionBadges,
-  home:()=>{route='home';location.hash='home';render();}, planCard, recipe: value => journeyUI.actions['starter-recipe'](value), logDetail: meal => logForm('',meal.pids,null,meal) });
+  home:()=>{route='home';location.hash='home';render();}, openPlan:()=>navigate('plan'), planCard, recipe: value => journeyUI.actions['starter-recipe'](value), logDetail: meal => logForm('',meal.pids,null,meal) });
+const formGuard=createFormGuard($('#modal'));
+const interfaceUI=createInterfaceUI({getState:()=>state,products,btn,modal,close,save,toast,fmt,planCard,planForm:(id,pids,date,recipe,group)=>planForm(id,pids,recipe,date,group),navigate,refresh:render});
+function navigate(next){close();route=next;location.hash=next;render();}
 function nutritionBadges(keys, id = '', interactive = true) {
   return `<div class="nutrient-badges">${keys.filter(k=>NUTRIENTS[k]).map(k => {
     const n=NUTRIENTS[k], text=`<span aria-hidden="true">${n.icon}</span> ${n.label}`;
@@ -291,35 +298,29 @@ function showConflict() {
     `<h2>Выберите актуальную копию</h2><p>Данные изменились на другом устройстве. Автоматически заменять ваши записи не будем.</p><div class="notice">Сначала сохраните обе копии. Локально: ${state.logs.length} записей. В облаке: ${conflict.data.logs?.length || 0}.</div><div class="stack">${btn("Скачать обе копии", "conflict-backup")}${btn("Оставить эту версию", "conflict-local", "", "button secondary")}${btn("Использовать облачную", "conflict-remote", "", "button ghost")}</div>`,
   );
 }
-function modal(title, html) {
+function modal(title, html, options = {}) {
   $("#dialog-label").textContent = title;
   $("#modal-body").innerHTML = html;
   const d = $("#modal");
   if (!d.open) d.showModal();
+  d.dataset.kind=options.kind || (/Продукт|Библиотека|Профиль|Рецепт/.test(title)||/recipe-detail|article-text/.test(html)?'detail':'sheet');
   d.scrollTop = 0;
+  formGuard.reset();
   platform.syncBackButton();
 }
 function close() {
   $("#modal").close();
 }
-function setTheme() {
-  const themes = {
-    berry: ["#aa3454", "#fbe8ed"],
-    forest: ["#306c52", "#e5f1e9"],
-    violet: ["#6952a3", "#efebfb"],
-  };
-  const t = themes[state.settings.theme] || themes.berry;
-  document.documentElement.style.setProperty("--accent", t[0]);
-  document.documentElement.style.setProperty("--accent-light", t[1]);
-}
+function setTheme() { applyTheme(state.settings.theme); }
 function render() {
   setTheme();
-  $("#profile-button").textContent =
-    `${state.child.avatar || "🍓"} ${state.child.name || "Мой профиль"}`;
+  $('#profile-button').innerHTML=`<span class="child-avatar">${interfaceUI.avatar()}</span><span><b>${e(state.child.name||'Малыш')}</b><small>${ageMonths(state.child.birth)!==null?ageMonths(state.child.birth)+' мес.':'Профиль'} ›</small></span>`;
+  $('#page-label').textContent=({home:'Сегодня',diary:'Дневник',plan:'Дневник',catalog:'Продукты',recipes:'Рецепты',more:'Ещё',library:'Материалы'})[route]||'Сегодня';
+  const activeRoute=route==='plan'?'diary':route==='library'?'more':route;
   const nav = routes
     .map(
       ([id, icon, label]) =>
-        `<a href="#${id}" class="nav-button ${route === id ? "active" : ""}" ${route === id ? 'aria-current="page"' : ""}><span class="nav-icon" aria-hidden="true">${icon}</span>${label}</a>`,
+        `<a href="#${id}" class="nav-button ${activeRoute === id ? "active" : ""}" ${activeRoute === id ? 'aria-current="page"' : ""}><span class="nav-icon" aria-hidden="true">${icon}</span>${label}</a>`,
     )
     .join("");
   $("#desktop-nav").innerHTML = nav;
@@ -331,6 +332,8 @@ function render() {
       catalog: renderCatalog,
       recipes: renderRecipes,
       library: renderLibrary,
+      more:()=>{$("#main").innerHTML=interfaceUI.more();},
+      plan:()=>{$("#main").innerHTML=interfaceUI.plan();},
     })[route] || renderHome
   )();
 }
@@ -348,41 +351,33 @@ function foodCard(p) {
   const s = status(state, p.id);
   return `<button class="food-card" data-action="product" data-id="${e(p.id)}">${foodVisual(p)}<div class="food-info"><h3>${e(p.name)}</h3><span class="badge ${s === "reaction" ? "rose" : s === "new" ? "gray" : ""}">${labels[s]}</span>${nutritionBadges(nutrientKeys(p.id),p.id,false)}</div></button>`;
 }
-function logHTML(l) {
+function logFullHTML(l, actions = true) {
   const names = l.pids
     .map((id) => product(id)?.name || "Продукт из прежнего каталога")
     .join(", ");
-  return `<div class="log entry-log"><div class="log-icon">${e(product(l.pids[0])?.em || "🥣")}</div><div class="log-body"><b>${e(names)}</b><p>${e(l.time || "")}${l.author ? " · " + e(l.author) : ""} ${e(reactions[l.reaction] || "Отмечено")}${l.texture && l.texture !== "Не указана" ? " · " + e(l.texture) : ""}</p>${l.symptoms.length ? `<span class="badge rose">${e(l.symptoms.map((k) => symptoms[k] || k).join(", "))}</span>${l.symptomAt ? `<p>Заметили: ${e(l.symptomAt.replace("T", " "))}</p>` : ""}` : ""}${l.note ? `<p>${e(l.note)}</p>` : ""}</div><div class="log-actions">${btn("↻", "repeat-log", l.id, "icon-button")}${btn("✎", "edit-log", l.id, "icon-button")}</div></div>`;
+  return `<div class="log entry-log"><div class="log-icon">${e(product(l.pids[0])?.em || "🥣")}</div><div class="log-body"><b>${e(names)}</b><p>${e(l.time || "")}${l.author ? " · " + e(l.author) : ""} ${e(reactions[l.reaction] || "Отмечено")}${l.texture && l.texture !== "Не указана" ? " · " + e(l.texture) : ""}</p>${l.symptoms.length ? `<span class="badge rose">${e(l.symptoms.map((k) => symptoms[k] || k).join(", "))}</span>${l.symptomAt ? `<p>Заметили: ${e(l.symptomAt.replace("T", " "))}</p>` : ""}` : ""}${l.note ? `<p>${e(l.note)}</p>` : ""}</div>${actions?`<div class="log-actions">${btn("↻", "repeat-log", l.id, "icon-button")}${btn("✎", "edit-log", l.id, "icon-button")}</div>`:''}</div>`;
 }
+function logHTML(l) {
+  const names=l.pids.map(id=>product(id)?.name||'Продукт из прежнего каталога').join(', ');
+  const detail=[reactions[l.reaction]||'Отмечено',l.note?'«'+l.note+'»':'',l.symptoms.length?'Есть наблюдения: '+l.symptoms.map(k=>symptoms[k]||k).join(', '):''].filter(Boolean).join(' · ');
+  return interfaceUI.row((l.time?l.time+' · ':'')+names,detail,'log-detail',l.id).replace('class="menu-row"',`class="menu-row ${l.symptoms.length?'observed-row':''}"`);
+}
+function logDetail(id){const l=state.logs.find(x=>x.id===id);if(!l)return;modal('Запись в дневнике',`<p class="muted">${fmt(l.date)}</p><div class="log-detail">${logFullHTML(l,false)}</div><p class="small muted">${l.symptoms.length?'Наблюдения сохранены.':'Симптомы не отмечены. Это не подтверждение отсутствия реакции.'}</p><div class="form-actions">${btn('Изменить запись','edit-log',id)}${btn('Повторить приём','repeat-log',id,'button secondary')}</div>`);}
 function renderHome() {
   const logs=state.logs.filter(l=>l.date===today()).sort((a,b)=>(b.time||'').localeCompare(a.time||''));
-  const observed=products().filter(p=>reacted(state,p.id));
-  const age=ageMonths(state.child.birth), g=guideSettings(state);
-  $('#main').innerHTML=`<div class="guide-dashboard">
-    <header class="guide-heading"><div><p class="date-caption">${fmt(today())}${state.child.name?' · '+e(state.child.name):''}${age!==null?' · '+age+' мес.':''}</p><h1>Сегодня с Пипом<span class="heading-dot">.</span></h1></div></header>
-    ${guidanceUI.progressCard()}
-    <div class="guide-layout"><div class="guide-primary">${guidanceUI.card()}${guidanceUI.repeatStrip()}</div>
-    <aside class="guide-secondary"><section class="dash-panel guide-diary"><div class="panel-heading"><h2>Как прошёл день</h2><a class="text-button" href="#diary">Дневник →</a></div>
-      ${logs.length?logs.map(logHTML).join(''):'<p class="muted">Пока без записей. После еды отметьте результат в карточке — Пип запомнит.</p>'}
-      ${btn('＋ Записать другую еду','add-log','','button secondary')}
-    </section>
-    <nav class="guide-tools" aria-label="План и покупки">
-      <button data-action="guide-plan"><span>▦</span><b>План</b><small>Следующие шаги</small></button>
-      <button data-action="guide-shopping"><span>✓</span><b>Покупки</b><small>На 7 дней</small></button>
-      <button data-action="reminders"><span>◷</span><b>Напомнить</b><small>${state.settings.reminder?e(state.settings.reminder):'Через календарь'}</small></button>
-    </nav>
-    ${observed.length?`<section class="guide-observation"><b>Есть наблюдения · ${observed.length}</b><p>Эти продукты не попадают в автоматические предложения.</p>${btn('Посмотреть','observed-foods','','text-button')}</section>`:''}
-    <div class="guide-footnote"><p>Идеи знакомств, а не полное меню дня. Грудное молоко или смесь остаются важной частью питания.</p><a class="text-button" href="#library">Подсказки по прикорму →</a></div>
-    </aside></div></div>`;
+  const observed=products().filter(p=>reacted(state,p.id)),next=nextGuidance(state,products()),meal=next.meal;
+  const nearest=state.plans.filter(p=>p.status==='planned'&&p.date>=today()).sort((a,b)=>a.date.localeCompare(b.date))[0];
+  $('#main').innerHTML=`<div class="guide-dashboard design-dashboard"><h1>Сегодня</h1><p class="date-caption">${new Date(today()+'T12:00').toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'})}</p>${guidanceUI.progressCard()}<div class="home-columns"><section class="home-main"><div class="home-tiles"><section class="home-tile suggestion"><span class="eyebrow">ПРЕДЛОЖЕНИЕ</span><h2>${e(meal?.title||({start:'Начнём знакомство',readiness:'Готовность малыша',paused:'Пока на паузе',recorded:'Сегодня записали',scheduled:'Начинаем '+fmt(next.date),complete:'Продолжаем в своём темпе',restricted:'Подберём замену'})[next.status]||'Следующий шаг')}</h2>${meal?.emoji?`<span class="tile-emoji" aria-hidden="true">${e(meal.emoji)}</span>`:'<img class="tile-pip" src="assets/pip-v1.webp" alt="" width="60" height="70">'}${btn(meal?'Подача ›':'Открыть ›',meal?.recipeId?'guide-recipe':'guide-next',meal?.recipeId||'','text-button')}${meal?.restricted?'<p class="small">Есть ограничение — проверьте предложение.</p>':''}</section><section class="home-tile"><span class="eyebrow">ДНЕВНИК</span><h2>${logs.length} ${logs.length===1?'запись':logs.length>1&&logs.length<5?'записи':'записей'}</h2>${btn('＋ Записать',meal?'guide-result':'add-log')}${meal?btn('Другую еду','add-log','','text-button'):''}</section></div>${interfaceUI.row('Ближайший план',nearest?fmt(nearest.date)+(nearest.time?' · '+nearest.time:''):'Идеи на следующие дни','open-plan-date',nearest?.date||today(),'▦')}<div class="section-title"><h2>Сегодня в дневнике</h2><a class="text-button" href="#diary">Все ›</a></div>${logs.length?logs.slice(0,2).map(logHTML).join(''):'<p class="empty-inline">Пока без записей. После еды сохраните, как всё прошло.</p>'}</section><aside class="home-aside"><h2>Повторы аллергенов</h2>${interfaceUI.repeats(true)}${btn('Как считаем повторы','guide-allergens','','text-button')}<h2 class="section-space">Под рукой</h2>${interfaceUI.row('Список покупок','На ближайшие 7 дней','guide-shopping','','✓')}${interfaceUI.row('Следующий шаг','Посмотреть предложение и пояснения','guide-next','','◌')}${observed.length?interfaceUI.row('Сохранённые наблюдения',observed.length+' продуктов','observed-foods','','♡'):''}<p class="small muted">Идеи знакомств, а не полное меню дня. Грудное молоко или смесь остаются важной частью питания.</p></aside></div></div>`;
 }
+
 function planCard(p) {
   const missing = p.pids.some(id => !product(id));
   const warning = p.pids.some(id => product(id) && blocked(state, product(id), products()));
   return `<article class="plan-item ${p.status}"><div class="plan-item-top"><span class="plan-time">${p.time || 'В удобное время'}</span><span class="badge ${warning ? 'rose' : ''}">${p.status === 'done' ? 'В дневнике' : p.status === 'skipped' ? 'Пропустили' : 'Запланировано'}</span></div><h3>${e(p.title)}</h3><div class="food-chips">${p.pids.map(id => product(id) ? btn(e(product(id).em)+' '+e(product(id).name), 'product', id, 'food-chip') : '<span>Продукт недоступен</span>').join('')}</div>${warning ? '<p class="observation-label">В составе есть продукт с отмеченным ограничением. Проверьте план.</p>' : ''}<div class="plan-actions">${starterRecipe(p.recipeId) ? btn("Рецепт", "starter-recipe", p.recipeId+":"+p.id, "button secondary compact") : ""}${p.status === 'planned' ? `${p.date <= today() && !missing ? btn('Отметить результат', 'plan-result', p.id, 'button compact') : ''}${btn('Изменить', p.journeyId ? 'journey-edit' : 'plan-edit', p.id, 'text-button')}${isUserPlan(p)?btn('Убрать','guide-remove-plan',p.id,'text-button'):''}${btn(p.journeyId ? 'Перенести' : 'Пропустить', p.journeyId ? 'journey-move' : 'plan-skip', p.id, 'text-button')}` : p.status === 'done' ? btn('Открыть запись →', 'edit-log', p.logId, 'text-button') : btn('Вернуть в план', 'plan-restore', p.id, 'text-button')}</div></article>`;
 }
-function planForm(id = '', selected = [], recipe = null) {
-  const p = state.plans.find(p => p.id === id) || {date: today(), time:'', title:recipe?.name || '', pids:selected};
-  modal('Планер', `<h2>${id ? 'Поправим план' : 'Что запланируем?'}</h2><p class="muted">Вы выбираете еду. Подачу можно посмотреть в карточке продукта.</p><form id="plan-form" data-recipe="${e(recipe?.id || p.recipeId || '')}" data-id="${e(id)}"><label for="plan-title">Название (необязательно)</label><input id="plan-title" name="title" maxlength="100" value="${e(p.title)}" placeholder="Например, завтрак"><div class="form-grid"><div><label for="plan-date">День</label><input type="date" id="plan-date" name="date" required ${p.journeyId ? "readonly" : ""} value="${e(p.date)}"></div><div><label for="plan-time">Время (необязательно)</label><input type="time" id="plan-time" name="time" value="${e(p.time)}"></div></div><fieldset><legend>Продукты</legend>${p.pids.length?`<div class="food-chips">${p.pids.map(pid=>`<span class="food-chip">${e(product(pid)?.name || pid)}</span>`).join('')}</div><details class="guide-details"><summary>Изменить состав</summary>${picker(p.pids)}</details>`:picker(p.pids)}</fieldset><p class="small muted">${p.journeyId ? "Для переноса дня вместе с оставшейся неделей используйте «Перенести» на главной. " : ""}План не считается съеденной едой. После кормления отметьте результат.</p><div class="form-actions"><button class="button">Сохранить план</button>${id ? btn('Удалить пункт', 'plan-delete', id, 'button ghost') : ''}</div></form>`);
+function planForm(id = '', selected = [], recipe = null, date = today(), repeatGroup = '') {
+  const p = state.plans.find(p => p.id === id) || {date, time:'', title:recipe?.name || '', pids:selected};
+  modal('Планер', `<h2>${id ? 'Поправим план' : 'Что запланируем?'}</h2><p class="muted">Вы выбираете еду. Подачу можно посмотреть в карточке продукта.</p><form id="plan-form" data-repeat-group="${e(repeatGroup)}" data-recipe="${e(recipe?.id || p.recipeId || '')}" data-id="${e(id)}"><label for="plan-title">Название (необязательно)</label><input id="plan-title" name="title" maxlength="100" value="${e(p.title)}" placeholder="Например, завтрак"><div class="form-grid"><div><label for="plan-date">День</label><input type="date" id="plan-date" name="date" required ${p.journeyId ? "readonly" : ""} value="${e(p.date)}"></div><div><label for="plan-time">Время (необязательно)</label><input type="time" id="plan-time" name="time" value="${e(p.time)}"></div></div><fieldset><legend>Продукты</legend>${p.pids.length?`<div class="food-chips">${p.pids.map(pid=>`<span class="food-chip">${e(product(pid)?.name || pid)}</span>`).join('')}</div><details class="guide-details"><summary>Изменить состав</summary>${picker(p.pids)}</details>`:picker(p.pids)}</fieldset><p class="small muted">${p.journeyId ? "Для переноса дня вместе с оставшейся неделей используйте «Перенести» на главной. " : ""}План не считается съеденной едой. После кормления отметьте результат.</p><div class="form-actions"><button class="button">Сохранить план</button>${id ? btn('Удалить пункт', 'plan-delete', id, 'button ghost') : ''}</div></form>`);
 }
 function planResult(id) {
   const p = state.plans.find(p => p.id === id);
@@ -392,9 +387,10 @@ function planResult(id) {
 function remindersForm() {
   modal('Напоминания', `<h2>Одной заботой меньше</h2><p class="muted">Выберите время открыть сегодняшний шаг. Для уведомления с закрытым приложением добавьте ежедневное событие в календарь телефона.</p><form id="reminder-form"><label for="reminder-time">Когда напоминать</label><input id="reminder-time" type="time" name="time" value="${e(state.settings.reminder)}"><div class="form-actions"><button class="button">Сохранить время</button>${btn('Убрать время', 'reminder-clear', '', 'button ghost')}</div></form><div class="divider"></div><h3>Напоминания в календаре</h3><p class="small muted">После скачивания откройте файл и подтвердите добавление. Событие напомнит открыть приложение; актуальное блюдо и повторы будут на главной. Синхронизации с календарём нет. Время — местное время календаря.</p><div class="form-actions">${btn('Ежедневно о дневнике ↗', 'calendar', '', 'button secondary')}</div><p class="small muted">Сообщения от Telegram-бота пока не подключены.</p>`);
 }
-function showKnownFoods(observedOnly = false) {
-  const ps = products().filter(p => observedOnly ? reacted(state,p.id) : state.logs.some(l => l.pids.includes(p.id) && tasted(l)));
-  modal(observedOnly ? 'Наблюдения' : 'Уже пробовали', `<h2>${observedOnly ? 'Сохранённые наблюдения' : 'Ваши знакомые вкусы'}</h2><p class="muted">${observedOnly ? 'Откройте продукт, чтобы посмотреть историю.' : 'Записи о пробах, а не подтверждение переносимости. Отказ без пробы сюда не входит.'}</p><input type="search" id="known-search" placeholder="Найти знакомый продукт…" aria-label="Поиск знакомых продуктов"><div class="food-grid known-modal">${ps.map(p => `<div class="known-item" data-name="${e(p.name.toLowerCase())}">${foodCard(p)}</div>`).join('')}</div>${ps.length ? '' : '<p class="muted">Здесь пока нет записей.</p>'}${!observedOnly ? btn('Дополнить прежнюю историю', 'import-foods', '', 'button secondary') : ''}`);
+function showKnownFoods(observedOnly = false, recent = false) {
+  const recentIds=new Set(newFoodIds(state));
+  const ps = products().filter(p => recent ? recentIds.has(p.id) : observedOnly ? reacted(state,p.id) : state.logs.some(l => l.pids.includes(p.id) && tasted(l) && (!l.date || l.date<=today())));
+  modal(recent?'Новые за 7 дней':observedOnly ? 'Наблюдения' : 'Уже пробовали', `<h2>${recent?'Новые вкусы за 7 дней':observedOnly ? 'Сохранённые наблюдения' : 'Ваши знакомые вкусы'}</h2><p class="muted">${recent?'Первая известная съеденная проба за последние 7 дней. Продукты с неизвестной датой не засчитываем.':observedOnly ? 'Откройте продукт, чтобы посмотреть историю.' : 'Записи о пробах, а не подтверждение переносимости. Отказ без пробы сюда не входит.'}</p><input type="search" id="known-search" placeholder="Найти знакомый продукт…" aria-label="Поиск знакомых продуктов"><div class="food-grid known-modal">${ps.map(p => `<div class="known-item" data-name="${e(p.name.toLowerCase())}">${foodCard(p)}</div>`).join('')}</div>${ps.length ? '' : '<p class="muted">Здесь пока нет записей.</p>'}${!observedOnly ? btn('Дополнить прежнюю историю', 'import-foods', '', 'button secondary') : ''}`);
 }
 
 function renderDiary() {
@@ -417,45 +413,16 @@ function renderDiary() {
         : "Каждая запись — часть вашей истории",
       btn("＋ Записать", "add-log"),
     ) +
-    `<div class="toolbar"><label class="sr-only" for="diary-date">Дата дневника</label><input id="diary-date" type="date" value="${diaryDate === "all" ? "" : diaryDate}" max="${today()}" style="max-width:210px">${btn("Вся история", "all-dates", "", "button ghost")}${btn("Отчёт / PDF", "report", "", "button ghost")}${reportRange ? btn("Печать / PDF", "print", "", "button ghost") + btn("CSV", "report-csv", "", "button ghost") : ""}</div><p class="print-only">${e(state.child.name)} · ${diaryDate === "all" ? "Вся история" : fmt(diaryDate)}. Записи родителей, не диагноз.</p><div class="card">${list.length ? list.map((l, i) => `${i === 0 || l.date !== list[i - 1].date ? `<h3 style="margin-top:20px">${fmt(l.date)}</h3>` : ""}${logHTML(l)}`).join("") : empty("📖", "Пока нет записей", "Выберите другую дату или добавьте первый приём пищи.")}</div>`;
+    interfaceUI.tabs("diary") + `<div class="toolbar"><label class="sr-only" for="diary-date">Дата дневника</label><input id="diary-date" type="date" value="${diaryDate === "all" ? "" : diaryDate}" max="${today()}" style="max-width:210px">${btn("Вся история", "all-dates", "", "button ghost")}${btn("Отчёт / PDF", "report", "", "button ghost")}${reportRange ? btn("Печать / PDF", "print", "", "button ghost") + btn("CSV", "report-csv", "", "button ghost") : ""}</div><p class="print-only">${e(state.child.name)} · ${diaryDate === "all" ? "Вся история" : fmt(diaryDate)}. Записи родителей, не диагноз.</p><div class="card">${list.length ? list.map((l, i) => `${i === 0 || l.date !== list[i - 1].date ? `<h3 style="margin-top:20px">${fmt(l.date)}</h3>` : ""}${reportRange?logFullHTML(l):logHTML(l)}`).join("") : empty("📖", "Пока нет записей", "Выберите другую дату или добавьте первый приём пищи.")}</div>`;
+}
+function catalogFilters() {
+  const options=(items,current)=>items.map(([k,v])=>`<option value="${k}" ${k===current?'selected':''}>${e(v)}</option>`).join('');
+  modal('Фильтры',`<form id="catalog-filter-form"><label for="category">Категория</label><select name="category" id="category">${options([['all','Все категории'],...Object.entries(CATS).map(([k,v])=>[k,v.e+' '+v.n])],category)}</select><label for="catalog-status">Знакомство</label><select id="catalog-status" name="status">${options([['all','Все'],['new','Не пробовали'],['tried','Пробовали'],['allergen','Аллергены'],['reaction','Наблюдения']],filter)}</select><label for="catalog-nutrient">Питательные вещества</label><select id="catalog-nutrient" name="nutrient">${options([['all','Все вещества'],...Object.entries(NUTRIENTS).map(([k,n])=>[k,n.label])],nutrientFilter)}</select><div class="form-actions"><button class="button">Показать продукты</button></div></form>`);
 }
 function renderCatalog() {
-  const list = products().filter(
-    (p) =>
-      (category === "all" || p.cat === category) &&
-      (nutrientFilter === "all" || nutrientKeys(p.id).includes(nutrientFilter)) &&
-      p.name.toLocaleLowerCase("ru").includes(query.toLocaleLowerCase("ru")) &&
-      (filter === "all" ||
-        (filter === "allergen"
-          ? allergens(p).length
-          : status(state, p.id) === filter)),
-  );
-  $("#main").innerHTML =
-    title(
-      "Мир вкусов",
-      `${products().length} продуктов · знакомимся постепенно`,
-      btn("＋ Свой", "custom"),
-    ) +
-    `<div class="toolbar"><label class="sr-only" for="search">Поиск продуктов</label><input class="search" id="search" type="search" placeholder="Найти продукт…" value="${e(query)}"><select id="category" aria-label="Категория" style="max-width:220px"><option value="all">Все категории</option>${Object.entries(
-      CATS,
-    )
-      .map(
-        ([k, v]) =>
-          `<option value="${k}" ${category === k ? "selected" : ""}>${v.e} ${v.n}</option>`,
-      )
-      .join("")}</select></div><div class="chips">${[
-      ["all", "Все"],
-      ["new", "Не пробовали"],
-      ["tried", "Пробовали"],
-      ["allergen", "Аллергены"],
-      ["reaction", "Наблюдения"],
-    ]
-      .map(([k, v]) =>
-        btn(v, "filter", k, `chip ${filter === k ? "active" : ""}`),
-      )
-      .join(
-        "",
-      )}</div><div class="chips nutrient-filters" aria-label="Питательные вещества">${btn("Все вещества","nutrient-filter","all",`chip ${nutrientFilter === "all" ? "active" : ""}`)}${Object.entries(NUTRIENTS).map(([k,n])=>btn(n.label,"nutrient-filter",k,`chip ${nutrientFilter===k?"active":""}`)).join("")}</div><div class="food-grid catalog-grid">${list.map(foodCard).join("")}</div>${!list.length ? empty("🔎", "Не нашлось", "Попробуйте другое название или добавьте свой продукт.") : ""}`;
+  const list=products().filter(p=>(category==='all'||p.cat===category)&&(nutrientFilter==='all'||nutrientKeys(p.id).includes(nutrientFilter))&&p.name.toLocaleLowerCase('ru').includes(query.toLocaleLowerCase('ru'))&&(filter==='all'||(filter==='allergen'?allergens(p).length:status(state,p.id)===filter)));
+  const count=[category,filter,nutrientFilter].filter(x=>x!=='all').length;
+  $('#main').innerHTML=title('Продукты',`${products().length} продуктов · знакомимся постепенно`,btn('＋ Свой','custom'))+`<div class="catalog-controls"><label class="sr-only" for="search">Поиск продуктов</label><input class="search" id="search" type="search" placeholder="Найти продукт…" value="${e(query)}">${btn('Фильтры'+(count?' · '+count:''),'catalog-filters','','button secondary')}</div>${count?`<p class="small muted">Найдено: ${list.length} ${btn('Сбросить фильтры','catalog-reset','','text-button')}</p>`:''}<div class="food-grid catalog-grid">${list.map(foodCard).join('')}</div>${list.length?'':empty('🔎','Не нашлось','Попробуйте другое название или измените фильтры.')}`;
 }
 function servingHTML(id, selectedId) {
   const guide = SERVING_GUIDES[id];
@@ -465,7 +432,7 @@ function servingHTML(id, selectedId) {
   if (!stage) return `<section class="serving-guide" aria-label="Как подать продукт"><h3>Как подать</h3><div class="notice">Для возраста из профиля в этой карточке нет отдельного подтверждённого этапа. Ниже можно просмотреть доступные возрастные рекомендации.</div><div class="serving-tabs" role="group" aria-label="Возраст подачи">${guide.stages.map((s) => `<button class="chip" aria-pressed="false" data-action="serving-stage" data-id="${id}:${s.id}">${e(s.label)}</button>`).join("")}</div><p class="small muted">${e(guide.note)}</p></section>`;
   const columns = guide.imageColumns || guide.imagePanels;
   const rows = guide.imageRows || 1;
-  const photo = guide.image && stage.recommendationStatus !== 'withheld' ? `<figure class="serving-photo" style="aspect-ratio:${guide.imageWidth / columns}/${guide.imageHeight / rows}"><img src="${e(guide.image)}" alt="${e(guide.productName)}: ${e(stage.title)}. Рядом рука взрослого для примерного масштаба." width="${guide.imageWidth}" height="${guide.imageHeight}" style="width:${columns * 100}%;height:${rows * 100}%;left:-${(stage.panel % columns) * 100}%;top:-${Math.floor(stage.panel / columns) * 100}%" decoding="async"></figure>` : '';
+  const photo = guide.image && stage.recommendationStatus !== 'withheld' ? `<figure class="serving-photo" style="aspect-ratio:${guide.imageWidth / columns}/${guide.imageHeight / rows}"><img src="${e(guide.image)}" alt="${e(guide.productName)}: ${e(stage.title)}. Рядом рука взрослого для примерного масштаба." width="${guide.imageWidth}" height="${guide.imageHeight}" style="width:${columns * 100}%;height:${rows * 100}%;left:-${(stage.panel % columns) * 100}%;top:-${Math.floor(stage.panel / columns) * 100}%" decoding="async"><button class="photo-expand" data-action="serving-photo" data-id="${id}" aria-label="Открыть полное фото">⤢</button></figure>` : '';
   return `<section class="serving-guide" aria-label="Как подать продукт"><div class="section-title"><h3>Как подать</h3><span class="badge lavender">Самоприкорм</span></div>
  <div class="serving-tabs" role="group" aria-label="Возраст подачи">${guide.stages.map((s) => `<button class="chip ${s.id === stage.id ? "active" : ""}" aria-pressed="${s.id === stage.id}" data-action="serving-stage" data-id="${id}:${s.id}">${e(s.label)}</button>`).join("")}</div>
  <div class="serving-stage ${photo ? '' : 'text-only'}">${photo}<div class="serving-copy"><h3>${e(stage.title)}</h3><p>${e(stage.summary)}</p></div></div>
@@ -502,7 +469,7 @@ function openProduct(id) {
       .map((a) => `<span class="badge rose">${e(ALG[a]?.n || a)}</span>`)
       .join(
         "",
-      )}</div>${nutritionBadges(nutrientKeys(id),id)}</div>${blocked(state, p, products()) ? '<div class="notice urgent">Есть ограничение или наблюдение для этого продукта / группы. Обсудите дальнейшее введение с врачом.</div>' : ""}${p.restricted && (age === null || age < 12) ? '<div class="notice urgent">Мёд нельзя давать до 12 месяцев, в том числе в составе блюд.</div>' : ""}${guide ? `<div id="serving-content">${servingHTML(id)}</div>` : legacy}<div class="form-actions">${btn("＋ Записать", "add-product-log", id)} ${btn("В план", "plan-product", id, "button secondary")}${reacted(state, id) ? btn("Снять отметку ограничения", "resolve", id, "button ghost") : ""}</div><div class="divider"></div><h3>История · ${ls.length}</h3>${ls.map((l) => `<p class="small muted">${fmt(l.date)}</p>${logHTML(l)}`).join("") || '<p class="muted">Первое знакомство ещё впереди.</p>'}`,
+      )}</div>${nutritionBadges(nutrientKeys(id),id)}</div>${blocked(state, p, products()) ? '<div class="notice urgent">Есть ограничение или наблюдение для этого продукта / группы. Обсудите дальнейшее введение с врачом.</div>' : ""}${p.restricted && (age === null || age < 12) ? '<div class="notice urgent">Мёд нельзя давать до 12 месяцев, в том числе в составе блюд.</div>' : ""}<div class="segmented" role="group" aria-label="Подача и история"><button aria-pressed="true" data-action="product-tab" data-id="serving">Подача</button><button aria-pressed="false" data-action="product-tab" data-id="history">История · ${ls.length}</button></div><section data-product-panel="serving">${guide ? `<div id="serving-content">${servingHTML(id)}</div>` : legacy}</section><section data-product-panel="history" hidden>${ls.map((l) => `<p class="small muted">${fmt(l.date)}</p>${logHTML(l)}`).join("") || '<p class="muted">Первое знакомство ещё впереди.</p>'}</section><div class="form-actions product-actions">${btn("＋ Записать", "add-product-log", id)} ${btn("В план", "plan-product", id, "button secondary")}${reacted(state, id) ? btn("Снять отметку ограничения", "resolve", id, "button ghost") : ""}</div>`,
   );
 }
 function picker(selected = [], name = "foods") {
@@ -620,7 +587,7 @@ function renderRecipes() {
       btn("＋ Рецепт", "new-recipe"),
     ) +
     journeyUI.recipeShelf() +
-    `<div class="toolbar"><input id="recipe-search" type="search" value="${e(recipeQuery)}" placeholder="Найти мой рецепт…" aria-label="Поиск моих рецептов">${btn("Загрузить из файла", "import-recipe", "", "button ghost")}${btn("Скачать рецепты", "export-recipes", "", "button ghost")}</div><div class="chips">${[
+    `<div class="toolbar"><input id="recipe-search" type="search" value="${e(recipeQuery)}" placeholder="Найти мой рецепт…" aria-label="Поиск моих рецептов">${btn("Файлы рецептов", "recipe-files", "", "button secondary")}</div><div class="chips">${[
       ["all", "Все мои"],
       ["familiar", "Из знакомых продуктов"],
       ["available", "Без отмеченных ограничений"],
@@ -662,44 +629,7 @@ function openRecipe(id) {
 function welcome() {
   modal('Рады знакомству', `<div class="welcome-intro"><img class="welcome-pip" src="assets/pip-v1.webp" width="112" height="112" alt="Пип"><span class="eyebrow">МАЛЕНЬКИЕ ОТКРЫТИЯ</span><h2>Прикорм без лишней суеты</h2><p class="muted">План, знакомые вкусы и дневник — всё на одной странице.</p></div><form id="welcome-form"><label for="welcome-name">Как зовут малыша? <small>Необязательно</small></label><input id="welcome-name" name="name" maxlength="40" placeholder="Имя или домашнее прозвище"><label for="welcome-birth">Дата рождения <small>Можно позже</small></label><input id="welcome-birth" name="birth" type="date" max="${today()}"><label class="check"><input type="checkbox" name="ready"><span>Мы проверили признаки готовности к прикорму</span></label><p class="small muted">Можно отметить позже в профиле. Маршрут предлагается примерно с 6 месяцев при готовности ребёнка.</p><button class="button welcome-submit">Открыть мой план →</button></form>`);
 }
-function profile(onboard = false) {
-  const c = state.child;
-  modal(
-    onboard ? "Добро пожаловать" : "Профиль и настройки",
-    `${onboard ? '<img class="onboard-art" src="assets/plate.svg" width="180" height="145" alt=""><span class="eyebrow">РАДЫ ЗНАКОМСТВУ</span>' : ""}<h2>${onboard ? "У каждого малыша свой вкус" : "Ваш маленький мир"}</h2><p class="muted">${onboard ? "Настроим дневник. Все поля можно изменить позже." : "Настройки помогают выбирать удобные идеи."}</p><form id="profile-form"><div class="form-grid"><div><label for="child-name">Имя или домашнее прозвище</label><input id="child-name" name="name" value="${e(c.name)}" maxlength="40" placeholder="Малыш"></div><div><label for="child-birth">Дата рождения</label><input type="date" id="child-birth" name="birth" value="${e(c.birth)}" max="${today()}"></div></div><label for="avatar">Символ профиля</label><select id="avatar" name="avatar">${["🍓", "🥑", "🌻", "🐻", "🍑", "🫐"].map((v) => `<option ${c.avatar === v ? "selected" : ""}>${v}</option>`).join("")}</select><label for="method">Как предлагаете еду?</label><select name="method" id="method">${[
-      ["mixed", "Пюре и кусочки"],
-      ["puree", "Преимущественно пюре"],
-      ["pieces", "Самоприкорм: руками и ложкой"],
-    ]
-      .map(
-        ([k, v]) =>
-          `<option value="${k}" ${c.method === k ? "selected" : ""}>${v}</option>`,
-      )
-      .join(
-        "",
-      )}</select><label class="check"><input type="checkbox" name="ready" ${state.settings.ready ? "checked" : ""}><span>Мы проверили признаки готовности к прикорму</span></label><p class="small muted">Настройки помогают учитывать ваш этап. Индивидуальный план обсуждают со специалистом.</p><fieldset><legend>Исключить из идей</legend><p class="small muted">Ваши ограничения, а не диагностика аллергии.</p>${Object.entries(
-      ALG,
-    )
-      .map(
-        ([k, v]) =>
-          `<label class="check"><input type="checkbox" name="excluded" value="${k}" ${state.settings.excluded.includes(k) ? "checked" : ""}>${v.e} ${v.n}</label>`,
-      )
-      .join(
-        "",
-      )}</fieldset><label for="theme">Цвет настроения</label><select id="theme" name="theme">${[
-      ["berry", "🍓 Ягодный"],
-      ["forest", "🌿 Лесной"],
-      ["violet", "🫐 Черничный"],
-    ]
-      .map(
-        ([k, v]) =>
-          `<option value="${k}" ${state.settings.theme === k ? "selected" : ""}>${v}</option>`,
-      )
-      .join(
-        "",
-      )}</select><p class="small muted">Напоминания настраиваются отдельно на главной.</p><div class="form-actions"><button class="button">${onboard ? "Начать знакомства" : "Сохранить настройки"}</button></div></form>${!onboard ? `<div class="divider"></div><h3>Мои данные</h3><p class="small muted">Копия содержит имя, дневник и наблюдения. Храните её в надёжном месте.</p><div class="form-actions">${btn("Скачать копию", "export", "", "button ghost")}${btn("Восстановить копию", "import", "", "button ghost")}${btn("Уже пробовали", "import-foods", "", "button ghost")}${btn("Прогресс", "progress", "", "button ghost")}${btn("Семейный дневник", "family", "", "button ghost")}</div>` : ""}`,
-  );
-}
+function profile() { interfaceUI.profile(); }
 function progress() {
   const ps = products();
   modal(
@@ -768,7 +698,7 @@ function calendar() {
 function confirmAction(title, text, action, id) {
   modal(
     title,
-    `<h2>${title}</h2><p>${text}</p><div class="form-actions">${btn("Подтвердить", action, id)}${btn("Отмена", "close", "", "button ghost")}</div>`,
+    `<h2>${title}</h2><p>${text}</p><div class="form-actions">${btn(action.includes("delete")?"Удалить":action.includes("resolve")?"Снять ограничение":action.includes("reset")?"Очистить":"Продолжить", action, id)}${btn("Отмена", "close", "", "button ghost")}</div>`,
   );
 }
 document.addEventListener("click", async (ev) => {
@@ -780,6 +710,15 @@ document.addEventListener("click", async (ev) => {
   const handlers = {
     ...Object.fromEntries(Object.entries(journeyUI.actions).map(([key,fn])=>[key,()=>fn(id)])),
     ...Object.fromEntries(Object.entries(guidanceUI.actions).map(([key,fn])=>[key,()=>fn(id)])),
+    ...Object.fromEntries(Object.entries(interfaceUI.actions).map(([key,fn])=>[key,()=>fn(id)])),
+    'catalog-filters':catalogFilters,
+    'catalog-reset':()=>{category='all';filter='all';nutrientFilter='all';renderCatalog();},
+    'new-foods':()=>showKnownFoods(false,true),
+    'guide-next':()=>modal('Следующий шаг',guidanceUI.card()),
+    'log-detail':()=>logDetail(id),
+    'guide-plan':()=>navigate('plan'),
+    'serving-photo':()=>{const g=SERVING_GUIDES[id];if(g?.image)modal('Фото подачи',`<img class="full-serving-image" src="${e(g.image)}" alt="${e(g.productName)} — полный кадр подачи"><p class="small muted">${e(g.note)}</p>`,{kind:'detail'});},
+    'product-tab':()=>{const active=id==='history'?'history':'serving';document.querySelectorAll('[data-product-panel]').forEach(el=>el.hidden=el.dataset.productPanel!==active);document.querySelectorAll('[data-action="product-tab"]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.id===active)));},
     "nutrient-info": () => openNutrient(id),
     "nutrient-filter": () => { nutrientFilter = NUTRIENTS[id] ? id : "all"; renderCatalog(); },
     "serving-stage": () => {
@@ -856,6 +795,7 @@ document.addEventListener("click", async (ev) => {
     print: () => window.print(),
     "report-csv": exportCSV,
     progress,
+    "recipe-files":()=>modal("Файлы рецептов",`<h2>Ваша кулинарная книга</h2><p>Сохраните свои рецепты в файл или добавьте их из ранее сохранённой копии.</p><div class="menu-list">${interfaceUI.row("Загрузить из файла","JSON с рецептами приложения","import-recipe")}${interfaceUI.row("Скачать рецепты","Состав, шаги и фотографии","export-recipes")}</div>`),
     "new-recipe": () => recipeForm(),
     "edit-recipe": () => recipeForm(id),
     recipe: () => openRecipe(id),
@@ -883,6 +823,7 @@ document.addEventListener("click", async (ev) => {
       recipePhoto = "";
       $("#photo-preview").innerHTML = "";
       $("#recipe-photo").value = "";
+      formGuard.changed();
     },
     "delete-log": () =>
       confirmAction(
@@ -958,7 +899,8 @@ document.addEventListener("click", async (ev) => {
     },
   };
   try {
-    await handlers[a]?.();
+    const run=async()=>{try{await handlers[a]?.();}catch(err){toast('Не получилось выполнить действие.');console.error(err);}};
+    if(formGuard.dirty()&&!['theme-select','guide-no-eat','remove-photo'].includes(a))formGuard.request(run);else await run();
   } catch (err) {
     toast("Не получилось выполнить действие. Данные не отправлены.");
     console.error(err);
@@ -969,7 +911,7 @@ document.addEventListener("submit", (ev) => {
   const form = ev.target,
     f = new FormData(form);
   const get = (k) => String(f.get(k) || "").trim();
-  if (guidanceUI.submit(form, f) || journeyUI.submit(form, f)) return;
+  if (interfaceUI.submit(form,f) || guidanceUI.submit(form, f) || journeyUI.submit(form, f)) return;
   if (form.id === 'welcome-form') {
     if (get('birth') && (!validDay(get('birth')) || get('birth') > today())) return toast('Проверьте дату рождения.');
     state.child.name = get('name'); state.child.birth = get('birth'); state.settings.ready=f.has('ready'); state.onboarded = true;
@@ -980,6 +922,7 @@ document.addEventListener("submit", (ev) => {
     state.settings.reminder = get('time');
     if (save()) { remindersForm(); toast('Время сохранено. Теперь добавьте напоминание в календарь.'); }
   }
+  if(form.id==='catalog-filter-form'){category=CATS[get('category')]?get('category'):'all';filter=get('status');nutrientFilter=NUTRIENTS[get('nutrient')]?get('nutrient'):'all';close();renderCatalog();return;}
   if (form.id === "plan-form") {
     const pids = f.getAll('foods');
     if (!pids.length || pids.length > 100) return toast('Выберите от 1 до 100 продуктов.');
@@ -987,13 +930,14 @@ document.addEventListener("submit", (ev) => {
     const idx = state.plans.findIndex(p => p.id === form.dataset.id);
     if (idx >= 0 && state.plans[idx].status !== 'planned') return toast('Этот пункт уже завершён.');
     if (idx < 0 && state.plans.length >= 5000) return toast('План заполнен. Удалите ненужные пункты.');
+    if(form.dataset.repeatGroup){const existing=repeatPlan(state,products(),form.dataset.repeatGroup);if(existing&&existing.id!==form.dataset.id)return toast('Повтор уже есть в плане. Откройте его во вкладке «План».');}
     const previous = idx >= 0 ? state.plans[idx] : null;
     const row = { ...(previous || {}), userEdited: true, id: form.dataset.id || uuid(), date:get('date'), time:get('time'),
       recipeId: form.dataset.recipe || previous?.recipeId || '', title: (get('title') || pids.map(id => product(id)?.name).join(', ')).slice(0,100), pids, status:'planned', logId:'' };
     if (row.recipeId && !starterRecipe(row.recipeId)?.pids.every(id=>pids.includes(id))) row.recipeId = '';
     if (idx < 0) state.plans.push(row); else state.plans[idx] = row;
     plannerDate = row.date;
-    if (save()) { close(); toast('План сохранён. Его всегда можно поменять.'); }
+    if (save()) { close(); interfaceUI.actions['open-plan-date'](row.date); toast('Добавлено в план'); }
   }
   if (form.id === "report-form") {
     if (get("start") > get("end"))
@@ -1009,6 +953,7 @@ document.addEventListener("submit", (ev) => {
     if (birth && birth > today())
       return toast("Дата рождения не может быть в будущем.");
     state.child = {
+      ...state.child,
       name: get("name"),
       birth,
       avatar: get("avatar"),
@@ -1151,9 +1096,10 @@ document.addEventListener("input", (ev) => {
 });
 document.addEventListener("change", async (ev) => {
   const el = ev.target;
+  if (await interfaceUI.change(el)) return;
   if (guidanceUI.change(el)) return;
   if (el.id === 'planner-date' && validDay(el.value)) { plannerDate = el.value; renderHome(); }
-  if (el.id === "category") {
+  if (el.id === "category" && !el.closest('#catalog-filter-form')) {
     category = el.value;
     renderCatalog();
   }
@@ -1183,6 +1129,7 @@ document.addEventListener("change", async (ev) => {
         .drawImage(bitmap, 0, 0, canvas.width, canvas.height);
       bitmap.close();
       recipePhoto = canvas.toDataURL("image/jpeg", 0.72);
+      formGuard.changed();
       $("#photo-preview").innerHTML =
         `<img class="recipe-image" src="${recipePhoto}" alt="Фото блюда">`;
     } catch {
@@ -1270,17 +1217,19 @@ document.addEventListener(
   },
   true,
 );
-window.addEventListener("hashchange", () => {
-  route = routes.some((r) => r[0] === location.hash.slice(1))
-    ? location.hash.slice(1)
-    : "home";
-  render();
-  window.scrollTo(0, 0);
+const readRoute=()=>['library','plan',...routes.map(r=>r[0])].includes(location.hash.slice(1))?location.hash.slice(1):'home';
+let previousHash=location.hash||'#home';
+window.addEventListener('hashchange',()=>{
+  const nextHash=location.hash,next=readRoute();
+  const proceed=()=>{close();history.replaceState(null,'',nextHash);previousHash=nextHash;route=next;render();window.scrollTo(0,0);};
+  if(formGuard.dirty()){history.replaceState(null,'',previousHash);formGuard.request(proceed);}else proceed();
 });
-window.addEventListener("online", sync);
-route = routes.some((r) => r[0] === location.hash.slice(1))
-  ? location.hash.slice(1)
-  : "home";
+$('#modal').addEventListener('cancel',ev=>{ev.preventDefault();formGuard.request(close);});
+document.addEventListener('prikorm-close-request',()=>formGuard.request(close));
+let touchY=null;$('.dialog-header').addEventListener('touchstart',ev=>{touchY=ev.touches[0]?.clientY;},{passive:true});
+$('.dialog-header').addEventListener('touchend',ev=>{if(touchY!==null&&ev.changedTouches[0]?.clientY-touchY>85)formGuard.request(close);touchY=null;},{passive:true});
+window.addEventListener('online',sync);
+route=readRoute();
 render();
 if (dirty && persist()) {
   try {

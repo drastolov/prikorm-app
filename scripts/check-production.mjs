@@ -52,6 +52,8 @@ async function verify() {
       empty.body.data === null && empty.body.revision === 0, "Initial cloud read failed");
     const data = blank();
     data.child.name = marker;
+    data.child.photo = "data:image/jpeg;base64,/9j/2Q==";
+    data.settings.theme = "tiffany";
     data.guidance = { started:true, startDate:'2026-12-17', paused:false, skipDate:'',
       choices:{'2026-12-18':'pip-banana'}, deferred:{'3':'2026-12-19'}, shopping:{'pip-banana':'bought'} };
     data.logs = [{id:`${marker}-partial`,pids:['p1'],offeredPids:['p1','p124'],date:'2026-12-17',time:'12:00',
@@ -67,7 +69,8 @@ async function verify() {
     requireCheck(saved.code === 200 && saved.body.revision === 1, "Cloud write failed");
     const restored = await call(state, raw);
     requireCheck(restored.code === 200 && restored.body.revision === 1 &&
-      restored.body.data?.child?.name === marker && restored.body.data?.journey?.id === marker &&
+      restored.body.data?.child?.name === marker && restored.body.data?.child?.photo === data.child.photo &&
+      restored.body.data?.settings?.theme === "tiffany" && restored.body.data?.journey?.id === marker &&
       restored.body.data?.guidance?.choices?.['2026-12-18'] === 'pip-banana' &&
       restored.body.data?.guidance?.shopping?.['pip-banana'] === 'bought' &&
       restored.body.data?.logs?.[0]?.pids?.join(',') === 'p1' &&

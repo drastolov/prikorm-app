@@ -13,6 +13,7 @@ function fixture(telegram = true) {
   const doc = { documentElement: root, activeElement: { matches: () => false },
     querySelector: (q) => q === "#modal" ? dialog : null,
     addEventListener(name, fn) { documentEvents[name] = fn; },
+    dispatchEvent(event) { documentEvents[event.type]?.(event); },
   };
   dialog.addEventListener = (name, fn) => { documentEvents[`dialog-${name}`] = fn; };
   const win = { innerHeight: 800, location: { hash: "#catalog" },
@@ -49,12 +50,16 @@ test("keyboard keeps dialogs inside visible space without confusing pinch zoom",
   assert.equal(f.styles.get("--app-visible-height"), "700px");
   assert.equal(f.root.dataset.keyboard, "closed");
 });
-test("Telegram back closes a dialog before leaving the current section", () => {
+test("Telegram back requests guarded close before leaving the current section", () => {
   const f = fixture();
   assert.equal(f.buttons.visible, true);
   f.dialog.open = true;
+  let requested = false;
+  f.doc.addEventListener("prikorm-close-request",()=>{requested=true;});
   f.buttons.click();
-  assert.equal(f.dialog.open, false);
+  assert.equal(requested,true);
+  assert.equal(f.dialog.open,true); // The form guard, not the host, decides whether to close.
+  f.dialog.close();
   assert.equal(f.win.location.hash, "#catalog");
   f.buttons.click();
   assert.equal(f.win.location.hash, "home");

@@ -13,7 +13,7 @@ export function createGuidanceUI(ctx) {
   const pip=`<img src="assets/pip-v1.webp" width="56" height="56" alt="Пип">`;
   function progressCard() {
     const p=guideProgress(getState(),products());
-    return `<section class="guide-progress" aria-label="Прогресс прикорма"><button data-action="known-foods"><strong>${p.known.length}</strong><span>${plural(p.known.length,'продукт попробовали','продукта попробовали','продуктов попробовали')}</span></button><button data-action="progress"><strong>+${p.newThisWeek}</strong><span>${plural(p.newThisWeek,'новый','новых','новых')} за 7 дней</span></button><button data-action="guide-allergens"><strong>${p.repeats.length}</strong><span>${plural(p.repeats.length,'знакомый аллерген','знакомых аллергена','знакомых аллергенов')}</span></button></section>`;
+    return `<section class="guide-progress" aria-label="Прогресс прикорма"><button data-action="known-foods"><strong>${p.known.length}</strong><span>${plural(p.known.length,'продукт попробовали','продукта попробовали','продуктов попробовали')}</span></button><button data-action="new-foods"><strong>+${p.newThisWeek}</strong><span>${plural(p.newThisWeek,'новый','новых','новых')} за 7 дней</span></button></section>`;
   }
   function card() {
     const s=getState(), n=nextGuidance(s,products()), g=guideSettings(s);
@@ -78,7 +78,8 @@ export function createGuidanceUI(ctx) {
     const list=guideAlternatives(getState(),products(),changeDate);
     modal('Заменить блюдо',`<h2>Что удобнее приготовить?</h2><p class="muted">${fmt(changeDate)}. Сначала знакомые продукты, затем новые идеи. Покупки обновятся.</p><div class="guide-choices">${list.map(r=>`<button data-action="guide-choose" data-id="${e(r.id)}"><span>${r.emoji}</span><div><b>${e(r.name)}</b><small>${e(r.timing)}</small></div><span>→</span></button>`).join('')||'<p>Подходящих рецептов пока нет. Можно составить свой план с учётом рекомендаций специалиста.</p>'}</div>${btn('Выбрать свои продукты','plan-add','','text-button')}`);
   }
-  function plan() {
+  function plan(){if(ctx.openPlan)ctx.openPlan();else routeDetails();}
+  function routeDetails() {
     const s=getState(), g=guideSettings(s), p=guideProgress(s,products()), forecast=guideForecast(s,products());
     const manual=s.plans.filter(isUserPlan).filter(x=>x.status==='planned').sort((a,b)=>a.date.localeCompare(b.date));
     modal('Ваш маршрут',`<h2>План в вашем темпе</h2><p class="muted">Порядок знакомств сохраняется, даты подстраиваются под дневник. Это идеи для знакомства, а не всё питание за день.</p><h3>Ближайшие дни</h3><p class="small muted">Предварительно: если ребёнок попробует предложенное. После отказа или замены пересчитаем.</p><div class="guide-plan-list">${forecast.map(m=>`<article><div><small>${m.date===today()?'Сегодня':fmt(m.date)} · ${m.kind==='repeat'?'повтор аллергена':m.step?'шаг '+m.step:'ваш план'}</small><b>${e(m.title)}</b></div>${m.recipeId?btn('Рецепт','guide-recipe',m.recipeId,'text-button'):btn('Подача','product',m.pids[0],'text-button')}${btn('Заменить','guide-change',m.date+':'+(m.planId||''),'text-button')}</article>`).join('')||'<p>После следующей записи обновим предложения. Можно добавить свой план.</p>'}</div>
@@ -99,7 +100,7 @@ export function createGuidanceUI(ctx) {
   const actions={
     'guide-home':()=>{close();ctx.home?.();},
     'guide-start':()=>{beginGuidance(getState());if(save())close();},
-    'guide-result':result,'guide-change':change,'guide-plan':plan,'guide-allergens':allergenPanel,'guide-shopping':shopping,
+    'guide-route':routeDetails,'guide-result':result,'guide-change':change,'guide-plan':plan,'guide-allergens':allergenPanel,'guide-shopping':shopping,
     'guide-recipe':id=>ctx.recipe(id+':guide'),
     'guide-no-eat':reaction=>finish(reaction,resultMeal?.pids),
     'guide-detail':()=>{if(resultMeal)ctx.logDetail(resultMeal);},

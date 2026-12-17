@@ -1,3 +1,4 @@
+import { validProfilePhoto } from './preferences.js';
 import { validJourney } from "./journey.js";
 import { validPlans } from "./planner.js";
 import { validGuidance } from "./guidance.js";
@@ -27,7 +28,7 @@ export const ageMonths = (birth, now = new Date()) => {
 };
 export const blank = () => ({
   version: 2,
-  child: { name: "", birth: "", method: "pieces", avatar: "🍓" },
+  child: { name: "", birth: "", method: "pieces", avatar: "🍓", photo: "" },
   settings: { theme: "berry", excluded: [], reminder: "", ready: false },
   logs: [],
   custom: [],
@@ -41,6 +42,7 @@ export const blank = () => ({
 export function migrate(raw = {}) {
   const s = blank();
   s.child = { ...s.child, ...raw.child };
+  if(!validProfilePhoto(s.child.photo))s.child.photo="";
   s.settings = { ...s.settings, ...raw.settings };
   s.onboarded = !!raw.onboarded;
   s.custom = Array.isArray(raw.custom) ? raw.custom : [];
@@ -77,6 +79,7 @@ export function validBackup(x) {
       x.child &&
       text(x.child.name, 100) &&
       text(x.child.birth, 10) &&
+      validProfilePhoto(x.child.photo) &&
       (x.plans === undefined || validPlans(x.plans)) &&
       (x.journey === undefined || validJourney(x.journey)) &&
       (x.guidance == null || validGuidance(x.guidance)) &&

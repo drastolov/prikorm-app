@@ -46,9 +46,12 @@ test('old diary links and Telegram launches keep route and launch parameters; we
   function redirect({pathname='/',search='',hash='',initData=''}={}){
     let target=null;
     const context={location:{pathname,search,hash,replace:value=>{target=value;}},window:{Telegram:{WebApp:{initData}},addEventListener(){}},document:{querySelector:()=>null,querySelectorAll:()=>[]}};
-    vm.runInNewContext(script,context);return target;
+    // Routing is evaluated without the unrelated browser theme import.
+    vm.runInNewContext(script.replace(/^import .*;$/m,''),{...context,applyTheme(){}});return target;
   }
   assert.equal(redirect({hash:'#recipes'}),'/app#recipes');
+  assert.equal(redirect({hash:'#plan'}),'/app#plan');
+  assert.equal(redirect({hash:'#more'}),'/app#more');
   assert.equal(redirect({search:'?tgWebAppPlatform=ios',hash:'#tgWebAppData=synthetic-test&tgWebAppVersion=8.0'}),'/app?tgWebAppPlatform=ios#tgWebAppData=synthetic-test&tgWebAppVersion=8.0');
   assert.equal(redirect({initData:'synthetic-test'}),'/app');
   assert.equal(redirect({hash:'#how-it-works'}),null);
